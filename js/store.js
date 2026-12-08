@@ -1,0 +1,85 @@
+// All learner state lives in localStorage under a versioned key.
+import { today, addDays } from './util.js';
+
+export const KEY = 'szf:v1';
+export const VERSION = 1;
+
+const defaults = () => ({
+  v: VERSION,
+  settings: { theme: 'auto', speed: 'normal', unlockAll: false, direction: 'es-en', newPerDay: 10, exStyle: 'type' },
+  completed: {}, // unitId -> ISO timestamp
+  scores: {}, // unitId -> {best, last, at}
+  checks: {}, // stageId -> {passed, best, last, at}
+  cards: {}, // cardId -> {ef, int, reps, lapses, due}
+  deck: {}, // unitId -> ISO timestamp (unit opened => its cards join the review deck)
+  newSeen: {}, // date -> count of brand-new cards first graded that day
+  activity: {}, // date -> activity count (streak)
+  speakBest: {}, // cardId -> best score 0-100
+});
+
+function normalize(raw) {
+  const d = defaults();
+  if (!raw || typeof raw !== 'object') return d;
+  for (const k of Object.keys(d)) {
+    if (k === 'v') continue;
+    if (k === 'settings') d.settings = { ...d.settings, ...(raw.settings || {}) };
+    else if (raw[k] && typeof raw[k] === 'object') d[k] = raw[k];
+  }
+  return d;
+}
+
+let state;
+try {
+  state = normalize(JSON.parse(localStorage.getItem(KEY)));
+} catch {
+  state = defaults();
+}
+const listeners = new Set();
+
+export const get = () => state;
+export const settings = () => state.settings;
+export function save() {
+  try { localStorage.setItem(KEY, JSON.stringify(state)); } catch { /* private mode / quota */ }
+}
+export function update(fn) { fn(state); save(); listeners.forEach((l) => l(state)); }
+export const onChange = (fn) => { listeners.add(fn); return () => listeners.delete(fn); };
+
+/* ---------- activity & streak ---------- */
+export function touch(n = 1) {
+  update((s) => { const t = today(); s.activity[t] = (s.activity[t] || 0) + n; });
+}
+export function streak() {
+  const a = state.activity;
+  let d = today();
+  if (!a[d]) d = addDays(d, -1); // today not done yet: streak still alive until midnight
+  let n = 0;
+  while (a[d] > 0) { n++; d = addDays(d, -1); }
+  return n;
+}
+export const activeToday = () => (state.activity[today()] || 0) > 0;
+
+/* ---------- units ---------- */
+export function completeUnit(id) {
+  update((s) => { if (!s.completed[id]) s.completed[id] = new Date().toISOString(); });
+}
+export function openUnit(id) {
+  if (!state.deck[id]) update((s) => { s.deck[id] = new Date().toISOString(); });
+}
+
+/* ---------- export / import / reset ---------- */
+export const exportJSON = () => JSON.stringify({ app: 'spanish-zero-to-fluent', exportedAt: new Date().toISOString(), data: state }, null, 1);
+export function importJSON(text) {
+  const parsed = JSON.parse(text);
+  const data = parsed && parsed.data ? parsed.data : parsed;
+  if (!data || typeof data !== 'object' || data.v !== VERSION || typeof data.completed !== 'object') {
+    throw new Error('This file is not a valid progress export for this app version.');
+  }
+  state = normalize(data);
+  save();
+  listeners.forEach((l) => l(state));
+}
+export function reset() {
+  state = defaults();
+  save();
+  listeners.forEach((l) => l(state));
+}

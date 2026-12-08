@@ -1,0 +1,942 @@
+[
+ {
+  "id": "r1",
+  "type": "Music",
+  "name": "Rockalingua (YouTube)",
+  "by": "Rockalingua",
+  "level": "Zero to A1",
+  "region": "Neutral",
+  "href": "https://www.youtube.com/@Rockalingua",
+  "use": "Children's songs for the alphabet, numbers, colors and days."
+ },
+ {
+  "id": "r2",
+  "type": "Music",
+  "name": "Spanish Playground (YouTube)",
+  "by": "Spanish Playground",
+  "level": "Zero to A1",
+  "region": "Neutral",
+  "href": "https://www.youtube.com/@SpanishPlayground",
+  "use": "Slow songs for kids: greetings, numbers, days of the week."
+ },
+ {
+  "id": "r3",
+  "type": "Music",
+  "name": "LyricsTraining",
+  "by": "LyricsTraining",
+  "level": "All levels",
+  "region": "All",
+  "href": "https://lyricstraining.com/",
+  "use": "Fill-in-the-blank lyric games while the song plays."
+ },
+ {
+  "id": "r4",
+  "type": "Music",
+  "name": "Jesse & Joy – ¡Corre!",
+  "by": "Jesse & Joy",
+  "level": "A2",
+  "region": "Mexican",
+  "href": "https://music.apple.com/us/album/corre/483049562",
+  "use": "Tú commands: ¡Corre! = Run!"
+ },
+ {
+  "id": "r5",
+  "type": "Music",
+  "name": "Selena – Como La Flor",
+  "by": "Selena",
+  "level": "A2",
+  "region": "Mexican-American",
+  "href": "https://music.apple.com/us/album/como-la-flor/1440826979",
+  "use": "Clear pop vocals; comparatives (como = like)."
+ },
+ {
+  "id": "r6",
+  "type": "Music",
+  "name": "Café Tacvba – Eres",
+  "by": "Café Tacvba",
+  "level": "A2",
+  "region": "Mexican",
+  "href": "https://music.apple.com/us/album/eres/1444184083",
+  "use": "Ser: eres = you are."
+ },
+ {
+  "id": "r7",
+  "type": "Music",
+  "name": "Juanes – La Camisa Negra",
+  "by": "Juanes",
+  "level": "B1",
+  "region": "Colombian",
+  "href": "https://music.apple.com/us/album/la-camisa-negra/1440652099",
+  "use": "Preterite forms in a story of heartbreak."
+ },
+ {
+  "id": "r8",
+  "type": "Music",
+  "name": "Maná – Rayando el Sol",
+  "by": "Maná",
+  "level": "B1",
+  "region": "Mexican",
+  "href": "https://music.apple.com/us/album/rayando-el-sol/42017772",
+  "use": "Gerunds and progressive ideas."
+ },
+ {
+  "id": "r9",
+  "type": "Music",
+  "name": "Julieta Venegas – Me Voy",
+  "by": "Julieta Venegas",
+  "level": "B1",
+  "region": "Mexican",
+  "href": "https://music.apple.com/us/album/me-voy/604807962",
+  "use": "Irse (reflexive 'to leave') and future plans."
+ },
+ {
+  "id": "r10",
+  "type": "Music",
+  "name": "Calle 13 – Latinoamérica",
+  "by": "Calle 13",
+  "level": "B2 to C1",
+  "region": "Puerto Rican",
+  "href": "https://music.apple.com/us/album/latinoam%C3%A9rica-feat-tot%C3%B3-la-momposina-susana-baca-mar%C3%ADa/401264687",
+  "use": "Identity and politics; dense imagery for advanced listening."
+ },
+ {
+  "id": "r11",
+  "type": "Music",
+  "name": "Vicente Fernández – El Rey",
+  "by": "Vicente Fernández",
+  "level": "B1",
+  "region": "Mexican (ranchera)",
+  "href": "https://music.apple.com/us/album/el-rey/322130214",
+  "use": "Ranchera classic; clear, slow-to-medium vocals."
+ },
+ {
+  "id": "r12",
+  "type": "Music",
+  "name": "Vicente Fernández – Volver, Volver",
+  "by": "Vicente Fernández",
+  "level": "B1",
+  "region": "Mexican (ranchera)",
+  "href": "https://music.apple.com/us/album/volver-volver/322077828",
+  "use": "Infinitives and repetition, easy to sing along."
+ },
+ {
+  "id": "r13",
+  "type": "Music",
+  "name": "Natalia Lafourcade – Hasta la Raíz",
+  "by": "Natalia Lafourcade",
+  "level": "B1",
+  "region": "Mexican",
+  "href": "https://music.apple.com/us/album/hasta-la-ra%C3%ADz/1055384362",
+  "use": "Modern Mexican folk-pop; clear vocals."
+ },
+ {
+  "id": "r14",
+  "type": "Music",
+  "name": "Café Tacvba – La Ingrata",
+  "by": "Café Tacvba",
+  "level": "B2",
+  "region": "Mexican",
+  "href": "https://music.apple.com/us/album/la-ingrata/36401122",
+  "use": "Fast rock; good ear training for connected speech."
+ },
+ {
+  "id": "r15",
+  "type": "Music",
+  "name": "Los Ángeles Azules – Cómo Te Voy a Olvidar",
+  "by": "Los Ángeles Azules",
+  "level": "B1",
+  "region": "Mexican (cumbia)",
+  "href": "https://music.apple.com/us/album/c%C3%B3mo-te-voy-a-olv%C3%ADdar/1440927113",
+  "use": "Ir a + infinitive (voy a olvidar)."
+ },
+ {
+  "id": "r16",
+  "type": "Music",
+  "name": "José José – El Triste",
+  "by": "José José",
+  "level": "B2",
+  "region": "Mexican",
+  "href": "https://music.apple.com/us/album/el-triste/190745986",
+  "use": "Ballad with rich emotional vocabulary."
+ },
+ {
+  "id": "r17",
+  "type": "Music",
+  "name": "Juan Gabriel – Amor Eterno",
+  "by": "Juan Gabriel",
+  "level": "B2",
+  "region": "Mexican",
+  "href": "https://music.apple.com/us/album/amor-eterno-remasterizado/1170699502",
+  "use": "Slow ballad; imperfect and emotional vocabulary."
+ },
+ {
+  "id": "r18",
+  "type": "Music",
+  "name": "Luis Miguel – La Incondicional",
+  "by": "Luis Miguel",
+  "level": "B1",
+  "region": "Mexican",
+  "href": "https://music.apple.com/us/album/la-incondicional/101069668",
+  "use": "Conditional ideas and romantic vocabulary."
+ },
+ {
+  "id": "r19",
+  "type": "Music",
+  "name": "Chavela Vargas – La Llorona",
+  "by": "Chavela Vargas",
+  "level": "B2 to C1",
+  "region": "Mexican (traditional)",
+  "href": "https://music.apple.com/us/album/la-llorona/1147226790",
+  "use": "Traditional song tied to Mexican folklore."
+ },
+ {
+  "id": "r20",
+  "type": "Music",
+  "name": "Mercedes Sosa – Gracias a la Vida",
+  "by": "Mercedes Sosa",
+  "level": "B1",
+  "region": "Argentine",
+  "href": "https://music.apple.com/us/album/gracias-a-la-vida/992104643",
+  "use": "Slow, clear; por/gracias and noun lists."
+ },
+ {
+  "id": "r21",
+  "type": "Podcasts",
+  "name": "Coffee Break Spanish",
+  "by": "Coffee Break Languages",
+  "level": "A1 to B1",
+  "region": "Neutral",
+  "href": "https://podcasts.apple.com/us/podcast/coffee-break-spanish/id201598403",
+  "use": "Structured lessons with an English-speaking teacher; start here."
+ },
+ {
+  "id": "r22",
+  "type": "Podcasts",
+  "name": "Notes in Spanish Inspired Beginners",
+  "by": "Ben Curtis & Marina Díez",
+  "level": "A1 to A2",
+  "region": "Spain",
+  "href": "https://podcasts.apple.com/us/podcast/learn-spanish-notes-in-spanish-inspired-beginners/id257441540",
+  "use": "Relaxed conversations about daily topics."
+ },
+ {
+  "id": "r23",
+  "type": "Podcasts",
+  "name": "Notes in Spanish Intermediate",
+  "by": "Notes in Spanish",
+  "level": "B1",
+  "region": "Spain",
+  "href": "https://podcasts.apple.com/us/podcast/notes-in-spanish-intermediate/id189219027",
+  "use": "Natural conversation at a moderate pace."
+ },
+ {
+  "id": "r24",
+  "type": "Podcasts",
+  "name": "Notes in Spanish Advanced",
+  "by": "Notes in Spanish",
+  "level": "B2 to C1",
+  "region": "Spain",
+  "href": "https://podcasts.apple.com/us/podcast/notes-in-spanish-advanced/id112983123",
+  "use": "Fast native conversation."
+ },
+ {
+  "id": "r25",
+  "type": "Podcasts",
+  "name": "Dreaming Spanish Podcast – Chats in Beginner Spanish",
+  "by": "Dreaming Spanish",
+  "level": "A1 to A2",
+  "region": "Neutral",
+  "href": "https://podcasts.apple.com/us/podcast/dreaming-spanish-podcast-chats-in-beginner-spanish/id1776743104",
+  "use": "Comprehensible-input listening for beginners."
+ },
+ {
+  "id": "r26",
+  "type": "Podcasts",
+  "name": "Simple Stories in Spanish",
+  "by": "Small Town Spanish Teacher",
+  "level": "A1 to A2",
+  "region": "Neutral",
+  "href": "https://podcasts.apple.com/us/podcast/simple-stories-in-spanish/id1497441201",
+  "use": "Short, slow stories; good for present and past tense listening."
+ },
+ {
+  "id": "r27",
+  "type": "Podcasts",
+  "name": "Lightspeed Spanish – Beginners",
+  "by": "Gordon & Cynthia Smith-Durán",
+  "level": "A1 to A2",
+  "region": "Spain",
+  "href": "https://podcasts.apple.com/us/podcast/lightspeed-spanish-beginners-spanish-lessons/id635150937",
+  "use": "Grammar explained with humor."
+ },
+ {
+  "id": "r28",
+  "type": "Podcasts",
+  "name": "SpanishPod101",
+  "by": "Innovative Language",
+  "level": "A1 to B2",
+  "region": "Neutral",
+  "href": "https://podcasts.apple.com/us/podcast/learn-spanish-spanishpod101-com/id270572701",
+  "use": "Leveled lesson audio."
+ },
+ {
+  "id": "r29",
+  "type": "Podcasts",
+  "name": "Duolingo Spanish Podcast",
+  "by": "Duolingo",
+  "level": "B1 to B2",
+  "region": "Latin American",
+  "href": "https://podcasts.apple.com/us/podcast/duolingo-spanish-podcast/id1317493077",
+  "use": "True stories told in slow Spanish with English narration between parts."
+ },
+ {
+  "id": "r30",
+  "type": "Podcasts",
+  "name": "Unlimited Spanish",
+  "by": "Òscar Pellus",
+  "level": "A2 to B1",
+  "region": "Spain",
+  "href": "https://podcasts.apple.com/us/podcast/unlimited-spanish-podcast-with-oscar/id1060671460",
+  "use": "Point-of-view storytelling that repeats structures."
+ },
+ {
+  "id": "r31",
+  "type": "Podcasts",
+  "name": "Learn Spanish and Go",
+  "by": "Spanish and Go",
+  "level": "A2 to B1",
+  "region": "Mexican hosts",
+  "href": "https://podcasts.apple.com/us/podcast/learn-spanish-and-go/id1510277822",
+  "use": "Conversations with Mexican hosts."
+ },
+ {
+  "id": "r32",
+  "type": "Podcasts",
+  "name": "How to Spanish Podcast",
+  "by": "How to Spanish",
+  "level": "A2 to B1",
+  "region": "Mexican",
+  "href": "https://podcasts.apple.com/us/podcast/how-to-spanish-podcast/id1458420685",
+  "use": "Mexican couple explains culture and language."
+ },
+ {
+  "id": "r33",
+  "type": "Podcasts",
+  "name": "Cheleando con Mextalki",
+  "by": "Diego M. & Efra P.",
+  "level": "B1 to B2",
+  "region": "Mexican",
+  "href": "https://podcasts.apple.com/us/podcast/cheleando-con-mextalki/id1537726215",
+  "use": "Casual Mexican conversation and slang."
+ },
+ {
+  "id": "r34",
+  "type": "Podcasts",
+  "name": "Doorway to Mexico",
+  "by": "Doorway to Mexico",
+  "level": "B1 to C1",
+  "region": "Mexican",
+  "href": "https://podcasts.apple.com/us/podcast/doorway-to-mexico-learn-spanish-with-intermediate/id1183404610",
+  "use": "Intermediate and advanced conversations from Mexico."
+ },
+ {
+  "id": "r35",
+  "type": "Podcasts",
+  "name": "No Hay Tos (Real Mexican Spanish)",
+  "by": "Roberto Andrade & Héctor Libreros",
+  "level": "B2 to C1",
+  "region": "Mexican",
+  "href": "https://podcasts.apple.com/us/podcast/no-hay-tos-real-mexican-spanish/id1360162037",
+  "use": "Mexican slang, expressions and culture for advanced learners."
+ },
+ {
+  "id": "r36",
+  "type": "Podcasts",
+  "name": "News in Slow Spanish Latino (Intermediate)",
+  "by": "Linguistica 360",
+  "level": "B1",
+  "region": "Latin American",
+  "href": "https://podcasts.apple.com/us/podcast/news-in-slow-spanish-latino-intermediate/id663939885",
+  "use": "Weekly news read slowly in Latin American Spanish."
+ },
+ {
+  "id": "r37",
+  "type": "Podcasts",
+  "name": "Intermediate Spanish Podcast – Español Intermedio",
+  "by": "Spanish Language Coach",
+  "level": "B1",
+  "region": "Neutral",
+  "href": "https://podcasts.apple.com/us/podcast/intermediate-spanish-podcast-espa%C3%B1ol-intermedio/id1479285354",
+  "use": "Conversations with transcripts."
+ },
+ {
+  "id": "r38",
+  "type": "Podcasts",
+  "name": "Radio Ambulante",
+  "by": "NPR / Radio Ambulante Studios",
+  "level": "C1",
+  "region": "Latin American",
+  "href": "https://podcasts.apple.com/us/podcast/radio-ambulante/id527614348",
+  "use": "Narrative journalism; transcripts on the website."
+ },
+ {
+  "id": "r39",
+  "type": "Podcasts",
+  "name": "El hilo",
+  "by": "Radio Ambulante Studios",
+  "level": "C1",
+  "region": "Latin American",
+  "href": "https://podcasts.apple.com/us/podcast/el-hilo/id1504713161",
+  "use": "Weekly news and politics from Latin America."
+ },
+ {
+  "id": "r40",
+  "type": "Podcasts",
+  "name": "Leyendas Legendarias",
+  "by": "Sonoro",
+  "level": "C1",
+  "region": "Mexican",
+  "href": "https://podcasts.apple.com/us/podcast/leyendas-legendarias/id1454073357",
+  "use": "Mexican comedy-horror storytelling; very colloquial."
+ },
+ {
+  "id": "r41",
+  "type": "Podcasts",
+  "name": "Se Regalan Dudas",
+  "by": "Dudas Media",
+  "level": "C1",
+  "region": "Mexican",
+  "href": "https://podcasts.apple.com/us/podcast/se-regalan-dudas/id1416903369",
+  "use": "Mexican conversational podcast on life and relationships."
+ },
+ {
+  "id": "r42",
+  "type": "Books & readers",
+  "name": "Short Stories in Spanish for Beginners",
+  "by": "Olly Richards",
+  "level": "A1 to A2",
+  "region": "Neutral",
+  "href": "https://books.apple.com/us/book/short-stories-in-spanish-for-beginners/id1437478418",
+  "use": "Graded reader with vocabulary lists and questions."
+ },
+ {
+  "id": "r43",
+  "type": "Books & readers",
+  "name": "Madrigal's Magic Key to Spanish",
+  "by": "Margarita Madrigal",
+  "level": "A1 to A2",
+  "region": "Neutral",
+  "href": "https://books.apple.com/us/book/madrigals-magic-key-to-spanish/id422530387",
+  "use": "Cognates and patterns that unlock lots of vocabulary."
+ },
+ {
+  "id": "r44",
+  "type": "Books & readers",
+  "name": "Practice Makes Perfect: Complete Spanish Grammar",
+  "by": "Gilda Nissenberg",
+  "level": "A1 to B2",
+  "region": "Neutral",
+  "href": "https://books.apple.com/us/book/practice-makes-perfect-complete-spanish-grammar/id524945967",
+  "use": "Extra drills that mirror the video's grammar topics."
+ },
+ {
+  "id": "r45",
+  "type": "Books & readers",
+  "name": "Breaking Out of Beginner's Spanish",
+  "by": "Joseph J. Keenan",
+  "level": "B1",
+  "region": "Neutral",
+  "href": "https://books.apple.com/us/book/breaking-out-of-beginners-spanish/id959087537",
+  "use": "Idioms and natural phrasing for the intermediate plateau."
+ },
+ {
+  "id": "r46",
+  "type": "Books & readers",
+  "name": "El principito",
+  "by": "Antoine de Saint-Exupéry (translation)",
+  "level": "B1",
+  "region": "Neutral",
+  "href": "https://books.apple.com/us/book/el-principito/id623224749",
+  "use": "Simple, poetic prose; a classic first novel in Spanish."
+ },
+ {
+  "id": "r47",
+  "type": "Books & readers",
+  "name": "Como agua para chocolate",
+  "by": "Laura Esquivel",
+  "level": "B2",
+  "region": "Mexican",
+  "href": "https://books.apple.com/us/book/como-agua-para-chocolate/id1552013185",
+  "use": "Mexican novel; accessible narrative with cultural detail."
+ },
+ {
+  "id": "r48",
+  "type": "Books & readers",
+  "name": "La casa en Mango Street",
+  "by": "Sandra Cisneros",
+  "level": "B1 to B2",
+  "region": "Mexican-American",
+  "href": "https://books.apple.com/us/book/la-casa-en-mango-street/id1552015053",
+  "use": "Short vignettes, easy to read one at a time."
+ },
+ {
+  "id": "r49",
+  "type": "Books & readers",
+  "name": "Pedro Páramo",
+  "by": "Juan Rulfo",
+  "level": "C1",
+  "region": "Mexican",
+  "href": "https://books.apple.com/us/book/pedro-p%C3%A1ramo/id1466614055",
+  "use": "Short but dense Mexican classic."
+ },
+ {
+  "id": "r50",
+  "type": "Books & readers",
+  "name": "Cien años de soledad",
+  "by": "Gabriel García Márquez",
+  "level": "C1",
+  "region": "Colombian",
+  "href": "https://books.apple.com/us/book/cien-a%C3%B1os-de-soledad/id1063472886",
+  "use": "Long sentences; a fluency milestone."
+ },
+ {
+  "id": "r51",
+  "type": "Books & readers",
+  "name": "El laberinto de la soledad",
+  "by": "Octavio Paz",
+  "level": "C1",
+  "region": "Mexican",
+  "href": "https://books.apple.com/us/book/el-laberinto-de-la-soledad-edici%C3%B3n-espa%C3%B1ola/id1070130280",
+  "use": "Essays on Mexican identity; formal register."
+ },
+ {
+  "id": "r52",
+  "type": "News & politics",
+  "name": "BBC News Mundo",
+  "by": "BBC",
+  "level": "B2 to C1",
+  "region": "Latin American",
+  "href": "https://www.bbc.com/mundo",
+  "use": "Clear international news in Spanish."
+ },
+ {
+  "id": "r53",
+  "type": "News & politics",
+  "name": "CNN en Español",
+  "by": "CNN",
+  "level": "B2 to C1",
+  "region": "Latin American",
+  "href": "https://cnnespanol.cnn.com/",
+  "use": "News articles and video clips."
+ },
+ {
+  "id": "r54",
+  "type": "News & politics",
+  "name": "Voz de América",
+  "by": "VOA",
+  "level": "B2",
+  "region": "Latin American",
+  "href": "https://www.voanoticias.com/",
+  "use": "US and Latin America news in Spanish."
+ },
+ {
+  "id": "r55",
+  "type": "News & politics",
+  "name": "El Universal",
+  "by": "El Universal",
+  "level": "B2 to C1",
+  "region": "Mexican",
+  "href": "https://www.eluniversal.com.mx/",
+  "use": "Major Mexican daily newspaper."
+ },
+ {
+  "id": "r56",
+  "type": "News & politics",
+  "name": "Reforma",
+  "by": "Reforma",
+  "level": "C1",
+  "region": "Mexican",
+  "href": "https://www.reforma.com/",
+  "use": "Mexican newspaper (some articles paywalled)."
+ },
+ {
+  "id": "r57",
+  "type": "News & politics",
+  "name": "Expansión",
+  "by": "Expansión",
+  "level": "C1",
+  "region": "Mexican",
+  "href": "https://expansion.mx/",
+  "use": "Mexican business and politics news."
+ },
+ {
+  "id": "r58",
+  "type": "News & politics",
+  "name": "Animal Político",
+  "by": "Animal Político",
+  "level": "C1",
+  "region": "Mexican",
+  "href": "https://www.animalpolitico.com/",
+  "use": "Mexican political journalism."
+ },
+ {
+  "id": "r59",
+  "type": "News & politics",
+  "name": "Presidencia de la República (gob.mx)",
+  "by": "Gobierno de México",
+  "level": "C1",
+  "region": "Mexican",
+  "href": "https://www.gob.mx/presidencia",
+  "use": "Official statements and speech transcripts."
+ },
+ {
+  "id": "r60",
+  "type": "News & politics",
+  "name": "Gobierno de México (YouTube)",
+  "by": "Gobierno de México",
+  "level": "C1",
+  "region": "Mexican",
+  "href": "https://www.youtube.com/@gobiernodemexico",
+  "use": "Press conferences, including the morning 'mañaneras'."
+ },
+ {
+  "id": "r61",
+  "type": "News & politics",
+  "name": "NMás (YouTube)",
+  "by": "N+",
+  "level": "B2 to C1",
+  "region": "Mexican",
+  "href": "https://www.youtube.com/@NMas",
+  "use": "Mexican TV news clips."
+ },
+ {
+  "id": "r62",
+  "type": "News & politics",
+  "name": "MILENIO (YouTube)",
+  "by": "Milenio",
+  "level": "B2 to C1",
+  "region": "Mexican",
+  "href": "https://www.youtube.com/@Milenio",
+  "use": "Mexican news and interviews."
+ },
+ {
+  "id": "r63",
+  "type": "News & politics",
+  "name": "Imagen Noticias (YouTube)",
+  "by": "Imagen",
+  "level": "B2 to C1",
+  "region": "Mexican",
+  "href": "https://www.youtube.com/@ImagenNoticias",
+  "use": "Mexican news broadcasts."
+ },
+ {
+  "id": "r64",
+  "type": "News & politics",
+  "name": "Aristegui Noticias (YouTube)",
+  "by": "Aristegui Noticias",
+  "level": "C1",
+  "region": "Mexican",
+  "href": "https://www.youtube.com/@AristeguiNoticias",
+  "use": "Long-form Mexican interviews and analysis."
+ },
+ {
+  "id": "r65",
+  "type": "News & politics",
+  "name": "Hoy en EL PAÍS (podcast)",
+  "by": "El País",
+  "level": "C1",
+  "region": "Spain / Latin America",
+  "href": "https://podcasts.apple.com/us/podcast/hoy-en-el-pa%C3%ADs/id1376446768",
+  "use": "Daily news podcast."
+ },
+ {
+  "id": "r66",
+  "type": "News & politics",
+  "name": "El Washington Post (podcast)",
+  "by": "The Washington Post",
+  "level": "C1",
+  "region": "Latin American",
+  "href": "https://podcasts.apple.com/us/podcast/el-washington-post/id1489222951",
+  "use": "News podcast in Spanish."
+ },
+ {
+  "id": "r67",
+  "type": "TV, film & YouTube",
+  "name": "Dreaming Spanish",
+  "by": "Dreaming Spanish",
+  "level": "Zero to B2",
+  "region": "Neutral / Latin American",
+  "href": "https://www.dreamingspanish.com/",
+  "use": "Videos graded Superbeginner to Advanced; comprehensible input."
+ },
+ {
+  "id": "r68",
+  "type": "TV, film & YouTube",
+  "name": "Butterfly Spanish (YouTube)",
+  "by": "Ana",
+  "level": "A1 to B1",
+  "region": "Mexican teacher",
+  "href": "https://www.youtube.com/@ButterflySpanish",
+  "use": "Grammar lessons from a Mexican teacher."
+ },
+ {
+  "id": "r69",
+  "type": "TV, film & YouTube",
+  "name": "Spanish With Paul (YouTube)",
+  "by": "Paul",
+  "level": "A1 to A2",
+  "region": "Neutral",
+  "href": "https://www.youtube.com/@SpanishWithPaul",
+  "use": "Slow repetition drills for survival phrases."
+ },
+ {
+  "id": "r70",
+  "type": "TV, film & YouTube",
+  "name": "Español con Juan (YouTube)",
+  "by": "Juan",
+  "level": "A2 to B2",
+  "region": "Spain",
+  "href": "https://www.youtube.com/@espanolconjuan",
+  "use": "Stories and grammar told entirely in slow Spanish."
+ },
+ {
+  "id": "r71",
+  "type": "TV, film & YouTube",
+  "name": "Hola Spanish (YouTube)",
+  "by": "Brenda Romaniello",
+  "level": "A2 to B1",
+  "region": "Latin American",
+  "href": "https://www.youtube.com/@holaspanish",
+  "use": "Grammar and vocabulary lessons."
+ },
+ {
+  "id": "r72",
+  "type": "TV, film & YouTube",
+  "name": "Easy Spanish (YouTube)",
+  "by": "Easy Spanish",
+  "level": "A2 to C1",
+  "region": "Mostly Mexican",
+  "href": "https://www.youtube.com/@EasySpanish",
+  "use": "Street interviews with dual subtitles."
+ },
+ {
+  "id": "r73",
+  "type": "TV, film & YouTube",
+  "name": "Extr@ en español (full series playlist)",
+  "by": "Channel 4 Learning",
+  "level": "A2 to B1",
+  "region": "Spain",
+  "href": "https://www.youtube.com/playlist?list=PLiSXvPiNzG5Ip24ZY75Zy23HAoMIokOfy",
+  "use": "Sitcom written for learners, Spanish subtitles, 13 episodes."
+ },
+ {
+  "id": "r74",
+  "type": "TV, film & YouTube",
+  "name": "Destinos: An Introduction to Spanish",
+  "by": "Bill VanPatten / WGBH",
+  "level": "A1 to A2",
+  "region": "Latin American / Spain",
+  "href": "https://en.wikipedia.org/wiki/Destinos:_An_Introduction_to_Spanish",
+  "use": "Classic 52-episode learner telenovela (info page; search for episodes)."
+ },
+ {
+  "id": "r75",
+  "type": "TV, film & YouTube",
+  "name": "TheLanguageBro (YouTube)",
+  "by": "TheLanguageBro",
+  "level": "A1 to C1",
+  "region": "Neutral",
+  "href": "https://www.youtube.com/@TheLanguageBro",
+  "use": "The channel behind the source video."
+ },
+ {
+  "id": "r76",
+  "type": "TV, film & YouTube",
+  "name": "Mextalki – Learn Mexican Spanish (YouTube)",
+  "by": "Mextalki",
+  "level": "A2 to B2",
+  "region": "Mexican",
+  "href": "https://www.youtube.com/@Mextalki",
+  "use": "Mexican Spanish expressions and culture."
+ },
+ {
+  "id": "r77",
+  "type": "TV, film & YouTube",
+  "name": "Why Not Spanish? (YouTube)",
+  "by": "Why Not Spanish",
+  "level": "A2 to B2",
+  "region": "Mexican",
+  "href": "https://www.youtube.com/@WhyNotSpanish",
+  "use": "Mexican Spanish lessons."
+ },
+ {
+  "id": "r78",
+  "type": "TV, film & YouTube",
+  "name": "superholly (YouTube)",
+  "by": "superholly",
+  "level": "B1 to C1",
+  "region": "Mexican-American",
+  "href": "https://www.youtube.com/@Superholly",
+  "use": "Bilingual Mexican-American vlogs and language videos."
+ },
+ {
+  "id": "r79",
+  "type": "TV, film & YouTube",
+  "name": "Spring Spanish (YouTube)",
+  "by": "Spring Spanish",
+  "level": "A2 to B1",
+  "region": "Mexican",
+  "href": "https://www.youtube.com/@Springspanish",
+  "use": "Chunk-based phrases, many in Mexican Spanish."
+ },
+ {
+  "id": "r80",
+  "type": "TV, film & YouTube",
+  "name": "Luisito Comunica (YouTube)",
+  "by": "Luisito Comunica",
+  "level": "B2 to C1",
+  "region": "Mexican",
+  "href": "https://www.youtube.com/luisitocomunica",
+  "use": "Mexican travel vlogger; natural fast speech."
+ },
+ {
+  "id": "r81",
+  "type": "TV, film & YouTube",
+  "name": "CuriosaMente (YouTube)",
+  "by": "CuriosaMente",
+  "level": "B2 to C1",
+  "region": "Mexican",
+  "href": "https://www.youtube.com/@CuriosaMente",
+  "use": "Mexican animated explainers; clear narration."
+ },
+ {
+  "id": "r82",
+  "type": "TV, film & YouTube",
+  "name": "Coco (2017 film)",
+  "by": "Pixar",
+  "level": "B1",
+  "region": "Mexican",
+  "href": "https://en.wikipedia.org/wiki/Coco_(2017_film)",
+  "use": "Family film set around Día de Muertos; available dubbed or in Spanish audio."
+ },
+ {
+  "id": "r83",
+  "type": "TV, film & YouTube",
+  "name": "El Chavo del Ocho",
+  "by": "Roberto Gómez Bolaños",
+  "level": "B1",
+  "region": "Mexican",
+  "href": "https://en.wikipedia.org/wiki/El_Chavo_del_Ocho",
+  "use": "Beloved Mexican sitcom with simple, repetitive dialogue."
+ },
+ {
+  "id": "r84",
+  "type": "TV, film & YouTube",
+  "name": "Instructions Not Included (No se aceptan devoluciones)",
+  "by": "Eugenio Derbez",
+  "level": "B1 to B2",
+  "region": "Mexican",
+  "href": "https://en.wikipedia.org/wiki/Instructions_Not_Included",
+  "use": "Mexican comedy-drama; clear everyday dialogue."
+ },
+ {
+  "id": "r85",
+  "type": "TV, film & YouTube",
+  "name": "Club de Cuervos",
+  "by": "Gaz Alazraki",
+  "level": "B2 to C1",
+  "region": "Mexican",
+  "href": "https://en.wikipedia.org/wiki/Club_de_Cuervos",
+  "use": "Mexican comedy-drama; slang-heavy."
+ },
+ {
+  "id": "r86",
+  "type": "TV, film & YouTube",
+  "name": "La casa de las flores (The House of Flowers)",
+  "by": "Manolo Caro",
+  "level": "B2 to C1",
+  "region": "Mexican",
+  "href": "https://en.wikipedia.org/wiki/La_casa_de_las_flores",
+  "use": "Mexican dark comedy series."
+ },
+ {
+  "id": "r87",
+  "type": "TV, film & YouTube",
+  "name": "Roma (2018 film)",
+  "by": "Alfonso Cuarón",
+  "level": "C1",
+  "region": "Mexican",
+  "href": "https://en.wikipedia.org/wiki/Roma_(2018_film)",
+  "use": "Slow, naturalistic Mexico City drama."
+ },
+ {
+  "id": "r88",
+  "type": "TV, film & YouTube",
+  "name": "Nosotros los Nobles",
+  "by": "Gary Alazraki",
+  "level": "B2 to C1",
+  "region": "Mexican",
+  "href": "https://en.wikipedia.org/wiki/Nosotros_los_Nobles",
+  "use": "Mexican comedy full of colloquial speech."
+ },
+ {
+  "id": "r89",
+  "type": "TV, film & YouTube",
+  "name": "Y tu mamá también",
+  "by": "Alfonso Cuarón",
+  "level": "C1",
+  "region": "Mexican",
+  "href": "https://en.wikipedia.org/wiki/Y_tu_mam%C3%A1_tambi%C3%A9n",
+  "use": "Mexican road movie; adult themes and slang."
+ },
+ {
+  "id": "r90",
+  "type": "Tools",
+  "name": "SpanishDictionary.com",
+  "by": "SpanishDict",
+  "level": "All levels",
+  "region": "All",
+  "href": "https://www.spanishdict.com/",
+  "use": "Dictionary with audio and full conjugation tables."
+ },
+ {
+  "id": "r91",
+  "type": "Tools",
+  "name": "WordReference",
+  "by": "WordReference",
+  "level": "All levels",
+  "region": "All",
+  "href": "https://www.wordreference.com/",
+  "use": "Dictionary plus forum discussions on usage."
+ },
+ {
+  "id": "r92",
+  "type": "Tools",
+  "name": "Diccionario de la lengua española (RAE)",
+  "by": "RAE / ASALE",
+  "level": "B2 to C1",
+  "region": "All",
+  "href": "https://dle.rae.es/",
+  "use": "The official Spanish-language dictionary."
+ },
+ {
+  "id": "r93",
+  "type": "Tools",
+  "name": "Conjuguemos",
+  "by": "Conjuguemos",
+  "level": "A1 to B2",
+  "region": "All",
+  "href": "https://www.conjuguemos.com/",
+  "use": "Verb conjugation drills."
+ },
+ {
+  "id": "r94",
+  "type": "Tools",
+  "name": "italki",
+  "by": "italki",
+  "level": "All levels",
+  "region": "Choose Mexican tutors",
+  "href": "https://www.italki.com/",
+  "use": "Paid conversation practice with tutors."
+ }
+]

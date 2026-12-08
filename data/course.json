@@ -1,0 +1,7484 @@
+{
+ "title": "Spanish from Zero to Fluent",
+ "summary": "A step-by-step Spanish course starting from absolute zero, built around TheLanguageBro's 4-hour grammar guide, with songs, podcasts, books, news and Mexican Spanish sources placed at the level where each one helps.",
+ "intro": {
+  "start": "This course takes you from not knowing any Spanish to being able to follow news, films and conversations and express your own opinions. It goes slowly at the start: small steps, lots of review, and speaking out loud from day one. The foundation uses neutral Latin American Spanish with ustedes for plural \"you\". From Stage 3 on, a Mexican Spanish track runs alongside the main path, since you plan to move toward Mexican Spanish later.",
+  "labels": [
+   {
+    "label": "From the video",
+    "meaning": "The idea, explanation or example comes from TheLanguageBro's grammar guide (timestamps given)."
+   },
+   {
+    "label": "Added",
+    "meaning": "Material added to this course: zero-level basics, vocabulary themes, exercises, speaking tasks, extra sources and the Mexican track."
+   },
+   {
+    "label": "Correction",
+    "meaning": "A spot where the video's explanation is misleading or wrong; the standard form is given."
+   }
+  ],
+  "sourceVideo": [
+   "The anchor is \"A Full Grammar Guide to Every Concept in Spanish\" by TheLanguageBro (4 h 06 min, published Nov 25, 2023). It is a compilation of the creator's earlier short videos, each explaining one grammar concept. The creator says in the description (updated in 2026) that this older guide \"has some mistakes\" and recommends a newer one: \"A Complete and Accurate Grammar Guide to Every Concept in Spanish\" (https://www.youtube.com/watch?v=nno64dfSI5g). Where the old video's explanation is off, this course gives the standard form and marks it Correction.",
+   "What the video teaches: it is a grammar map. It starts with \"fundamentals\" (accents, question words, pronouns, days, months, numbers), then present-tense conjugation, articles, ser and estar, adjectives, greetings, poder, ir and tener, object pronouns, gustar, irregular and stem-changing verbs, saber vs conocer, the preterite and imperfect, reflexives, por vs para, comparatives, negatives, commands, the perfect tenses, future and conditional, qué vs lo que, and all four subjunctive tenses. Its closing message is that the goal is to learn \"how to think in terms of speaking\", meaning to understand the system so you can build your own sentences.",
+   "What the video does not teach, and this course adds: pronunciation from scratch, survival phrases, themed vocabulary, listening and speaking practice, reading, culture, and regional (Mexican) usage."
+  ],
+  "videos": [
+   {
+    "title": "A Full Grammar Guide to Every Concept in Spanish (source video)",
+    "href": "https://www.youtube.com/watch?v=YHDZSHCt1DE"
+   },
+   {
+    "title": "A Complete and Accurate Grammar Guide to Every Concept in Spanish (creator's 2026 update)",
+    "href": "https://www.youtube.com/watch?v=nno64dfSI5g"
+   }
+  ],
+  "corrections": [
+   "Stem changes: the video describes poder and recordar as \"o to u\" and empezar as \"e to e\". The standard present-tense changes are o → ue (puedo, recuerdo) and e → ie (empiezo). The o → u and e → i changes happen in other places, such as durmiendo and pidió. Unit 2.3 gives the correct table.",
+   "Tener: the video says tengo is irregular \"by technicality\" because the regular form \"sounds bad\". Just learn tengo as an irregular yo form (Unit 1.6).",
+   "Gustar: the video suggests replacing me gusta with yo amo. Amar is much stronger (\"I love\"), so use gustar for \"like\" (Unit 2.2).",
+   "Present progressive: the video calls -ando/-iendo forms \"infinitives\". They are gerunds (Unit 1.4).",
+   "Gender: the video says carne ends in -e so you might think it is masculine. Carne is feminine (la carne). The auto-generated captions often garble Spanish words, so this course writes every Spanish example out in its correct spelling."
+  ],
+  "videoChapters": [
+   {
+    "time": "0:00",
+    "chapter": "Introduction",
+    "unit": "Start here"
+   },
+   {
+    "time": "1:04",
+    "chapter": "Spanish Fundamentals",
+    "unit": "0.2, 0.3, 0.4"
+   },
+   {
+    "time": "10:32",
+    "chapter": "Conjugating Verbs (Present)",
+    "unit": "1.3"
+   },
+   {
+    "time": "16:23",
+    "chapter": "Articles",
+    "unit": "1.1"
+   },
+   {
+    "time": "18:54",
+    "chapter": "The Verb Ser",
+    "unit": "1.2"
+   },
+   {
+    "time": "23:19",
+    "chapter": "The Present Progressive",
+    "unit": "1.4"
+   },
+   {
+    "time": "26:08",
+    "chapter": "The Verb Estar",
+    "unit": "1.4"
+   },
+   {
+    "time": "32:28",
+    "chapter": "Descriptive Adjectives",
+    "unit": "1.5"
+   },
+   {
+    "time": "35:52",
+    "chapter": "Possessive Adjectives",
+    "unit": "1.5"
+   },
+   {
+    "time": "38:32",
+    "chapter": "Demonstrative Adjectives",
+    "unit": "1.5"
+   },
+   {
+    "time": "40:50",
+    "chapter": "Useful Greetings & Farewells",
+    "unit": "0.2"
+   },
+   {
+    "time": "43:53",
+    "chapter": "The Verb Poder",
+    "unit": "1.6"
+   },
+   {
+    "time": "47:03",
+    "chapter": "The Verb Ir",
+    "unit": "1.6"
+   },
+   {
+    "time": "52:38",
+    "chapter": "The Verb Tener",
+    "unit": "1.6"
+   },
+   {
+    "time": "59:03",
+    "chapter": "Al & Del",
+    "unit": "1.1"
+   },
+   {
+    "time": "1:00:34",
+    "chapter": "Prepositional Pronouns",
+    "unit": "2.1"
+   },
+   {
+    "time": "1:03:26",
+    "chapter": "Direct Object Pronouns",
+    "unit": "2.1"
+   },
+   {
+    "time": "1:09:18",
+    "chapter": "Indirect Object Pronouns",
+    "unit": "2.1"
+   },
+   {
+    "time": "1:16:10",
+    "chapter": "Combining DOPs & IOPs",
+    "unit": "2.1"
+   },
+   {
+    "time": "1:23:54",
+    "chapter": "The Verb Gustar",
+    "unit": "2.2"
+   },
+   {
+    "time": "1:29:48",
+    "chapter": "Irregular Yo Verbs",
+    "unit": "2.3"
+   },
+   {
+    "time": "1:32:59",
+    "chapter": "Stem-Changing Verbs",
+    "unit": "2.3"
+   },
+   {
+    "time": "1:36:52",
+    "chapter": "The Verb Saber",
+    "unit": "2.4"
+   },
+   {
+    "time": "1:39:51",
+    "chapter": "The Verb Conocer",
+    "unit": "2.4"
+   },
+   {
+    "time": "1:43:05",
+    "chapter": "Past Tense for Regular Verbs",
+    "unit": "2.5"
+   },
+   {
+    "time": "1:48:08",
+    "chapter": "Past Tense of Ser and Ir",
+    "unit": "2.5"
+   },
+   {
+    "time": "1:54:32",
+    "chapter": "Irregular Verbs in the Past, Part 1",
+    "unit": "2.5"
+   },
+   {
+    "time": "2:01:56",
+    "chapter": "Irregular Verbs in the Past, Part 2",
+    "unit": "2.5"
+   },
+   {
+    "time": "2:09:40",
+    "chapter": "Reflexive Verbs",
+    "unit": "2.6"
+   },
+   {
+    "time": "2:15:49",
+    "chapter": "Reciprocal Reflexive Verbs",
+    "unit": "2.6"
+   },
+   {
+    "time": "2:18:31",
+    "chapter": "Imperfect Tense",
+    "unit": "3.1"
+   },
+   {
+    "time": "2:25:22",
+    "chapter": "Stressed Possessive Adjectives",
+    "unit": "3.2"
+   },
+   {
+    "time": "2:27:59",
+    "chapter": "Por & Para",
+    "unit": "3.2"
+   },
+   {
+    "time": "2:34:12",
+    "chapter": "Comparatives & Superlatives",
+    "unit": "3.3"
+   },
+   {
+    "time": "2:39:27",
+    "chapter": "How Negatives Work",
+    "unit": "3.4"
+   },
+   {
+    "time": "2:43:50",
+    "chapter": "Familiar Tú Commands",
+    "unit": "3.5"
+   },
+   {
+    "time": "2:50:50",
+    "chapter": "Nosotros Commands",
+    "unit": "3.5"
+   },
+   {
+    "time": "2:57:26",
+    "chapter": "Past Participles as Adjectives",
+    "unit": "3.6"
+   },
+   {
+    "time": "3:01:52",
+    "chapter": "Present Perfect Tense",
+    "unit": "3.6"
+   },
+   {
+    "time": "3:06:10",
+    "chapter": "Past Perfect Tense",
+    "unit": "3.6"
+   },
+   {
+    "time": "3:09:41",
+    "chapter": "Future Tense",
+    "unit": "4.1"
+   },
+   {
+    "time": "3:14:07",
+    "chapter": "Future Perfect Tense",
+    "unit": "4.1"
+   },
+   {
+    "time": "3:16:45",
+    "chapter": "Conditional Tense",
+    "unit": "4.2"
+   },
+   {
+    "time": "3:20:51",
+    "chapter": "Conditional Perfect Tense",
+    "unit": "4.2"
+   },
+   {
+    "time": "3:22:48",
+    "chapter": "Qué & Lo que",
+    "unit": "4.3"
+   },
+   {
+    "time": "3:27:32",
+    "chapter": "Understanding the Subjunctive",
+    "unit": "5.1"
+   },
+   {
+    "time": "3:35:21",
+    "chapter": "Verbs in the Present Subjunctive",
+    "unit": "5.2"
+   },
+   {
+    "time": "3:44:33",
+    "chapter": "Examples in the Present Subjunctive",
+    "unit": "5.2"
+   },
+   {
+    "time": "3:51:07",
+    "chapter": "Past Subjunctive",
+    "unit": "5.3"
+   },
+   {
+    "time": "3:58:33",
+    "chapter": "Present Perfect Subjunctive",
+    "unit": "5.4"
+   },
+   {
+    "time": "4:02:29",
+    "chapter": "Past Perfect Subjunctive",
+    "unit": "5.4"
+   },
+   {
+    "time": "4:05:30",
+    "chapter": "Conclusion",
+    "unit": "Start here"
+   }
+  ]
+ },
+ "stages": [
+  {
+   "id": 0,
+   "title": "Stage 0 · Absolute zero",
+   "name": "Absolute zero",
+   "level": "Pre-A1",
+   "canDo": "Pronounce Spanish words, greet people, count, say the date, and build simple sentences.",
+   "pace": "3 to 4 weeks",
+   "intro": "Four small units. Nothing here assumes you know any Spanish. Say everything out loud: Spanish spelling and pronunciation match closely, so reading aloud is pronunciation practice.",
+   "units": [
+    {
+     "id": "0-1",
+     "stage": 0,
+     "title": "Sounds and the alphabet",
+     "sources": [
+      "From the video",
+      "Added"
+     ],
+     "sourceNote": "Added, except the notes on accents and silent h, which the video covers in Spanish Fundamentals (1:04).",
+     "goals": [
+      "read any Spanish word aloud correctly and spell your name in Spanish.",
+      "hear the difference between stressed and unstressed syllables."
+     ],
+     "grammar": [
+      {
+       "type": "table",
+       "columns": [
+        "Letter",
+        "Sound (approximate)",
+        "Example"
+       ],
+       "rows": [
+        [
+         "a, e, i, o, u",
+         "ah, eh, ee, oh, oo; always short and pure",
+         "casa, mesa, sí, no, uno"
+        ],
+        [
+         "h",
+         "always silent",
+         "hola = OH-lah"
+        ],
+        [
+         "j, g (before e/i)",
+         "like a strong English h",
+         "jamón, gente"
+        ],
+        [
+         "ll, y",
+         "like English y in yes (Mexico)",
+         "llave, yo"
+        ],
+        [
+         "ñ",
+         "ny as in canyon",
+         "español, mañana"
+        ],
+        [
+         "c (before e/i), z",
+         "s in Latin America (th in most of Spain)",
+         "cinco, zapato"
+        ],
+        [
+         "r",
+         "single tap of the tongue",
+         "pero (but)"
+        ],
+        [
+         "rr, r at start of word",
+         "rolled / trilled",
+         "perro (dog), rojo"
+        ],
+        [
+         "qu",
+         "k",
+         "qué, quiero"
+        ],
+        [
+         "v",
+         "same as b",
+         "vivir"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "text": "Stress and accents (From the video, 1:04). An accent mark (á, é, í, ó, ú) shows which syllable is stressed. Without an accent: words ending in a vowel, n or s are stressed on the second-to-last syllable (CA-sa, HA-blan); words ending in other consonants are stressed on the last syllable (ha-BLAR, co-MER). Accents also separate look-alike words: él (he) vs el (the), tú (you) vs tu (your), sí (yes) vs si (if)."
+      }
+     ],
+     "vocab": [
+      {
+       "es": "a, e, i, o, u",
+       "en": "ah, eh, ee, oh, oo; always short and pure",
+       "notes": "Examples: casa, mesa, sí, no, uno",
+       "label": "Added",
+       "say": "casa, mesa, sí, no, uno",
+       "id": "0-1-v1"
+      },
+      {
+       "es": "h",
+       "en": "always silent",
+       "notes": "Examples: hola = OH-lah",
+       "label": "Added",
+       "say": "hola",
+       "id": "0-1-v2"
+      },
+      {
+       "es": "j, g (before e/i)",
+       "en": "like a strong English h",
+       "notes": "Examples: jamón, gente",
+       "label": "Added",
+       "say": "jamón, gente",
+       "id": "0-1-v3"
+      },
+      {
+       "es": "ll, y",
+       "en": "like English y in yes (Mexico)",
+       "notes": "Examples: llave, yo",
+       "label": "Added",
+       "say": "llave, yo",
+       "id": "0-1-v4"
+      },
+      {
+       "es": "ñ",
+       "en": "ny as in canyon",
+       "notes": "Examples: español, mañana",
+       "label": "Added",
+       "say": "español, mañana",
+       "id": "0-1-v5"
+      },
+      {
+       "es": "c (before e/i), z",
+       "en": "s in Latin America (th in most of Spain)",
+       "notes": "Examples: cinco, zapato",
+       "label": "Added",
+       "say": "cinco, zapato",
+       "id": "0-1-v6"
+      },
+      {
+       "es": "r",
+       "en": "single tap of the tongue",
+       "notes": "Examples: pero (but)",
+       "label": "Added",
+       "say": "pero (but)",
+       "id": "0-1-v7"
+      },
+      {
+       "es": "rr, r at start of word",
+       "en": "rolled / trilled",
+       "notes": "Examples: perro (dog), rojo",
+       "label": "Added",
+       "say": "perro (dog), rojo",
+       "id": "0-1-v8"
+      },
+      {
+       "es": "qu",
+       "en": "k",
+       "notes": "Examples: qué, quiero",
+       "label": "Added",
+       "say": "qué, quiero",
+       "id": "0-1-v9"
+      },
+      {
+       "es": "v",
+       "en": "same as b",
+       "notes": "Examples: vivir",
+       "label": "Added",
+       "say": "vivir",
+       "id": "0-1-v10"
+      }
+     ],
+     "vocabSource": "tables",
+     "exercises": [
+      {
+       "id": "0-1-e1",
+       "prompt": "How is the h in hola pronounced?",
+       "answer": "It is silent: OH-lah.",
+       "explanation": "",
+       "kind": "reveal",
+       "accepted": []
+      },
+      {
+       "id": "0-1-e2",
+       "prompt": "Which syllable is stressed in hablar?",
+       "answer": "The last: ha-BLAR.",
+       "explanation": "",
+       "kind": "reveal",
+       "accepted": []
+      },
+      {
+       "id": "0-1-e3",
+       "prompt": "Which syllable is stressed in teléfono?",
+       "answer": "The accented one: te-LÉ-fo-no.",
+       "explanation": "",
+       "kind": "reveal",
+       "accepted": []
+      },
+      {
+       "id": "0-1-e4",
+       "prompt": "What is the difference between pero and perro?",
+       "answer": "pero = but (tapped r); perro = dog (rolled rr).",
+       "explanation": "",
+       "kind": "reveal",
+       "accepted": []
+      },
+      {
+       "id": "0-1-e5",
+       "prompt": "Spell your name using Spanish letter names.",
+       "answer": "Example: S-I-M-O-N = ese, i, eme, o, ene.",
+       "explanation": "",
+       "kind": "reveal",
+       "accepted": []
+      }
+     ],
+     "speaking": {
+      "task": "Speaking task: record yourself reading the alphabet and the five vowels slowly, then faster. Listen to a Rockalingua or Spanish Playground alphabet song and sing along twice."
+     }
+    },
+    {
+     "id": "0-2",
+     "stage": 0,
+     "title": "Greetings, courtesy and survival phrases",
+     "sources": [
+      "From the video",
+      "Added"
+     ],
+     "sourceNote": "From the video: Useful Greetings & Farewells (40:50). The video lists hola, buenos días, buenas noches, ¿qué pasa?, ¿qué tal?, ¿cómo estás? → estoy bien, gracias / muchas gracias → de nada, adiós, chao, hasta la vista, hasta luego, hasta pronto, por favor, perdón.",
+     "goals": [],
+     "grammar": [
+      {
+       "type": "text",
+       "text": "Mini-dialogue (Added): — Hola, buenos días. ¿Cómo estás? — Muy bien, gracias. ¿Y tú? — Bien. ¿Cómo te llamas? — Me llamo Simon. ¿Y tú? — Me llamo Ana. Mucho gusto. — Mucho gusto. Hasta luego. — Adiós."
+      }
+     ],
+     "vocab": [
+      {
+       "es": "Hola",
+       "en": "Hi / Hello",
+       "notes": "Any time",
+       "id": "0-2-v1"
+      },
+      {
+       "es": "Buenos días",
+       "en": "Good morning",
+       "notes": "Until about noon",
+       "id": "0-2-v2"
+      },
+      {
+       "es": "Buenas tardes",
+       "en": "Good afternoon",
+       "notes": "noon to evening",
+       "label": "Added",
+       "id": "0-2-v3"
+      },
+      {
+       "es": "Buenas noches",
+       "en": "Good evening / Good night",
+       "notes": "Evening, or when going to bed",
+       "id": "0-2-v4"
+      },
+      {
+       "es": "¿Cómo estás?",
+       "en": "How are you?",
+       "notes": "Informal (tú)",
+       "id": "0-2-v5"
+      },
+      {
+       "es": "¿Cómo está usted?",
+       "en": "How are you?",
+       "notes": "formal (usted)",
+       "label": "Added",
+       "id": "0-2-v6"
+      },
+      {
+       "es": "¿Qué tal?",
+       "en": "How's it going?",
+       "notes": "Casual",
+       "id": "0-2-v7"
+      },
+      {
+       "es": "¿Qué pasa?",
+       "en": "What's up?",
+       "notes": "Casual",
+       "id": "0-2-v8"
+      },
+      {
+       "es": "(Muy) bien, gracias. ¿Y tú?",
+       "en": "(Very) well, thanks. And you?",
+       "notes": "Standard answer",
+       "id": "0-2-v9"
+      },
+      {
+       "es": "Mucho gusto",
+       "en": "Nice to meet you",
+       "notes": "",
+       "label": "Added",
+       "id": "0-2-v10"
+      },
+      {
+       "es": "Me llamo Simon. / Soy Simon.",
+       "en": "My name is Simon. / I'm Simon.",
+       "notes": "Both correct",
+       "id": "0-2-v11"
+      },
+      {
+       "es": "¿Cómo te llamas?",
+       "en": "What's your name?",
+       "notes": "Informal",
+       "id": "0-2-v12"
+      },
+      {
+       "es": "Por favor",
+       "en": "Please",
+       "notes": "All registers",
+       "id": "0-2-v13"
+      },
+      {
+       "es": "Gracias / Muchas gracias",
+       "en": "Thanks / Thank you very much",
+       "notes": "All registers",
+       "id": "0-2-v14"
+      },
+      {
+       "es": "De nada",
+       "en": "You're welcome",
+       "notes": "All registers",
+       "id": "0-2-v15"
+      },
+      {
+       "es": "Perdón / Disculpe",
+       "en": "Sorry / Excuse me",
+       "notes": "Disculpe is added; formal",
+       "id": "0-2-v16"
+      },
+      {
+       "es": "No entiendo",
+       "en": "I don't understand",
+       "notes": "survival",
+       "label": "Added",
+       "id": "0-2-v17"
+      },
+      {
+       "es": "Más despacio, por favor",
+       "en": "More slowly, please",
+       "notes": "survival",
+       "label": "Added",
+       "id": "0-2-v18"
+      },
+      {
+       "es": "¿Cómo se dice … en español?",
+       "en": "How do you say … in Spanish?",
+       "notes": "survival",
+       "label": "Added",
+       "id": "0-2-v19"
+      },
+      {
+       "es": "Adiós / Chao",
+       "en": "Goodbye / Bye",
+       "notes": "Casual to neutral",
+       "id": "0-2-v20"
+      },
+      {
+       "es": "Hasta luego / Hasta pronto",
+       "en": "See you later / See you soon",
+       "notes": "Neutral",
+       "id": "0-2-v21"
+      }
+     ],
+     "vocabSource": "tables",
+     "exercises": [
+      {
+       "id": "0-2-e1",
+       "prompt": "Greet someone at 8 a.m.",
+       "answer": "Buenos días.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Buenos días."
+       ]
+      },
+      {
+       "id": "0-2-e2",
+       "prompt": "Reply to \"Gracias\".",
+       "answer": "De nada.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "De nada."
+       ]
+      },
+      {
+       "id": "0-2-e3",
+       "prompt": "Ask a friend's name.",
+       "answer": "¿Cómo te llamas?",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "¿Cómo te llamas?"
+       ]
+      },
+      {
+       "id": "0-2-e4",
+       "prompt": "Say you don't understand and ask for slower speech.",
+       "answer": "No entiendo. Más despacio, por favor.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "No entiendo. Más despacio, por favor."
+       ]
+      },
+      {
+       "id": "0-2-e5",
+       "prompt": "Ask a stranger (formal) how they are.",
+       "answer": "¿Cómo está usted?",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "¿Cómo está usted?"
+       ]
+      },
+      {
+       "id": "0-2-e6",
+       "prompt": "Say goodbye in two different ways.",
+       "answer": "Adiós. / Hasta luego.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Adiós.",
+        "Hasta luego.",
+        "chao",
+        "hasta pronto",
+        "Adiós. Hasta luego."
+       ]
+      }
+     ],
+     "speaking": {
+      "task": "Speaking task: act out the mini-dialogue twice, once as Simon and once as Ana. Then change the names and the time of day. Listening: a Coffee Break Spanish or Dreaming Spanish superbeginner video on greetings."
+     },
+     "videoChapters": [
+      {
+       "time": "1:04",
+       "chapter": "Spanish Fundamentals"
+      },
+      {
+       "time": "40:50",
+       "chapter": "Useful Greetings & Farewells"
+      }
+     ]
+    },
+    {
+     "id": "0-3",
+     "stage": 0,
+     "title": "Numbers, days, months, dates and time",
+     "sources": [
+      "From the video"
+     ],
+     "sourceNote": "From the video: Spanish Fundamentals (1:04), sections on days, months, seasons, time words and numbers. The video explains that 21 to 29 are written as one word (veintiuno, veintidós) and that from 31 on you use y (treinta y uno).",
+     "goals": [],
+     "grammar": [
+      {
+       "type": "table",
+       "columns": [
+        "Number",
+        "Spanish",
+        "Number",
+        "Spanish"
+       ],
+       "rows": [
+        [
+         "0",
+         "cero",
+         "11",
+         "once"
+        ],
+        [
+         "1",
+         "uno",
+         "12",
+         "doce"
+        ],
+        [
+         "2",
+         "dos",
+         "13",
+         "trece"
+        ],
+        [
+         "3",
+         "tres",
+         "14",
+         "catorce"
+        ],
+        [
+         "4",
+         "cuatro",
+         "15",
+         "quince"
+        ],
+        [
+         "5",
+         "cinco",
+         "16",
+         "dieciséis"
+        ],
+        [
+         "6",
+         "seis",
+         "17",
+         "diecisiete"
+        ],
+        [
+         "7",
+         "siete",
+         "18",
+         "dieciocho"
+        ],
+        [
+         "8",
+         "ocho",
+         "19",
+         "diecinueve"
+        ],
+        [
+         "9",
+         "nueve",
+         "20",
+         "veinte"
+        ],
+        [
+         "10",
+         "diez",
+         "21",
+         "veintiuno"
+        ],
+        [
+         "30",
+         "treinta",
+         "40 / 50",
+         "cuarenta / cincuenta"
+        ],
+        [
+         "60 / 70",
+         "sesenta / setenta",
+         "80 / 90",
+         "ochenta / noventa"
+        ],
+        [
+         "100",
+         "cien",
+         "1,000",
+         "mil"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "columns": [
+        "Days (días)",
+        "Months (meses)",
+        "Seasons / time words"
+       ],
+       "rows": [
+        [
+         "lunes = Monday",
+         "enero = January",
+         "la primavera = spring"
+        ],
+        [
+         "martes = Tuesday",
+         "febrero = February",
+         "el verano = summer"
+        ],
+        [
+         "miércoles = Wednesday",
+         "marzo = March",
+         "el otoño = autumn"
+        ],
+        [
+         "jueves = Thursday",
+         "abril = April",
+         "el invierno = winter"
+        ],
+        [
+         "viernes = Friday",
+         "mayo = May",
+         "hoy = today"
+        ],
+        [
+         "sábado = Saturday",
+         "junio = June",
+         "ayer = yesterday"
+        ],
+        [
+         "domingo = Sunday",
+         "julio = July",
+         "mañana = tomorrow / morning"
+        ],
+        [
+         "",
+         "agosto = August",
+         "la semana = week"
+        ],
+        [
+         "",
+         "septiembre = September",
+         "el mes = month"
+        ],
+        [
+         "",
+         "octubre = October",
+         "el año = year"
+        ],
+        [
+         "",
+         "noviembre = November",
+         "la hora = hour"
+        ],
+        [
+         "",
+         "diciembre = December",
+         "el minuto = minute"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "text": "Days and months are not capitalized in Spanish. Dates: el cinco de mayo = May 5. Telling time uses ser (From the video, ser chapter 18:54): Es la una (It's 1:00), Son las dos (It's 2:00), Son las tres y media (It's 3:30)."
+      }
+     ],
+     "vocab": [
+      {
+       "es": "cero",
+       "en": "0",
+       "notes": "",
+       "id": "0-3-v1"
+      },
+      {
+       "es": "once",
+       "en": "11",
+       "notes": "",
+       "id": "0-3-v2"
+      },
+      {
+       "es": "uno",
+       "en": "1",
+       "notes": "",
+       "id": "0-3-v3"
+      },
+      {
+       "es": "doce",
+       "en": "12",
+       "notes": "",
+       "id": "0-3-v4"
+      },
+      {
+       "es": "dos",
+       "en": "2",
+       "notes": "",
+       "id": "0-3-v5"
+      },
+      {
+       "es": "trece",
+       "en": "13",
+       "notes": "",
+       "id": "0-3-v6"
+      },
+      {
+       "es": "tres",
+       "en": "3",
+       "notes": "",
+       "id": "0-3-v7"
+      },
+      {
+       "es": "catorce",
+       "en": "14",
+       "notes": "",
+       "id": "0-3-v8"
+      },
+      {
+       "es": "cuatro",
+       "en": "4",
+       "notes": "",
+       "id": "0-3-v9"
+      },
+      {
+       "es": "quince",
+       "en": "15",
+       "notes": "",
+       "id": "0-3-v10"
+      },
+      {
+       "es": "cinco",
+       "en": "5",
+       "notes": "",
+       "id": "0-3-v11"
+      },
+      {
+       "es": "dieciséis",
+       "en": "16",
+       "notes": "",
+       "id": "0-3-v12"
+      },
+      {
+       "es": "seis",
+       "en": "6",
+       "notes": "",
+       "id": "0-3-v13"
+      },
+      {
+       "es": "diecisiete",
+       "en": "17",
+       "notes": "",
+       "id": "0-3-v14"
+      },
+      {
+       "es": "siete",
+       "en": "7",
+       "notes": "",
+       "id": "0-3-v15"
+      },
+      {
+       "es": "dieciocho",
+       "en": "18",
+       "notes": "",
+       "id": "0-3-v16"
+      },
+      {
+       "es": "ocho",
+       "en": "8",
+       "notes": "",
+       "id": "0-3-v17"
+      },
+      {
+       "es": "diecinueve",
+       "en": "19",
+       "notes": "",
+       "id": "0-3-v18"
+      },
+      {
+       "es": "nueve",
+       "en": "9",
+       "notes": "",
+       "id": "0-3-v19"
+      },
+      {
+       "es": "veinte",
+       "en": "20",
+       "notes": "",
+       "id": "0-3-v20"
+      },
+      {
+       "es": "diez",
+       "en": "10",
+       "notes": "",
+       "id": "0-3-v21"
+      },
+      {
+       "es": "veintiuno",
+       "en": "21",
+       "notes": "",
+       "id": "0-3-v22"
+      },
+      {
+       "es": "treinta",
+       "en": "30",
+       "notes": "",
+       "id": "0-3-v23"
+      },
+      {
+       "es": "cuarenta / cincuenta",
+       "en": "40 / 50",
+       "notes": "",
+       "id": "0-3-v24"
+      },
+      {
+       "es": "sesenta / setenta",
+       "en": "60 / 70",
+       "notes": "",
+       "id": "0-3-v25"
+      },
+      {
+       "es": "ochenta / noventa",
+       "en": "80 / 90",
+       "notes": "",
+       "id": "0-3-v26"
+      },
+      {
+       "es": "cien",
+       "en": "100",
+       "notes": "",
+       "id": "0-3-v27"
+      },
+      {
+       "es": "mil",
+       "en": "1,000",
+       "notes": "",
+       "id": "0-3-v28"
+      },
+      {
+       "es": "lunes",
+       "en": "Monday",
+       "notes": "",
+       "id": "0-3-v29"
+      },
+      {
+       "es": "enero",
+       "en": "January",
+       "notes": "",
+       "id": "0-3-v30"
+      },
+      {
+       "es": "la primavera",
+       "en": "spring",
+       "notes": "",
+       "id": "0-3-v31"
+      },
+      {
+       "es": "martes",
+       "en": "Tuesday",
+       "notes": "",
+       "id": "0-3-v32"
+      },
+      {
+       "es": "febrero",
+       "en": "February",
+       "notes": "",
+       "id": "0-3-v33"
+      },
+      {
+       "es": "el verano",
+       "en": "summer",
+       "notes": "",
+       "id": "0-3-v34"
+      },
+      {
+       "es": "miércoles",
+       "en": "Wednesday",
+       "notes": "",
+       "id": "0-3-v35"
+      },
+      {
+       "es": "marzo",
+       "en": "March",
+       "notes": "",
+       "id": "0-3-v36"
+      },
+      {
+       "es": "el otoño",
+       "en": "autumn",
+       "notes": "",
+       "id": "0-3-v37"
+      },
+      {
+       "es": "jueves",
+       "en": "Thursday",
+       "notes": "",
+       "id": "0-3-v38"
+      },
+      {
+       "es": "abril",
+       "en": "April",
+       "notes": "",
+       "id": "0-3-v39"
+      },
+      {
+       "es": "el invierno",
+       "en": "winter",
+       "notes": "",
+       "id": "0-3-v40"
+      },
+      {
+       "es": "viernes",
+       "en": "Friday",
+       "notes": "",
+       "id": "0-3-v41"
+      },
+      {
+       "es": "mayo",
+       "en": "May",
+       "notes": "",
+       "id": "0-3-v42"
+      },
+      {
+       "es": "hoy",
+       "en": "today",
+       "notes": "",
+       "id": "0-3-v43"
+      },
+      {
+       "es": "sábado",
+       "en": "Saturday",
+       "notes": "",
+       "id": "0-3-v44"
+      },
+      {
+       "es": "junio",
+       "en": "June",
+       "notes": "",
+       "id": "0-3-v45"
+      },
+      {
+       "es": "ayer",
+       "en": "yesterday",
+       "notes": "",
+       "id": "0-3-v46"
+      },
+      {
+       "es": "domingo",
+       "en": "Sunday",
+       "notes": "",
+       "id": "0-3-v47"
+      },
+      {
+       "es": "julio",
+       "en": "July",
+       "notes": "",
+       "id": "0-3-v48"
+      },
+      {
+       "es": "mañana",
+       "en": "tomorrow / morning",
+       "notes": "",
+       "id": "0-3-v49"
+      },
+      {
+       "es": "agosto",
+       "en": "August",
+       "notes": "",
+       "id": "0-3-v50"
+      },
+      {
+       "es": "la semana",
+       "en": "week",
+       "notes": "",
+       "id": "0-3-v51"
+      },
+      {
+       "es": "septiembre",
+       "en": "September",
+       "notes": "",
+       "id": "0-3-v52"
+      },
+      {
+       "es": "el mes",
+       "en": "month",
+       "notes": "",
+       "id": "0-3-v53"
+      },
+      {
+       "es": "octubre",
+       "en": "October",
+       "notes": "",
+       "id": "0-3-v54"
+      },
+      {
+       "es": "el año",
+       "en": "year",
+       "notes": "",
+       "id": "0-3-v55"
+      },
+      {
+       "es": "noviembre",
+       "en": "November",
+       "notes": "",
+       "id": "0-3-v56"
+      },
+      {
+       "es": "la hora",
+       "en": "hour",
+       "notes": "",
+       "id": "0-3-v57"
+      },
+      {
+       "es": "diciembre",
+       "en": "December",
+       "notes": "",
+       "id": "0-3-v58"
+      },
+      {
+       "es": "el minuto",
+       "en": "minute",
+       "notes": "",
+       "id": "0-3-v59"
+      }
+     ],
+     "vocabSource": "tables",
+     "exercises": [
+      {
+       "id": "0-3-e1",
+       "prompt": "Write 16, 22 and 35 in Spanish.",
+       "answer": "dieciséis, veintidós, treinta y cinco",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "dieciséis, veintidós, treinta y cinco"
+       ]
+      },
+      {
+       "id": "0-3-e2",
+       "prompt": "What day comes after jueves?",
+       "answer": "viernes",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "viernes"
+       ]
+      },
+      {
+       "id": "0-3-e3",
+       "prompt": "Say \"It's 4:00.\"",
+       "answer": "Son las cuatro.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Son las cuatro."
+       ]
+      },
+      {
+       "id": "0-3-e4",
+       "prompt": "Say \"It's 1:00.\"",
+       "answer": "Es la una.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Es la una."
+       ]
+      },
+      {
+       "id": "0-3-e5",
+       "prompt": "Say \"September 16\".",
+       "answer": "el dieciséis de septiembre",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "el dieciséis de septiembre"
+       ]
+      },
+      {
+       "id": "0-3-e6",
+       "prompt": "Translate: yesterday, today, tomorrow.",
+       "answer": "ayer, hoy, mañana",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "ayer, hoy, mañana"
+       ]
+      }
+     ],
+     "speaking": {
+      "task": "Speaking task: say your phone number digit by digit in Spanish, then today's date and the time on the clock right now. Listening: a Rockalingua numbers song."
+     },
+     "videoChapters": [
+      {
+       "time": "1:04",
+       "chapter": "Spanish Fundamentals"
+      }
+     ]
+    },
+    {
+     "id": "0-4",
+     "stage": 0,
+     "title": "First sentences: pronouns, word order and questions",
+     "sources": [
+      "From the video",
+      "Added"
+     ],
+     "sourceNote": "From the video: Spanish Fundamentals (1:04) pronouns and question words. The video recommends focusing on yo, tú, él/ella and nosotros, and says vosotros is rarely used in conversation in Latin America.",
+     "goals": [],
+     "grammar": [
+      {
+       "type": "text",
+       "text": "Basic sentence (Added): subject + verb (+ object), like English: Yo hablo español = I speak Spanish. Subject pronouns are often dropped because the verb ending shows who: Hablo español. Negatives put no before the verb: No hablo francés. Questions can just use rising intonation: ¿Hablas español? Written questions open with ¿ and close with ?."
+      }
+     ],
+     "vocab": [
+      {
+       "es": "yo",
+       "en": "I",
+       "notes": "Not capitalized in Spanish",
+       "id": "0-4-v1"
+      },
+      {
+       "es": "tú",
+       "en": "you (informal)",
+       "notes": "Accent; tu without accent = your",
+       "id": "0-4-v2"
+      },
+      {
+       "es": "usted (Ud.)",
+       "en": "you (formal)",
+       "notes": "Uses the él/ella verb form",
+       "id": "0-4-v3"
+      },
+      {
+       "es": "él / ella",
+       "en": "he / she",
+       "notes": "",
+       "id": "0-4-v4"
+      },
+      {
+       "es": "nosotros / nosotras",
+       "en": "we",
+       "notes": "-as when all female",
+       "id": "0-4-v5"
+      },
+      {
+       "es": "ustedes (Uds.)",
+       "en": "you all",
+       "notes": "The plural you in Latin America and Mexico",
+       "id": "0-4-v6"
+      },
+      {
+       "es": "vosotros / vosotras",
+       "en": "you all (Spain)",
+       "notes": "Recognize it; not a focus here",
+       "id": "0-4-v7"
+      },
+      {
+       "es": "ellos / ellas",
+       "en": "they",
+       "notes": "",
+       "id": "0-4-v8"
+      },
+      {
+       "es": "¿qué?",
+       "en": "what?",
+       "notes": "",
+       "id": "0-4-v9"
+      },
+      {
+       "es": "¿quién? / ¿quiénes?",
+       "en": "who? / who? (plural)",
+       "notes": "",
+       "id": "0-4-v10"
+      },
+      {
+       "es": "¿dónde?",
+       "en": "where?",
+       "notes": "",
+       "id": "0-4-v11"
+      },
+      {
+       "es": "¿cuándo?",
+       "en": "when?",
+       "notes": "",
+       "id": "0-4-v12"
+      },
+      {
+       "es": "¿por qué?",
+       "en": "why?",
+       "notes": "",
+       "id": "0-4-v13"
+      },
+      {
+       "es": "porque",
+       "en": "because (no accent, one word)",
+       "notes": "",
+       "id": "0-4-v14"
+      },
+      {
+       "es": "¿cómo?",
+       "en": "how?",
+       "notes": "",
+       "id": "0-4-v15"
+      },
+      {
+       "es": "¿cuál? / ¿cuáles?",
+       "en": "which?",
+       "notes": "",
+       "id": "0-4-v16"
+      },
+      {
+       "es": "¿cuánto? / ¿cuánta? / ¿cuántos? / ¿cuántas?",
+       "en": "how much? / how many?",
+       "notes": "",
+       "id": "0-4-v17"
+      },
+      {
+       "es": "y",
+       "en": "and",
+       "notes": "",
+       "label": "From the video",
+       "id": "0-4-v18"
+      },
+      {
+       "es": "o",
+       "en": "or",
+       "notes": "",
+       "label": "From the video",
+       "id": "0-4-v19"
+      },
+      {
+       "es": "pero",
+       "en": "but",
+       "notes": "",
+       "label": "From the video",
+       "id": "0-4-v20"
+      },
+      {
+       "es": "porque",
+       "en": "because",
+       "notes": "",
+       "label": "From the video",
+       "id": "0-4-v21"
+      },
+      {
+       "es": "con",
+       "en": "with",
+       "notes": "",
+       "label": "From the video",
+       "id": "0-4-v22"
+      },
+      {
+       "es": "de",
+       "en": "of / from",
+       "notes": "",
+       "label": "From the video",
+       "id": "0-4-v23"
+      },
+      {
+       "es": "en",
+       "en": "in / on",
+       "notes": "",
+       "label": "From the video",
+       "id": "0-4-v24"
+      },
+      {
+       "es": "a",
+       "en": "to",
+       "notes": "",
+       "label": "From the video",
+       "id": "0-4-v25"
+      },
+      {
+       "es": "también",
+       "en": "also",
+       "notes": "",
+       "label": "From the video",
+       "id": "0-4-v26"
+      },
+      {
+       "es": "muy",
+       "en": "very",
+       "notes": "",
+       "label": "From the video",
+       "id": "0-4-v27"
+      }
+     ],
+     "vocabSource": "tables",
+     "exercises": [
+      {
+       "id": "0-4-e1",
+       "prompt": "Turn \"Hablas español\" into a written question.",
+       "answer": "¿Hablas español?",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "¿Hablas español?"
+       ]
+      },
+      {
+       "id": "0-4-e2",
+       "prompt": "Make \"Yo hablo francés\" negative.",
+       "answer": "Yo no hablo francés.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Yo no hablo francés."
+       ]
+      },
+      {
+       "id": "0-4-e3",
+       "prompt": "Which plural you do people use in Mexico?",
+       "answer": "ustedes",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "ustedes"
+       ]
+      },
+      {
+       "id": "0-4-e4",
+       "prompt": "Translate: Why? Because.",
+       "answer": "¿Por qué? Porque.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "¿Por qué? Porque."
+       ]
+      },
+      {
+       "id": "0-4-e5",
+       "prompt": "Translate: I speak Spanish and English.",
+       "answer": "Hablo español e inglés.",
+       "explanation": "y becomes e before an i- sound",
+       "kind": "typed",
+       "accepted": [
+        "Hablo español e inglés."
+       ]
+      }
+     ],
+     "speaking": {
+      "task": "Speaking task: introduce yourself in four sentences: name, where you are from, what you speak, and one thing you like. Keep it simple; you will improve it in Stage 1."
+     },
+     "videoChapters": [
+      {
+       "time": "1:04",
+       "chapter": "Spanish Fundamentals"
+      }
+     ]
+    }
+   ],
+   "check": {
+    "title": "Stage 0 check · Ready for Stage 1?",
+    "items": [
+     "You can read new Spanish words aloud without guessing at sounds.",
+     "You can greet, introduce yourself and say goodbye without looking.",
+     "You can count to 100, say the days and months, and tell the time on the hour.",
+     "You know the subject pronouns and the question words, and can make a sentence negative or a question."
+    ]
+   }
+  },
+  {
+   "id": 1,
+   "title": "Stage 1 · A1 Beginner",
+   "name": "A1 Beginner",
+   "level": "A1",
+   "canDo": "Talk about yourself, family, routines and plans with present-tense verbs; use ser and estar.",
+   "pace": "6 to 8 weeks",
+   "intro": "Six units. Here the video becomes the backbone: present tense, articles, ser and estar, adjectives, and the key verbs poder, ir and tener.",
+   "units": [
+    {
+     "id": "1-1",
+     "stage": 1,
+     "title": "Nouns, gender, articles, al and del",
+     "sources": [
+      "From the video",
+      "Added",
+      "Correction"
+     ],
+     "sourceNote": "From the video: Articles (16:23) and \"al\" & \"del\" (59:03). Added: vocabulary themes for home, food and family.",
+     "goals": [],
+     "grammar": [
+      {
+       "type": "text",
+       "text": "Every Spanish noun is masculine or feminine. Nouns ending in -o are usually masculine (el libro), nouns ending in -a are usually feminine (la casa). Articles agree with the noun."
+      },
+      {
+       "type": "table",
+       "columns": [
+        "",
+        "Masculine",
+        "Feminine"
+       ],
+       "rows": [
+        [
+         "the (singular)",
+         "el libro = the book",
+         "la casa = the house"
+        ],
+        [
+         "the (plural)",
+         "los libros = the books",
+         "las casas = the houses"
+        ],
+        [
+         "a / an",
+         "un libro = a book",
+         "una casa = a house"
+        ],
+        [
+         "some",
+         "unos libros = some books",
+         "unas casas = some houses"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "Usually feminine endings: -ción (la acción), -dad (la ciudad, la universidad), -tad.",
+        "Feminine even though they end in -e: la clase, la carne, la noche.",
+        "Masculine even though they end in -a: el día, el mapa, el problema, el programa (many Greek-origin -ma words), el agua (uses el for sound, but is feminine: el agua fría).",
+        "al = a + el (to the), del = de + el (of/from the). Only with masculine el: Voy al baño, but Voy a la tienda."
+       ]
+      },
+      {
+       "type": "table",
+       "columns": [
+        "Family",
+        "Home",
+        "Food"
+       ],
+       "rows": [
+        [
+         "la madre / la mamá = mother / mom",
+         "la casa = house",
+         "el agua = water"
+        ],
+        [
+         "el padre / el papá = father / dad",
+         "el apartamento / departamento = apartment",
+         "el pan = bread"
+        ],
+        [
+         "el hermano / la hermana = brother / sister",
+         "la cocina = kitchen",
+         "el café = coffee"
+        ],
+        [
+         "el hijo / la hija = son / daughter",
+         "el baño = bathroom",
+         "la leche = milk"
+        ],
+        [
+         "el abuelo / la abuela = grandfather / grandmother",
+         "la mesa = table",
+         "la fruta = fruit"
+        ],
+        [
+         "el esposo / la esposa = husband / wife",
+         "la puerta = door",
+         "el arroz = rice"
+        ],
+        [
+         "los padres = parents",
+         "la ventana = window",
+         "la carne = meat"
+        ]
+       ]
+      }
+     ],
+     "vocab": [
+      {
+       "es": "el libro",
+       "en": "the book",
+       "notes": "",
+       "id": "1-1-v1"
+      },
+      {
+       "es": "la casa",
+       "en": "the house",
+       "notes": "",
+       "id": "1-1-v2"
+      },
+      {
+       "es": "los libros",
+       "en": "the books",
+       "notes": "",
+       "id": "1-1-v3"
+      },
+      {
+       "es": "las casas",
+       "en": "the houses",
+       "notes": "",
+       "id": "1-1-v4"
+      },
+      {
+       "es": "un libro",
+       "en": "a book",
+       "notes": "",
+       "id": "1-1-v5"
+      },
+      {
+       "es": "una casa",
+       "en": "a house",
+       "notes": "",
+       "id": "1-1-v6"
+      },
+      {
+       "es": "unos libros",
+       "en": "some books",
+       "notes": "",
+       "id": "1-1-v7"
+      },
+      {
+       "es": "unas casas",
+       "en": "some houses",
+       "notes": "",
+       "id": "1-1-v8"
+      },
+      {
+       "es": "la madre / la mamá",
+       "en": "mother / mom",
+       "notes": "",
+       "id": "1-1-v9"
+      },
+      {
+       "es": "la casa",
+       "en": "house",
+       "notes": "",
+       "id": "1-1-v10"
+      },
+      {
+       "es": "el agua",
+       "en": "water",
+       "notes": "",
+       "id": "1-1-v11"
+      },
+      {
+       "es": "el padre / el papá",
+       "en": "father / dad",
+       "notes": "",
+       "id": "1-1-v12"
+      },
+      {
+       "es": "el apartamento / departamento",
+       "en": "apartment",
+       "notes": "",
+       "id": "1-1-v13"
+      },
+      {
+       "es": "el pan",
+       "en": "bread",
+       "notes": "",
+       "id": "1-1-v14"
+      },
+      {
+       "es": "el hermano / la hermana",
+       "en": "brother / sister",
+       "notes": "",
+       "id": "1-1-v15"
+      },
+      {
+       "es": "la cocina",
+       "en": "kitchen",
+       "notes": "",
+       "id": "1-1-v16"
+      },
+      {
+       "es": "el café",
+       "en": "coffee",
+       "notes": "",
+       "id": "1-1-v17"
+      },
+      {
+       "es": "el hijo / la hija",
+       "en": "son / daughter",
+       "notes": "",
+       "id": "1-1-v18"
+      },
+      {
+       "es": "el baño",
+       "en": "bathroom",
+       "notes": "",
+       "id": "1-1-v19"
+      },
+      {
+       "es": "la leche",
+       "en": "milk",
+       "notes": "",
+       "id": "1-1-v20"
+      },
+      {
+       "es": "el abuelo / la abuela",
+       "en": "grandfather / grandmother",
+       "notes": "",
+       "id": "1-1-v21"
+      },
+      {
+       "es": "la mesa",
+       "en": "table",
+       "notes": "",
+       "id": "1-1-v22"
+      },
+      {
+       "es": "la fruta",
+       "en": "fruit",
+       "notes": "",
+       "id": "1-1-v23"
+      },
+      {
+       "es": "el esposo / la esposa",
+       "en": "husband / wife",
+       "notes": "",
+       "id": "1-1-v24"
+      },
+      {
+       "es": "la puerta",
+       "en": "door",
+       "notes": "",
+       "id": "1-1-v25"
+      },
+      {
+       "es": "el arroz",
+       "en": "rice",
+       "notes": "",
+       "id": "1-1-v26"
+      },
+      {
+       "es": "los padres",
+       "en": "parents",
+       "notes": "",
+       "id": "1-1-v27"
+      },
+      {
+       "es": "la ventana",
+       "en": "window",
+       "notes": "",
+       "id": "1-1-v28"
+      },
+      {
+       "es": "la carne",
+       "en": "meat",
+       "notes": "",
+       "id": "1-1-v29"
+      }
+     ],
+     "vocabSource": "tables",
+     "exercises": [
+      {
+       "id": "1-1-e1",
+       "prompt": "el or la: ___ problema",
+       "answer": "el problema",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "el problema"
+       ]
+      },
+      {
+       "id": "1-1-e2",
+       "prompt": "el or la: ___ ciudad",
+       "answer": "la ciudad",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "la ciudad"
+       ]
+      },
+      {
+       "id": "1-1-e3",
+       "prompt": "Plural of la casa",
+       "answer": "las casas",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "las casas"
+       ]
+      },
+      {
+       "id": "1-1-e4",
+       "prompt": "Translate: I'm going to the bathroom.",
+       "answer": "Voy al baño.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Voy al baño."
+       ]
+      },
+      {
+       "id": "1-1-e5",
+       "prompt": "Translate: the book of the teacher (male)",
+       "answer": "el libro del profesor",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "el libro del profesor"
+       ]
+      },
+      {
+       "id": "1-1-e6",
+       "prompt": "Translate: some apples",
+       "answer": "unas manzanas",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "unas manzanas"
+       ]
+      }
+     ],
+     "speaking": {
+      "task": "Speaking task: look around your room and name five objects with their article (la mesa, el libro…). Listening: a Spanish Playground song about family or colors."
+     },
+     "corrections": [
+      "Gender: the video says carne ends in -e so you might think it is masculine. Carne is feminine (la carne). The auto-generated captions often garble Spanish words, so this course writes every Spanish example out in its correct spelling."
+     ],
+     "videoChapters": [
+      {
+       "time": "16:23",
+       "chapter": "Articles"
+      },
+      {
+       "time": "59:03",
+       "chapter": "Al & Del"
+      }
+     ]
+    },
+    {
+     "id": "1-2",
+     "stage": 1,
+     "title": "Ser and describing who you are",
+     "sources": [
+      "From the video",
+      "Added"
+     ],
+     "sourceNote": "From the video: The Verb \"Ser\" (18:54). The video frames ser as the verb for \"factual statements\": name, nationality and origin, occupation, physical traits, generalizations, where and when events happen, and time and date.",
+     "goals": [],
+     "grammar": [
+      {
+       "type": "table",
+       "columns": [
+        "Pronoun",
+        "ser",
+        "Example"
+       ],
+       "rows": [
+        [
+         "yo",
+         "soy",
+         "Soy Simon. = I'm Simon."
+        ],
+        [
+         "tú",
+         "eres",
+         "¿Eres de México? = Are you from Mexico?"
+        ],
+        [
+         "él / ella / usted",
+         "es",
+         "Ella es profesora. = She is a teacher."
+        ],
+        [
+         "nosotros/as",
+         "somos",
+         "Somos amigos. = We are friends."
+        ],
+        [
+         "ustedes / ellos / ellas",
+         "son",
+         "Ellos son estudiantes. = They are students."
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "Occupation without un/una: Él es profesor (not un profesor), unless there is an adjective: Él es un buen profesor.",
+        "Origin: Soy de Estados Unidos.",
+        "Events: La fiesta es en el club. La fiesta es a las seis.",
+        "Time: Es la una. / Son las dos."
+       ]
+      }
+     ],
+     "vocab": [
+      {
+       "es": "estadounidense",
+       "en": "American",
+       "notes": "",
+       "label": "Added",
+       "id": "1-2-v1"
+      },
+      {
+       "es": "profesor / profesora",
+       "en": "teacher",
+       "notes": "",
+       "label": "Added",
+       "id": "1-2-v2"
+      },
+      {
+       "es": "mexicano/a",
+       "en": "Mexican",
+       "notes": "",
+       "label": "Added",
+       "id": "1-2-v3"
+      },
+      {
+       "es": "médico / médica",
+       "en": "doctor",
+       "notes": "",
+       "label": "Added",
+       "id": "1-2-v4"
+      },
+      {
+       "es": "canadiense",
+       "en": "Canadian",
+       "notes": "",
+       "label": "Added",
+       "id": "1-2-v5"
+      },
+      {
+       "es": "ingeniero/a",
+       "en": "engineer",
+       "notes": "",
+       "label": "Added",
+       "id": "1-2-v6"
+      },
+      {
+       "es": "español / española",
+       "en": "Spanish",
+       "notes": "",
+       "label": "Added",
+       "id": "1-2-v7"
+      },
+      {
+       "es": "estudiante",
+       "en": "student",
+       "notes": "",
+       "label": "Added",
+       "id": "1-2-v8"
+      }
+     ],
+     "vocabSource": "tables",
+     "exercises": [
+      {
+       "id": "1-2-e1",
+       "prompt": "Yo ___ Simon.",
+       "answer": "soy",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "soy"
+       ]
+      },
+      {
+       "id": "1-2-e2",
+       "prompt": "Nosotros ___ de Texas.",
+       "answer": "somos",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "somos"
+       ]
+      },
+      {
+       "id": "1-2-e3",
+       "prompt": "Ellas ___ mexicanas.",
+       "answer": "son",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "son"
+       ]
+      },
+      {
+       "id": "1-2-e4",
+       "prompt": "Translate: She is a doctor.",
+       "answer": "Ella es médica.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Ella es médica."
+       ]
+      },
+      {
+       "id": "1-2-e5",
+       "prompt": "Translate: The party is at 8.",
+       "answer": "La fiesta es a las ocho.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "La fiesta es a las ocho."
+       ]
+      }
+     ],
+     "speaking": {
+      "task": "Speaking task: introduce yourself with ser: name, nationality, job or studies, and one trait (Soy alto / Soy simpático). Record it."
+     },
+     "videoChapters": [
+      {
+       "time": "18:54",
+       "chapter": "The Verb Ser"
+      }
+     ]
+    },
+    {
+     "id": "1-3",
+     "stage": 1,
+     "title": "Present tense: regular verbs",
+     "sources": [
+      "From the video"
+     ],
+     "sourceNote": "From the video: Conjugating Verbs (Present) (10:32). The video calls conjugation \"the primary fundamental of Spanish\": drop the infinitive ending (-ar, -er, -ir) and add the ending for the pronoun.",
+     "goals": [],
+     "grammar": [
+      {
+       "type": "table",
+       "columns": [
+        "Pronoun",
+        "-ar: hablar (to speak)",
+        "-er: comer (to eat)",
+        "-ir: vivir (to live)"
+       ],
+       "rows": [
+        [
+         "yo",
+         "hablo",
+         "como",
+         "vivo"
+        ],
+        [
+         "tú",
+         "hablas",
+         "comes",
+         "vives"
+        ],
+        [
+         "él / ella / usted",
+         "habla",
+         "come",
+         "vive"
+        ],
+        [
+         "nosotros/as",
+         "hablamos",
+         "comemos",
+         "vivimos"
+        ],
+        [
+         "ustedes / ellos / ellas",
+         "hablan",
+         "comen",
+         "viven"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "text": "The present tense covers \"I speak\", \"I do speak\" and \"I am speaking\". Useful regular verbs: trabajar (to work), estudiar (to study), comprar (to buy), escuchar (to listen), mirar (to watch), cocinar (to cook), beber (to drink), leer (to read), escribir (to write), aprender (to learn), abrir (to open)."
+      }
+     ],
+     "vocab": [
+      {
+       "es": "yo hablo",
+       "en": "-ar: hablar (to speak) · yo",
+       "notes": "conjugation drill",
+       "id": "1-3-v1"
+      },
+      {
+       "es": "yo como",
+       "en": "-er: comer (to eat) · yo",
+       "notes": "conjugation drill",
+       "id": "1-3-v2"
+      },
+      {
+       "es": "yo vivo",
+       "en": "-ir: vivir (to live) · yo",
+       "notes": "conjugation drill",
+       "id": "1-3-v3"
+      },
+      {
+       "es": "tú hablas",
+       "en": "-ar: hablar (to speak) · tú",
+       "notes": "conjugation drill",
+       "id": "1-3-v4"
+      },
+      {
+       "es": "tú comes",
+       "en": "-er: comer (to eat) · tú",
+       "notes": "conjugation drill",
+       "id": "1-3-v5"
+      },
+      {
+       "es": "tú vives",
+       "en": "-ir: vivir (to live) · tú",
+       "notes": "conjugation drill",
+       "id": "1-3-v6"
+      },
+      {
+       "es": "él / ella / usted habla",
+       "en": "-ar: hablar (to speak) · él / ella / usted",
+       "notes": "conjugation drill",
+       "id": "1-3-v7"
+      },
+      {
+       "es": "él / ella / usted come",
+       "en": "-er: comer (to eat) · él / ella / usted",
+       "notes": "conjugation drill",
+       "id": "1-3-v8"
+      },
+      {
+       "es": "él / ella / usted vive",
+       "en": "-ir: vivir (to live) · él / ella / usted",
+       "notes": "conjugation drill",
+       "id": "1-3-v9"
+      },
+      {
+       "es": "nosotros/as hablamos",
+       "en": "-ar: hablar (to speak) · nosotros/as",
+       "notes": "conjugation drill",
+       "id": "1-3-v10"
+      },
+      {
+       "es": "nosotros/as comemos",
+       "en": "-er: comer (to eat) · nosotros/as",
+       "notes": "conjugation drill",
+       "id": "1-3-v11"
+      },
+      {
+       "es": "nosotros/as vivimos",
+       "en": "-ir: vivir (to live) · nosotros/as",
+       "notes": "conjugation drill",
+       "id": "1-3-v12"
+      },
+      {
+       "es": "ustedes / ellos / ellas hablan",
+       "en": "-ar: hablar (to speak) · ustedes / ellos / ellas",
+       "notes": "conjugation drill",
+       "id": "1-3-v13"
+      },
+      {
+       "es": "ustedes / ellos / ellas comen",
+       "en": "-er: comer (to eat) · ustedes / ellos / ellas",
+       "notes": "conjugation drill",
+       "id": "1-3-v14"
+      },
+      {
+       "es": "ustedes / ellos / ellas viven",
+       "en": "-ir: vivir (to live) · ustedes / ellos / ellas",
+       "notes": "conjugation drill",
+       "id": "1-3-v15"
+      },
+      {
+       "es": "Ella lee un libro.",
+       "en": "She reads a book.",
+       "notes": "from the practice exercises",
+       "id": "1-3-v16"
+      },
+      {
+       "es": "No miramos la televisión.",
+       "en": "We don't watch TV.",
+       "notes": "from the practice exercises",
+       "id": "1-3-v17"
+      }
+     ],
+     "vocabSource": "practice",
+     "exercises": [
+      {
+       "id": "1-3-e1",
+       "prompt": "Yo (trabajar) en una oficina.",
+       "answer": "trabajo",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "trabajo"
+       ]
+      },
+      {
+       "id": "1-3-e2",
+       "prompt": "Tú (comer) tacos.",
+       "answer": "comes",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "comes"
+       ]
+      },
+      {
+       "id": "1-3-e3",
+       "prompt": "Nosotros (vivir) en Chicago.",
+       "answer": "vivimos",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "vivimos"
+       ]
+      },
+      {
+       "id": "1-3-e4",
+       "prompt": "Ellos (estudiar) español.",
+       "answer": "estudian",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "estudian"
+       ]
+      },
+      {
+       "id": "1-3-e5",
+       "prompt": "Translate: She reads a book.",
+       "answer": "Ella lee un libro.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Ella lee un libro."
+       ]
+      },
+      {
+       "id": "1-3-e6",
+       "prompt": "Translate: We don't watch TV.",
+       "answer": "No miramos la televisión.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "No miramos la televisión."
+       ]
+      }
+     ],
+     "speaking": {
+      "task": "Speaking task: describe your daily routine in five present-tense sentences (Trabajo a las nueve. Como a la una…). Drill verbs at Conjuguemos."
+     },
+     "videoChapters": [
+      {
+       "time": "10:32",
+       "chapter": "Conjugating Verbs (Present)"
+      }
+     ]
+    },
+    {
+     "id": "1-4",
+     "stage": 1,
+     "title": "Estar and the present progressive",
+     "sources": [
+      "From the video",
+      "Added",
+      "Correction"
+     ],
+     "sourceNote": "From the video: The Verb \"Estar\" (26:08) and The Present Progressive (23:19). The video sums up estar as things \"happening right now\": actions in progress, location, and conditions or emotions.",
+     "goals": [],
+     "grammar": [
+      {
+       "type": "table",
+       "columns": [
+        "Pronoun",
+        "estar",
+        "Example"
+       ],
+       "rows": [
+        [
+         "yo",
+         "estoy",
+         "Estoy bien. = I'm well."
+        ],
+        [
+         "tú",
+         "estás",
+         "¿Dónde estás? = Where are you?"
+        ],
+        [
+         "él / ella / usted",
+         "está",
+         "Está en casa. = He/She is at home."
+        ],
+        [
+         "nosotros/as",
+         "estamos",
+         "Estamos cansados. = We're tired."
+        ],
+        [
+         "ustedes / ellos / ellas",
+         "están",
+         "Están ocupados. = They're busy."
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "columns": [
+        "Use ser for…",
+        "Use estar for…"
+       ],
+       "rows": [
+        [
+         "Identity, origin: Soy Simon.",
+         "Location: Estoy en casa."
+        ],
+        [
+         "Lasting traits: Ella es alta.",
+         "Feelings and states: Ella está triste."
+        ],
+        [
+         "Profession: Es médico.",
+         "Actions in progress: Está cocinando."
+        ],
+        [
+         "Time and dates: Es lunes.",
+         "Results of change: La puerta está abierta."
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "text": "Present progressive = estar + gerund. -ar → -ando (hablando), -er/-ir → -iendo (comiendo, viviendo). Irregular gerunds: leer → leyendo, dormir → durmiendo, decir → diciendo. Example: Estoy estudiando español. = I'm studying Spanish."
+      }
+     ],
+     "vocab": [
+      {
+       "es": "aquí / allá",
+       "en": "here / over there",
+       "notes": "",
+       "label": "Added",
+       "id": "1-4-v1"
+      },
+      {
+       "es": "cerca de / lejos de",
+       "en": "near / far from",
+       "notes": "",
+       "label": "Added",
+       "id": "1-4-v2"
+      },
+      {
+       "es": "al lado de",
+       "en": "next to",
+       "notes": "",
+       "label": "Added",
+       "id": "1-4-v3"
+      },
+      {
+       "es": "delante de / detrás de",
+       "en": "in front of / behind",
+       "notes": "",
+       "label": "Added",
+       "id": "1-4-v4"
+      },
+      {
+       "es": "encima de / debajo de",
+       "en": "on top of / under",
+       "notes": "",
+       "label": "Added",
+       "id": "1-4-v5"
+      }
+     ],
+     "vocabSource": "tables",
+     "exercises": [
+      {
+       "id": "1-4-e1",
+       "prompt": "Yo ___ cansado.",
+       "answer": "estoy",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "estoy"
+       ]
+      },
+      {
+       "id": "1-4-e2",
+       "prompt": "La fiesta ___ en mi casa. (event)",
+       "answer": "es",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "es"
+       ]
+      },
+      {
+       "id": "1-4-e3",
+       "prompt": "Gerund of leer",
+       "answer": "leyendo",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "leyendo"
+       ]
+      },
+      {
+       "id": "1-4-e4",
+       "prompt": "Translate: We are eating.",
+       "answer": "Estamos comiendo.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Estamos comiendo."
+       ]
+      },
+      {
+       "id": "1-4-e5",
+       "prompt": "Ser or estar: Mi hermano ___ alto.",
+       "answer": "es",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "es"
+       ]
+      },
+      {
+       "id": "1-4-e6",
+       "prompt": "Ser or estar: Mi hermano ___ enfermo hoy.",
+       "answer": "está",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "está"
+       ]
+      }
+     ],
+     "speaking": {
+      "task": "Speaking task: answer ¿Dónde estás? and ¿Qué estás haciendo? in full sentences. Song: Café Tacvba – \"Eres\" to hear ser in use."
+     },
+     "corrections": [
+      "Present progressive: the video calls -ando/-iendo forms \"infinitives\". They are gerunds (Unit 1.4)."
+     ],
+     "videoChapters": [
+      {
+       "time": "23:19",
+       "chapter": "The Present Progressive"
+      },
+      {
+       "time": "26:08",
+       "chapter": "The Verb Estar"
+      }
+     ]
+    },
+    {
+     "id": "1-5",
+     "stage": 1,
+     "title": "Adjectives: descriptive, possessive, demonstrative",
+     "sources": [
+      "From the video",
+      "Added"
+     ],
+     "sourceNote": "From the video: Descriptive Adjectives (32:28), Possessive Adjectives (35:52), Demonstrative Adjectives (38:32). Key rule from the video: adjectives usually come after the noun (el chico inteligente = the smart boy).",
+     "goals": [],
+     "grammar": [
+      {
+       "type": "table",
+       "columns": [
+        "Type",
+        "Forms",
+        "Example"
+       ],
+       "rows": [
+        [
+         "Descriptive",
+         "Agree in gender and number: alto, alta, altos, altas; inteligente, inteligentes",
+         "Las casas son bonitas."
+        ],
+        [
+         "Possessive",
+         "mi(s), tu(s), su(s), nuestro/a(s)",
+         "mi carro, mis libros, nuestra casa"
+        ],
+        [
+         "Demonstrative (this/these)",
+         "este, esta, estos, estas; neuter esto",
+         "este libro, ¿Qué es esto?"
+        ],
+        [
+         "Demonstrative (that/those)",
+         "ese, esa, esos, esas; neuter eso",
+         "esa mesa"
+        ],
+        [
+         "Demonstrative (that over there)",
+         "aquel, aquella, aquellos, aquellas",
+         "aquella montaña"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "text": "Su can mean his, her, its, your (formal) or their. Add de + person to be clear: el carro de Juan. Our: nuestro agrees with the noun: nuestro carro, nuestra casa."
+      }
+     ],
+     "vocab": [
+      {
+       "es": "grande / pequeño",
+       "en": "big / small",
+       "notes": "",
+       "label": "Added",
+       "id": "1-5-v1"
+      },
+      {
+       "es": "bueno / malo",
+       "en": "good / bad",
+       "notes": "",
+       "label": "Added",
+       "id": "1-5-v2"
+      },
+      {
+       "es": "nuevo / viejo",
+       "en": "new / old",
+       "notes": "",
+       "label": "Added",
+       "id": "1-5-v3"
+      },
+      {
+       "es": "bonito / feo",
+       "en": "pretty / ugly",
+       "notes": "",
+       "label": "Added",
+       "id": "1-5-v4"
+      },
+      {
+       "es": "fácil / difícil",
+       "en": "easy / difficult",
+       "notes": "",
+       "label": "Added",
+       "id": "1-5-v5"
+      },
+      {
+       "es": "caro / barato",
+       "en": "expensive / cheap",
+       "notes": "",
+       "label": "Added",
+       "id": "1-5-v6"
+      }
+     ],
+     "vocabSource": "tables",
+     "exercises": [
+      {
+       "id": "1-5-e1",
+       "prompt": "the red house",
+       "answer": "la casa roja",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "la casa roja"
+       ]
+      },
+      {
+       "id": "1-5-e2",
+       "prompt": "my sisters",
+       "answer": "mis hermanas",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "mis hermanas"
+       ]
+      },
+      {
+       "id": "1-5-e3",
+       "prompt": "these books",
+       "answer": "estos libros",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "estos libros"
+       ]
+      },
+      {
+       "id": "1-5-e4",
+       "prompt": "that (over there) mountain",
+       "answer": "aquella montaña",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "aquella montaña"
+       ]
+      },
+      {
+       "id": "1-5-e5",
+       "prompt": "Translate: Our house is big.",
+       "answer": "Nuestra casa es grande.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Nuestra casa es grande."
+       ]
+      },
+      {
+       "id": "1-5-e6",
+       "prompt": "Translate: What is this?",
+       "answer": "¿Qué es esto?",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "¿Qué es esto?"
+       ]
+      }
+     ],
+     "speaking": {
+      "task": "Speaking task: describe a family member or friend with three adjectives and one possessive (Mi hermana es alta y simpática)."
+     },
+     "videoChapters": [
+      {
+       "time": "32:28",
+       "chapter": "Descriptive Adjectives"
+      },
+      {
+       "time": "35:52",
+       "chapter": "Possessive Adjectives"
+      },
+      {
+       "time": "38:32",
+       "chapter": "Demonstrative Adjectives"
+      }
+     ]
+    },
+    {
+     "id": "1-6",
+     "stage": 1,
+     "title": "Poder, ir and tener, and daily life",
+     "sources": [
+      "From the video",
+      "Added",
+      "Correction"
+     ],
+     "sourceNote": "From the video: Poder (43:53), Ir (47:03), Tener (52:38).",
+     "goals": [],
+     "grammar": [
+      {
+       "type": "table",
+       "columns": [
+        "Pronoun",
+        "poder (can)",
+        "ir (to go)",
+        "tener (to have)"
+       ],
+       "rows": [
+        [
+         "yo",
+         "puedo",
+         "voy",
+         "tengo"
+        ],
+        [
+         "tú",
+         "puedes",
+         "vas",
+         "tienes"
+        ],
+        [
+         "él / ella / usted",
+         "puede",
+         "va",
+         "tiene"
+        ],
+        [
+         "nosotros/as",
+         "podemos",
+         "vamos",
+         "tenemos"
+        ],
+        [
+         "ustedes / ellos / ellas",
+         "pueden",
+         "van",
+         "tienen"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "poder + infinitive: ¿Puedes ayudarme? = Can you help me?",
+        "ir a + place: Voy al trabajo. = I'm going to work.",
+        "ir a + infinitive = near future (video tip): Voy a estudiar. = I'm going to study.",
+        "tener que + infinitive = have to: Tengo que trabajar. = I have to work.",
+        "tener expressions: Tengo 30 años (I'm 30), Tengo hambre (I'm hungry), Tengo sed (I'm thirsty), Tengo frío / calor (I'm cold / hot), Tengo sueño (I'm sleepy), Tengo miedo (I'm afraid), Tengo prisa (I'm in a hurry)."
+       ]
+      }
+     ],
+     "vocab": [
+      {
+       "es": "¿Cuánto cuesta?",
+       "en": "How much does it cost?",
+       "notes": "",
+       "label": "Added",
+       "id": "1-6-v1"
+      },
+      {
+       "es": "Quisiera… / Me da…",
+       "en": "I would like… / Give me…",
+       "notes": "",
+       "label": "Added",
+       "id": "1-6-v2"
+      },
+      {
+       "es": "La cuenta, por favor.",
+       "en": "The check, please.",
+       "notes": "",
+       "label": "Added",
+       "id": "1-6-v3"
+      },
+      {
+       "es": "¿Dónde está el baño?",
+       "en": "Where is the bathroom?",
+       "notes": "",
+       "label": "Added",
+       "id": "1-6-v4"
+      },
+      {
+       "es": "¿Me puede ayudar?",
+       "en": "Can you help me?",
+       "notes": "",
+       "label": "Added",
+       "id": "1-6-v5"
+      },
+      {
+       "es": "¿A qué hora…?",
+       "en": "At what time…?",
+       "notes": "",
+       "label": "Added",
+       "id": "1-6-v6"
+      }
+     ],
+     "vocabSource": "tables",
+     "exercises": [
+      {
+       "id": "1-6-e1",
+       "prompt": "Yo (poder) hablar español.",
+       "answer": "puedo",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "puedo"
+       ]
+      },
+      {
+       "id": "1-6-e2",
+       "prompt": "Translate: We are going to eat.",
+       "answer": "Vamos a comer.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Vamos a comer."
+       ]
+      },
+      {
+       "id": "1-6-e3",
+       "prompt": "Translate: I have to work tomorrow.",
+       "answer": "Tengo que trabajar mañana.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Tengo que trabajar mañana."
+       ]
+      },
+      {
+       "id": "1-6-e4",
+       "prompt": "Translate: I'm hungry.",
+       "answer": "Tengo hambre.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Tengo hambre."
+       ]
+      },
+      {
+       "id": "1-6-e5",
+       "prompt": "Translate: She is 25 years old.",
+       "answer": "Ella tiene veinticinco años.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Ella tiene veinticinco años."
+       ]
+      },
+      {
+       "id": "1-6-e6",
+       "prompt": "Translate: They go to the store.",
+       "answer": "Van a la tienda.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Van a la tienda."
+       ]
+      }
+     ],
+     "speaking": {
+      "task": "Speaking and listening task: role-play ordering food at a taquería (Buenas tardes. Quisiera dos tacos, por favor. ¿Cuánto cuesta? Gracias.). Watch a Dreaming Spanish beginner video about food."
+     },
+     "corrections": [
+      "Tener: the video says tengo is irregular \"by technicality\" because the regular form \"sounds bad\". Just learn tengo as an irregular yo form (Unit 1.6)."
+     ],
+     "videoChapters": [
+      {
+       "time": "43:53",
+       "chapter": "The Verb Poder"
+      },
+      {
+       "time": "47:03",
+       "chapter": "The Verb Ir"
+      },
+      {
+       "time": "52:38",
+       "chapter": "The Verb Tener"
+      }
+     ]
+    }
+   ],
+   "check": {
+    "title": "Stage 1 check · Ready for Stage 2?",
+    "items": [
+     "You can conjugate regular -ar/-er/-ir verbs and the irregulars ser, estar, ir, tener and poder in the present.",
+     "You choose ser vs estar correctly most of the time.",
+     "You can talk for one minute about yourself, your family and your routine.",
+     "You can handle a simple purchase or restaurant order."
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "title": "Stage 2 · A2 Elementary",
+   "name": "A2 Elementary",
+   "level": "A2",
+   "canDo": "Tell what happened, describe likes, use object pronouns and reflexive daily-routine verbs.",
+   "pace": "8 to 10 weeks",
+   "intro": "Six units: pronouns that replace nouns, gustar, irregular verbs, saber vs conocer, the preterite (simple past) and reflexive verbs.",
+   "units": [
+    {
+     "id": "2-1",
+     "stage": 2,
+     "title": "Object pronouns and pronouns after prepositions",
+     "sources": [
+      "From the video"
+     ],
+     "sourceNote": "From the video: Prepositional Pronouns (1:00:34), Direct Object Pronouns (1:03:26), Indirect Object Pronouns (1:09:18), Combining DOPs & IOPs (1:16:10).",
+     "goals": [],
+     "grammar": [
+      {
+       "type": "table",
+       "columns": [
+        "Person",
+        "After preposition",
+        "Direct object",
+        "Indirect object"
+       ],
+       "rows": [
+        [
+         "I / me",
+         "mí (conmigo = with me)",
+         "me",
+         "me"
+        ],
+        [
+         "you",
+         "ti (contigo = with you)",
+         "te",
+         "te"
+        ],
+        [
+         "him / it (m.)",
+         "él",
+         "lo",
+         "le"
+        ],
+        [
+         "her / it (f.)",
+         "ella",
+         "la",
+         "le"
+        ],
+        [
+         "you (formal)",
+         "usted",
+         "lo / la",
+         "le"
+        ],
+        [
+         "us",
+         "nosotros/as",
+         "nos",
+         "nos"
+        ],
+        [
+         "them / you all",
+         "ellos / ellas / ustedes",
+         "los / las",
+         "les"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "Pronouns go before a conjugated verb: Lo compro. = I buy it.",
+        "They can attach to an infinitive or gerund: Voy a comprarlo. = Estoy comprándolo. (Add an accent to keep the stress.)",
+        "Indirect before direct: Te lo doy. = I give it to you.",
+        "le/les + lo/la/los/las → se lo, se la…: Se lo doy. = I give it to him/her/them. Clarify with a él / a ella / a ellos.",
+        "After prepositions: para mí, para ti, con él. Only conmigo and contigo are special forms."
+       ]
+      }
+     ],
+     "vocab": [
+      {
+       "es": "Lo compro.",
+       "en": "I buy it",
+       "notes": "",
+       "id": "2-1-v1"
+      },
+      {
+       "es": "Voy a comprarlo.",
+       "en": "Same meaning as: Estoy comprándolo",
+       "notes": "",
+       "id": "2-1-v2"
+      },
+      {
+       "es": "Te lo doy.",
+       "en": "I give it to you",
+       "notes": "",
+       "id": "2-1-v3"
+      },
+      {
+       "es": "Se lo doy.",
+       "en": "I give it to him/her/them",
+       "notes": "",
+       "id": "2-1-v4"
+      }
+     ],
+     "vocabSource": "examples",
+     "exercises": [
+      {
+       "id": "2-1-e1",
+       "prompt": "Replace: Compro el libro.",
+       "answer": "Lo compro.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Lo compro."
+       ]
+      },
+      {
+       "id": "2-1-e2",
+       "prompt": "Replace: Veo a María.",
+       "answer": "La veo.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "La veo."
+       ]
+      },
+      {
+       "id": "2-1-e3",
+       "prompt": "Translate: I give you the book. (use pronouns)",
+       "answer": "Te lo doy.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Te lo doy."
+       ]
+      },
+      {
+       "id": "2-1-e4",
+       "prompt": "Translate: She gives it (m.) to them.",
+       "answer": "Ella se lo da.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Ella se lo da."
+       ]
+      },
+      {
+       "id": "2-1-e5",
+       "prompt": "Translate: This gift is for me.",
+       "answer": "Este regalo es para mí.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Este regalo es para mí."
+       ]
+      },
+      {
+       "id": "2-1-e6",
+       "prompt": "Translate: Do you want to go with me?",
+       "answer": "¿Quieres ir conmigo?",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "¿Quieres ir conmigo?"
+       ]
+      }
+     ],
+     "speaking": {
+      "task": "Speaking task: pick five objects near you and make sentences replacing them with lo/la (Lo uso mucho. La necesito.)."
+     },
+     "videoChapters": [
+      {
+       "time": "1:00:34",
+       "chapter": "Prepositional Pronouns"
+      },
+      {
+       "time": "1:03:26",
+       "chapter": "Direct Object Pronouns"
+      },
+      {
+       "time": "1:09:18",
+       "chapter": "Indirect Object Pronouns"
+      },
+      {
+       "time": "1:16:10",
+       "chapter": "Combining DOPs & IOPs"
+      }
+     ]
+    },
+    {
+     "id": "2-2",
+     "stage": 2,
+     "title": "Gustar and similar verbs",
+     "sources": [
+      "From the video",
+      "Correction"
+     ],
+     "sourceNote": "From the video: The Verb \"Gustar\" (1:23:54). The video explains gustar as \"to be pleasing\": Me gusta el café literally works like \"Coffee is pleasing to me.\"",
+     "goals": [],
+     "grammar": [
+      {
+       "type": "table",
+       "columns": [
+        "Pronoun",
+        "Singular thing / verb",
+        "Plural things"
+       ],
+       "rows": [
+        [
+         "to me",
+         "me gusta",
+         "me gustan"
+        ],
+        [
+         "to you",
+         "te gusta",
+         "te gustan"
+        ],
+        [
+         "to him/her/you (formal)",
+         "le gusta",
+         "le gustan"
+        ],
+        [
+         "to us",
+         "nos gusta",
+         "nos gustan"
+        ],
+        [
+         "to them / you all",
+         "les gusta",
+         "les gustan"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "Me gusta el café. = I like coffee. Me gustan los tacos. = I like tacos.",
+        "Me gusta bailar. = I like to dance. (infinitive → gusta)",
+        "Clarify le/les: A Juan le gusta el fútbol. A ellos les gusta la música.",
+        "Same pattern: encantar (to love), interesar (to interest), molestar (to bother), doler (to hurt): Me duele la cabeza. = My head hurts."
+       ]
+      }
+     ],
+     "vocab": [
+      {
+       "es": "Me gusta el café.",
+       "en": "I like coffee",
+       "notes": "",
+       "id": "2-2-v1"
+      },
+      {
+       "es": "Me gustan los tacos.",
+       "en": "I like tacos",
+       "notes": "",
+       "id": "2-2-v2"
+      },
+      {
+       "es": "Me gusta bailar.",
+       "en": "I like to dance",
+       "notes": "",
+       "id": "2-2-v3"
+      },
+      {
+       "es": "Me duele la cabeza.",
+       "en": "My head hurts",
+       "notes": "",
+       "id": "2-2-v4"
+      }
+     ],
+     "vocabSource": "examples",
+     "exercises": [
+      {
+       "id": "2-2-e1",
+       "prompt": "Me ___ los perros.",
+       "answer": "gustan",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "gustan"
+       ]
+      },
+      {
+       "id": "2-2-e2",
+       "prompt": "¿Te ___ cocinar?",
+       "answer": "gusta",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "gusta"
+       ]
+      },
+      {
+       "id": "2-2-e3",
+       "prompt": "Translate: We like Mexican food.",
+       "answer": "Nos gusta la comida mexicana.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Nos gusta la comida mexicana."
+       ]
+      },
+      {
+       "id": "2-2-e4",
+       "prompt": "Translate: She loves music. (encantar)",
+       "answer": "Le encanta la música.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Le encanta la música."
+       ]
+      },
+      {
+       "id": "2-2-e5",
+       "prompt": "Translate: I don't like coffee.",
+       "answer": "No me gusta el café.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "No me gusta el café."
+       ]
+      }
+     ],
+     "speaking": {
+      "task": "Speaking task: say three things you like and two you don't, and ask someone else the same (¿Qué te gusta hacer?). Song: search for Manu Chao's \"Me Gustas Tú\" on LyricsTraining and fill in the gustar forms."
+     },
+     "corrections": [
+      "Gustar: the video suggests replacing me gusta with yo amo. Amar is much stronger (\"I love\"), so use gustar for \"like\" (Unit 2.2)."
+     ],
+     "videoChapters": [
+      {
+       "time": "1:23:54",
+       "chapter": "The Verb Gustar"
+      }
+     ]
+    },
+    {
+     "id": "2-3",
+     "stage": 2,
+     "title": "Irregular yo forms and stem-changing verbs",
+     "sources": [
+      "From the video",
+      "Correction"
+     ],
+     "sourceNote": "From the video: Irregular \"Yo\" Verbs (1:29:48) and Stem-Changing Verbs (1:32:59), with the corrections noted above.",
+     "goals": [],
+     "grammar": [
+      {
+       "type": "table",
+       "columns": [
+        "Verb",
+        "yo form",
+        "Rest is regular?"
+       ],
+       "rows": [
+        [
+         "hacer (to do/make)",
+         "hago",
+         "yes"
+        ],
+        [
+         "poner (to put)",
+         "pongo",
+         "yes"
+        ],
+        [
+         "salir (to leave/go out)",
+         "salgo",
+         "yes"
+        ],
+        [
+         "traer (to bring)",
+         "traigo",
+         "yes"
+        ],
+        [
+         "conocer (to know)",
+         "conozco",
+         "yes"
+        ],
+        [
+         "saber (to know)",
+         "sé",
+         "yes"
+        ],
+        [
+         "dar (to give)",
+         "doy",
+         "mostly"
+        ],
+        [
+         "ver (to see)",
+         "veo",
+         "yes"
+        ],
+        [
+         "conducir (to drive)",
+         "conduzco",
+         "yes"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "columns": [
+        "Stem change",
+        "Example verb",
+        "yo",
+        "tú",
+        "él",
+        "nosotros",
+        "ellos"
+       ],
+       "rows": [
+        [
+         "e → ie",
+         "pensar (to think)",
+         "pienso",
+         "piensas",
+         "piensa",
+         "pensamos",
+         "piensan"
+        ],
+        [
+         "e → ie",
+         "querer (to want)",
+         "quiero",
+         "quieres",
+         "quiere",
+         "queremos",
+         "quieren"
+        ],
+        [
+         "o → ue",
+         "poder (can)",
+         "puedo",
+         "puedes",
+         "puede",
+         "podemos",
+         "pueden"
+        ],
+        [
+         "o → ue",
+         "dormir (to sleep)",
+         "duermo",
+         "duermes",
+         "duerme",
+         "dormimos",
+         "duermen"
+        ],
+        [
+         "e → i",
+         "pedir (to ask for)",
+         "pido",
+         "pides",
+         "pide",
+         "pedimos",
+         "piden"
+        ],
+        [
+         "u → ue",
+         "jugar (to play)",
+         "juego",
+         "juegas",
+         "juega",
+         "jugamos",
+         "juegan"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "text": "The change happens in the \"boot\": yo, tú, él and ellos. Nosotros (and vosotros) keep the original stem. Common boot verbs: empezar (empiezo), entender (entiendo), preferir (prefiero), volver (vuelvo), encontrar (encuentro), recordar (recuerdo), cerrar (cierro), dormir (duermo)."
+      }
+     ],
+     "vocab": [
+      {
+       "es": "hago",
+       "en": "yo form of hacer (to do/make)",
+       "notes": "Rest is regular: yes",
+       "id": "2-3-v1"
+      },
+      {
+       "es": "pongo",
+       "en": "yo form of poner (to put)",
+       "notes": "Rest is regular: yes",
+       "id": "2-3-v2"
+      },
+      {
+       "es": "salgo",
+       "en": "yo form of salir (to leave/go out)",
+       "notes": "Rest is regular: yes",
+       "id": "2-3-v3"
+      },
+      {
+       "es": "traigo",
+       "en": "yo form of traer (to bring)",
+       "notes": "Rest is regular: yes",
+       "id": "2-3-v4"
+      },
+      {
+       "es": "conozco",
+       "en": "yo form of conocer (to know)",
+       "notes": "Rest is regular: yes",
+       "id": "2-3-v5"
+      },
+      {
+       "es": "sé",
+       "en": "yo form of saber (to know)",
+       "notes": "Rest is regular: yes",
+       "id": "2-3-v6"
+      },
+      {
+       "es": "doy",
+       "en": "yo form of dar (to give)",
+       "notes": "Rest is regular: mostly",
+       "id": "2-3-v7"
+      },
+      {
+       "es": "veo",
+       "en": "yo form of ver (to see)",
+       "notes": "Rest is regular: yes",
+       "id": "2-3-v8"
+      },
+      {
+       "es": "conduzco",
+       "en": "yo form of conducir (to drive)",
+       "notes": "Rest is regular: yes",
+       "id": "2-3-v9"
+      }
+     ],
+     "vocabSource": "tables",
+     "exercises": [
+      {
+       "id": "2-3-e1",
+       "prompt": "Yo (hacer) la tarea.",
+       "answer": "hago",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "hago"
+       ]
+      },
+      {
+       "id": "2-3-e2",
+       "prompt": "Yo (querer) un café.",
+       "answer": "quiero",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "quiero"
+       ]
+      },
+      {
+       "id": "2-3-e3",
+       "prompt": "Nosotros (poder) ir.",
+       "answer": "podemos",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "podemos"
+       ]
+      },
+      {
+       "id": "2-3-e4",
+       "prompt": "Ella (dormir) mucho.",
+       "answer": "duerme",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "duerme"
+       ]
+      },
+      {
+       "id": "2-3-e5",
+       "prompt": "Yo (pedir) tacos.",
+       "answer": "pido",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "pido"
+       ]
+      },
+      {
+       "id": "2-3-e6",
+       "prompt": "Translate: I go out on Fridays.",
+       "answer": "Salgo los viernes.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Salgo los viernes."
+       ]
+      }
+     ],
+     "speaking": {
+      "task": "Speaking task: say what you want, prefer and can do this weekend using quiero, prefiero and puedo."
+     },
+     "corrections": [
+      "Stem changes: the video describes poder and recordar as \"o to u\" and empezar as \"e to e\". The standard present-tense changes are o → ue (puedo, recuerdo) and e → ie (empiezo). The o → u and e → i changes happen in other places, such as durmiendo and pidió. Unit 2.3 gives the correct table."
+     ],
+     "videoChapters": [
+      {
+       "time": "1:29:48",
+       "chapter": "Irregular Yo Verbs"
+      },
+      {
+       "time": "1:32:59",
+       "chapter": "Stem-Changing Verbs"
+      }
+     ]
+    },
+    {
+     "id": "2-4",
+     "stage": 2,
+     "title": "Saber vs conocer",
+     "sources": [
+      "From the video"
+     ],
+     "sourceNote": "From the video: Saber (1:36:52) and Conocer (1:39:51). The video treats saber as knowing facts or knowing how to do something, and conocer as being familiar or acquainted with people, places and things.",
+     "goals": [],
+     "grammar": [
+      {
+       "type": "table",
+       "columns": [
+        "Pronoun",
+        "saber",
+        "conocer"
+       ],
+       "rows": [
+        [
+         "yo",
+         "sé",
+         "conozco"
+        ],
+        [
+         "tú",
+         "sabes",
+         "conoces"
+        ],
+        [
+         "él / ella / usted",
+         "sabe",
+         "conoce"
+        ],
+        [
+         "nosotros/as",
+         "sabemos",
+         "conocemos"
+        ],
+        [
+         "ustedes / ellos / ellas",
+         "saben",
+         "conocen"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "Sé nadar. = I know how to swim. (saber + infinitive)",
+        "¿Sabes qué hora es? = Do you know what time it is?",
+        "¿Conoces a Juan? = Do you know Juan? (personal a before people)",
+        "Conozco la Ciudad de México. = I know (I'm familiar with) Mexico City."
+       ]
+      }
+     ],
+     "vocab": [
+      {
+       "es": "Sé nadar.",
+       "en": "I know how to swim",
+       "notes": "",
+       "id": "2-4-v1"
+      },
+      {
+       "es": "¿Sabes qué hora es?",
+       "en": "Do you know what time it is?",
+       "notes": "",
+       "id": "2-4-v2"
+      },
+      {
+       "es": "¿Conoces a Juan?",
+       "en": "Do you know Juan?",
+       "notes": "",
+       "id": "2-4-v3"
+      },
+      {
+       "es": "Conozco la Ciudad de México.",
+       "en": "I know (I'm familiar with) Mexico City",
+       "notes": "",
+       "id": "2-4-v4"
+      }
+     ],
+     "vocabSource": "examples",
+     "exercises": [
+      {
+       "id": "2-4-e1",
+       "prompt": "Yo (saber) cocinar.",
+       "answer": "sé",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "sé"
+       ]
+      },
+      {
+       "id": "2-4-e2",
+       "prompt": "¿(conocer, tú) a mi hermana?",
+       "answer": "Conoces",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Conoces"
+       ]
+      },
+      {
+       "id": "2-4-e3",
+       "prompt": "Translate: We know the answer.",
+       "answer": "Sabemos la respuesta.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Sabemos la respuesta."
+       ]
+      },
+      {
+       "id": "2-4-e4",
+       "prompt": "Translate: I know Mexico.",
+       "answer": "Conozco México.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Conozco México."
+       ]
+      }
+     ],
+     "speaking": {
+      "task": "Speaking task: say three things you know how to do (Sé cocinar, sé manejar…) and two places or people you know."
+     },
+     "videoChapters": [
+      {
+       "time": "1:36:52",
+       "chapter": "The Verb Saber"
+      },
+      {
+       "time": "1:39:51",
+       "chapter": "The Verb Conocer"
+      }
+     ]
+    },
+    {
+     "id": "2-5",
+     "stage": 2,
+     "title": "The preterite (simple past)",
+     "sources": [
+      "From the video"
+     ],
+     "sourceNote": "From the video: Past Tense for Regular Verbs (1:43:05), Past Tense of Ser and Ir (1:48:08), Irregular Verbs in the Past Parts 1 and 2 (1:54:32, 2:01:56).",
+     "goals": [],
+     "grammar": [
+      {
+       "type": "table",
+       "columns": [
+        "Pronoun",
+        "-ar: hablar",
+        "-er/-ir: comer, vivir"
+       ],
+       "rows": [
+        [
+         "yo",
+         "hablé",
+         "comí, viví"
+        ],
+        [
+         "tú",
+         "hablaste",
+         "comiste, viviste"
+        ],
+        [
+         "él / ella / usted",
+         "habló",
+         "comió, vivió"
+        ],
+        [
+         "nosotros/as",
+         "hablamos",
+         "comimos, vivimos"
+        ],
+        [
+         "ustedes / ellos / ellas",
+         "hablaron",
+         "comieron, vivieron"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "text": "Use the preterite for completed actions with a clear beginning or end: Ayer comí tacos. Time words: ayer (yesterday), anoche (last night), la semana pasada (last week), el año pasado (last year)."
+      },
+      {
+       "type": "table",
+       "columns": [
+        "Irregular",
+        "yo",
+        "tú",
+        "él",
+        "nosotros",
+        "ellos"
+       ],
+       "rows": [
+        [
+         "ser / ir",
+         "fui",
+         "fuiste",
+         "fue",
+         "fuimos",
+         "fueron"
+        ],
+        [
+         "tener",
+         "tuve",
+         "tuviste",
+         "tuvo",
+         "tuvimos",
+         "tuvieron"
+        ],
+        [
+         "estar",
+         "estuve",
+         "estuviste",
+         "estuvo",
+         "estuvimos",
+         "estuvieron"
+        ],
+        [
+         "hacer",
+         "hice",
+         "hiciste",
+         "hizo",
+         "hicimos",
+         "hicieron"
+        ],
+        [
+         "decir",
+         "dije",
+         "dijiste",
+         "dijo",
+         "dijimos",
+         "dijeron"
+        ],
+        [
+         "poder",
+         "pude",
+         "pudiste",
+         "pudo",
+         "pudimos",
+         "pudieron"
+        ],
+        [
+         "poner",
+         "puse",
+         "pusiste",
+         "puso",
+         "pusimos",
+         "pusieron"
+        ],
+        [
+         "venir",
+         "vine",
+         "viniste",
+         "vino",
+         "vinimos",
+         "vinieron"
+        ],
+        [
+         "querer",
+         "quise",
+         "quisiste",
+         "quiso",
+         "quisimos",
+         "quisieron"
+        ],
+        [
+         "saber",
+         "supe",
+         "supiste",
+         "supo",
+         "supimos",
+         "supieron"
+        ],
+        [
+         "ver",
+         "vi",
+         "viste",
+         "vio",
+         "vimos",
+         "vieron"
+        ],
+        [
+         "dar",
+         "di",
+         "diste",
+         "dio",
+         "dimos",
+         "dieron"
+        ],
+        [
+         "traer",
+         "traje",
+         "trajiste",
+         "trajo",
+         "trajimos",
+         "trajeron"
+        ],
+        [
+         "conducir",
+         "conduje",
+         "condujiste",
+         "condujo",
+         "condujimos",
+         "condujeron"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "Video tip: ser and ir share the same preterite forms; if a is right after it (fui a…), it is ir.",
+        "Spelling changes in the yo form: buscar → busqué, llegar → llegué, empezar → empecé.",
+        "Stem-changing -ir verbs change in él/ellos: dormir → durmió, durmieron; pedir → pidió, pidieron."
+       ]
+      }
+     ],
+     "vocab": [
+      {
+       "es": "yo hablé",
+       "en": "-ar: hablar · yo",
+       "notes": "conjugation drill",
+       "id": "2-5-v1"
+      },
+      {
+       "es": "yo comí, viví",
+       "en": "-er/-ir: comer, vivir · yo",
+       "notes": "conjugation drill",
+       "id": "2-5-v2"
+      },
+      {
+       "es": "tú hablaste",
+       "en": "-ar: hablar · tú",
+       "notes": "conjugation drill",
+       "id": "2-5-v3"
+      },
+      {
+       "es": "tú comiste, viviste",
+       "en": "-er/-ir: comer, vivir · tú",
+       "notes": "conjugation drill",
+       "id": "2-5-v4"
+      },
+      {
+       "es": "él / ella / usted habló",
+       "en": "-ar: hablar · él / ella / usted",
+       "notes": "conjugation drill",
+       "id": "2-5-v5"
+      },
+      {
+       "es": "él / ella / usted comió, vivió",
+       "en": "-er/-ir: comer, vivir · él / ella / usted",
+       "notes": "conjugation drill",
+       "id": "2-5-v6"
+      },
+      {
+       "es": "nosotros/as hablamos",
+       "en": "-ar: hablar · nosotros/as",
+       "notes": "conjugation drill",
+       "id": "2-5-v7"
+      },
+      {
+       "es": "nosotros/as comimos, vivimos",
+       "en": "-er/-ir: comer, vivir · nosotros/as",
+       "notes": "conjugation drill",
+       "id": "2-5-v8"
+      },
+      {
+       "es": "ustedes / ellos / ellas hablaron",
+       "en": "-ar: hablar · ustedes / ellos / ellas",
+       "notes": "conjugation drill",
+       "id": "2-5-v9"
+      },
+      {
+       "es": "ustedes / ellos / ellas comieron, vivieron",
+       "en": "-er/-ir: comer, vivir · ustedes / ellos / ellas",
+       "notes": "conjugation drill",
+       "id": "2-5-v10"
+      },
+      {
+       "es": "Tuvimos una fiesta.",
+       "en": "We had a party.",
+       "notes": "from the practice exercises",
+       "id": "2-5-v11"
+      },
+      {
+       "es": "Ella me dijo la verdad.",
+       "en": "She told me the truth.",
+       "notes": "from the practice exercises",
+       "id": "2-5-v12"
+      }
+     ],
+     "vocabSource": "practice",
+     "exercises": [
+      {
+       "id": "2-5-e1",
+       "prompt": "Ayer yo (hablar) con Ana.",
+       "answer": "hablé",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "hablé"
+       ]
+      },
+      {
+       "id": "2-5-e2",
+       "prompt": "Ellos (comer) en un restaurante.",
+       "answer": "comieron",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "comieron"
+       ]
+      },
+      {
+       "id": "2-5-e3",
+       "prompt": "Yo (ir) al cine el sábado.",
+       "answer": "fui",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "fui"
+       ]
+      },
+      {
+       "id": "2-5-e4",
+       "prompt": "¿Qué (hacer, tú) ayer?",
+       "answer": "hiciste",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "hiciste"
+       ]
+      },
+      {
+       "id": "2-5-e5",
+       "prompt": "Translate: We had a party.",
+       "answer": "Tuvimos una fiesta.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Tuvimos una fiesta."
+       ]
+      },
+      {
+       "id": "2-5-e6",
+       "prompt": "Translate: She told me the truth.",
+       "answer": "Ella me dijo la verdad.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Ella me dijo la verdad."
+       ]
+      }
+     ],
+     "speaking": {
+      "task": "Speaking and listening task: tell what you did yesterday in five preterite sentences. Then watch one episode of Extr@ en español with Spanish subtitles and note every past-tense verb you hear."
+     },
+     "videoChapters": [
+      {
+       "time": "1:43:05",
+       "chapter": "Past Tense for Regular Verbs"
+      },
+      {
+       "time": "1:48:08",
+       "chapter": "Past Tense of Ser and Ir"
+      },
+      {
+       "time": "1:54:32",
+       "chapter": "Irregular Verbs in the Past, Part 1"
+      },
+      {
+       "time": "2:01:56",
+       "chapter": "Irregular Verbs in the Past, Part 2"
+      }
+     ]
+    },
+    {
+     "id": "2-6",
+     "stage": 2,
+     "title": "Reflexive verbs and daily routine",
+     "sources": [
+      "From the video"
+     ],
+     "sourceNote": "From the video: Reflexive Verbs (2:09:40) and Reciprocal Reflexive Verbs (2:15:49). Reflexive pronouns: me, te, se, nos, se.",
+     "goals": [],
+     "grammar": [
+      {
+       "type": "text",
+       "text": "Reciprocal (each other), from the video: Nos ayudamos. = We help each other. Se saludaron. = They greeted each other. Pronoun placement is like object pronouns: Me voy a levantar. / Voy a levantarme."
+      }
+     ],
+     "vocab": [
+      {
+       "es": "levantarse",
+       "en": "to get up",
+       "notes": "Me levanto a las siete.",
+       "id": "2-6-v1"
+      },
+      {
+       "es": "despertarse",
+       "en": "to wake up",
+       "notes": "Me despierto temprano.",
+       "id": "2-6-v2"
+      },
+      {
+       "es": "ducharse / bañarse",
+       "en": "to shower / bathe",
+       "notes": "Me ducho por la mañana.",
+       "id": "2-6-v3"
+      },
+      {
+       "es": "lavarse",
+       "en": "to wash oneself",
+       "notes": "Me lavo las manos.",
+       "id": "2-6-v4"
+      },
+      {
+       "es": "vestirse",
+       "en": "to get dressed",
+       "notes": "Me visto rápido.",
+       "id": "2-6-v5"
+      },
+      {
+       "es": "peinarse",
+       "en": "to comb one's hair",
+       "notes": "Me peino.",
+       "id": "2-6-v6"
+      },
+      {
+       "es": "acostarse",
+       "en": "to go to bed",
+       "notes": "Me acuesto a las once.",
+       "id": "2-6-v7"
+      },
+      {
+       "es": "dormirse",
+       "en": "to fall asleep",
+       "notes": "Me dormí tarde.",
+       "id": "2-6-v8"
+      },
+      {
+       "es": "sentarse",
+       "en": "to sit down",
+       "notes": "Me siento aquí.",
+       "id": "2-6-v9"
+      },
+      {
+       "es": "irse",
+       "en": "to leave / go away",
+       "notes": "Me voy.",
+       "id": "2-6-v10"
+      },
+      {
+       "es": "llamarse",
+       "en": "to be called",
+       "notes": "Me llamo Simon.",
+       "id": "2-6-v11"
+      }
+     ],
+     "vocabSource": "tables",
+     "exercises": [
+      {
+       "id": "2-6-e1",
+       "prompt": "Yo (levantarse) a las seis.",
+       "answer": "Me levanto",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Me levanto"
+       ]
+      },
+      {
+       "id": "2-6-e2",
+       "prompt": "¿Cómo (llamarse, tú)?",
+       "answer": "te llamas",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "te llamas"
+       ]
+      },
+      {
+       "id": "2-6-e3",
+       "prompt": "Translate: They go to bed late.",
+       "answer": "Se acuestan tarde.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Se acuestan tarde."
+       ]
+      },
+      {
+       "id": "2-6-e4",
+       "prompt": "Translate: We see each other every day.",
+       "answer": "Nos vemos todos los días.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Nos vemos todos los días."
+       ]
+      },
+      {
+       "id": "2-6-e5",
+       "prompt": "Translate: I'm going to take a shower.",
+       "answer": "Voy a ducharme. / Me voy a duchar.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Voy a ducharme.",
+        "Me voy a duchar.",
+        "Voy a ducharme. Me voy a duchar."
+       ]
+      }
+     ],
+     "speaking": {
+      "task": "Speaking task: describe your morning routine with five reflexive verbs, in the present, then repeat it in the preterite for yesterday."
+     },
+     "videoChapters": [
+      {
+       "time": "2:09:40",
+       "chapter": "Reflexive Verbs"
+      },
+      {
+       "time": "2:15:49",
+       "chapter": "Reciprocal Reflexive Verbs"
+      }
+     ]
+    }
+   ],
+   "check": {
+    "title": "Stage 2 check · Ready for Stage 3?",
+    "items": [
+     "You can tell what you did yesterday or last weekend using the preterite, including common irregulars.",
+     "You use object pronouns (lo, la, le, se lo) without stopping to think.",
+     "You can talk about likes with gustar and describe your routine with reflexive verbs.",
+     "You can understand the main idea of a slow learner podcast episode (Simple Stories in Spanish, Coffee Break Spanish)."
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "title": "Stage 3 · B1 Intermediate",
+   "name": "B1 Intermediate",
+   "level": "B1",
+   "canDo": "Tell stories with preterite and imperfect, compare, give commands, talk about experiences. Start the Mexican track.",
+   "pace": "10 to 12 weeks",
+   "intro": "Six units on the imperfect, por vs para, comparisons, negatives, commands and the perfect tenses. The Mexican Spanish track starts alongside this stage.",
+   "units": [
+    {
+     "id": "3-1",
+     "stage": 3,
+     "title": "The imperfect and preterite vs imperfect",
+     "sources": [
+      "From the video",
+      "Added"
+     ],
+     "sourceNote": "From the video: Imperfect Tense (2:18:31). The video explains the imperfect as \"used to\" or \"was/were …-ing\", and notes it has only three irregular verbs.",
+     "goals": [],
+     "grammar": [
+      {
+       "type": "table",
+       "columns": [
+        "Pronoun",
+        "-ar: hablar",
+        "-er/-ir: comer, vivir"
+       ],
+       "rows": [
+        [
+         "yo",
+         "hablaba",
+         "comía, vivía"
+        ],
+        [
+         "tú",
+         "hablabas",
+         "comías, vivías"
+        ],
+        [
+         "él / ella / usted",
+         "hablaba",
+         "comía, vivía"
+        ],
+        [
+         "nosotros/as",
+         "hablábamos",
+         "comíamos, vivíamos"
+        ],
+        [
+         "ustedes / ellos / ellas",
+         "hablaban",
+         "comían, vivían"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "columns": [
+        "Irregular",
+        "yo",
+        "tú",
+        "él",
+        "nosotros",
+        "ellos"
+       ],
+       "rows": [
+        [
+         "ser",
+         "era",
+         "eras",
+         "era",
+         "éramos",
+         "eran"
+        ],
+        [
+         "ir",
+         "iba",
+         "ibas",
+         "iba",
+         "íbamos",
+         "iban"
+        ],
+        [
+         "ver",
+         "veía",
+         "veías",
+         "veía",
+         "veíamos",
+         "veían"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "columns": [
+        "Preterite: completed events",
+        "Imperfect: background, habits, ongoing"
+       ],
+       "rows": [
+        [
+         "Ayer fui al cine. = Yesterday I went to the movies.",
+         "Cuando era niño, iba al cine. = When I was a kid, I used to go to the movies."
+        ],
+        [
+         "Llegó a las ocho. = He arrived at 8.",
+         "Eran las ocho. = It was 8 o'clock."
+        ],
+        [
+         "Comimos tacos. = We ate tacos.",
+         "Comíamos tacos cada domingo. = We used to eat tacos every Sunday."
+        ],
+        [
+         "De repente, sonó el teléfono. = Suddenly the phone rang.",
+         "Yo leía cuando sonó el teléfono. = I was reading when the phone rang."
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "text": "Story pattern (Added): the imperfect sets the scene, the preterite moves the action forward. Meaning shifts: conocí = I met, conocía = I knew; supe = I found out, sabía = I knew; quise = I tried, quería = I wanted."
+      }
+     ],
+     "vocab": [
+      {
+       "es": "Ayer fui al cine.",
+       "en": "Yesterday I went to the movies.",
+       "notes": "",
+       "id": "3-1-v1"
+      },
+      {
+       "es": "Cuando era niño, iba al cine.",
+       "en": "When I was a kid, I used to go to the movies.",
+       "notes": "",
+       "id": "3-1-v2"
+      },
+      {
+       "es": "Llegó a las ocho.",
+       "en": "He arrived at 8.",
+       "notes": "",
+       "id": "3-1-v3"
+      },
+      {
+       "es": "Eran las ocho.",
+       "en": "It was 8 o'clock.",
+       "notes": "",
+       "id": "3-1-v4"
+      },
+      {
+       "es": "Comimos tacos.",
+       "en": "We ate tacos.",
+       "notes": "",
+       "id": "3-1-v5"
+      },
+      {
+       "es": "Comíamos tacos cada domingo.",
+       "en": "We used to eat tacos every Sunday.",
+       "notes": "",
+       "id": "3-1-v6"
+      },
+      {
+       "es": "De repente, sonó el teléfono.",
+       "en": "Suddenly the phone rang.",
+       "notes": "",
+       "id": "3-1-v7"
+      },
+      {
+       "es": "Yo leía cuando sonó el teléfono.",
+       "en": "I was reading when the phone rang.",
+       "notes": "",
+       "id": "3-1-v8"
+      }
+     ],
+     "vocabSource": "tables",
+     "exercises": [
+      {
+       "id": "3-1-e1",
+       "prompt": "Cuando (ser, yo) niño, (jugar) fútbol.",
+       "answer": "era, jugaba",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "era, jugaba"
+       ]
+      },
+      {
+       "id": "3-1-e2",
+       "prompt": "Ayer (llover) todo el día. (single completed day)",
+       "answer": "llovió",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "llovió"
+       ]
+      },
+      {
+       "id": "3-1-e3",
+       "prompt": "Nosotros (ir) a la playa cada verano.",
+       "answer": "íbamos",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "íbamos"
+       ]
+      },
+      {
+       "id": "3-1-e4",
+       "prompt": "Translate: I was eating when you called.",
+       "answer": "Estaba comiendo cuando llamaste. / Comía cuando llamaste.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Estaba comiendo cuando llamaste.",
+        "Comía cuando llamaste.",
+        "Estaba comiendo cuando llamaste. Comía cuando llamaste."
+       ]
+      },
+      {
+       "id": "3-1-e5",
+       "prompt": "Translate: She was tall and had brown hair. (description)",
+       "answer": "Era alta y tenía el pelo café.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Era alta y tenía el pelo café."
+       ]
+      }
+     ],
+     "speaking": {
+      "task": "Speaking task: describe your childhood: where you lived, what you used to do, one specific memory. Listening: a Duolingo Spanish Podcast story; note the past tenses in the narration."
+     },
+     "videoChapters": [
+      {
+       "time": "2:18:31",
+       "chapter": "Imperfect Tense"
+      }
+     ]
+    },
+    {
+     "id": "3-2",
+     "stage": 3,
+     "title": "Por vs para and stressed possessives",
+     "sources": [
+      "From the video"
+     ],
+     "sourceNote": "From the video: \"Por\" & \"Para\" (2:27:59) and Stressed Possessive Adjectives (2:25:22). The video's summary: por looks back at cause, route and duration; para looks forward to purpose, destination and deadlines.",
+     "goals": [],
+     "grammar": [
+      {
+       "type": "table",
+       "columns": [
+        "por",
+        "para"
+       ],
+       "rows": [
+        [
+         "Cause / reason: Gracias por tu ayuda.",
+         "Purpose / in order to: Estudio para aprender."
+        ],
+        [
+         "Duration: Estudié por dos horas.",
+         "Deadline: La tarea es para el lunes."
+        ],
+        [
+         "Through / along: Caminamos por el parque.",
+         "Destination: Salgo para México."
+        ],
+        [
+         "Exchange: Pagué diez dólares por el libro.",
+         "Recipient: Este regalo es para ti."
+        ],
+        [
+         "On behalf of: Lo hice por ti.",
+         "Opinion: Para mí, es fácil."
+        ],
+        [
+         "Per: 60 km por hora",
+         "Employment: Trabajo para una empresa."
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "text": "Stressed possessives (mine, yours…), from the video: mío/a, tuyo/a, suyo/a, nuestro/a. Este libro es mío. = This book is mine. Un amigo mío = a friend of mine."
+      }
+     ],
+     "vocab": [
+      {
+       "es": "por ejemplo",
+       "en": "for example",
+       "notes": "",
+       "id": "3-2-v1"
+      },
+      {
+       "es": "por favor",
+       "en": "please",
+       "notes": "",
+       "id": "3-2-v2"
+      },
+      {
+       "es": "por fin",
+       "en": "finally",
+       "notes": "",
+       "id": "3-2-v3"
+      },
+      {
+       "es": "por eso",
+       "en": "that's why",
+       "notes": "",
+       "id": "3-2-v4"
+      },
+      {
+       "es": "por la mañana / tarde / noche",
+       "en": "in the morning / afternoon / evening",
+       "notes": "",
+       "id": "3-2-v5"
+      }
+     ],
+     "vocabSource": "tables",
+     "exercises": [
+      {
+       "id": "3-2-e1",
+       "prompt": "Gracias ___ venir.",
+       "answer": "por",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "por"
+       ]
+      },
+      {
+       "id": "3-2-e2",
+       "prompt": "Estudio ___ ser médico.",
+       "answer": "para",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "para"
+       ]
+      },
+      {
+       "id": "3-2-e3",
+       "prompt": "Viajamos ___ tren.",
+       "answer": "por",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "por"
+       ]
+      },
+      {
+       "id": "3-2-e4",
+       "prompt": "Este café es ___ ti.",
+       "answer": "para",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "para"
+       ]
+      },
+      {
+       "id": "3-2-e5",
+       "prompt": "Translate: I worked for three hours.",
+       "answer": "Trabajé por tres horas.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Trabajé por tres horas."
+       ]
+      },
+      {
+       "id": "3-2-e6",
+       "prompt": "Translate: This car is mine.",
+       "answer": "Este carro es mío.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Este carro es mío."
+       ]
+      }
+     ],
+     "speaking": {
+      "task": "Speaking task: explain why you are learning Spanish (Aprendo español porque… / para…) and name one thing you do for someone else."
+     },
+     "videoChapters": [
+      {
+       "time": "2:25:22",
+       "chapter": "Stressed Possessive Adjectives"
+      },
+      {
+       "time": "2:27:59",
+       "chapter": "Por & Para"
+      }
+     ]
+    },
+    {
+     "id": "3-3",
+     "stage": 3,
+     "title": "Comparatives and superlatives",
+     "sources": [
+      "From the video"
+     ],
+     "sourceNote": "From the video: Comparatives & Superlatives (2:34:12). Spanish uses más (more) and menos (less) instead of adding -er/-est.",
+     "goals": [],
+     "grammar": [
+      {
+       "type": "table",
+       "columns": [
+        "Pattern",
+        "Example",
+        "English"
+       ],
+       "rows": [
+        [
+         "más + adj + que",
+         "México es más grande que Guatemala.",
+         "bigger than"
+        ],
+        [
+         "menos + adj + que",
+         "Este libro es menos caro que ese.",
+         "less expensive than"
+        ],
+        [
+         "tan + adj + como",
+         "Soy tan alto como mi hermano.",
+         "as … as"
+        ],
+        [
+         "tanto/a/os/as + noun + como",
+         "Tengo tantos libros como tú.",
+         "as many … as"
+        ],
+        [
+         "el/la/los/las + más/menos + adj",
+         "Es la ciudad más grande del país.",
+         "the most / least"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "columns": [
+        "Irregular",
+        "Comparative",
+        "Superlative"
+       ],
+       "rows": [
+        [
+         "bueno (good)",
+         "mejor (better)",
+         "el mejor (the best)"
+        ],
+        [
+         "malo (bad)",
+         "peor (worse)",
+         "el peor (the worst)"
+        ],
+        [
+         "grande (big, for age: old)",
+         "mayor (older)",
+         "el mayor (the oldest)"
+        ],
+        [
+         "pequeño (small, for age: young)",
+         "menor (younger)",
+         "el menor (the youngest)"
+        ]
+       ]
+      }
+     ],
+     "vocab": [
+      {
+       "es": "mejor (better) / el mejor (the best)",
+       "en": "bueno (good)",
+       "notes": "",
+       "id": "3-3-v1"
+      },
+      {
+       "es": "peor (worse) / el peor (the worst)",
+       "en": "malo (bad)",
+       "notes": "",
+       "id": "3-3-v2"
+      },
+      {
+       "es": "mayor (older) / el mayor (the oldest)",
+       "en": "grande (big, for age: old)",
+       "notes": "",
+       "id": "3-3-v3"
+      },
+      {
+       "es": "menor (younger) / el menor (the youngest)",
+       "en": "pequeño (small, for age: young)",
+       "notes": "",
+       "id": "3-3-v4"
+      }
+     ],
+     "vocabSource": "tables",
+     "exercises": [
+      {
+       "id": "3-3-e1",
+       "prompt": "Mi perro es ___ grande ___ tu gato. (bigger than)",
+       "answer": "más, que",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "más, que"
+       ]
+      },
+      {
+       "id": "3-3-e2",
+       "prompt": "Translate: This is the best restaurant.",
+       "answer": "Este es el mejor restaurante.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Este es el mejor restaurante."
+       ]
+      },
+      {
+       "id": "3-3-e3",
+       "prompt": "Translate: I have as many friends as you.",
+       "answer": "Tengo tantos amigos como tú.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Tengo tantos amigos como tú."
+       ]
+      },
+      {
+       "id": "3-3-e4",
+       "prompt": "Translate: My sister is younger than me.",
+       "answer": "Mi hermana es menor que yo.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Mi hermana es menor que yo."
+       ]
+      }
+     ],
+     "speaking": {
+      "task": "Speaking task: compare two cities you know in four sentences."
+     },
+     "videoChapters": [
+      {
+       "time": "2:34:12",
+       "chapter": "Comparatives & Superlatives"
+      }
+     ]
+    },
+    {
+     "id": "3-4",
+     "stage": 3,
+     "title": "Negatives and indefinites",
+     "sources": [
+      "From the video"
+     ],
+     "sourceNote": "From the video: How Negatives Work (2:39:27). Spanish allows double negatives: No veo nada. = I don't see anything (literally \"I don't see nothing\").",
+     "goals": [],
+     "grammar": [
+      {
+       "type": "table",
+       "columns": [
+        "Positive",
+        "Negative"
+       ],
+       "rows": [
+        [
+         "algo = something",
+         "nada = nothing"
+        ],
+        [
+         "alguien = someone",
+         "nadie = no one"
+        ],
+        [
+         "algún / alguna = some / any",
+         "ningún / ninguna = no / none"
+        ],
+        [
+         "siempre = always",
+         "nunca / jamás = never"
+        ],
+        [
+         "también = also",
+         "tampoco = neither / not either"
+        ],
+        [
+         "o… o… = either… or…",
+         "ni… ni… = neither… nor…"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "If the negative word comes after the verb, put no before the verb: No conozco a nadie.",
+        "If it comes before the verb, no no is needed: Nadie vino.",
+        "algún/ningún drop the -o before a masculine singular noun: algún día, ningún problema."
+       ]
+      }
+     ],
+     "vocab": [
+      {
+       "es": "algo",
+       "en": "something",
+       "notes": "",
+       "id": "3-4-v1"
+      },
+      {
+       "es": "nada",
+       "en": "nothing",
+       "notes": "",
+       "id": "3-4-v2"
+      },
+      {
+       "es": "alguien",
+       "en": "someone",
+       "notes": "",
+       "id": "3-4-v3"
+      },
+      {
+       "es": "nadie",
+       "en": "no one",
+       "notes": "",
+       "id": "3-4-v4"
+      },
+      {
+       "es": "algún / alguna",
+       "en": "some / any",
+       "notes": "",
+       "id": "3-4-v5"
+      },
+      {
+       "es": "ningún / ninguna",
+       "en": "no / none",
+       "notes": "",
+       "id": "3-4-v6"
+      },
+      {
+       "es": "siempre",
+       "en": "always",
+       "notes": "",
+       "id": "3-4-v7"
+      },
+      {
+       "es": "nunca / jamás",
+       "en": "never",
+       "notes": "",
+       "id": "3-4-v8"
+      },
+      {
+       "es": "también",
+       "en": "also",
+       "notes": "",
+       "id": "3-4-v9"
+      },
+      {
+       "es": "tampoco",
+       "en": "neither / not either",
+       "notes": "",
+       "id": "3-4-v10"
+      },
+      {
+       "es": "o… o…",
+       "en": "either… or…",
+       "notes": "",
+       "id": "3-4-v11"
+      },
+      {
+       "es": "ni… ni…",
+       "en": "neither… nor…",
+       "notes": "",
+       "id": "3-4-v12"
+      }
+     ],
+     "vocabSource": "tables",
+     "exercises": [
+      {
+       "id": "3-4-e1",
+       "prompt": "Translate: I don't want anything.",
+       "answer": "No quiero nada.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "No quiero nada."
+       ]
+      },
+      {
+       "id": "3-4-e2",
+       "prompt": "Translate: Nobody is here.",
+       "answer": "No hay nadie. / Nadie está aquí.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "No hay nadie.",
+        "Nadie está aquí.",
+        "No hay nadie. Nadie está aquí."
+       ]
+      },
+      {
+       "id": "3-4-e3",
+       "prompt": "Translate: I never drink coffee.",
+       "answer": "Nunca tomo café. / No tomo café nunca.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Nunca tomo café.",
+        "No tomo café nunca.",
+        "Nunca tomo café. No tomo café nunca."
+       ]
+      },
+      {
+       "id": "3-4-e4",
+       "prompt": "Translate: I don't have any money.",
+       "answer": "No tengo nada de dinero. / No tengo dinero.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "No tengo nada de dinero.",
+        "No tengo dinero.",
+        "No tengo nada de dinero. No tengo dinero."
+       ]
+      },
+      {
+       "id": "3-4-e5",
+       "prompt": "Translate: Me neither.",
+       "answer": "Yo tampoco.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Yo tampoco."
+       ]
+      }
+     ],
+     "speaking": {
+      "task": "Speaking task: answer five yes/no questions about yourself with negative words (¿Conoces a alguien famoso? — No, no conozco a nadie famoso.)."
+     },
+     "videoChapters": [
+      {
+       "time": "2:39:27",
+       "chapter": "How Negatives Work"
+      }
+     ]
+    },
+    {
+     "id": "3-5",
+     "stage": 3,
+     "title": "Commands: tú, usted, ustedes and nosotros",
+     "sources": [
+      "From the video",
+      "Added"
+     ],
+     "sourceNote": "From the video: Familiar Tú Commands (2:43:50) and Nosotros Commands (2:50:50). Added: usted and ustedes commands, which are the polite ones you will hear most in Mexico.",
+     "goals": [],
+     "grammar": [
+      {
+       "type": "table",
+       "columns": [
+        "Type",
+        "Affirmative",
+        "Negative"
+       ],
+       "rows": [
+        [
+         "tú (informal)",
+         "= él form of present: habla, come, vive",
+         "no + present subjunctive: no hables, no comas, no vivas"
+        ],
+        [
+         "usted (formal)",
+         "present subjunctive: hable, coma, viva",
+         "no hable, no coma, no viva"
+        ],
+        [
+         "ustedes",
+         "present subjunctive: hablen, coman, vivan",
+         "no hablen, no coman, no vivan"
+        ],
+        [
+         "nosotros (let's)",
+         "present subjunctive: hablemos; or vamos a + inf.",
+         "no hablemos"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "text": "Irregular affirmative tú commands (memorize): di (decir), haz (hacer), ve (ir), pon (poner), sal (salir), sé (ser), ten (tener), ven (venir). Example: ¡Ven aquí! = Come here! Dime. = Tell me."
+      },
+      {
+       "type": "list",
+       "items": [
+        "Pronouns attach to affirmative commands: Dímelo. Siéntate. Vámonos.",
+        "Pronouns go before negative commands: No me lo digas. No te sientes.",
+        "Nosotros commands drop the -s before nos: sentémonos (let's sit down), vámonos (let's go).",
+        "Vamos = let's go (very common); the video notes vámonos for \"let's leave / let's get going\"."
+       ]
+      },
+      {
+       "type": "text",
+       "text": "Song: Jesse & Joy – \"¡Corre!\" Use LyricsTraining and note the tú commands."
+      }
+     ],
+     "vocab": [
+      {
+       "es": "¡Ven aquí!",
+       "en": "Come here!",
+       "notes": "",
+       "id": "3-5-v1"
+      },
+      {
+       "es": "Habla más despacio.",
+       "en": "(tú) Speak more slowly.",
+       "notes": "from the practice exercises",
+       "id": "3-5-v2"
+      },
+      {
+       "es": "No comas eso.",
+       "en": "(tú) Don't eat that.",
+       "notes": "from the practice exercises",
+       "id": "3-5-v3"
+      },
+      {
+       "es": "Siéntese, por favor.",
+       "en": "(usted) Please sit down.",
+       "notes": "from the practice exercises",
+       "id": "3-5-v4"
+      },
+      {
+       "es": "Vamos a la playa.",
+       "en": "(nosotros) Let's go to the beach.",
+       "notes": "from the practice exercises",
+       "id": "3-5-v5"
+      },
+      {
+       "es": "Dime.",
+       "en": "(tú) Tell me. (decir)",
+       "notes": "from the practice exercises",
+       "id": "3-5-v6"
+      },
+      {
+       "es": "Haz tu tarea.",
+       "en": "(tú) Do your homework. (hacer)",
+       "notes": "from the practice exercises",
+       "id": "3-5-v7"
+      }
+     ],
+     "vocabSource": "examples+practice",
+     "exercises": [
+      {
+       "id": "3-5-e1",
+       "prompt": "(tú) Speak more slowly.",
+       "answer": "Habla más despacio.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Habla más despacio."
+       ]
+      },
+      {
+       "id": "3-5-e2",
+       "prompt": "(tú) Don't eat that.",
+       "answer": "No comas eso.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "No comas eso."
+       ]
+      },
+      {
+       "id": "3-5-e3",
+       "prompt": "(usted) Please sit down.",
+       "answer": "Siéntese, por favor.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Siéntese, por favor."
+       ]
+      },
+      {
+       "id": "3-5-e4",
+       "prompt": "(nosotros) Let's go to the beach.",
+       "answer": "Vamos a la playa.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Vamos a la playa."
+       ]
+      },
+      {
+       "id": "3-5-e5",
+       "prompt": "(tú) Tell me. (decir)",
+       "answer": "Dime.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Dime."
+       ]
+      },
+      {
+       "id": "3-5-e6",
+       "prompt": "(tú) Do your homework. (hacer)",
+       "answer": "Haz tu tarea.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Haz tu tarea."
+       ]
+      }
+     ],
+     "speaking": null,
+     "videoChapters": [
+      {
+       "time": "2:43:50",
+       "chapter": "Familiar Tú Commands"
+      },
+      {
+       "time": "2:50:50",
+       "chapter": "Nosotros Commands"
+      }
+     ]
+    },
+    {
+     "id": "3-6",
+     "stage": 3,
+     "title": "Past participles and the perfect tenses",
+     "sources": [
+      "From the video",
+      "Added"
+     ],
+     "sourceNote": "From the video: Past Participles as Adjectives (2:57:26), Present Perfect (3:01:52), Past Perfect (3:06:10).",
+     "goals": [],
+     "grammar": [
+      {
+       "type": "list",
+       "items": [
+        "Participle: -ar → -ado (hablado), -er/-ir → -ido (comido, vivido).",
+        "Irregular participles: abierto, cubierto, dicho, escrito, hecho, muerto, puesto, roto, visto, vuelto.",
+        "As adjectives they agree: la puerta está cerrada; los libros están abiertos.",
+        "Present perfect = haber (he, has, ha, hemos, han) + participle: He comido. = I have eaten.",
+        "Past perfect = imperfect of haber (había, habías, había, habíamos, habían) + participle: Ya había comido. = I had already eaten.",
+        "Negatives and pronouns go before haber: No lo he visto. = I haven't seen it."
+       ]
+      },
+      {
+       "type": "text",
+       "text": "Regional note (Added): in Spain the present perfect is common for recent past (Hoy he comido tarde); in Mexico and much of Latin America people often use the preterite instead (Hoy comí tarde). Understand both."
+      }
+     ],
+     "vocab": [
+      {
+       "es": "He comido.",
+       "en": "I have eaten",
+       "notes": "",
+       "id": "3-6-v1"
+      },
+      {
+       "es": "Ya había comido.",
+       "en": "I had already eaten",
+       "notes": "",
+       "id": "3-6-v2"
+      },
+      {
+       "es": "No lo he visto.",
+       "en": "I haven't seen it",
+       "notes": "",
+       "id": "3-6-v3"
+      },
+      {
+       "es": "escrito",
+       "en": "Participle of escribir",
+       "notes": "from the practice exercises",
+       "id": "3-6-v4"
+      },
+      {
+       "es": "Nunca hemos estado en México.",
+       "en": "We have never been to Mexico.",
+       "notes": "from the practice exercises",
+       "id": "3-6-v5"
+      },
+      {
+       "es": "Cuando llegué, ya se habían ido.",
+       "en": "When I arrived, they had already left.",
+       "notes": "from the practice exercises",
+       "id": "3-6-v6"
+      },
+      {
+       "es": "La puerta está abierta.",
+       "en": "The door is open.",
+       "notes": "from the practice exercises",
+       "id": "3-6-v7"
+      }
+     ],
+     "vocabSource": "examples+practice",
+     "exercises": [
+      {
+       "id": "3-6-e1",
+       "prompt": "Participle of escribir",
+       "answer": "escrito",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "escrito"
+       ]
+      },
+      {
+       "id": "3-6-e2",
+       "prompt": "Yo (present perfect: ver) esa película.",
+       "answer": "he visto",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "he visto"
+       ]
+      },
+      {
+       "id": "3-6-e3",
+       "prompt": "Translate: We have never been to Mexico.",
+       "answer": "Nunca hemos estado en México.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Nunca hemos estado en México."
+       ]
+      },
+      {
+       "id": "3-6-e4",
+       "prompt": "Translate: When I arrived, they had already left.",
+       "answer": "Cuando llegué, ya se habían ido.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Cuando llegué, ya se habían ido."
+       ]
+      },
+      {
+       "id": "3-6-e5",
+       "prompt": "Translate: The door is open.",
+       "answer": "La puerta está abierta.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "La puerta está abierta."
+       ]
+      }
+     ],
+     "speaking": {
+      "task": "Speaking task: talk about experiences with ¿Alguna vez has…? (ever): ¿Alguna vez has viajado a México? ¿Has probado el mole?"
+     },
+     "videoChapters": [
+      {
+       "time": "2:57:26",
+       "chapter": "Past Participles as Adjectives"
+      },
+      {
+       "time": "3:01:52",
+       "chapter": "Present Perfect Tense"
+      },
+      {
+       "time": "3:06:10",
+       "chapter": "Past Perfect Tense"
+      }
+     ]
+    }
+   ],
+   "check": {
+    "title": "Stage 3 check · Ready for Stage 4?",
+    "items": [
+     "You can tell a short story mixing preterite and imperfect.",
+     "You choose por vs para correctly most of the time.",
+     "You can give instructions and directions with commands.",
+     "You can follow the main points of a learner podcast like Duolingo Spanish Podcast or How to Spanish, and read a graded reader such as Short Stories in Spanish for Beginners."
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "title": "Stage 4 · B2 Upper intermediate",
+   "name": "B2 Upper intermediate",
+   "level": "B2",
+   "canDo": "Talk about the future and hypotheticals, follow news and films with support, discuss opinions.",
+   "pace": "12 weeks",
+   "intro": "Four units: future and conditional, the perfect forms the video calls \"useful to know but not to use\", qué vs lo que, and moving into real media: news, podcasts and film.",
+   "units": [
+    {
+     "id": "4-1",
+     "stage": 4,
+     "title": "Future tense and future perfect",
+     "sources": [
+      "From the video"
+     ],
+     "sourceNote": "From the video: Future Tense (3:09:41) and Future Perfect Tense (3:14:07). The video's \"language hack\": ir a + infinitive expresses the future too, and is easier in conversation.",
+     "goals": [],
+     "grammar": [
+      {
+       "type": "text",
+       "text": "Future = infinitive + endings: -é, -ás, -á, -emos, -án. Hablaré, hablarás, hablará, hablaremos, hablarán."
+      },
+      {
+       "type": "table",
+       "columns": [
+        "Irregular future stem",
+        "yo form"
+       ],
+       "rows": [
+        [
+         "decir → dir-",
+         "diré"
+        ],
+        [
+         "hacer → har-",
+         "haré"
+        ],
+        [
+         "poder → podr-",
+         "podré"
+        ],
+        [
+         "poner → pondr-",
+         "pondré"
+        ],
+        [
+         "querer → querr-",
+         "querré"
+        ],
+        [
+         "saber → sabr-",
+         "sabré"
+        ],
+        [
+         "salir → saldr-",
+         "saldré"
+        ],
+        [
+         "tener → tendr-",
+         "tendré"
+        ],
+        [
+         "venir → vendr-",
+         "vendré"
+        ],
+        [
+         "haber → habr-",
+         "habrá = there will be"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "Plans: Voy a viajar a México. / Viajaré a México.",
+        "Predictions: Mañana lloverá.",
+        "Probability about the present: ¿Dónde está Ana? — Estará en casa. = She's probably at home.",
+        "Future perfect = future of haber + participle: Para el lunes habré terminado. = By Monday I will have finished."
+       ]
+      }
+     ],
+     "vocab": [
+      {
+       "es": "diré",
+       "en": "future of decir → dir-",
+       "notes": "",
+       "id": "4-1-v1"
+      },
+      {
+       "es": "haré",
+       "en": "future of hacer → har-",
+       "notes": "",
+       "id": "4-1-v2"
+      },
+      {
+       "es": "podré",
+       "en": "future of poder → podr-",
+       "notes": "",
+       "id": "4-1-v3"
+      },
+      {
+       "es": "pondré",
+       "en": "future of poner → pondr-",
+       "notes": "",
+       "id": "4-1-v4"
+      },
+      {
+       "es": "querré",
+       "en": "future of querer → querr-",
+       "notes": "",
+       "id": "4-1-v5"
+      },
+      {
+       "es": "sabré",
+       "en": "future of saber → sabr-",
+       "notes": "",
+       "id": "4-1-v6"
+      },
+      {
+       "es": "saldré",
+       "en": "future of salir → saldr-",
+       "notes": "",
+       "id": "4-1-v7"
+      },
+      {
+       "es": "tendré",
+       "en": "future of tener → tendr-",
+       "notes": "",
+       "id": "4-1-v8"
+      },
+      {
+       "es": "vendré",
+       "en": "future of venir → vendr-",
+       "notes": "",
+       "id": "4-1-v9"
+      },
+      {
+       "es": "habrá = there will be",
+       "en": "future of haber → habr-",
+       "notes": "",
+       "id": "4-1-v10"
+      }
+     ],
+     "vocabSource": "tables",
+     "exercises": [
+      {
+       "id": "4-1-e1",
+       "prompt": "Yo (hacer, future) la tarea.",
+       "answer": "haré",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "haré"
+       ]
+      },
+      {
+       "id": "4-1-e2",
+       "prompt": "Nosotros (tener, future) tiempo.",
+       "answer": "tendremos",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "tendremos"
+       ]
+      },
+      {
+       "id": "4-1-e3",
+       "prompt": "Translate: They will come tomorrow.",
+       "answer": "Vendrán mañana.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Vendrán mañana."
+       ]
+      },
+      {
+       "id": "4-1-e4",
+       "prompt": "Rewrite with ir a: Estudiaré.",
+       "answer": "Voy a estudiar.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Voy a estudiar."
+       ]
+      },
+      {
+       "id": "4-1-e5",
+       "prompt": "Translate: By Friday I will have finished the book.",
+       "answer": "Para el viernes habré terminado el libro.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Para el viernes habré terminado el libro."
+       ]
+      }
+     ],
+     "speaking": {
+      "task": "Speaking task: describe your plans for next year in five sentences, using both voy a and the simple future."
+     },
+     "videoChapters": [
+      {
+       "time": "3:09:41",
+       "chapter": "Future Tense"
+      },
+      {
+       "time": "3:14:07",
+       "chapter": "Future Perfect Tense"
+      }
+     ]
+    },
+    {
+     "id": "4-2",
+     "stage": 4,
+     "title": "Conditional and conditional perfect",
+     "sources": [
+      "From the video"
+     ],
+     "sourceNote": "From the video: Conditional Tense (3:16:45) and Conditional Perfect Tense (3:20:51). The conditional uses the same irregular stems as the future, with endings -ía, -ías, -ía, -íamos, -ían.",
+     "goals": [],
+     "grammar": [
+      {
+       "type": "list",
+       "items": [
+        "Would: Yo viajaría a México. = I would travel to Mexico.",
+        "Polite requests: ¿Podrías abrir la ventana? = Could you open the window? Me gustaría un café. = I would like a coffee.",
+        "Advice: Yo que tú, estudiaría más. = If I were you, I'd study more.",
+        "Probability in the past: Serían las diez. = It was probably ten o'clock.",
+        "Conditional perfect = habría + participle: Habría ido, pero estaba enfermo. = I would have gone, but I was sick."
+       ]
+      }
+     ],
+     "vocab": [
+      {
+       "es": "Yo viajaría a México.",
+       "en": "I would travel to Mexico",
+       "notes": "",
+       "id": "4-2-v1"
+      },
+      {
+       "es": "¿Podrías abrir la ventana?",
+       "en": "Could you open the window?",
+       "notes": "",
+       "id": "4-2-v2"
+      },
+      {
+       "es": "Me gustaría un café.",
+       "en": "I would like a coffee",
+       "notes": "",
+       "id": "4-2-v3"
+      },
+      {
+       "es": "Yo que tú, estudiaría más.",
+       "en": "If I were you, I'd study more",
+       "notes": "",
+       "id": "4-2-v4"
+      },
+      {
+       "es": "Serían las diez.",
+       "en": "It was probably ten o'clock",
+       "notes": "",
+       "id": "4-2-v5"
+      },
+      {
+       "es": "Habría ido, pero estaba enfermo.",
+       "en": "I would have gone, but I was sick",
+       "notes": "",
+       "id": "4-2-v6"
+      }
+     ],
+     "vocabSource": "examples",
+     "exercises": [
+      {
+       "id": "4-2-e1",
+       "prompt": "Yo (poder, conditional) ayudarte.",
+       "answer": "podría",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "podría"
+       ]
+      },
+      {
+       "id": "4-2-e2",
+       "prompt": "Translate: We would like to eat.",
+       "answer": "Nos gustaría comer.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Nos gustaría comer."
+       ]
+      },
+      {
+       "id": "4-2-e3",
+       "prompt": "Translate: What would you do?",
+       "answer": "¿Qué harías?",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "¿Qué harías?"
+       ]
+      },
+      {
+       "id": "4-2-e4",
+       "prompt": "Translate: I would have called you.",
+       "answer": "Te habría llamado.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Te habría llamado."
+       ]
+      }
+     ],
+     "speaking": {
+      "task": "Speaking task: answer ¿Qué harías con un millón de dólares? in five sentences. Listening: an Intermediate episode of News in Slow Spanish Latino."
+     },
+     "videoChapters": [
+      {
+       "time": "3:16:45",
+       "chapter": "Conditional Tense"
+      },
+      {
+       "time": "3:20:51",
+       "chapter": "Conditional Perfect Tense"
+      }
+     ]
+    },
+    {
+     "id": "4-3",
+     "stage": 4,
+     "title": "Qué, que and lo que",
+     "sources": [
+      "From the video"
+     ],
+     "sourceNote": "From the video: \"Qué\" & \"Lo que\" (3:22:48). The video explains lo que as \"what\" when it is not a question.",
+     "goals": [],
+     "grammar": [
+      {
+       "type": "table",
+       "columns": [
+        "Word",
+        "Use",
+        "Example"
+       ],
+       "rows": [
+        [
+         "qué (accent)",
+         "question or exclamation",
+         "¿Qué quieres? ¡Qué bonito!"
+        ],
+        [
+         "que (no accent)",
+         "that / which / who (connector)",
+         "Creo que sí. El libro que compré."
+        ],
+        [
+         "lo que",
+         "what = the thing that",
+         "Lo que quiero es descansar. = What I want is to rest."
+        ],
+        [
+         "quien / quienes",
+         "who (after preposition or comma)",
+         "La persona con quien hablé."
+        ],
+        [
+         "cuyo/a",
+         "whose",
+         "El autor cuyo libro leí."
+        ]
+       ]
+      }
+     ],
+     "vocab": [
+      {
+       "es": "Lo que quiero es descansar.",
+       "en": "What I want is to rest",
+       "notes": "",
+       "id": "4-3-v1"
+      },
+      {
+       "es": "Creo que es bueno.",
+       "en": "I think that it's good.",
+       "notes": "from the practice exercises",
+       "id": "4-3-v2"
+      },
+      {
+       "es": "¿Qué dijiste?",
+       "en": "What did you say?",
+       "notes": "from the practice exercises",
+       "id": "4-3-v3"
+      }
+     ],
+     "vocabSource": "examples+practice",
+     "exercises": [
+      {
+       "id": "4-3-e1",
+       "prompt": "No sé ___ quieres.",
+       "answer": "qué",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "qué"
+       ]
+      },
+      {
+       "id": "4-3-e2",
+       "prompt": "___ me gusta es la música.",
+       "answer": "Lo que",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Lo que"
+       ]
+      },
+      {
+       "id": "4-3-e3",
+       "prompt": "Translate: I think that it's good.",
+       "answer": "Creo que es bueno.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Creo que es bueno."
+       ]
+      },
+      {
+       "id": "4-3-e4",
+       "prompt": "Translate: What did you say?",
+       "answer": "¿Qué dijiste?",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "¿Qué dijiste?"
+       ]
+      }
+     ],
+     "speaking": {
+      "task": "Speaking task: finish five sentences starting with Lo que más me gusta de… / Lo que quiero aprender es…"
+     },
+     "videoChapters": [
+      {
+       "time": "3:22:48",
+       "chapter": "Qué & Lo que"
+      }
+     ]
+    },
+    {
+     "id": "4-4",
+     "stage": 4,
+     "title": "Real-world listening: news, podcasts and film",
+     "sources": [
+      "Added"
+     ],
+     "sourceNote": "Added. At B2 the goal is to move from learner materials to media made for native speakers, with support.",
+     "goals": [],
+     "grammar": [
+      {
+       "type": "steps",
+       "steps": [
+        {
+         "title": "Pick a short news story",
+         "detail": "From BBC News Mundo or CNN en Español. Read it once for the topic."
+        },
+        {
+         "title": "Listen or watch the same story",
+         "detail": "Use a video version if available, with Spanish subtitles."
+        },
+        {
+         "title": "Note 5 new words or phrases",
+         "detail": "Write them in a notebook with an example sentence."
+        },
+        {
+         "title": "Summarize aloud",
+         "detail": "Give a 1-minute summary in Spanish: what's the news, who, where, why it matters."
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "text": "Sources for this unit: News in Slow Spanish Latino (bridge), Duolingo Spanish Podcast, BBC News Mundo, CNN en Español. Films: Coco or Instructions Not Included with Spanish subtitles."
+      }
+     ],
+     "vocab": [
+      {
+       "es": "según",
+       "en": "according to",
+       "notes": "",
+       "label": "Added",
+       "id": "4-4-v1"
+      },
+      {
+       "es": "sin embargo",
+       "en": "however",
+       "notes": "",
+       "label": "Added",
+       "id": "4-4-v2"
+      },
+      {
+       "es": "además",
+       "en": "moreover / besides",
+       "notes": "",
+       "label": "Added",
+       "id": "4-4-v3"
+      },
+      {
+       "es": "por lo tanto",
+       "en": "therefore",
+       "notes": "",
+       "label": "Added",
+       "id": "4-4-v4"
+      },
+      {
+       "es": "aunque",
+       "en": "although",
+       "notes": "",
+       "label": "Added",
+       "id": "4-4-v5"
+      },
+      {
+       "es": "mientras",
+       "en": "while",
+       "notes": "",
+       "label": "Added",
+       "id": "4-4-v6"
+      },
+      {
+       "es": "a pesar de",
+       "en": "despite",
+       "notes": "",
+       "label": "Added",
+       "id": "4-4-v7"
+      },
+      {
+       "es": "debido a",
+       "en": "due to",
+       "notes": "",
+       "label": "Added",
+       "id": "4-4-v8"
+      }
+     ],
+     "vocabSource": "tables",
+     "exercises": [],
+     "speaking": null
+    }
+   ],
+   "check": {
+    "title": "Stage 4 check · Ready for Stage 5?",
+    "items": [
+     "You can talk about future plans and hypothetical situations (what you would do).",
+     "You understand the gist of a news article and can summarize it in Spanish.",
+     "You can watch a film with Spanish subtitles and follow the plot.",
+     "You can hold a 15-minute conversation on familiar topics without switching to English."
+    ]
+   }
+  },
+  {
+   "id": 5,
+   "title": "Stage 5 · C1 Fluent",
+   "name": "C1 Fluent",
+   "level": "C1",
+   "canDo": "Use the subjunctive naturally, follow native-speed media, debate and write structured arguments.",
+   "pace": "Ongoing",
+   "intro": "The subjunctive in all four tenses, plus the skills that make fluency real: nuanced opinions, debate, formal writing, and native-speed media.",
+   "units": [
+    {
+     "id": "5-1",
+     "stage": 5,
+     "title": "Understanding the subjunctive",
+     "sources": [
+      "From the video",
+      "Added"
+     ],
+     "sourceNote": "From the video: Understanding the Subjunctive (3:27:32). The video's memory trick is WEIRD: the subjunctive is triggered by verbs of Will, Emotion, Influence, Recommendation, Doubt / disbelief / denial, usually in the pattern subject + verb + que + subject + verb.",
+     "goals": [],
+     "grammar": [
+      {
+       "type": "table",
+       "columns": [
+        "WEIRD",
+        "Trigger examples",
+        "Sentence"
+       ],
+       "rows": [
+        [
+         "Will / wish",
+         "querer, desear, esperar, preferir",
+         "Quiero que vengas. = I want you to come."
+        ],
+        [
+         "Emotion",
+         "alegrarse, sentir, temer, gustar",
+         "Me alegra que estés aquí. = I'm glad you're here."
+        ],
+        [
+         "Influence / request",
+         "pedir, exigir, dejar, permitir",
+         "Te pido que me llames. = I ask you to call me."
+        ],
+        [
+         "Recommendation",
+         "recomendar, sugerir, aconsejar",
+         "Te recomiendo que descanses. = I recommend that you rest."
+        ],
+        [
+         "Doubt / denial",
+         "dudar, no creer, no pensar, negar",
+         "Dudo que sea verdad. = I doubt it's true."
+        ],
+        [
+         "Impersonal expressions",
+         "es necesario, es importante, es posible, ojalá",
+         "Es importante que estudies. = It's important that you study."
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "Same subject in both clauses → infinitive: Quiero ir. (I want to go.) Different subjects → que + subjunctive: Quiero que vayas. (I want you to go.)",
+        "Certainty takes the indicative: Creo que es verdad. Sé que viene.",
+        "Added triggers: conjunctions of purpose or condition — para que, antes de que, sin que, a menos que, con tal de que."
+       ]
+      }
+     ],
+     "vocab": [
+      {
+       "es": "Quiero que vengas.",
+       "en": "I want you to come",
+       "notes": "",
+       "id": "5-1-v1"
+      },
+      {
+       "es": "Me alegra que estés aquí.",
+       "en": "I'm glad you're here",
+       "notes": "",
+       "id": "5-1-v2"
+      },
+      {
+       "es": "Te pido que me llames.",
+       "en": "I ask you to call me",
+       "notes": "",
+       "id": "5-1-v3"
+      },
+      {
+       "es": "Te recomiendo que descanses.",
+       "en": "I recommend that you rest",
+       "notes": "",
+       "id": "5-1-v4"
+      },
+      {
+       "es": "Dudo que sea verdad.",
+       "en": "I doubt it's true",
+       "notes": "",
+       "id": "5-1-v5"
+      },
+      {
+       "es": "Es importante que estudies.",
+       "en": "It's important that you study",
+       "notes": "",
+       "id": "5-1-v6"
+      }
+     ],
+     "vocabSource": "examples",
+     "exercises": [
+      {
+       "id": "5-1-e1",
+       "prompt": "Subjunctive or indicative: Creo que (llover) mañana.",
+       "answer": "llueve",
+       "explanation": "certainty",
+       "kind": "typed",
+       "accepted": [
+        "llueve"
+       ]
+      },
+      {
+       "id": "5-1-e2",
+       "prompt": "Subjunctive or indicative: Espero que (llover) mañana.",
+       "answer": "llueva",
+       "explanation": "wish",
+       "kind": "typed",
+       "accepted": [
+        "llueva"
+       ]
+      },
+      {
+       "id": "5-1-e3",
+       "prompt": "Which WEIRD category: Dudo que…",
+       "answer": "Doubt",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Doubt"
+       ]
+      },
+      {
+       "id": "5-1-e4",
+       "prompt": "Translate: I want you to come.",
+       "answer": "Quiero que vengas.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Quiero que vengas."
+       ]
+      }
+     ],
+     "speaking": {
+      "task": "Speaking task: give a friend advice on learning Spanish with three subjunctive triggers (Te recomiendo que…, Es importante que…, Espero que…)."
+     },
+     "videoChapters": [
+      {
+       "time": "3:27:32",
+       "chapter": "Understanding the Subjunctive"
+      }
+     ]
+    },
+    {
+     "id": "5-2",
+     "stage": 5,
+     "title": "Present subjunctive",
+     "sources": [
+      "From the video",
+      "Added"
+     ],
+     "sourceNote": "From the video: Verbs in the Present Subjunctive (3:35:21) and Examples (3:44:33). Trick: take the yo form of the present, drop -o, and use the \"opposite\" vowel: -ar verbs take -e endings, -er/-ir verbs take -a endings.",
+     "goals": [],
+     "grammar": [
+      {
+       "type": "table",
+       "columns": [
+        "Pronoun",
+        "hablar",
+        "comer",
+        "vivir"
+       ],
+       "rows": [
+        [
+         "yo",
+         "hable",
+         "coma",
+         "viva"
+        ],
+        [
+         "tú",
+         "hables",
+         "comas",
+         "vivas"
+        ],
+        [
+         "él / ella / usted",
+         "hable",
+         "coma",
+         "viva"
+        ],
+        [
+         "nosotros/as",
+         "hablemos",
+         "comamos",
+         "vivamos"
+        ],
+        [
+         "ustedes / ellos / ellas",
+         "hablen",
+         "coman",
+         "vivan"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "columns": [
+        "Irregular",
+        "Forms (yo … ellos)"
+       ],
+       "rows": [
+        [
+         "ser",
+         "sea, seas, sea, seamos, sean"
+        ],
+        [
+         "estar",
+         "esté, estés, esté, estemos, estén"
+        ],
+        [
+         "ir",
+         "vaya, vayas, vaya, vayamos, vayan"
+        ],
+        [
+         "haber",
+         "haya"
+        ],
+        [
+         "dar",
+         "dé, des, dé, demos, den"
+        ],
+        [
+         "saber",
+         "sepa, sepas, sepa, sepamos, sepan"
+        ],
+        [
+         "tener",
+         "tenga, tengas, tenga, tengamos, tengan"
+        ],
+        [
+         "hacer",
+         "haga, hagas, haga, hagamos, hagan"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "Spelling: buscar → busque, llegar → llegue, empezar → empiece.",
+        "Stem-changing -ir verbs also change in nosotros: dormir → durmamos; pedir → pidamos.",
+        "Ojalá (que) + subjunctive = I hope / hopefully: ¡Ojalá que apruebes! = I hope you pass!",
+        "Added: in adjective clauses when the noun is unknown or doesn't exist: Busco un apartamento que tenga dos cuartos.",
+        "Added: future time clauses: Cuando llegues, llámame. = When you arrive, call me."
+       ]
+      }
+     ],
+     "vocab": [
+      {
+       "es": "¡Ojalá que apruebes!",
+       "en": "I hope you pass!",
+       "notes": "",
+       "id": "5-2-v1"
+      },
+      {
+       "es": "Cuando llegues, llámame.",
+       "en": "When you arrive, call me",
+       "notes": "",
+       "id": "5-2-v2"
+      },
+      {
+       "es": "yo hable",
+       "en": "hablar · yo",
+       "notes": "conjugation drill",
+       "id": "5-2-v3"
+      },
+      {
+       "es": "yo coma",
+       "en": "comer · yo",
+       "notes": "conjugation drill",
+       "id": "5-2-v4"
+      },
+      {
+       "es": "yo viva",
+       "en": "vivir · yo",
+       "notes": "conjugation drill",
+       "id": "5-2-v5"
+      },
+      {
+       "es": "tú hables",
+       "en": "hablar · tú",
+       "notes": "conjugation drill",
+       "id": "5-2-v6"
+      },
+      {
+       "es": "tú comas",
+       "en": "comer · tú",
+       "notes": "conjugation drill",
+       "id": "5-2-v7"
+      },
+      {
+       "es": "tú vivas",
+       "en": "vivir · tú",
+       "notes": "conjugation drill",
+       "id": "5-2-v8"
+      },
+      {
+       "es": "él / ella / usted hable",
+       "en": "hablar · él / ella / usted",
+       "notes": "conjugation drill",
+       "id": "5-2-v9"
+      },
+      {
+       "es": "él / ella / usted coma",
+       "en": "comer · él / ella / usted",
+       "notes": "conjugation drill",
+       "id": "5-2-v10"
+      },
+      {
+       "es": "él / ella / usted viva",
+       "en": "vivir · él / ella / usted",
+       "notes": "conjugation drill",
+       "id": "5-2-v11"
+      },
+      {
+       "es": "nosotros/as hablemos",
+       "en": "hablar · nosotros/as",
+       "notes": "conjugation drill",
+       "id": "5-2-v12"
+      },
+      {
+       "es": "nosotros/as comamos",
+       "en": "comer · nosotros/as",
+       "notes": "conjugation drill",
+       "id": "5-2-v13"
+      },
+      {
+       "es": "nosotros/as vivamos",
+       "en": "vivir · nosotros/as",
+       "notes": "conjugation drill",
+       "id": "5-2-v14"
+      },
+      {
+       "es": "ustedes / ellos / ellas hablen",
+       "en": "hablar · ustedes / ellos / ellas",
+       "notes": "conjugation drill",
+       "id": "5-2-v15"
+      },
+      {
+       "es": "ustedes / ellos / ellas coman",
+       "en": "comer · ustedes / ellos / ellas",
+       "notes": "conjugation drill",
+       "id": "5-2-v16"
+      },
+      {
+       "es": "ustedes / ellos / ellas vivan",
+       "en": "vivir · ustedes / ellos / ellas",
+       "notes": "conjugation drill",
+       "id": "5-2-v17"
+      },
+      {
+       "es": "Dudo que él sepa.",
+       "en": "I doubt that he knows.",
+       "notes": "from the practice exercises",
+       "id": "5-2-v18"
+      },
+      {
+       "es": "Ojalá que todo salga bien.",
+       "en": "Hopefully everything goes well.",
+       "notes": "from the practice exercises",
+       "id": "5-2-v19"
+      }
+     ],
+     "vocabSource": "examples+practice",
+     "exercises": [
+      {
+       "id": "5-2-e1",
+       "prompt": "Quiero que tú (estudiar).",
+       "answer": "estudies",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "estudies"
+       ]
+      },
+      {
+       "id": "5-2-e2",
+       "prompt": "Espero que ellos (venir).",
+       "answer": "vengan",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "vengan"
+       ]
+      },
+      {
+       "id": "5-2-e3",
+       "prompt": "Es necesario que nosotros (ser) puntuales.",
+       "answer": "seamos",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "seamos"
+       ]
+      },
+      {
+       "id": "5-2-e4",
+       "prompt": "Cuando (llegar, tú), avísame.",
+       "answer": "llegues",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "llegues"
+       ]
+      },
+      {
+       "id": "5-2-e5",
+       "prompt": "Translate: I doubt that he knows.",
+       "answer": "Dudo que él sepa.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Dudo que él sepa."
+       ]
+      },
+      {
+       "id": "5-2-e6",
+       "prompt": "Translate: Hopefully everything goes well.",
+       "answer": "Ojalá que todo salga bien.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Ojalá que todo salga bien."
+       ]
+      }
+     ],
+     "speaking": {
+      "task": "Listening: Easy Spanish street interviews; count how many times speakers use que + subjunctive."
+     },
+     "videoChapters": [
+      {
+       "time": "3:35:21",
+       "chapter": "Verbs in the Present Subjunctive"
+      },
+      {
+       "time": "3:44:33",
+       "chapter": "Examples in the Present Subjunctive"
+      }
+     ]
+    },
+    {
+     "id": "5-3",
+     "stage": 5,
+     "title": "Imperfect (past) subjunctive and si clauses",
+     "sources": [
+      "From the video"
+     ],
+     "sourceNote": "From the video: Past Subjunctive (3:51:07). Form: take the ellos form of the preterite, drop -ron, add -ra endings: hablaron → hablara; comieron → comiera; tuvieron → tuviera.",
+     "goals": [],
+     "grammar": [
+      {
+       "type": "table",
+       "columns": [
+        "Pronoun",
+        "hablar",
+        "tener",
+        "ir / ser"
+       ],
+       "rows": [
+        [
+         "yo",
+         "hablara",
+         "tuviera",
+         "fuera"
+        ],
+        [
+         "tú",
+         "hablaras",
+         "tuvieras",
+         "fueras"
+        ],
+        [
+         "él / ella / usted",
+         "hablara",
+         "tuviera",
+         "fuera"
+        ],
+        [
+         "nosotros/as",
+         "habláramos",
+         "tuviéramos",
+         "fuéramos"
+        ],
+        [
+         "ustedes / ellos / ellas",
+         "hablaran",
+         "tuvieran",
+         "fueran"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "Past trigger: Quería que vinieras. = I wanted you to come.",
+        "Politeness: Quisiera un café. = I would like a coffee.",
+        "Si + imperfect subjunctive, conditional (hypothetical): Si tuviera dinero, viajaría. = If I had money, I would travel.",
+        "Si + present, future/present (real possibility): Si tengo tiempo, iré. = If I have time, I'll go.",
+        "Como si + imperfect subjunctive: Habla como si fuera experto."
+       ]
+      }
+     ],
+     "vocab": [
+      {
+       "es": "Quería que vinieras.",
+       "en": "I wanted you to come",
+       "notes": "",
+       "id": "5-3-v1"
+      },
+      {
+       "es": "Quisiera un café.",
+       "en": "I would like a coffee",
+       "notes": "",
+       "id": "5-3-v2"
+      },
+      {
+       "es": "Si tuviera dinero, viajaría.",
+       "en": "If I had money, I would travel",
+       "notes": "",
+       "id": "5-3-v3"
+      },
+      {
+       "es": "Si tengo tiempo, iré.",
+       "en": "If I have time, I'll go",
+       "notes": "",
+       "id": "5-3-v4"
+      }
+     ],
+     "vocabSource": "examples",
+     "exercises": [
+      {
+       "id": "5-3-e1",
+       "prompt": "Si yo (tener) tiempo, estudiaría más.",
+       "answer": "tuviera",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "tuviera"
+       ]
+      },
+      {
+       "id": "5-3-e2",
+       "prompt": "Mi madre quería que yo (estudiar) medicina.",
+       "answer": "estudiara",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "estudiara"
+       ]
+      },
+      {
+       "id": "5-3-e3",
+       "prompt": "Translate: If I were you, I would go.",
+       "answer": "Si yo fuera tú, iría.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Si yo fuera tú, iría."
+       ]
+      },
+      {
+       "id": "5-3-e4",
+       "prompt": "Translate: I would like a coffee, please.",
+       "answer": "Quisiera un café, por favor.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Quisiera un café, por favor."
+       ]
+      }
+     ],
+     "speaking": {
+      "task": "Speaking task: answer Si pudieras vivir en cualquier país, ¿dónde vivirías? with reasons."
+     },
+     "videoChapters": [
+      {
+       "time": "3:51:07",
+       "chapter": "Past Subjunctive"
+      }
+     ]
+    },
+    {
+     "id": "5-4",
+     "stage": 5,
+     "title": "Perfect subjunctives",
+     "sources": [
+      "From the video"
+     ],
+     "sourceNote": "From the video: Present Perfect Subjunctive (3:58:33) and Past Perfect Subjunctive (4:02:29). Both use haber + participle; the video calls them \"more useful to know than to use\", but you will meet them in reading and formal speech.",
+     "goals": [],
+     "grammar": [
+      {
+       "type": "table",
+       "columns": [
+        "Tense",
+        "Form",
+        "Example"
+       ],
+       "rows": [
+        [
+         "Present perfect subjunctive",
+         "haya, hayas, haya, hayamos, hayan + participle",
+         "Espero que hayas dormido bien. = I hope you slept well."
+        ],
+        [
+         "Past perfect subjunctive",
+         "hubiera, hubieras, hubiera, hubiéramos, hubieran + participle",
+         "Si hubiera sabido, habría venido. = If I had known, I would have come."
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "text": "Reading: a BBC News Mundo opinion piece; underline subjunctive forms of any tense."
+      }
+     ],
+     "vocab": [
+      {
+       "es": "Espero que hayas dormido bien.",
+       "en": "I hope you slept well",
+       "notes": "",
+       "id": "5-4-v1"
+      },
+      {
+       "es": "Si hubiera sabido, habría venido.",
+       "en": "If I had known, I would have come",
+       "notes": "",
+       "id": "5-4-v2"
+      },
+      {
+       "es": "Dudo que hayan llegado.",
+       "en": "I doubt they have arrived.",
+       "notes": "from the practice exercises",
+       "id": "5-4-v3"
+      }
+     ],
+     "vocabSource": "examples+practice",
+     "exercises": [
+      {
+       "id": "5-4-e1",
+       "prompt": "Me alegra que (terminar, tú, present perfect subj.) el curso.",
+       "answer": "hayas terminado",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "hayas terminado"
+       ]
+      },
+      {
+       "id": "5-4-e2",
+       "prompt": "Si (estudiar, yo, past perfect subj.) más, habría aprobado.",
+       "answer": "hubiera estudiado",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "hubiera estudiado"
+       ]
+      },
+      {
+       "id": "5-4-e3",
+       "prompt": "Translate: I doubt they have arrived.",
+       "answer": "Dudo que hayan llegado.",
+       "explanation": "",
+       "kind": "typed",
+       "accepted": [
+        "Dudo que hayan llegado."
+       ]
+      }
+     ],
+     "speaking": null,
+     "videoChapters": [
+      {
+       "time": "3:58:33",
+       "chapter": "Present Perfect Subjunctive"
+      },
+      {
+       "time": "4:02:29",
+       "chapter": "Past Perfect Subjunctive"
+      }
+     ]
+    },
+    {
+     "id": "5-5",
+     "stage": 5,
+     "title": "Fluency skills: opinions, debate, register",
+     "sources": [
+      "Added"
+     ],
+     "sourceNote": "Added. Fluency is more than grammar: it is reacting quickly, organizing ideas and matching register.",
+     "goals": [],
+     "grammar": [
+      {
+       "type": "table",
+       "columns": [
+        "Function",
+        "Phrases"
+       ],
+       "rows": [
+        [
+         "Giving opinions",
+         "En mi opinión…, Creo que…, Me parece que…, Desde mi punto de vista…"
+        ],
+        [
+         "Agreeing",
+         "Estoy de acuerdo. Tienes razón. Exacto."
+        ],
+        [
+         "Disagreeing politely",
+         "No estoy de acuerdo. Entiendo tu punto, pero… No lo veo así."
+        ],
+        [
+         "Adding / contrasting",
+         "Además…, Por otro lado…, Sin embargo…, Aun así…"
+        ],
+        [
+         "Concluding",
+         "En resumen…, En conclusión…, Por todo esto…"
+        ],
+        [
+         "Buying time",
+         "Bueno…, A ver…, Es decir…, O sea…"
+        ]
+       ]
+      },
+      {
+       "type": "steps",
+       "steps": [
+        {
+         "title": "Weekly debate",
+         "detail": "Pick a news topic, prepare 3 arguments for and 3 against, then argue both sides aloud for 5 minutes."
+        },
+        {
+         "title": "Shadowing",
+         "detail": "Play a 1-minute native clip (Radio Ambulante, El hilo) and speak along at the same time, copying rhythm."
+        },
+        {
+         "title": "Writing",
+         "detail": "Write a 200-word opinion paragraph using connectors; check it with a tutor or language exchange."
+        },
+        {
+         "title": "Conversation",
+         "detail": "Two 30-minute conversations a week with native speakers (italki, language exchange)."
+        }
+       ]
+      }
+     ],
+     "vocab": [
+      {
+       "es": "En mi opinión…",
+       "en": "Giving opinions",
+       "notes": "",
+       "label": "Added",
+       "id": "5-5-v1"
+      },
+      {
+       "es": "Creo que…",
+       "en": "Giving opinions",
+       "notes": "",
+       "label": "Added",
+       "id": "5-5-v2"
+      },
+      {
+       "es": "Me parece que…",
+       "en": "Giving opinions",
+       "notes": "",
+       "label": "Added",
+       "id": "5-5-v3"
+      },
+      {
+       "es": "Desde mi punto de vista…",
+       "en": "Giving opinions",
+       "notes": "",
+       "label": "Added",
+       "id": "5-5-v4"
+      },
+      {
+       "es": "Estoy de acuerdo.",
+       "en": "Agreeing",
+       "notes": "",
+       "label": "Added",
+       "id": "5-5-v5"
+      },
+      {
+       "es": "Tienes razón.",
+       "en": "Agreeing",
+       "notes": "",
+       "label": "Added",
+       "id": "5-5-v6"
+      },
+      {
+       "es": "Exacto.",
+       "en": "Agreeing",
+       "notes": "",
+       "label": "Added",
+       "id": "5-5-v7"
+      },
+      {
+       "es": "No estoy de acuerdo.",
+       "en": "Disagreeing politely",
+       "notes": "",
+       "label": "Added",
+       "id": "5-5-v8"
+      },
+      {
+       "es": "Entiendo tu punto, pero… No lo veo así.",
+       "en": "Disagreeing politely",
+       "notes": "",
+       "label": "Added",
+       "id": "5-5-v9"
+      },
+      {
+       "es": "Además…",
+       "en": "Adding / contrasting",
+       "notes": "",
+       "label": "Added",
+       "id": "5-5-v10"
+      },
+      {
+       "es": "Por otro lado…",
+       "en": "Adding / contrasting",
+       "notes": "",
+       "label": "Added",
+       "id": "5-5-v11"
+      },
+      {
+       "es": "Sin embargo…",
+       "en": "Adding / contrasting",
+       "notes": "",
+       "label": "Added",
+       "id": "5-5-v12"
+      },
+      {
+       "es": "Aun así…",
+       "en": "Adding / contrasting",
+       "notes": "",
+       "label": "Added",
+       "id": "5-5-v13"
+      },
+      {
+       "es": "En resumen…",
+       "en": "Concluding",
+       "notes": "",
+       "label": "Added",
+       "id": "5-5-v14"
+      },
+      {
+       "es": "En conclusión…",
+       "en": "Concluding",
+       "notes": "",
+       "label": "Added",
+       "id": "5-5-v15"
+      },
+      {
+       "es": "Por todo esto…",
+       "en": "Concluding",
+       "notes": "",
+       "label": "Added",
+       "id": "5-5-v16"
+      },
+      {
+       "es": "Bueno…",
+       "en": "Buying time",
+       "notes": "",
+       "label": "Added",
+       "id": "5-5-v17"
+      },
+      {
+       "es": "A ver…",
+       "en": "Buying time",
+       "notes": "",
+       "label": "Added",
+       "id": "5-5-v18"
+      },
+      {
+       "es": "Es decir…",
+       "en": "Buying time",
+       "notes": "",
+       "label": "Added",
+       "id": "5-5-v19"
+      },
+      {
+       "es": "O sea…",
+       "en": "Buying time",
+       "notes": "",
+       "label": "Added",
+       "id": "5-5-v20"
+      }
+     ],
+     "vocabSource": "tables",
+     "exercises": [],
+     "speaking": null
+    }
+   ],
+   "check": {
+    "title": "Stage 5 check · Are you fluent?",
+    "items": [
+     "You use the subjunctive correctly in common triggers without translating from English.",
+     "You can follow native-speed podcasts and films without subtitles and catch most of it.",
+     "You can argue a point, give examples and respond to counterarguments.",
+     "You understand humor, some slang and regional expressions, and can switch between formal and informal register."
+    ]
+   }
+  }
+ ],
+ "mexicanTrack": {
+  "id": "m",
+  "title": "Mexican Spanish track",
+  "intro": "Start this track in Stage 3 (B1) and keep it going through C1. The foundation stages stay neutral Latin American Spanish, so everything you learned still works in Mexico. This track adds what makes Mexican Spanish sound Mexican: pronunciation and intonation, diminutives, slang with register notes, vocabulary differences, and Mexican sources.",
+  "units": [
+   {
+    "id": "m-1",
+    "stage": "m",
+    "title": "Pronunciation and intonation",
+    "sources": [
+     "Added"
+    ],
+    "sourceNote": "",
+    "goals": [],
+    "grammar": [
+     {
+      "type": "list",
+      "items": [
+       "Seseo: c (before e/i) and z are pronounced s: cinco = SEEN-koh, zapato = sah-PAH-toh.",
+       "Clear consonants: final s is pronounced (unlike the Caribbean); d between vowels is usually kept (nada, todo).",
+       "Intonation: Mexican Spanish often has a melodic, rising-falling contour, especially in questions and friendly statements. Imitate it with shadowing.",
+       "Diminutives and softeners are frequent and change the tone of requests (see M2)."
+      ]
+     }
+    ],
+    "vocab": [],
+    "vocabSource": "none",
+    "exercises": [],
+    "speaking": {
+     "task": "Practice: shadow a Mexican speaker for 2 minutes a day. Good sources: Easy Spanish street interviews (mostly filmed in Mexico), How to Spanish Podcast, CuriosaMente."
+    },
+    "code": "M1"
+   },
+   {
+    "id": "m-2",
+    "stage": "m",
+    "title": "Diminutives",
+    "sources": [
+     "Added"
+    ],
+    "sourceNote": "",
+    "goals": [],
+    "grammar": [
+     {
+      "type": "text",
+      "text": "-ito / -ita (and -cito / -cita) make things smaller, sweeter, more polite or more affectionate. Mexico uses them a lot."
+     },
+     {
+      "type": "table",
+      "columns": [
+       "Word",
+       "Diminutive",
+       "Meaning / use"
+      ],
+      "rows": [
+       [
+        "café",
+        "cafecito",
+        "a (nice little) coffee; friendly"
+       ],
+       [
+        "ahora",
+        "ahorita",
+        "right now, in a bit, or later; depends on tone and context"
+       ],
+       [
+        "poco",
+        "poquito",
+        "a little bit"
+       ],
+       [
+        "momento",
+        "momentito",
+        "just a moment"
+       ],
+       [
+        "casa",
+        "casita",
+        "little house; affectionate"
+       ],
+       [
+        "abuela",
+        "abuelita",
+        "grandma (affectionate)"
+       ],
+       [
+        "cerveza",
+        "cervecita",
+        "a beer (casual, friendly)"
+       ],
+       [
+        "adiós",
+        "adiosito",
+        "bye-bye (cute, casual)"
+       ]
+      ]
+     },
+     {
+      "type": "text",
+      "text": "Spelling: words ending in -co/-ca change c → qu: chico → chiquito, poco → poquito. Register: diminutives soften requests (¿Me das un momentito?) but can sound childish or sarcastic in formal settings."
+     }
+    ],
+    "vocab": [
+     {
+      "es": "cafecito",
+      "en": "a (nice little) coffee; friendly",
+      "notes": "from café",
+      "id": "m-2-v1"
+     },
+     {
+      "es": "ahorita",
+      "en": "right now, in a bit, or later; depends on tone and context",
+      "notes": "from ahora",
+      "id": "m-2-v2"
+     },
+     {
+      "es": "poquito",
+      "en": "a little bit",
+      "notes": "from poco",
+      "id": "m-2-v3"
+     },
+     {
+      "es": "momentito",
+      "en": "just a moment",
+      "notes": "from momento",
+      "id": "m-2-v4"
+     },
+     {
+      "es": "casita",
+      "en": "little house; affectionate",
+      "notes": "from casa",
+      "id": "m-2-v5"
+     },
+     {
+      "es": "abuelita",
+      "en": "grandma (affectionate)",
+      "notes": "from abuela",
+      "id": "m-2-v6"
+     },
+     {
+      "es": "cervecita",
+      "en": "a beer (casual, friendly)",
+      "notes": "from cerveza",
+      "id": "m-2-v7"
+     },
+     {
+      "es": "adiosito",
+      "en": "bye-bye (cute, casual)",
+      "notes": "from adiós",
+      "id": "m-2-v8"
+     }
+    ],
+    "vocabSource": "tables",
+    "exercises": [],
+    "speaking": null,
+    "code": "M2"
+   },
+   {
+    "id": "m-3",
+    "stage": "m",
+    "title": "Mexicanismos and slang, with register",
+    "sources": [
+     "Added"
+    ],
+    "sourceNote": "",
+    "goals": [],
+    "grammar": [
+     {
+      "type": "text",
+      "text": "Strong swear words and crude slang are left out on purpose. Learn passive understanding of them from native media later; avoid using them until you know the social context well."
+     }
+    ],
+    "vocab": [
+     {
+      "es": "¿Qué onda?",
+      "en": "What's up?",
+      "notes": "Informal, friendly",
+      "id": "m-3-v1"
+     },
+     {
+      "es": "¿Mande?",
+      "en": "Pardon? What did you say?",
+      "notes": "Polite, very common in Mexico",
+      "id": "m-3-v2"
+     },
+     {
+      "es": "Órale",
+      "en": "OK / wow / come on (context)",
+      "notes": "Informal",
+      "id": "m-3-v3"
+     },
+     {
+      "es": "Ándale",
+      "en": "Come on / OK / hurry up",
+      "notes": "Informal",
+      "id": "m-3-v4"
+     },
+     {
+      "es": "Sale / Sale vale",
+      "en": "OK, sounds good",
+      "notes": "Informal",
+      "id": "m-3-v5"
+     },
+     {
+      "es": "chido / padre",
+      "en": "cool",
+      "notes": "Informal",
+      "id": "m-3-v6"
+     },
+     {
+      "es": "padrísimo",
+      "en": "really cool / great",
+      "notes": "Informal",
+      "id": "m-3-v7"
+     },
+     {
+      "es": "güey (wey)",
+      "en": "dude",
+      "notes": "Very informal; among friends; can be rude with strangers",
+      "id": "m-3-v8"
+     },
+     {
+      "es": "la neta",
+      "en": "the truth; really",
+      "notes": "Informal",
+      "id": "m-3-v9"
+     },
+     {
+      "es": "¡No manches!",
+      "en": "No way! / Come on!",
+      "notes": "Informal, mild",
+      "id": "m-3-v10"
+     },
+     {
+      "es": "¡Híjole!",
+      "en": "Wow! / Oh no!",
+      "notes": "Informal, mild",
+      "id": "m-3-v11"
+     },
+     {
+      "es": "¿Qué onda con…?",
+      "en": "What's the deal with…?",
+      "notes": "Informal",
+      "id": "m-3-v12"
+     },
+     {
+      "es": "¡Qué padre!",
+      "en": "How cool!",
+      "notes": "Informal",
+      "id": "m-3-v13"
+     },
+     {
+      "es": "ahorita",
+      "en": "right now / soon / later",
+      "notes": "All registers; meaning depends on context",
+      "id": "m-3-v14"
+     },
+     {
+      "es": "platicar",
+      "en": "to chat",
+      "notes": "Neutral; more common than charlar in Mexico",
+      "id": "m-3-v15"
+     },
+     {
+      "es": "¿Bueno?",
+      "en": "Hello? (answering the phone)",
+      "notes": "Neutral in Mexico",
+      "id": "m-3-v16"
+     },
+     {
+      "es": "provecho / buen provecho",
+      "en": "enjoy your meal",
+      "notes": "Neutral; said to people eating",
+      "id": "m-3-v17"
+     },
+     {
+      "es": "¡Salud!",
+      "en": "Cheers! / Bless you!",
+      "notes": "Neutral",
+      "id": "m-3-v18"
+     }
+    ],
+    "vocabSource": "tables",
+    "exercises": [],
+    "speaking": null,
+    "code": "M3"
+   },
+   {
+    "id": "m-4",
+    "stage": "m",
+    "title": "Vocabulary differences from Spain and other regions",
+    "sources": [
+     "Added"
+    ],
+    "sourceNote": "",
+    "goals": [],
+    "grammar": [
+     {
+      "type": "table",
+      "columns": [
+       "English",
+       "Mexico",
+       "Spain / other"
+      ],
+      "rows": [
+       [
+        "car",
+        "carro, coche",
+        "coche (Spain), auto (Southern Cone)"
+       ],
+       [
+        "computer",
+        "computadora",
+        "ordenador (Spain)"
+       ],
+       [
+        "cell phone",
+        "celular",
+        "móvil (Spain)"
+       ],
+       [
+        "apartment",
+        "departamento",
+        "piso (Spain)"
+       ],
+       [
+        "to drive",
+        "manejar",
+        "conducir (Spain)"
+       ],
+       [
+        "to take (a bus)",
+        "tomar",
+        "coger (Spain; vulgar in Mexico, avoid)"
+       ],
+       [
+        "pen",
+        "pluma",
+        "bolígrafo (Spain)"
+       ],
+       [
+        "juice",
+        "jugo",
+        "zumo (Spain)"
+       ],
+       [
+        "ticket",
+        "boleto",
+        "billete (Spain)"
+       ],
+       [
+        "jacket",
+        "chamarra",
+        "chaqueta"
+       ],
+       [
+        "glasses",
+        "lentes",
+        "gafas (Spain)"
+       ],
+       [
+        "straw (drinking)",
+        "popote",
+        "pajita / pitillo / sorbete"
+       ],
+       [
+        "cake",
+        "pastel",
+        "tarta (Spain)"
+       ],
+       [
+        "you all",
+        "ustedes",
+        "vosotros (Spain)"
+       ]
+      ]
+     },
+     {
+      "type": "text",
+      "text": "Grammar notes: in Mexico the preterite is preferred over the present perfect for recent past (Hoy comí tarde). Very common Mexican expression: Échale ganas = give it your all / do your best."
+     }
+    ],
+    "vocab": [
+     {
+      "es": "carro, coche",
+      "en": "car",
+      "notes": "Spain / other: coche (Spain), auto (Southern Cone)",
+      "id": "m-4-v1"
+     },
+     {
+      "es": "computadora",
+      "en": "computer",
+      "notes": "Spain / other: ordenador (Spain)",
+      "id": "m-4-v2"
+     },
+     {
+      "es": "celular",
+      "en": "cell phone",
+      "notes": "Spain / other: móvil (Spain)",
+      "id": "m-4-v3"
+     },
+     {
+      "es": "departamento",
+      "en": "apartment",
+      "notes": "Spain / other: piso (Spain)",
+      "id": "m-4-v4"
+     },
+     {
+      "es": "manejar",
+      "en": "to drive",
+      "notes": "Spain / other: conducir (Spain)",
+      "id": "m-4-v5"
+     },
+     {
+      "es": "tomar",
+      "en": "to take (a bus)",
+      "notes": "Spain / other: coger (Spain; vulgar in Mexico, avoid)",
+      "id": "m-4-v6"
+     },
+     {
+      "es": "pluma",
+      "en": "pen",
+      "notes": "Spain / other: bolígrafo (Spain)",
+      "id": "m-4-v7"
+     },
+     {
+      "es": "jugo",
+      "en": "juice",
+      "notes": "Spain / other: zumo (Spain)",
+      "id": "m-4-v8"
+     },
+     {
+      "es": "boleto",
+      "en": "ticket",
+      "notes": "Spain / other: billete (Spain)",
+      "id": "m-4-v9"
+     },
+     {
+      "es": "chamarra",
+      "en": "jacket",
+      "notes": "Spain / other: chaqueta",
+      "id": "m-4-v10"
+     },
+     {
+      "es": "lentes",
+      "en": "glasses",
+      "notes": "Spain / other: gafas (Spain)",
+      "id": "m-4-v11"
+     },
+     {
+      "es": "popote",
+      "en": "straw (drinking)",
+      "notes": "Spain / other: pajita / pitillo / sorbete",
+      "id": "m-4-v12"
+     },
+     {
+      "es": "pastel",
+      "en": "cake",
+      "notes": "Spain / other: tarta (Spain)",
+      "id": "m-4-v13"
+     },
+     {
+      "es": "ustedes",
+      "en": "you all",
+      "notes": "Spain / other: vosotros (Spain)",
+      "id": "m-4-v14"
+     }
+    ],
+    "vocabSource": "tables",
+    "exercises": [],
+    "speaking": null,
+    "code": "M4"
+   },
+   {
+    "id": "m-5",
+    "stage": "m",
+    "title": "Mexican sources by level",
+    "sources": [
+     "Added"
+    ],
+    "sourceNote": "",
+    "goals": [],
+    "grammar": [
+     {
+      "type": "table",
+      "columns": [
+       "Level",
+       "Podcasts",
+       "Music",
+       "TV, film & YouTube",
+       "News & politics"
+      ],
+      "rows": [
+       [
+        "A2 to B1",
+        "How to Spanish Podcast; Learn Spanish and Go",
+        "Jesse & Joy – ¡Corre!; Selena – Como La Flor; Café Tacvba – Eres",
+        "Mextalki; Why Not Spanish?; El Chavo del Ocho; Coco",
+        "—"
+       ],
+       [
+        "B1 to B2",
+        "Cheleando con Mextalki; Doorway to Mexico",
+        "Vicente Fernández – El Rey; Natalia Lafourcade – Hasta la Raíz; Los Ángeles Azules",
+        "Spring Spanish; Easy Spanish; Instructions Not Included",
+        "—"
+       ],
+       [
+        "B2 to C1",
+        "No Hay Tos (Real Mexican Spanish)",
+        "José José – El Triste; Juan Gabriel – Amor Eterno; Café Tacvba – La Ingrata",
+        "superholly; Luisito Comunica; Club de Cuervos; Nosotros los Nobles",
+        "NMás; MILENIO; Imagen Noticias"
+       ],
+       [
+        "C1",
+        "Leyendas Legendarias; Se Regalan Dudas",
+        "Chavela Vargas – La Llorona",
+        "La casa de las flores; Roma; Y tu mamá también",
+        "El Universal; Reforma; Expansión; Animal Político; Gobierno de México (YouTube); Aristegui Noticias"
+       ]
+      ]
+     },
+     {
+      "type": "text",
+      "text": "All of these are in the Resource library below with links."
+     }
+    ],
+    "vocab": [],
+    "vocabSource": "none",
+    "exercises": [],
+    "speaking": null,
+    "code": "M5"
+   },
+   {
+    "id": "m-6",
+    "stage": "m",
+    "title": "Mexican track practice",
+    "sources": [
+     "Added"
+    ],
+    "sourceNote": "",
+    "goals": [],
+    "grammar": [],
+    "vocab": [
+     {
+      "es": "¡Qué onda!",
+      "en": "A Mexican friend greets you casually. Greet them back casually.",
+      "notes": "from the practice exercises",
+      "id": "m-6-v1"
+     },
+     {
+      "es": "¿Mande?",
+      "en": "You didn't hear someone at a shop. Ask politely to repeat.",
+      "notes": "from the practice exercises",
+      "id": "m-6-v2"
+     },
+     {
+      "es": "chido, padre",
+      "en": "Say \"cool\" in two Mexican ways.",
+      "notes": "from the practice exercises",
+      "id": "m-6-v3"
+     },
+     {
+      "es": "un momentito",
+      "en": "Soften \"un momento\" with a diminutive.",
+      "notes": "from the practice exercises",
+      "id": "m-6-v4"
+     },
+     {
+      "es": "carro, celular",
+      "en": "Say \"car\" and \"cell phone\" the Mexican way.",
+      "notes": "from the practice exercises",
+      "id": "m-6-v5"
+     }
+    ],
+    "vocabSource": "practice",
+    "exercises": [
+     {
+      "id": "m-6-e1",
+      "prompt": "A Mexican friend greets you casually. Greet them back casually.",
+      "answer": "¡Qué onda!",
+      "explanation": "",
+      "kind": "typed",
+      "accepted": [
+       "¡Qué onda!"
+      ]
+     },
+     {
+      "id": "m-6-e2",
+      "prompt": "You didn't hear someone at a shop. Ask politely to repeat.",
+      "answer": "¿Mande?",
+      "explanation": "",
+      "kind": "typed",
+      "accepted": [
+       "¿Mande?"
+      ]
+     },
+     {
+      "id": "m-6-e3",
+      "prompt": "Say \"cool\" in two Mexican ways.",
+      "answer": "chido, padre",
+      "explanation": "",
+      "kind": "typed",
+      "accepted": [
+       "chido, padre"
+      ]
+     },
+     {
+      "id": "m-6-e4",
+      "prompt": "Soften \"un momento\" with a diminutive.",
+      "answer": "un momentito",
+      "explanation": "",
+      "kind": "typed",
+      "accepted": [
+       "un momentito"
+      ]
+     },
+     {
+      "id": "m-6-e5",
+      "prompt": "Say \"car\" and \"cell phone\" the Mexican way.",
+      "answer": "carro, celular",
+      "explanation": "",
+      "kind": "typed",
+      "accepted": [
+       "carro, celular"
+      ]
+     },
+     {
+      "id": "m-6-e6",
+      "prompt": "Which verb for \"to take the bus\" should you avoid in Mexico, and what do you use instead?",
+      "answer": "Avoid coger; use tomar.",
+      "explanation": "",
+      "kind": "reveal",
+      "accepted": []
+     }
+    ],
+    "speaking": {
+     "task": "Speaking task: record a 1-minute casual conversation with a friend using at least five Mexican expressions from M3, then a 1-minute formal version of the same conversation without slang."
+    },
+    "code": "M6"
+   }
+  ]
+ },
+ "routine": {
+  "title": "Daily routine (35 minutes)",
+  "steps": [
+   {
+    "title": "5 min · Review",
+    "detail": "Say yesterday's phrases out loud and redo two old exercises from memory."
+   },
+   {
+    "title": "15 min · New material",
+    "detail": "Read one small piece of the current unit. Watch the matching video chapter if there is one."
+   },
+   {
+    "title": "10 min · Exercises",
+    "detail": "Do the unit's exercises, then check the answer key and write down every mistake."
+   },
+   {
+    "title": "5 min · Speak and listen",
+    "detail": "Do the unit's speaking or listening task: shadow a clip, sing along, or record yourself."
+   }
+  ],
+  "weekly": [
+   {
+    "day": "Monday",
+    "focus": "New grammar point + vocabulary"
+   },
+   {
+    "day": "Tuesday",
+    "focus": "Exercises + speaking out loud"
+   },
+   {
+    "day": "Wednesday",
+    "focus": "Listening: podcast or video for your level"
+   },
+   {
+    "day": "Thursday",
+    "focus": "New grammar point + exercises"
+   },
+   {
+    "day": "Friday",
+    "focus": "Song study: listen, read lyrics, fill gaps on LyricsTraining"
+   },
+   {
+    "day": "Saturday",
+    "focus": "Review week so far + conversation practice (tutor, partner, or talking to yourself)"
+   },
+   {
+    "day": "Sunday",
+    "focus": "Rest, or relaxed watching with Spanish subtitles"
+   }
+  ],
+  "reviewRule": "Spend about a third of your time reviewing. Revisit Stage 0 material (sounds, numbers, greetings) every week until Stage 2. If an exercise takes more than a few seconds per item, review before moving on.",
+  "paceNote": "Paces assume about 30 to 45 minutes a day, five or six days a week. Move on when you pass the stage's \"ready to move up\" check, not when the calendar says so."
+ }
+}

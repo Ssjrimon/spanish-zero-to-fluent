@@ -1,0 +1,1629 @@
+<cursor_untrusted_data_1337 source="ReadCanvas">
+
+Canvas "Spanish from Zero to Fluent" (https://cursor.com/canvas/store-9b79fd56-0d7e-44ef-a67c-56d19b3c048a/b6424454-f7a1-49b2-ac1b-6fc337339b1c):
+
+import { Page, Section, TableOfContents, Text, Callout, Table, BulletList, Steps, LinkCards, Segmented, BackToTop, Floating, useState } from "grok/canvas";
+const VIDEO = "https://www.youtube.com/watch?v=YHDZSHCt1DE";
+const NEW_GUIDE = "https://www.youtube.com/watch?v=nno64dfSI5g";
+type ResType = "Music" | "Podcasts" | "Books & readers" | "News & politics" | "TV, film & YouTube" | "Tools";
+type Res = { type: ResType; name: string; by: string; level: string; region: string; href: string; use: string };
+const RESOURCES: Res[] = [
+{ type: "Music", name: "Rockalingua (YouTube)", by: "Rockalingua", level: "Zero to A1", region: "Neutral", href: "https://www.youtube.com/@Rockalingua", use: "Children's songs for the alphabet, numbers, colors and days." },
+{ type: "Music", name: "Spanish Playground (YouTube)", by: "Spanish Playground", level: "Zero to A1", region: "Neutral", href: "https://www.youtube.com/@SpanishPlayground", use: "Slow songs for kids: greetings, numbers, days of the week." },
+{ type: "Music", name: "LyricsTraining", by: "LyricsTraining", level: "All levels", region: "All", href: "https://lyricstraining.com/", use: "Fill-in-the-blank lyric games while the song plays." },
+{ type: "Music", name: "Jesse & Joy – ¡Corre!", by: "Jesse & Joy", level: "A2", region: "Mexican", href: "https://music.apple.com/us/album/corre/483049562", use: "Tú commands: ¡Corre! = Run!" },
+{ type: "Music", name: "Selena – Como La Flor", by: "Selena", level: "A2", region: "Mexican-American", href: "https://music.apple.com/us/album/como-la-flor/1440826979", use: "Clear pop vocals; comparatives (como = like)." },
+{ type: "Music", name: "Café Tacvba – Eres", by: "Café Tacvba", level: "A2", region: "Mexican", href: "https://music.apple.com/us/album/eres/1444184083", use: "Ser: eres = you are." },
+{ type: "Music", name: "Juanes – La Camisa Negra", by: "Juanes", level: "B1", region: "Colombian", href: "https://music.apple.com/us/album/la-camisa-negra/1440652099", use: "Preterite forms in a story of heartbreak." },
+{ type: "Music", name: "Maná – Rayando el Sol", by: "Maná", level: "B1", region: "Mexican", href: "https://music.apple.com/us/album/rayando-el-sol/42017772", use: "Gerunds and progressive ideas." },
+{ type: "Music", name: "Julieta Venegas – Me Voy", by: "Julieta Venegas", level: "B1", region: "Mexican", href: "https://music.apple.com/us/album/me-voy/604807962", use: "Irse (reflexive 'to leave') and future plans." },
+{ type: "Music", name: "Calle 13 – Latinoamérica", by: "Calle 13", level: "B2 to C1", region: "Puerto Rican", href: "https://music.apple.com/us/album/latinoam%C3%A9rica-feat-tot%C3%B3-la-momposina-susana-baca-mar%C3%ADa/401264687", use: "Identity and politics; dense imagery for advanced listening." },
+{ type: "Music", name: "Vicente Fernández – El Rey", by: "Vicente Fernández", level: "B1", region: "Mexican (ranchera)", href: "https://music.apple.com/us/album/el-rey/322130214", use: "Ranchera classic; clear, slow-to-medium vocals." },
+{ type: "Music", name: "Vicente Fernández – Volver, Volver", by: "Vicente Fernández", level: "B1", region: "Mexican (ranchera)", href: "https://music.apple.com/us/album/volver-volver/322077828", use: "Infinitives and repetition, easy to sing along." },
+{ type: "Music", name: "Natalia Lafourcade – Hasta la Raíz", by: "Natalia Lafourcade", level: "B1", region: "Mexican", href: "https://music.apple.com/us/album/hasta-la-ra%C3%ADz/1055384362", use: "Modern Mexican folk-pop; clear vocals." },
+{ type: "Music", name: "Café Tacvba – La Ingrata", by: "Café Tacvba", level: "B2", region: "Mexican", href: "https://music.apple.com/us/album/la-ingrata/36401122", use: "Fast rock; good ear training for connected speech." },
+{ type: "Music", name: "Los Ángeles Azules – Cómo Te Voy a Olvidar", by: "Los Ángeles Azules", level: "B1", region: "Mexican (cumbia)", href: "https://music.apple.com/us/album/c%C3%B3mo-te-voy-a-olv%C3%ADdar/1440927113", use: "Ir a + infinitive (voy a olvidar)." },
+{ type: "Music", name: "José José – El Triste", by: "José José", level: "B2", region: "Mexican", href: "https://music.apple.com/us/album/el-triste/190745986", use: "Ballad with rich emotional vocabulary." },
+{ type: "Music", name: "Juan Gabriel – Amor Eterno", by: "Juan Gabriel", level: "B2", region: "Mexican", href: "https://music.apple.com/us/album/amor-eterno-remasterizado/1170699502", use: "Slow ballad; imperfect and emotional vocabulary." },
+{ type: "Music", name: "Luis Miguel – La Incondicional", by: "Luis Miguel", level: "B1", region: "Mexican", href: "https://music.apple.com/us/album/la-incondicional/101069668", use: "Conditional ideas and romantic vocabulary." },
+{ type: "Music", name: "Chavela Vargas – La Llorona", by: "Chavela Vargas", level: "B2 to C1", region: "Mexican (traditional)", href: "https://music.apple.com/us/album/la-llorona/1147226790", use: "Traditional song tied to Mexican folklore." },
+{ type: "Music", name: "Mercedes Sosa – Gracias a la Vida", by: "Mercedes Sosa", level: "B1", region: "Argentine", href: "https://music.apple.com/us/album/gracias-a-la-vida/992104643", use: "Slow, clear; por/gracias and noun lists." },
+{ type: "Podcasts", name: "Coffee Break Spanish", by: "Coffee Break Languages", level: "A1 to B1", region: "Neutral", href: "https://podcasts.apple.com/us/podcast/coffee-break-spanish/id201598403", use: "Structured lessons with an English-speaking teacher; start here." },
+{ type: "Podcasts", name: "Notes in Spanish Inspired Beginners", by: "Ben Curtis & Marina Díez", level: "A1 to A2", region: "Spain", href: "https://podcasts.apple.com/us/podcast/learn-spanish-notes-in-spanish-inspired-beginners/id257441540", use: "Relaxed conversations about daily topics." },
+{ type: "Podcasts", name: "Notes in Spanish Intermediate", by: "Notes in Spanish", level: "B1", region: "Spain", href: "https://podcasts.apple.com/us/podcast/notes-in-spanish-intermediate/id189219027", use: "Natural conversation at a moderate pace." },
+{ type: "Podcasts", name: "Notes in Spanish Advanced", by: "Notes in Spanish", level: "B2 to C1", region: "Spain", href: "https://podcasts.apple.com/us/podcast/notes-in-spanish-advanced/id112983123", use: "Fast native conversation." },
+{ type: "Podcasts", name: "Dreaming Spanish Podcast – Chats in Beginner Spanish", by: "Dreaming Spanish", level: "A1 to A2", region: "Neutral", href: "https://podcasts.apple.com/us/podcast/dreaming-spanish-podcast-chats-in-beginner-spanish/id1776743104", use: "Comprehensible-input listening for beginners." },
+{ type: "Podcasts", name: "Simple Stories in Spanish", by: "Small Town Spanish Teacher", level: "A1 to A2", region: "Neutral", href: "https://podcasts.apple.com/us/podcast/simple-stories-in-spanish/id1497441201", use: "Short, slow stories; good for present and past tense listening." },
+{ type: "Podcasts", name: "Lightspeed Spanish – Beginners", by: "Gordon & Cynthia Smith-Durán", level: "A1 to A2", region: "Spain", href: "https://podcasts.apple.com/us/podcast/lightspeed-spanish-beginners-spanish-lessons/id635150937", use: "Grammar explained with humor." },
+{ type: "Podcasts", name: "SpanishPod101", by: "Innovative Language", level: "A1 to B2", region: "Neutral", href: "https://podcasts.apple.com/us/podcast/learn-spanish-spanishpod101-com/id270572701", use: "Leveled lesson audio." },
+{ type: "Podcasts", name: "Duolingo Spanish Podcast", by: "Duolingo", level: "B1 to B2", region: "Latin American", href: "https://podcasts.apple.com/us/podcast/duolingo-spanish-podcast/id1317493077", use: "True stories told in slow Spanish with English narration between parts." },
+{ type: "Podcasts", name: "Unlimited Spanish", by: "Òscar Pellus", level: "A2 to B1", region: "Spain", href: "https://podcasts.apple.com/us/podcast/unlimited-spanish-podcast-with-oscar/id1060671460", use: "Point-of-view storytelling that repeats structures." },
+{ type: "Podcasts", name: "Learn Spanish and Go", by: "Spanish and Go", level: "A2 to B1", region: "Mexican hosts", href: "https://podcasts.apple.com/us/podcast/learn-spanish-and-go/id1510277822", use: "Conversations with Mexican hosts." },
+{ type: "Podcasts", name: "How to Spanish Podcast", by: "How to Spanish", level: "A2 to B1", region: "Mexican", href: "https://podcasts.apple.com/us/podcast/how-to-spanish-podcast/id1458420685", use: "Mexican couple explains culture and language." },
+{ type: "Podcasts", name: "Cheleando con Mextalki", by: "Diego M. & Efra P.", level: "B1 to B2", region: "Mexican", href: "https://podcasts.apple.com/us/podcast/cheleando-con-mextalki/id1537726215", use: "Casual Mexican conversation and slang." },
+{ type: "Podcasts", name: "Doorway to Mexico", by: "Doorway to Mexico", level: "B1 to C1", region: "Mexican", href: "https://podcasts.apple.com/us/podcast/doorway-to-mexico-learn-spanish-with-intermediate/id1183404610", use: "Intermediate and advanced conversations from Mexico." },
+{ type: "Podcasts", name: "No Hay Tos (Real Mexican Spanish)", by: "Roberto Andrade & Héctor Libreros", level: "B2 to C1", region: "Mexican", href: "https://podcasts.apple.com/us/podcast/no-hay-tos-real-mexican-spanish/id1360162037", use: "Mexican slang, expressions and culture for advanced learners." },
+{ type: "Podcasts", name: "News in Slow Spanish Latino (Intermediate)", by: "Linguistica 360", level: "B1", region: "Latin American", href: "https://podcasts.apple.com/us/podcast/news-in-slow-spanish-latino-intermediate/id663939885", use: "Weekly news read slowly in Latin American Spanish." },
+{ type: "Podcasts", name: "Intermediate Spanish Podcast – Español Intermedio", by: "Spanish Language Coach", level: "B1", region: "Neutral", href: "https://podcasts.apple.com/us/podcast/intermediate-spanish-podcast-espa%C3%B1ol-intermedio/id1479285354", use: "Conversations with transcripts." },
+{ type: "Podcasts", name: "Radio Ambulante", by: "NPR / Radio Ambulante Studios", level: "C1", region: "Latin American", href: "https://podcasts.apple.com/us/podcast/radio-ambulante/id527614348", use: "Narrative journalism; transcripts on the website." },
+{ type: "Podcasts", name: "El hilo", by: "Radio Ambulante Studios", level: "C1", region: "Latin American", href: "https://podcasts.apple.com/us/podcast/el-hilo/id1504713161", use: "Weekly news and politics from Latin America." },
+{ type: "Podcasts", name: "Leyendas Legendarias", by: "Sonoro", level: "C1", region: "Mexican", href: "https://podcasts.apple.com/us/podcast/leyendas-legendarias/id1454073357", use: "Mexican comedy-horror storytelling; very colloquial." },
+{ type: "Podcasts", name: "Se Regalan Dudas", by: "Dudas Media", level: "C1", region: "Mexican", href: "https://podcasts.apple.com/us/podcast/se-regalan-dudas/id1416903369", use: "Mexican conversational podcast on life and relationships." },
+{ type: "Books & readers", name: "Short Stories in Spanish for Beginners", by: "Olly Richards", level: "A1 to A2", region: "Neutral", href: "https://books.apple.com/us/book/short-stories-in-spanish-for-beginners/id1437478418", use: "Graded reader with vocabulary lists and questions." },
+{ type: "Books & readers", name: "Madrigal's Magic Key to Spanish", by: "Margarita Madrigal", level: "A1 to A2", region: "Neutral", href: "https://books.apple.com/us/book/madrigals-magic-key-to-spanish/id422530387", use: "Cognates and patterns that unlock lots of vocabulary." },
+{ type: "Books & readers", name: "Practice Makes Perfect: Complete Spanish Grammar", by: "Gilda Nissenberg", level: "A1 to B2", region: "Neutral", href: "https://books.apple.com/us/book/practice-makes-perfect-complete-spanish-grammar/id524945967", use: "Extra drills that mirror the video's grammar topics." },
+{ type: "Books & readers", name: "Breaking Out of Beginner's Spanish", by: "Joseph J. Keenan", level: "B1", region: "Neutral", href: "https://books.apple.com/us/book/breaking-out-of-beginners-spanish/id959087537", use: "Idioms and natural phrasing for the intermediate plateau." },
+{ type: "Books & readers", name: "El principito", by: "Antoine de Saint-Exupéry (translation)", level: "B1", region: "Neutral", href: "https://books.apple.com/us/book/el-principito/id623224749", use: "Simple, poetic prose; a classic first novel in Spanish." },
+{ type: "Books & readers", name: "Como agua para chocolate", by: "Laura Esquivel", level: "B2", region: "Mexican", href: "https://books.apple.com/us/book/como-agua-para-chocolate/id1552013185", use: "Mexican novel; accessible narrative with cultural detail." },
+{ type: "Books & readers", name: "La casa en Mango Street", by: "Sandra Cisneros", level: "B1 to B2", region: "Mexican-American", href: "https://books.apple.com/us/book/la-casa-en-mango-street/id1552015053", use: "Short vignettes, easy to read one at a time." },
+{ type: "Books & readers", name: "Pedro Páramo", by: "Juan Rulfo", level: "C1", region: "Mexican", href: "https://books.apple.com/us/book/pedro-p%C3%A1ramo/id1466614055", use: "Short but dense Mexican classic." },
+{ type: "Books & readers", name: "Cien años de soledad", by: "Gabriel García Márquez", level: "C1", region: "Colombian", href: "https://books.apple.com/us/book/cien-a%C3%B1os-de-soledad/id1063472886", use: "Long sentences; a fluency milestone." },
+{ type: "Books & readers", name: "El laberinto de la soledad", by: "Octavio Paz", level: "C1", region: "Mexican", href: "https://books.apple.com/us/book/el-laberinto-de-la-soledad-edici%C3%B3n-espa%C3%B1ola/id1070130280", use: "Essays on Mexican identity; formal register." },
+{ type: "News & politics", name: "BBC News Mundo", by: "BBC", level: "B2 to C1", region: "Latin American", href: "https://www.bbc.com/mundo", use: "Clear international news in Spanish." },
+{ type: "News & politics", name: "CNN en Español", by: "CNN", level: "B2 to C1", region: "Latin American", href: "https://cnnespanol.cnn.com/", use: "News articles and video clips." },
+{ type: "News & politics", name: "Voz de América", by: "VOA", level: "B2", region: "Latin American", href: "https://www.voanoticias.com/", use: "US and Latin America news in Spanish." },
+{ type: "News & politics", name: "El Universal", by: "El Universal", level: "B2 to C1", region: "Mexican", href: "https://www.eluniversal.com.mx/", use: "Major Mexican daily newspaper." },
+{ type: "News & politics", name: "Reforma", by: "Reforma", level: "C1", region: "Mexican", href: "https://www.reforma.com/", use: "Mexican newspaper (some articles paywalled)." },
+{ type: "News & politics", name: "Expansión", by: "Expansión", level: "C1", region: "Mexican", href: "https://expansion.mx/", use: "Mexican business and politics news." },
+{ type: "News & politics", name: "Animal Político", by: "Animal Político", level: "C1", region: "Mexican", href: "https://www.animalpolitico.com/", use: "Mexican political journalism." },
+{ type: "News & politics", name: "Presidencia de la República (gob.mx)", by: "Gobierno de México", level: "C1", region: "Mexican", href: "https://www.gob.mx/presidencia", use: "Official statements and speech transcripts." },
+{ type: "News & politics", name: "Gobierno de México (YouTube)", by: "Gobierno de México", level: "C1", region: "Mexican", href: "https://www.youtube.com/@gobiernodemexico", use: "Press conferences, including the morning 'mañaneras'." },
+{ type: "News & politics", name: "NMás (YouTube)", by: "N+", level: "B2 to C1", region: "Mexican", href: "https://www.youtube.com/@NMas", use: "Mexican TV news clips." },
+{ type: "News & politics", name: "MILENIO (YouTube)", by: "Milenio", level: "B2 to C1", region: "Mexican", href: "https://www.youtube.com/@Milenio", use: "Mexican news and interviews." },
+{ type: "News & politics", name: "Imagen Noticias (YouTube)", by: "Imagen", level: "B2 to C1", region: "Mexican", href: "https://www.youtube.com/@ImagenNoticias", use: "Mexican news broadcasts." },
+{ type: "News & politics", name: "Aristegui Noticias (YouTube)", by: "Aristegui Noticias", level: "C1", region: "Mexican", href: "https://www.youtube.com/@AristeguiNoticias", use: "Long-form Mexican interviews and analysis." },
+{ type: "News & politics", name: "Hoy en EL PAÍS (podcast)", by: "El País", level: "C1", region: "Spain / Latin America", href: "https://podcasts.apple.com/us/podcast/hoy-en-el-pa%C3%ADs/id1376446768", use: "Daily news podcast." },
+{ type: "News & politics", name: "El Washington Post (podcast)", by: "The Washington Post", level: "C1", region: "Latin American", href: "https://podcasts.apple.com/us/podcast/el-washington-post/id1489222951", use: "News podcast in Spanish." },
+{ type: "TV, film & YouTube", name: "Dreaming Spanish", by: "Dreaming Spanish", level: "Zero to B2", region: "Neutral / Latin American", href: "https://www.dreamingspanish.com/", use: "Videos graded Superbeginner to Advanced; comprehensible input." },
+{ type: "TV, film & YouTube", name: "Butterfly Spanish (YouTube)", by: "Ana", level: "A1 to B1", region: "Mexican teacher", href: "https://www.youtube.com/@ButterflySpanish", use: "Grammar lessons from a Mexican teacher." },
+{ type: "TV, film & YouTube", name: "Spanish With Paul (YouTube)", by: "Paul", level: "A1 to A2", region: "Neutral", href: "https://www.youtube.com/@SpanishWithPaul", use: "Slow repetition drills for survival phrases." },
+{ type: "TV, film & YouTube", name: "Español con Juan (YouTube)", by: "Juan", level: "A2 to B2", region: "Spain", href: "https://www.youtube.com/@espanolconjuan", use: "Stories and grammar told entirely in slow Spanish." },
+{ type: "TV, film & YouTube", name: "Hola Spanish (YouTube)", by: "Brenda Romaniello", level: "A2 to B1", region: "Latin American", href: "https://www.youtube.com/@holaspanish", use: "Grammar and vocabulary lessons." },
+{ type: "TV, film & YouTube", name: "Easy Spanish (YouTube)", by: "Easy Spanish", level: "A2 to C1", region: "Mostly Mexican", href: "https://www.youtube.com/@EasySpanish", use: "Street interviews with dual subtitles." },
+{ type: "TV, film & YouTube", name: "Extr@ en español (full series playlist)", by: "Channel 4 Learning", level: "A2 to B1", region: "Spain", href: "https://www.youtube.com/playlist?list=PLiSXvPiNzG5Ip24ZY75Zy23HAoMIokOfy", use: "Sitcom written for learners, Spanish subtitles, 13 episodes." },
+{ type: "TV, film & YouTube", name: "Destinos: An Introduction to Spanish", by: "Bill VanPatten / WGBH", level: "A1 to A2", region: "Latin American / Spain", href: "https://en.wikipedia.org/wiki/Destinos:_An_Introduction_to_Spanish", use: "Classic 52-episode learner telenovela (info page; search for episodes)." },
+{ type: "TV, film & YouTube", name: "TheLanguageBro (YouTube)", by: "TheLanguageBro", level: "A1 to C1", region: "Neutral", href: "https://www.youtube.com/@TheLanguageBro", use: "The channel behind the source video." },
+{ type: "TV, film & YouTube", name: "Mextalki – Learn Mexican Spanish (YouTube)", by: "Mextalki", level: "A2 to B2", region: "Mexican", href: "https://www.youtube.com/@Mextalki", use: "Mexican Spanish expressions and culture." },
+{ type: "TV, film & YouTube", name: "Why Not Spanish? (YouTube)", by: "Why Not Spanish", level: "A2 to B2", region: "Mexican", href: "https://www.youtube.com/@WhyNotSpanish", use: "Mexican Spanish lessons." },
+{ type: "TV, film & YouTube", name: "superholly (YouTube)", by: "superholly", level: "B1 to C1", region: "Mexican-American", href: "https://www.youtube.com/@Superholly", use: "Bilingual Mexican-American vlogs and language videos." },
+{ type: "TV, film & YouTube", name: "Spring Spanish (YouTube)", by: "Spring Spanish", level: "A2 to B1", region: "Mexican", href: "https://www.youtube.com/@Springspanish", use: "Chunk-based phrases, many in Mexican Spanish." },
+{ type: "TV, film & YouTube", name: "Luisito Comunica (YouTube)", by: "Luisito Comunica", level: "B2 to C1", region: "Mexican", href: "https://www.youtube.com/luisitocomunica", use: "Mexican travel vlogger; natural fast speech." },
+{ type: "TV, film & YouTube", name: "CuriosaMente (YouTube)", by: "CuriosaMente", level: "B2 to C1", region: "Mexican", href: "https://www.youtube.com/@CuriosaMente", use: "Mexican animated explainers; clear narration." },
+{ type: "TV, film & YouTube", name: "Coco (2017 film)", by: "Pixar", level: "B1", region: "Mexican", href: "https://en.wikipedia.org/wiki/Coco_(2017_film)", use: "Family film set around Día de Muertos; available dubbed or in Spanish audio." },
+{ type: "TV, film & YouTube", name: "El Chavo del Ocho", by: "Roberto Gómez Bolaños", level: "B1", region: "Mexican", href: "https://en.wikipedia.org/wiki/El_Chavo_del_Ocho", use: "Beloved Mexican sitcom with simple, repetitive dialogue." },
+{ type: "TV, film & YouTube", name: "Instructions Not Included (No se aceptan devoluciones)", by: "Eugenio Derbez", level: "B1 to B2", region: "Mexican", href: "https://en.wikipedia.org/wiki/Instructions_Not_Included", use: "Mexican comedy-drama; clear everyday dialogue." },
+{ type: "TV, film & YouTube", name: "Club de Cuervos", by: "Gaz Alazraki", level: "B2 to C1", region: "Mexican", href: "https://en.wikipedia.org/wiki/Club_de_Cuervos", use: "Mexican comedy-drama; slang-heavy." },
+{ type: "TV, film & YouTube", name: "La casa de las flores (The House of Flowers)", by: "Manolo Caro", level: "B2 to C1", region: "Mexican", href: "https://en.wikipedia.org/wiki/La_casa_de_las_flores", use: "Mexican dark comedy series." },
+{ type: "TV, film & YouTube", name: "Roma (2018 film)", by: "Alfonso Cuarón", level: "C1", region: "Mexican", href: "https://en.wikipedia.org/wiki/Roma_(2018_film)", use: "Slow, naturalistic Mexico City drama." },
+{ type: "TV, film & YouTube", name: "Nosotros los Nobles", by: "Gary Alazraki", level: "B2 to C1", region: "Mexican", href: "https://en.wikipedia.org/wiki/Nosotros_los_Nobles", use: "Mexican comedy full of colloquial speech." },
+{ type: "TV, film & YouTube", name: "Y tu mamá también", by: "Alfonso Cuarón", level: "C1", region: "Mexican", href: "https://en.wikipedia.org/wiki/Y_tu_mam%C3%A1_tambi%C3%A9n", use: "Mexican road movie; adult themes and slang." },
+{ type: "Tools", name: "SpanishDictionary.com", by: "SpanishDict", level: "All levels", region: "All", href: "https://www.spanishdict.com/", use: "Dictionary with audio and full conjugation tables." },
+{ type: "Tools", name: "WordReference", by: "WordReference", level: "All levels", region: "All", href: "https://www.wordreference.com/", use: "Dictionary plus forum discussions on usage." },
+{ type: "Tools", name: "Diccionario de la lengua española (RAE)", by: "RAE / ASALE", level: "B2 to C1", region: "All", href: "https://dle.rae.es/", use: "The official Spanish-language dictionary." },
+{ type: "Tools", name: "Conjuguemos", by: "Conjuguemos", level: "A1 to B2", region: "All", href: "https://www.conjuguemos.com/", use: "Verb conjugation drills." },
+{ type: "Tools", name: "italki", by: "italki", level: "All levels", region: "Choose Mexican tutors", href: "https://www.italki.com/", use: "Paid conversation practice with tutors." },
+];
+const RES_TYPES: ("All" | ResType)[] = ["All", "Music", "Podcasts", "Books & readers", "News & politics", "TV, film & YouTube", "Tools"];
+export default function App() {
+const [type, setType] = useState<"All" | ResType>("All");
+const rows = RESOURCES.filter((r) => type === "All" || r.type === type);
+return (
+<Page
+title="Spanish from Zero to Fluent"
+summary="A step-by-step Spanish course for Simon, starting from absolute zero and built around TheLanguageBro's 4-hour grammar guide, with songs, podcasts, books, news and Mexican Spanish sources placed at the level where each one helps."
+>
+<TableOfContents
+items={[
+{ label: "Start here", id: "start-here" },
+{ label: "The source video", id: "source-video" },
+{ label: "Course map", id: "course-map" },
+{ label: "Study plan", id: "study-plan" },
+{ label: "Stage 0 · Absolute zero", id: "stage-0" },
+{ label: "Stage 1 · A1 Beginner", id: "stage-1" },
+{ label: "Stage 2 · A2 Elementary", id: "stage-2" },
+{ label: "Stage 3 · B1 Intermediate", id: "stage-3" },
+{ label: "Stage 4 · B2 Upper intermediate", id: "stage-4" },
+{ label: "Stage 5 · C1 Fluent", id: "stage-5" },
+{ label: "Mexican Spanish track", id: "mexican-track" },
+{ label: "Resource library", id: "resource-library" },
+]}
+/>
+<Section id="start-here" heading="Start here">
+<Text>
+This course takes you from not knowing any Spanish to being able to follow news, films and conversations and express your own opinions. It goes slowly at the start: small steps, lots of review, and speaking out loud from day one. The foundation uses neutral Latin American Spanish with ustedes for plural "you". From Stage 3 on, a Mexican Spanish track runs alongside the main path, since you plan to move toward Mexican Spanish later.
+</Text>
+<Table
+columns={["Label", "Meaning"]}
+rows={[
+["From the video", "The idea, explanation or example comes from TheLanguageBro's grammar guide (timestamps given)."],
+["Added", "Material added to this course: zero-level basics, vocabulary themes, exercises, speaking tasks, extra sources and the Mexican track."],
+["Correction", "A spot where the video's explanation is misleading or wrong; the standard form is given."],
+]}
+/>
+<Callout lead="Every unit follows the same shape" tone="info">
+Goals, key vocabulary, grammar in plain English with examples, useful phrases, practice exercises with an answer key in the same table, and a speaking or listening task.
+</Callout>
+</Section>
+<Section id="source-video" heading="The source video">
+<Text>
+The anchor is "A Full Grammar Guide to Every Concept in Spanish" by TheLanguageBro (4 h 06 min, published Nov 25, 2023). It is a compilation of the creator's earlier short videos, each explaining one grammar concept. The creator says in the description (updated in 2026) that this older guide "has some mistakes" and recommends a newer one: "A Complete and Accurate Grammar Guide to Every Concept in Spanish" (https://www.youtube.com/watch?v=nno64dfSI5g). Where the old video's explanation is off, this course gives the standard form and marks it Correction.
+</Text>
+<Text>
+What the video teaches: it is a grammar map. It starts with "fundamentals" (accents, question words, pronouns, days, months, numbers), then present-tense conjugation, articles, ser and estar, adjectives, greetings, poder, ir and tener, object pronouns, gustar, irregular and stem-changing verbs, saber vs conocer, the preterite and imperfect, reflexives, por vs para, comparatives, negatives, commands, the perfect tenses, future and conditional, qué vs lo que, and all four subjunctive tenses. Its closing message is that the goal is to learn "how to think in terms of speaking", meaning to understand the system so you can build your own sentences.
+</Text>
+<Text>
+What the video does not teach, and this course adds: pronunciation from scratch, survival phrases, themed vocabulary, listening and speaking practice, reading, culture, and regional (Mexican) usage.
+</Text>
+<LinkCards
+links={[
+{ title: "A Full Grammar Guide to Every Concept in Spanish (source video)", site: "YouTube · TheLanguageBro", href: VIDEO },
+{ title: "A Complete and Accurate Grammar Guide to Every Concept in Spanish (creator's 2026 update)", site: "YouTube · TheLanguageBro", href: NEW_GUIDE },
+]}
+/>
+<Section heading="Video chapters and where they sit in this course" collapsible>
+<Table
+columns={["Video time", "Video chapter", "Course unit"]}
+rows={[
+["0:00", "Introduction", "Start here"],
+["1:04", "Spanish Fundamentals", "0.2, 0.3, 0.4"],
+["10:32", "Conjugating Verbs (Present)", "1.3"],
+["16:23", "Articles", "1.1"],
+["18:54", "The Verb Ser", "1.2"],
+["23:19", "The Present Progressive", "1.4"],
+["26:08", "The Verb Estar", "1.4"],
+["32:28", "Descriptive Adjectives", "1.5"],
+["35:52", "Possessive Adjectives", "1.5"],
+["38:32", "Demonstrative Adjectives", "1.5"],
+["40:50", "Useful Greetings & Farewells", "0.2"],
+["43:53", "The Verb Poder", "1.6"],
+["47:03", "The Verb Ir", "1.6"],
+["52:38", "The Verb Tener", "1.6"],
+["59:03", "Al & Del", "1.1"],
+["1:00:34", "Prepositional Pronouns", "2.1"],
+["1:03:26", "Direct Object Pronouns", "2.1"],
+["1:09:18", "Indirect Object Pronouns", "2.1"],
+["1:16:10", "Combining DOPs & IOPs", "2.1"],
+["1:23:54", "The Verb Gustar", "2.2"],
+["1:29:48", "Irregular Yo Verbs", "2.3"],
+["1:32:59", "Stem-Changing Verbs", "2.3"],
+["1:36:52", "The Verb Saber", "2.4"],
+["1:39:51", "The Verb Conocer", "2.4"],
+["1:43:05", "Past Tense for Regular Verbs", "2.5"],
+["1:48:08", "Past Tense of Ser and Ir", "2.5"],
+["1:54:32", "Irregular Verbs in the Past, Part 1", "2.5"],
+["2:01:56", "Irregular Verbs in the Past, Part 2", "2.5"],
+["2:09:40", "Reflexive Verbs", "2.6"],
+["2:15:49", "Reciprocal Reflexive Verbs", "2.6"],
+["2:18:31", "Imperfect Tense", "3.1"],
+["2:25:22", "Stressed Possessive Adjectives", "3.2"],
+["2:27:59", "Por & Para", "3.2"],
+["2:34:12", "Comparatives & Superlatives", "3.3"],
+["2:39:27", "How Negatives Work", "3.4"],
+["2:43:50", "Familiar Tú Commands", "3.5"],
+["2:50:50", "Nosotros Commands", "3.5"],
+["2:57:26", "Past Participles as Adjectives", "3.6"],
+["3:01:52", "Present Perfect Tense", "3.6"],
+["3:06:10", "Past Perfect Tense", "3.6"],
+["3:09:41", "Future Tense", "4.1"],
+["3:14:07", "Future Perfect Tense", "4.1"],
+["3:16:45", "Conditional Tense", "4.2"],
+["3:20:51", "Conditional Perfect Tense", "4.2"],
+["3:22:48", "Qué & Lo que", "4.3"],
+["3:27:32", "Understanding the Subjunctive", "5.1"],
+["3:35:21", "Verbs in the Present Subjunctive", "5.2"],
+["3:44:33", "Examples in the Present Subjunctive", "5.2"],
+["3:51:07", "Past Subjunctive", "5.3"],
+["3:58:33", "Present Perfect Subjunctive", "5.4"],
+["4:02:29", "Past Perfect Subjunctive", "5.4"],
+["4:05:30", "Conclusion", "Start here"],
+]}
+/>
+</Section>
+<Section heading="Corrections to the source video" collapsible>
+<BulletList
+items={[
+"Stem changes: the video describes poder and recordar as \"o to u\" and empezar as \"e to e\". The standard present-tense changes are o → ue (puedo, recuerdo) and e → ie (empiezo). The o → u and e → i changes happen in other places, such as durmiendo and pidió. Unit 2.3 gives the correct table.",
+"Tener: the video says tengo is irregular \"by technicality\" because the regular form \"sounds bad\". Just learn tengo as an irregular yo form (Unit 1.6).",
+"Gustar: the video suggests replacing me gusta with yo amo. Amar is much stronger (\"I love\"), so use gustar for \"like\" (Unit 2.2).",
+"Present progressive: the video calls -ando/-iendo forms \"infinitives\". They are gerunds (Unit 1.4).",
+"Gender: the video says carne ends in -e so you might think it is masculine. Carne is feminine (la carne). The auto-generated captions often garble Spanish words, so this course writes every Spanish example out in its correct spelling.",
+]}
+/>
+</Section>
+</Section>
+<Section id="course-map" heading="Course map">
+<Table
+columns={["Stage", "Level", "You will be able to", "Suggested pace"]}
+rows={[
+["0 · Absolute zero", "Pre-A1", "Pronounce Spanish words, greet people, count, say the date, and build simple sentences.", "3 to 4 weeks"],
+["1 · Beginner", "A1", "Talk about yourself, family, routines and plans with present-tense verbs; use ser and estar.", "6 to 8 weeks"],
+["2 · Elementary", "A2", "Tell what happened, describe likes, use object pronouns and reflexive daily-routine verbs.", "8 to 10 weeks"],
+["3 · Intermediate", "B1", "Tell stories with preterite and imperfect, compare, give commands, talk about experiences. Start the Mexican track.", "10 to 12 weeks"],
+["4 · Upper intermediate", "B2", "Talk about the future and hypotheticals, follow news and films with support, discuss opinions.", "12 weeks"],
+["5 · Fluent", "C1", "Use the subjunctive naturally, follow native-speed media, debate and write structured arguments.", "Ongoing"],
+]}
+/>
+<Text>
+Paces assume about 30 to 45 minutes a day, five or six days a week. Move on when you pass the stage's "ready to move up" check, not when the calendar says so.
+</Text>
+</Section>
+<Section id="study-plan" heading="Study plan">
+<Section heading="Daily routine (35 minutes)">
+<Steps
+steps={[
+{ title: "5 min · Review", detail: "Say yesterday's phrases out loud and redo two old exercises from memory." },
+{ title: "15 min · New material", detail: "Read one small piece of the current unit. Watch the matching video chapter if there is one." },
+{ title: "10 min · Exercises", detail: "Do the unit's exercises, then check the answer key and write down every mistake." },
+{ title: "5 min · Speak and listen", detail: "Do the unit's speaking or listening task: shadow a clip, sing along, or record yourself." },
+]}
+/>
+</Section>
+<Section heading="Weekly rhythm">
+<Table
+columns={["Day", "Focus"]}
+rows={[
+["Monday", "New grammar point + vocabulary"],
+["Tuesday", "Exercises + speaking out loud"],
+["Wednesday", "Listening: podcast or video for your level"],
+["Thursday", "New grammar point + exercises"],
+["Friday", "Song study: listen, read lyrics, fill gaps on LyricsTraining"],
+["Saturday", "Review week so far + conversation practice (tutor, partner, or talking to yourself)"],
+["Sunday", "Rest, or relaxed watching with Spanish subtitles"],
+]}
+/>
+</Section>
+<Section heading="Review rule for a true beginner">
+<Text>
+Spend about a third of your time reviewing. Revisit Stage 0 material (sounds, numbers, greetings) every week until Stage 2. If an exercise takes more than a few seconds per item, review before moving on.
+</Text>
+</Section>
+</Section>
+<Section id="stage-0" heading="Stage 0 · Absolute zero">
+<Text>
+Four small units. Nothing here assumes you know any Spanish. Say everything out loud: Spanish spelling and pronunciation match closely, so reading aloud is pronunciation practice.
+</Text>
+<Section heading="Unit 0.1 · Sounds and the alphabet" collapsible defaultOpen>
+<Text>Added, except the notes on accents and silent h, which the video covers in Spanish Fundamentals (1:04).</Text>
+<BulletList
+items={[
+"Goal: read any Spanish word aloud correctly and spell your name in Spanish.",
+"Goal: hear the difference between stressed and unstressed syllables.",
+]}
+/>
+<Table
+columns={["Letter", "Sound (approximate)", "Example"]}
+rows={[
+["a, e, i, o, u", "ah, eh, ee, oh, oo; always short and pure", "casa, mesa, sí, no, uno"],
+["h", "always silent", "hola = OH-lah"],
+["j, g (before e/i)", "like a strong English h", "jamón, gente"],
+["ll, y", "like English y in yes (Mexico)", "llave, yo"],
+["ñ", "ny as in canyon", "español, mañana"],
+["c (before e/i), z", "s in Latin America (th in most of Spain)", "cinco, zapato"],
+["r", "single tap of the tongue", "pero (but)"],
+["rr, r at start of word", "rolled / trilled", "perro (dog), rojo"],
+["qu", "k", "qué, quiero"],
+["v", "same as b", "vivir"],
+]}
+/>
+<Text>
+Stress and accents (From the video, 1:04). An accent mark (á, é, í, ó, ú) shows which syllable is stressed. Without an accent: words ending in a vowel, n or s are stressed on the second-to-last syllable (CA-sa, HA-blan); words ending in other consonants are stressed on the last syllable (ha-BLAR, co-MER). Accents also separate look-alike words: él (he) vs el (the), tú (you) vs tu (your), sí (yes) vs si (if).
+</Text>
+<Table
+columns={["Practice", "Answer key"]}
+rows={[
+["1. How is the h in hola pronounced?", "It is silent: OH-lah."],
+["2. Which syllable is stressed in hablar?", "The last: ha-BLAR."],
+["3. Which syllable is stressed in teléfono?", "The accented one: te-LÉ-fo-no."],
+["4. What is the difference between pero and perro?", "pero = but (tapped r); perro = dog (rolled rr)."],
+["5. Spell your name using Spanish letter names.", "Example: S-I-M-O-N = ese, i, eme, o, ene."],
+]}
+/>
+<Text>Speaking task: record yourself reading the alphabet and the five vowels slowly, then faster. Listen to a Rockalingua or Spanish Playground alphabet song and sing along twice.</Text>
+</Section>
+<Section heading="Unit 0.2 · Greetings, courtesy and survival phrases" collapsible>
+<Text>From the video: Useful Greetings &amp; Farewells (40:50). The video lists hola, buenos días, buenas noches, ¿qué pasa?, ¿qué tal?, ¿cómo estás? → estoy bien, gracias / muchas gracias → de nada, adiós, chao, hasta la vista, hasta luego, hasta pronto, por favor, perdón.</Text>
+<Table
+columns={["Spanish", "English", "Register / note"]}
+rows={[
+["Hola", "Hi / Hello", "Any time"],
+["Buenos días", "Good morning", "Until about noon"],
+["Buenas tardes", "Good afternoon", "Added; noon to evening"],
+["Buenas noches", "Good evening / Good night", "Evening, or when going to bed"],
+["¿Cómo estás?", "How are you?", "Informal (tú)"],
+["¿Cómo está usted?", "How are you?", "Added; formal (usted)"],
+["¿Qué tal?", "How's it going?", "Casual"],
+["¿Qué pasa?", "What's up?", "Casual"],
+["(Muy) bien, gracias. ¿Y tú?", "(Very) well, thanks. And you?", "Standard answer"],
+["Mucho gusto", "Nice to meet you", "Added"],
+["Me llamo Simon. / Soy Simon.", "My name is Simon. / I'm Simon.", "Both correct"],
+["¿Cómo te llamas?", "What's your name?", "Informal"],
+["Por favor", "Please", "All registers"],
+["Gracias / Muchas gracias", "Thanks / Thank you very much", "All registers"],
+["De nada", "You're welcome", "All registers"],
+["Perdón / Disculpe", "Sorry / Excuse me", "Disculpe is added; formal"],
+["No entiendo", "I don't understand", "Added; survival"],
+["Más despacio, por favor", "More slowly, please", "Added; survival"],
+["¿Cómo se dice … en español?", "How do you say … in Spanish?", "Added; survival"],
+["Adiós / Chao", "Goodbye / Bye", "Casual to neutral"],
+["Hasta luego / Hasta pronto", "See you later / See you soon", "Neutral"],
+]}
+/>
+<Text>
+Mini-dialogue (Added): — Hola, buenos días. ¿Cómo estás? — Muy bien, gracias. ¿Y tú? — Bien. ¿Cómo te llamas? — Me llamo Simon. ¿Y tú? — Me llamo Ana. Mucho gusto. — Mucho gusto. Hasta luego. — Adiós.
+</Text>
+<Table
+columns={["Practice", "Answer key"]}
+rows={[
+["1. Greet someone at 8 a.m.", "Buenos días."],
+["2. Reply to \"Gracias\".", "De nada."],
+["3. Ask a friend's name.", "¿Cómo te llamas?"],
+["4. Say you don't understand and ask for slower speech.", "No entiendo. Más despacio, por favor."],
+["5. Ask a stranger (formal) how they are.", "¿Cómo está usted?"],
+["6. Say goodbye in two different ways.", "Adiós. / Hasta luego. (also chao, hasta pronto)"],
+]}
+/>
+<Text>Speaking task: act out the mini-dialogue twice, once as Simon and once as Ana. Then change the names and the time of day. Listening: a Coffee Break Spanish or Dreaming Spanish superbeginner video on greetings.</Text>
+</Section>
+<Section heading="Unit 0.3 · Numbers, days, months, dates and time" collapsible>
+<Text>From the video: Spanish Fundamentals (1:04), sections on days, months, seasons, time words and numbers. The video explains that 21 to 29 are written as one word (veintiuno, veintidós) and that from 31 on you use y (treinta y uno).</Text>
+<Table
+columns={["Number", "Spanish", "Number", "Spanish"]}
+rows={[
+["0", "cero", "11", "once"],
+["1", "uno", "12", "doce"],
+["2", "dos", "13", "trece"],
+["3", "tres", "14", "catorce"],
+["4", "cuatro", "15", "quince"],
+["5", "cinco", "16", "dieciséis"],
+["6", "seis", "17", "diecisiete"],
+["7", "siete", "18", "dieciocho"],
+["8", "ocho", "19", "diecinueve"],
+["9", "nueve", "20", "veinte"],
+["10", "diez", "21", "veintiuno"],
+["30", "treinta", "40 / 50", "cuarenta / cincuenta"],
+["60 / 70", "sesenta / setenta", "80 / 90", "ochenta / noventa"],
+["100", "cien", "1,000", "mil"],
+]}
+/>
+<Table
+columns={["Days (días)", "Months (meses)", "Seasons / time words"]}
+rows={[
+["lunes = Monday", "enero = January", "la primavera = spring"],
+["martes = Tuesday", "febrero = February", "el verano = summer"],
+["miércoles = Wednesday", "marzo = March", "el otoño = autumn"],
+["jueves = Thursday", "abril = April", "el invierno = winter"],
+["viernes = Friday", "mayo = May", "hoy = today"],
+["sábado = Saturday", "junio = June", "ayer = yesterday"],
+["domingo = Sunday", "julio = July", "mañana = tomorrow / morning"],
+["", "agosto = August", "la semana = week"],
+["", "septiembre = September", "el mes = month"],
+["", "octubre = October", "el año = year"],
+["", "noviembre = November", "la hora = hour"],
+["", "diciembre = December", "el minuto = minute"],
+]}
+/>
+<Text>
+Days and months are not capitalized in Spanish. Dates: el cinco de mayo = May 5. Telling time uses ser (From the video, ser chapter 18:54): Es la una (It's 1:00), Son las dos (It's 2:00), Son las tres y media (It's 3:30).
+</Text>
+<Table
+columns={["Practice", "Answer key"]}
+rows={[
+["1. Write 16, 22 and 35 in Spanish.", "dieciséis, veintidós, treinta y cinco"],
+["2. What day comes after jueves?", "viernes"],
+["3. Say \"It's 4:00.\"", "Son las cuatro."],
+["4. Say \"It's 1:00.\"", "Es la una."],
+["5. Say \"September 16\".", "el dieciséis de septiembre"],
+["6. Translate: yesterday, today, tomorrow.", "ayer, hoy, mañana"],
+]}
+/>
+<Text>Speaking task: say your phone number digit by digit in Spanish, then today's date and the time on the clock right now. Listening: a Rockalingua numbers song.</Text>
+</Section>
+<Section heading="Unit 0.4 · First sentences: pronouns, word order and questions" collapsible>
+<Text>
+From the video: Spanish Fundamentals (1:04) pronouns and question words. The video recommends focusing on yo, tú, él/ella and nosotros, and says vosotros is rarely used in conversation in Latin America.
+</Text>
+<Table
+columns={["Pronoun", "English", "Note"]}
+rows={[
+["yo", "I", "Not capitalized in Spanish"],
+["tú", "you (informal)", "Accent; tu without accent = your"],
+["usted (Ud.)", "you (formal)", "Uses the él/ella verb form"],
+["él / ella", "he / she", ""],
+["nosotros / nosotras", "we", "-as when all female"],
+["ustedes (Uds.)", "you all", "The plural you in Latin America and Mexico"],
+["vosotros / vosotras", "you all (Spain)", "Recognize it; not a focus here"],
+["ellos / ellas", "they", ""],
+]}
+/>
+<Table
+columns={["Question word", "English"]}
+rows={[
+["¿qué?", "what?"],
+["¿quién? / ¿quiénes?", "who? / who? (plural)"],
+["¿dónde?", "where?"],
+["¿cuándo?", "when?"],
+["¿por qué?", "why?"],
+["porque", "because (no accent, one word)"],
+["¿cómo?", "how?"],
+["¿cuál? / ¿cuáles?", "which?"],
+["¿cuánto? / ¿cuánta? / ¿cuántos? / ¿cuántas?", "how much? / how many?"],
+]}
+/>
+<Text>
+Basic sentence (Added): subject + verb (+ object), like English: Yo hablo español = I speak Spanish. Subject pronouns are often dropped because the verb ending shows who: Hablo español. Negatives put no before the verb: No hablo francés. Questions can just use rising intonation: ¿Hablas español? Written questions open with ¿ and close with ?.
+</Text>
+<Table
+columns={["Small connectors (From the video)", "English"]}
+rows={[
+["y", "and"],
+["o", "or"],
+["pero", "but"],
+["porque", "because"],
+["con", "with"],
+["de", "of / from"],
+["en", "in / on"],
+["a", "to"],
+["también", "also"],
+["muy", "very"],
+]}
+/>
+<Table
+columns={["Practice", "Answer key"]}
+rows={[
+["1. Turn \"Hablas español\" into a written question.", "¿Hablas español?"],
+["2. Make \"Yo hablo francés\" negative.", "Yo no hablo francés."],
+["3. Which plural you do people use in Mexico?", "ustedes"],
+["4. Translate: Why? Because.", "¿Por qué? Porque."],
+["5. Translate: I speak Spanish and English.", "Hablo español e inglés. (y becomes e before an i- sound)"],
+]}
+/>
+<Text>Speaking task: introduce yourself in four sentences: name, where you are from, what you speak, and one thing you like. Keep it simple; you will improve it in Stage 1.</Text>
+</Section>
+<Section heading="Stage 0 check · Ready for Stage 1?" collapsible>
+<BulletList
+items={[
+"You can read new Spanish words aloud without guessing at sounds.",
+"You can greet, introduce yourself and say goodbye without looking.",
+"You can count to 100, say the days and months, and tell the time on the hour.",
+"You know the subject pronouns and the question words, and can make a sentence negative or a question.",
+]}
+/>
+</Section>
+</Section>
+<Section id="stage-1" heading="Stage 1 · A1 Beginner">
+<Text>Six units. Here the video becomes the backbone: present tense, articles, ser and estar, adjectives, and the key verbs poder, ir and tener.</Text>
+<Section heading="Unit 1.1 · Nouns, gender, articles, al and del" collapsible>
+<Text>From the video: Articles (16:23) and "al" &amp; "del" (59:03). Added: vocabulary themes for home, food and family.</Text>
+<Text>
+Every Spanish noun is masculine or feminine. Nouns ending in -o are usually masculine (el libro), nouns ending in -a are usually feminine (la casa). Articles agree with the noun.
+</Text>
+<Table
+columns={["", "Masculine", "Feminine"]}
+rows={[
+["the (singular)", "el libro = the book", "la casa = the house"],
+["the (plural)", "los libros = the books", "las casas = the houses"],
+["a / an", "un libro = a book", "una casa = a house"],
+["some", "unos libros = some books", "unas casas = some houses"],
+]}
+/>
+<BulletList
+items={[
+"Usually feminine endings: -ción (la acción), -dad (la ciudad, la universidad), -tad.",
+"Feminine even though they end in -e: la clase, la carne, la noche.",
+"Masculine even though they end in -a: el día, el mapa, el problema, el programa (many Greek-origin -ma words), el agua (uses el for sound, but is feminine: el agua fría).",
+"al = a + el (to the), del = de + el (of/from the). Only with masculine el: Voy al baño, but Voy a la tienda.",
+]}
+/>
+<Table
+columns={["Family", "Home", "Food"]}
+rows={[
+["la madre / la mamá = mother / mom", "la casa = house", "el agua = water"],
+["el padre / el papá = father / dad", "el apartamento / departamento = apartment", "el pan = bread"],
+["el hermano / la hermana = brother / sister", "la cocina = kitchen", "el café = coffee"],
+["el hijo / la hija = son / daughter", "el baño = bathroom", "la leche = milk"],
+["el abuelo / la abuela = grandfather / grandmother", "la mesa = table", "la fruta = fruit"],
+["el esposo / la esposa = husband / wife", "la puerta = door", "el arroz = rice"],
+["los padres = parents", "la ventana = window", "la carne = meat"],
+]}
+/>
+<Table
+columns={["Practice", "Answer key"]}
+rows={[
+["1. el or la: ___ problema", "el problema"],
+["2. el or la: ___ ciudad", "la ciudad"],
+["3. Plural of la casa", "las casas"],
+["4. Translate: I'm going to the bathroom.", "Voy al baño."],
+["5. Translate: the book of the teacher (male)", "el libro del profesor"],
+["6. Translate: some apples", "unas manzanas"],
+]}
+/>
+<Text>Speaking task: look around your room and name five objects with their article (la mesa, el libro…). Listening: a Spanish Playground song about family or colors.</Text>
+</Section>
+<Section heading="Unit 1.2 · Ser and describing who you are" collapsible>
+<Text>
+From the video: The Verb "Ser" (18:54). The video frames ser as the verb for "factual statements": name, nationality and origin, occupation, physical traits, generalizations, where and when events happen, and time and date.
+</Text>
+<Table
+columns={["Pronoun", "ser", "Example"]}
+rows={[
+["yo", "soy", "Soy Simon. = I'm Simon."],
+["tú", "eres", "¿Eres de México? = Are you from Mexico?"],
+["él / ella / usted", "es", "Ella es profesora. = She is a teacher."],
+["nosotros/as", "somos", "Somos amigos. = We are friends."],
+["ustedes / ellos / ellas", "son", "Ellos son estudiantes. = They are students."],
+]}
+/>
+<BulletList
+items={[
+"Occupation without un/una: Él es profesor (not un profesor), unless there is an adjective: Él es un buen profesor.",
+"Origin: Soy de Estados Unidos.",
+"Events: La fiesta es en el club. La fiesta es a las seis.",
+"Time: Es la una. / Son las dos.",
+]}
+/>
+<Table
+columns={["Nationalities (Added)", "Professions (Added)"]}
+rows={[
+["estadounidense = American", "profesor / profesora = teacher"],
+["mexicano/a = Mexican", "médico / médica = doctor"],
+["canadiense = Canadian", "ingeniero/a = engineer"],
+["español / española = Spanish", "estudiante = student"],
+]}
+/>
+<Table
+columns={["Practice", "Answer key"]}
+rows={[
+["1. Yo ___ Simon.", "soy"],
+["2. Nosotros ___ de Texas.", "somos"],
+["3. Ellas ___ mexicanas.", "son"],
+["4. Translate: She is a doctor.", "Ella es médica."],
+["5. Translate: The party is at 8.", "La fiesta es a las ocho."],
+]}
+/>
+<Text>Speaking task: introduce yourself with ser: name, nationality, job or studies, and one trait (Soy alto / Soy simpático). Record it.</Text>
+</Section>
+<Section heading="Unit 1.3 · Present tense: regular verbs" collapsible>
+<Text>
+From the video: Conjugating Verbs (Present) (10:32). The video calls conjugation "the primary fundamental of Spanish": drop the infinitive ending (-ar, -er, -ir) and add the ending for the pronoun.
+</Text>
+<Table
+columns={["Pronoun", "-ar: hablar (to speak)", "-er: comer (to eat)", "-ir: vivir (to live)"]}
+rows={[
+["yo", "hablo", "como", "vivo"],
+["tú", "hablas", "comes", "vives"],
+["él / ella / usted", "habla", "come", "vive"],
+["nosotros/as", "hablamos", "comemos", "vivimos"],
+["ustedes / ellos / ellas", "hablan", "comen", "viven"],
+]}
+/>
+<Text>
+The present tense covers "I speak", "I do speak" and "I am speaking". Useful regular verbs: trabajar (to work), estudiar (to study), comprar (to buy), escuchar (to listen), mirar (to watch), cocinar (to cook), beber (to drink), leer (to read), escribir (to write), aprender (to learn), abrir (to open).
+</Text>
+<Table
+columns={["Practice", "Answer key"]}
+rows={[
+["1. Yo (trabajar) en una oficina.", "trabajo"],
+["2. Tú (comer) tacos.", "comes"],
+["3. Nosotros (vivir) en Chicago.", "vivimos"],
+["4. Ellos (estudiar) español.", "estudian"],
+["5. Translate: She reads a book.", "Ella lee un libro."],
+["6. Translate: We don't watch TV.", "No miramos la televisión."],
+]}
+/>
+<Text>Speaking task: describe your daily routine in five present-tense sentences (Trabajo a las nueve. Como a la una…). Drill verbs at Conjuguemos.</Text>
+</Section>
+<Section heading="Unit 1.4 · Estar and the present progressive" collapsible>
+<Text>
+From the video: The Verb "Estar" (26:08) and The Present Progressive (23:19). The video sums up estar as things "happening right now": actions in progress, location, and conditions or emotions.
+</Text>
+<Table
+columns={["Pronoun", "estar", "Example"]}
+rows={[
+["yo", "estoy", "Estoy bien. = I'm well."],
+["tú", "estás", "¿Dónde estás? = Where are you?"],
+["él / ella / usted", "está", "Está en casa. = He/She is at home."],
+["nosotros/as", "estamos", "Estamos cansados. = We're tired."],
+["ustedes / ellos / ellas", "están", "Están ocupados. = They're busy."],
+]}
+/>
+<Table
+columns={["Use ser for…", "Use estar for…"]}
+rows={[
+["Identity, origin: Soy Simon.", "Location: Estoy en casa."],
+["Lasting traits: Ella es alta.", "Feelings and states: Ella está triste."],
+["Profession: Es médico.", "Actions in progress: Está cocinando."],
+["Time and dates: Es lunes.", "Results of change: La puerta está abierta."],
+]}
+/>
+<Text>
+Present progressive = estar + gerund. -ar → -ando (hablando), -er/-ir → -iendo (comiendo, viviendo). Irregular gerunds: leer → leyendo, dormir → durmiendo, decir → diciendo. Example: Estoy estudiando español. = I'm studying Spanish.
+</Text>
+<Table
+columns={["Location words (Added)", "English"]}
+rows={[
+["aquí / allá", "here / over there"],
+["cerca de / lejos de", "near / far from"],
+["al lado de", "next to"],
+["delante de / detrás de", "in front of / behind"],
+["encima de / debajo de", "on top of / under"],
+]}
+/>
+<Table
+columns={["Practice", "Answer key"]}
+rows={[
+["1. Yo ___ cansado.", "estoy"],
+["2. La fiesta ___ en mi casa. (event)", "es"],
+["3. Gerund of leer", "leyendo"],
+["4. Translate: We are eating.", "Estamos comiendo."],
+["5. Ser or estar: Mi hermano ___ alto.", "es"],
+["6. Ser or estar: Mi hermano ___ enfermo hoy.", "está"],
+]}
+/>
+<Text>Speaking task: answer ¿Dónde estás? and ¿Qué estás haciendo? in full sentences. Song: Café Tacvba – "Eres" to hear ser in use.</Text>
+</Section>
+<Section heading="Unit 1.5 · Adjectives: descriptive, possessive, demonstrative" collapsible>
+<Text>From the video: Descriptive Adjectives (32:28), Possessive Adjectives (35:52), Demonstrative Adjectives (38:32). Key rule from the video: adjectives usually come after the noun (el chico inteligente = the smart boy).</Text>
+<Table
+columns={["Type", "Forms", "Example"]}
+rows={[
+["Descriptive", "Agree in gender and number: alto, alta, altos, altas; inteligente, inteligentes", "Las casas son bonitas."],
+["Possessive", "mi(s), tu(s), su(s), nuestro/a(s)", "mi carro, mis libros, nuestra casa"],
+["Demonstrative (this/these)", "este, esta, estos, estas; neuter esto", "este libro, ¿Qué es esto?"],
+["Demonstrative (that/those)", "ese, esa, esos, esas; neuter eso", "esa mesa"],
+["Demonstrative (that over there)", "aquel, aquella, aquellos, aquellas", "aquella montaña"],
+]}
+/>
+<Text>Su can mean his, her, its, your (formal) or their. Add de + person to be clear: el carro de Juan. Our: nuestro agrees with the noun: nuestro carro, nuestra casa.</Text>
+<Table
+columns={["Common adjectives (Added)", "English"]}
+rows={[
+["grande / pequeño", "big / small"],
+["bueno / malo", "good / bad"],
+["nuevo / viejo", "new / old"],
+["bonito / feo", "pretty / ugly"],
+["fácil / difícil", "easy / difficult"],
+["caro / barato", "expensive / cheap"],
+]}
+/>
+<Table
+columns={["Practice", "Answer key"]}
+rows={[
+["1. the red house", "la casa roja"],
+["2. my sisters", "mis hermanas"],
+["3. these books", "estos libros"],
+["4. that (over there) mountain", "aquella montaña"],
+["5. Translate: Our house is big.", "Nuestra casa es grande."],
+["6. Translate: What is this?", "¿Qué es esto?"],
+]}
+/>
+<Text>Speaking task: describe a family member or friend with three adjectives and one possessive (Mi hermana es alta y simpática).</Text>
+</Section>
+<Section heading="Unit 1.6 · Poder, ir and tener, and daily life" collapsible>
+<Text>From the video: Poder (43:53), Ir (47:03), Tener (52:38).</Text>
+<Table
+columns={["Pronoun", "poder (can)", "ir (to go)", "tener (to have)"]}
+rows={[
+["yo", "puedo", "voy", "tengo"],
+["tú", "puedes", "vas", "tienes"],
+["él / ella / usted", "puede", "va", "tiene"],
+["nosotros/as", "podemos", "vamos", "tenemos"],
+["ustedes / ellos / ellas", "pueden", "van", "tienen"],
+]}
+/>
+<BulletList
+items={[
+"poder + infinitive: ¿Puedes ayudarme? = Can you help me?",
+"ir a + place: Voy al trabajo. = I'm going to work.",
+"ir a + infinitive = near future (video tip): Voy a estudiar. = I'm going to study.",
+"tener que + infinitive = have to: Tengo que trabajar. = I have to work.",
+"tener expressions: Tengo 30 años (I'm 30), Tengo hambre (I'm hungry), Tengo sed (I'm thirsty), Tengo frío / calor (I'm cold / hot), Tengo sueño (I'm sleepy), Tengo miedo (I'm afraid), Tengo prisa (I'm in a hurry).",
+]}
+/>
+<Table
+columns={["Survival phrases (Added)", "English"]}
+rows={[
+["¿Cuánto cuesta?", "How much does it cost?"],
+["Quisiera… / Me da…", "I would like… / Give me…"],
+["La cuenta, por favor.", "The check, please."],
+["¿Dónde está el baño?", "Where is the bathroom?"],
+["¿Me puede ayudar?", "Can you help me?"],
+["¿A qué hora…?", "At what time…?"],
+]}
+/>
+<Table
+columns={["Practice", "Answer key"]}
+rows={[
+["1. Yo (poder) hablar español.", "puedo"],
+["2. Translate: We are going to eat.", "Vamos a comer."],
+["3. Translate: I have to work tomorrow.", "Tengo que trabajar mañana."],
+["4. Translate: I'm hungry.", "Tengo hambre."],
+["5. Translate: She is 25 years old.", "Ella tiene veinticinco años."],
+["6. Translate: They go to the store.", "Van a la tienda."],
+]}
+/>
+<Text>Speaking and listening task: role-play ordering food at a taquería (Buenas tardes. Quisiera dos tacos, por favor. ¿Cuánto cuesta? Gracias.). Watch a Dreaming Spanish beginner video about food.</Text>
+</Section>
+<Section heading="Stage 1 check · Ready for Stage 2?" collapsible>
+<BulletList
+items={[
+"You can conjugate regular -ar/-er/-ir verbs and the irregulars ser, estar, ir, tener and poder in the present.",
+"You choose ser vs estar correctly most of the time.",
+"You can talk for one minute about yourself, your family and your routine.",
+"You can handle a simple purchase or restaurant order.",
+]}
+/>
+</Section>
+</Section>
+<Section id="stage-2" heading="Stage 2 · A2 Elementary">
+<Text>Six units: pronouns that replace nouns, gustar, irregular verbs, saber vs conocer, the preterite (simple past) and reflexive verbs.</Text>
+<Section heading="Unit 2.1 · Object pronouns and pronouns after prepositions" collapsible>
+<Text>From the video: Prepositional Pronouns (1:00:34), Direct Object Pronouns (1:03:26), Indirect Object Pronouns (1:09:18), Combining DOPs &amp; IOPs (1:16:10).</Text>
+<Table
+columns={["Person", "After preposition", "Direct object", "Indirect object"]}
+rows={[
+["I / me", "mí (conmigo = with me)", "me", "me"],
+["you", "ti (contigo = with you)", "te", "te"],
+["him / it (m.)", "él", "lo", "le"],
+["her / it (f.)", "ella", "la", "le"],
+["you (formal)", "usted", "lo / la", "le"],
+["us", "nosotros/as", "nos", "nos"],
+["them / you all", "ellos / ellas / ustedes", "los / las", "les"],
+]}
+/>
+<BulletList
+items={[
+"Pronouns go before a conjugated verb: Lo compro. = I buy it.",
+"They can attach to an infinitive or gerund: Voy a comprarlo. = Estoy comprándolo. (Add an accent to keep the stress.)",
+"Indirect before direct: Te lo doy. = I give it to you.",
+"le/les + lo/la/los/las → se lo, se la…: Se lo doy. = I give it to him/her/them. Clarify with a él / a ella / a ellos.",
+"After prepositions: para mí, para ti, con él. Only conmigo and contigo are special forms.",
+]}
+/>
+<Table
+columns={["Practice", "Answer key"]}
+rows={[
+["1. Replace: Compro el libro.", "Lo compro."],
+["2. Replace: Veo a María.", "La veo."],
+["3. Translate: I give you the book. (use pronouns)", "Te lo doy."],
+["4. Translate: She gives it (m.) to them.", "Ella se lo da."],
+["5. Translate: This gift is for me.", "Este regalo es para mí."],
+["6. Translate: Do you want to go with me?", "¿Quieres ir conmigo?"],
+]}
+/>
+<Text>Speaking task: pick five objects near you and make sentences replacing them with lo/la (Lo uso mucho. La necesito.).</Text>
+</Section>
+<Section heading="Unit 2.2 · Gustar and similar verbs" collapsible>
+<Text>
+From the video: The Verb "Gustar" (1:23:54). The video explains gustar as "to be pleasing": Me gusta el café literally works like "Coffee is pleasing to me."
+</Text>
+<Table
+columns={["Pronoun", "Singular thing / verb", "Plural things"]}
+rows={[
+["to me", "me gusta", "me gustan"],
+["to you", "te gusta", "te gustan"],
+["to him/her/you (formal)", "le gusta", "le gustan"],
+["to us", "nos gusta", "nos gustan"],
+["to them / you all", "les gusta", "les gustan"],
+]}
+/>
+<BulletList
+items={[
+"Me gusta el café. = I like coffee. Me gustan los tacos. = I like tacos.",
+"Me gusta bailar. = I like to dance. (infinitive → gusta)",
+"Clarify le/les: A Juan le gusta el fútbol. A ellos les gusta la música.",
+"Same pattern: encantar (to love), interesar (to interest), molestar (to bother), doler (to hurt): Me duele la cabeza. = My head hurts.",
+]}
+/>
+<Table
+columns={["Practice", "Answer key"]}
+rows={[
+["1. Me ___ los perros.", "gustan"],
+["2. ¿Te ___ cocinar?", "gusta"],
+["3. Translate: We like Mexican food.", "Nos gusta la comida mexicana."],
+["4. Translate: She loves music. (encantar)", "Le encanta la música."],
+["5. Translate: I don't like coffee.", "No me gusta el café."],
+]}
+/>
+<Text>Speaking task: say three things you like and two you don't, and ask someone else the same (¿Qué te gusta hacer?). Song: search for Manu Chao's "Me Gustas Tú" on LyricsTraining and fill in the gustar forms.</Text>
+</Section>
+<Section heading="Unit 2.3 · Irregular yo forms and stem-changing verbs" collapsible>
+<Text>From the video: Irregular "Yo" Verbs (1:29:48) and Stem-Changing Verbs (1:32:59), with the corrections noted above.</Text>
+<Table
+columns={["Verb", "yo form", "Rest is regular?"]}
+rows={[
+["hacer (to do/make)", "hago", "yes"],
+["poner (to put)", "pongo", "yes"],
+["salir (to leave/go out)", "salgo", "yes"],
+["traer (to bring)", "traigo", "yes"],
+["conocer (to know)", "conozco", "yes"],
+["saber (to know)", "sé", "yes"],
+["dar (to give)", "doy", "mostly"],
+["ver (to see)", "veo", "yes"],
+["conducir (to drive)", "conduzco", "yes"],
+]}
+/>
+<Table
+columns={["Stem change", "Example verb", "yo", "tú", "él", "nosotros", "ellos"]}
+rows={[
+["e → ie", "pensar (to think)", "pienso", "piensas", "piensa", "pensamos", "piensan"],
+["e → ie", "querer (to want)", "quiero", "quieres", "quiere", "queremos", "quieren"],
+["o → ue", "poder (can)", "puedo", "puedes", "puede", "podemos", "pueden"],
+["o → ue", "dormir (to sleep)", "duermo", "duermes", "duerme", "dormimos", "duermen"],
+["e → i", "pedir (to ask for)", "pido", "pides", "pide", "pedimos", "piden"],
+["u → ue", "jugar (to play)", "juego", "juegas", "juega", "jugamos", "juegan"],
+]}
+/>
+<Text>The change happens in the "boot": yo, tú, él and ellos. Nosotros (and vosotros) keep the original stem. Common boot verbs: empezar (empiezo), entender (entiendo), preferir (prefiero), volver (vuelvo), encontrar (encuentro), recordar (recuerdo), cerrar (cierro), dormir (duermo).</Text>
+<Table
+columns={["Practice", "Answer key"]}
+rows={[
+["1. Yo (hacer) la tarea.", "hago"],
+["2. Yo (querer) un café.", "quiero"],
+["3. Nosotros (poder) ir.", "podemos"],
+["4. Ella (dormir) mucho.", "duerme"],
+["5. Yo (pedir) tacos.", "pido"],
+["6. Translate: I go out on Fridays.", "Salgo los viernes."],
+]}
+/>
+<Text>Speaking task: say what you want, prefer and can do this weekend using quiero, prefiero and puedo.</Text>
+</Section>
+<Section heading="Unit 2.4 · Saber vs conocer" collapsible>
+<Text>
+From the video: Saber (1:36:52) and Conocer (1:39:51). The video treats saber as knowing facts or knowing how to do something, and conocer as being familiar or acquainted with people, places and things.
+</Text>
+<Table
+columns={["Pronoun", "saber", "conocer"]}
+rows={[
+["yo", "sé", "conozco"],
+["tú", "sabes", "conoces"],
+["él / ella / usted", "sabe", "conoce"],
+["nosotros/as", "sabemos", "conocemos"],
+["ustedes / ellos / ellas", "saben", "conocen"],
+]}
+/>
+<BulletList
+items={[
+"Sé nadar. = I know how to swim. (saber + infinitive)",
+"¿Sabes qué hora es? = Do you know what time it is?",
+"¿Conoces a Juan? = Do you know Juan? (personal a before people)",
+"Conozco la Ciudad de México. = I know (I'm familiar with) Mexico City.",
+]}
+/>
+<Table
+columns={["Practice", "Answer key"]}
+rows={[
+["1. Yo (saber) cocinar.", "sé"],
+["2. ¿(conocer, tú) a mi hermana?", "Conoces"],
+["3. Translate: We know the answer.", "Sabemos la respuesta."],
+["4. Translate: I know Mexico.", "Conozco México."],
+]}
+/>
+<Text>Speaking task: say three things you know how to do (Sé cocinar, sé manejar…) and two places or people you know.</Text>
+</Section>
+<Section heading="Unit 2.5 · The preterite (simple past)" collapsible>
+<Text>From the video: Past Tense for Regular Verbs (1:43:05), Past Tense of Ser and Ir (1:48:08), Irregular Verbs in the Past Parts 1 and 2 (1:54:32, 2:01:56).</Text>
+<Table
+columns={["Pronoun", "-ar: hablar", "-er/-ir: comer, vivir"]}
+rows={[
+["yo", "hablé", "comí, viví"],
+["tú", "hablaste", "comiste, viviste"],
+["él / ella / usted", "habló", "comió, vivió"],
+["nosotros/as", "hablamos", "comimos, vivimos"],
+["ustedes / ellos / ellas", "hablaron", "comieron, vivieron"],
+]}
+/>
+<Text>Use the preterite for completed actions with a clear beginning or end: Ayer comí tacos. Time words: ayer (yesterday), anoche (last night), la semana pasada (last week), el año pasado (last year).</Text>
+<Table
+columns={["Irregular", "yo", "tú", "él", "nosotros", "ellos"]}
+rows={[
+["ser / ir", "fui", "fuiste", "fue", "fuimos", "fueron"],
+["tener", "tuve", "tuviste", "tuvo", "tuvimos", "tuvieron"],
+["estar", "estuve", "estuviste", "estuvo", "estuvimos", "estuvieron"],
+["hacer", "hice", "hiciste", "hizo", "hicimos", "hicieron"],
+["decir", "dije", "dijiste", "dijo", "dijimos", "dijeron"],
+["poder", "pude", "pudiste", "pudo", "pudimos", "pudieron"],
+["poner", "puse", "pusiste", "puso", "pusimos", "pusieron"],
+["venir", "vine", "viniste", "vino", "vinimos", "vinieron"],
+["querer", "quise", "quisiste", "quiso", "quisimos", "quisieron"],
+["saber", "supe", "supiste", "supo", "supimos", "supieron"],
+["ver", "vi", "viste", "vio", "vimos", "vieron"],
+["dar", "di", "diste", "dio", "dimos", "dieron"],
+["traer", "traje", "trajiste", "trajo", "trajimos", "trajeron"],
+["conducir", "conduje", "condujiste", "condujo", "condujimos", "condujeron"],
+]}
+/>
+<BulletList
+items={[
+"Video tip: ser and ir share the same preterite forms; if a is right after it (fui a…), it is ir.",
+"Spelling changes in the yo form: buscar → busqué, llegar → llegué, empezar → empecé.",
+"Stem-changing -ir verbs change in él/ellos: dormir → durmió, durmieron; pedir → pidió, pidieron.",
+]}
+/>
+<Table
+columns={["Practice", "Answer key"]}
+rows={[
+["1. Ayer yo (hablar) con Ana.", "hablé"],
+["2. Ellos (comer) en un restaurante.", "comieron"],
+["3. Yo (ir) al cine el sábado.", "fui"],
+["4. ¿Qué (hacer, tú) ayer?", "hiciste"],
+["5. Translate: We had a party.", "Tuvimos una fiesta."],
+["6. Translate: She told me the truth.", "Ella me dijo la verdad."],
+]}
+/>
+<Text>Speaking and listening task: tell what you did yesterday in five preterite sentences. Then watch one episode of Extr@ en español with Spanish subtitles and note every past-tense verb you hear.</Text>
+</Section>
+<Section heading="Unit 2.6 · Reflexive verbs and daily routine" collapsible>
+<Text>From the video: Reflexive Verbs (2:09:40) and Reciprocal Reflexive Verbs (2:15:49). Reflexive pronouns: me, te, se, nos, se.</Text>
+<Table
+columns={["Reflexive verb", "English", "Example"]}
+rows={[
+["levantarse", "to get up", "Me levanto a las siete."],
+["despertarse", "to wake up", "Me despierto temprano."],
+["ducharse / bañarse", "to shower / bathe", "Me ducho por la mañana."],
+["lavarse", "to wash oneself", "Me lavo las manos."],
+["vestirse", "to get dressed", "Me visto rápido."],
+["peinarse", "to comb one's hair", "Me peino."],
+["acostarse", "to go to bed", "Me acuesto a las once."],
+["dormirse", "to fall asleep", "Me dormí tarde."],
+["sentarse", "to sit down", "Me siento aquí."],
+["irse", "to leave / go away", "Me voy."],
+["llamarse", "to be called", "Me llamo Simon."],
+]}
+/>
+<Text>Reciprocal (each other), from the video: Nos ayudamos. = We help each other. Se saludaron. = They greeted each other. Pronoun placement is like object pronouns: Me voy a levantar. / Voy a levantarme.</Text>
+<Table
+columns={["Practice", "Answer key"]}
+rows={[
+["1. Yo (levantarse) a las seis.", "Me levanto"],
+["2. ¿Cómo (llamarse, tú)?", "te llamas"],
+["3. Translate: They go to bed late.", "Se acuestan tarde."],
+["4. Translate: We see each other every day.", "Nos vemos todos los días."],
+["5. Translate: I'm going to take a shower.", "Voy a ducharme. / Me voy a duchar."],
+]}
+/>
+<Text>Speaking task: describe your morning routine with five reflexive verbs, in the present, then repeat it in the preterite for yesterday.</Text>
+</Section>
+<Section heading="Stage 2 check · Ready for Stage 3?" collapsible>
+<BulletList
+items={[
+"You can tell what you did yesterday or last weekend using the preterite, including common irregulars.",
+"You use object pronouns (lo, la, le, se lo) without stopping to think.",
+"You can talk about likes with gustar and describe your routine with reflexive verbs.",
+"You can understand the main idea of a slow learner podcast episode (Simple Stories in Spanish, Coffee Break Spanish).",
+]}
+/>
+</Section>
+</Section>
+<Section id="stage-3" heading="Stage 3 · B1 Intermediate">
+<Text>Six units on the imperfect, por vs para, comparisons, negatives, commands and the perfect tenses. The Mexican Spanish track starts alongside this stage.</Text>
+<Section heading="Unit 3.1 · The imperfect and preterite vs imperfect" collapsible>
+<Text>From the video: Imperfect Tense (2:18:31). The video explains the imperfect as "used to" or "was/were …-ing", and notes it has only three irregular verbs.</Text>
+<Table
+columns={["Pronoun", "-ar: hablar", "-er/-ir: comer, vivir"]}
+rows={[
+["yo", "hablaba", "comía, vivía"],
+["tú", "hablabas", "comías, vivías"],
+["él / ella / usted", "hablaba", "comía, vivía"],
+["nosotros/as", "hablábamos", "comíamos, vivíamos"],
+["ustedes / ellos / ellas", "hablaban", "comían, vivían"],
+]}
+/>
+<Table
+columns={["Irregular", "yo", "tú", "él", "nosotros", "ellos"]}
+rows={[
+["ser", "era", "eras", "era", "éramos", "eran"],
+["ir", "iba", "ibas", "iba", "íbamos", "iban"],
+["ver", "veía", "veías", "veía", "veíamos", "veían"],
+]}
+/>
+<Table
+columns={["Preterite: completed events", "Imperfect: background, habits, ongoing"]}
+rows={[
+["Ayer fui al cine. = Yesterday I went to the movies.", "Cuando era niño, iba al cine. = When I was a kid, I used to go to the movies."],
+["Llegó a las ocho. = He arrived at 8.", "Eran las ocho. = It was 8 o'clock."],
+["Comimos tacos. = We ate tacos.", "Comíamos tacos cada domingo. = We used to eat tacos every Sunday."],
+["De repente, sonó el teléfono. = Suddenly the phone rang.", "Yo leía cuando sonó el teléfono. = I was reading when the phone rang."],
+]}
+/>
+<Text>Story pattern (Added): the imperfect sets the scene, the preterite moves the action forward. Meaning shifts: conocí = I met, conocía = I knew; supe = I found out, sabía = I knew; quise = I tried, quería = I wanted.</Text>
+<Table
+columns={["Practice", "Answer key"]}
+rows={[
+["1. Cuando (ser, yo) niño, (jugar) fútbol.", "era, jugaba"],
+["2. Ayer (llover) todo el día. (single completed day)", "llovió"],
+["3. Nosotros (ir) a la playa cada verano.", "íbamos"],
+["4. Translate: I was eating when you called.", "Estaba comiendo cuando llamaste. / Comía cuando llamaste."],
+["5. Translate: She was tall and had brown hair. (description)", "Era alta y tenía el pelo café."],
+]}
+/>
+<Text>Speaking task: describe your childhood: where you lived, what you used to do, one specific memory. Listening: a Duolingo Spanish Podcast story; note the past tenses in the narration.</Text>
+</Section>
+<Section heading="Unit 3.2 · Por vs para and stressed possessives" collapsible>
+<Text>From the video: "Por" &amp; "Para" (2:27:59) and Stressed Possessive Adjectives (2:25:22). The video's summary: por looks back at cause, route and duration; para looks forward to purpose, destination and deadlines.</Text>
+<Table
+columns={["por", "para"]}
+rows={[
+["Cause / reason: Gracias por tu ayuda.", "Purpose / in order to: Estudio para aprender."],
+["Duration: Estudié por dos horas.", "Deadline: La tarea es para el lunes."],
+["Through / along: Caminamos por el parque.", "Destination: Salgo para México."],
+["Exchange: Pagué diez dólares por el libro.", "Recipient: Este regalo es para ti."],
+["On behalf of: Lo hice por ti.", "Opinion: Para mí, es fácil."],
+["Per: 60 km por hora", "Employment: Trabajo para una empresa."],
+]}
+/>
+<Table
+columns={["Common por phrases", "English"]}
+rows={[
+["por ejemplo", "for example"],
+["por favor", "please"],
+["por fin", "finally"],
+["por eso", "that's why"],
+["por la mañana / tarde / noche", "in the morning / afternoon / evening"],
+]}
+/>
+<Text>Stressed possessives (mine, yours…), from the video: mío/a, tuyo/a, suyo/a, nuestro/a. Este libro es mío. = This book is mine. Un amigo mío = a friend of mine.</Text>
+<Table
+columns={["Practice", "Answer key"]}
+rows={[
+["1. Gracias ___ venir.", "por"],
+["2. Estudio ___ ser médico.", "para"],
+["3. Viajamos ___ tren.", "por"],
+["4. Este café es ___ ti.", "para"],
+["5. Translate: I worked for three hours.", "Trabajé por tres horas."],
+["6. Translate: This car is mine.", "Este carro es mío."],
+]}
+/>
+<Text>Speaking task: explain why you are learning Spanish (Aprendo español porque… / para…) and name one thing you do for someone else.</Text>
+</Section>
+<Section heading="Unit 3.3 · Comparatives and superlatives" collapsible>
+<Text>From the video: Comparatives &amp; Superlatives (2:34:12). Spanish uses más (more) and menos (less) instead of adding -er/-est.</Text>
+<Table
+columns={["Pattern", "Example", "English"]}
+rows={[
+["más + adj + que", "México es más grande que Guatemala.", "bigger than"],
+["menos + adj + que", "Este libro es menos caro que ese.", "less expensive than"],
+["tan + adj + como", "Soy tan alto como mi hermano.", "as … as"],
+["tanto/a/os/as + noun + como", "Tengo tantos libros como tú.", "as many … as"],
+["el/la/los/las + más/menos + adj", "Es la ciudad más grande del país.", "the most / least"],
+]}
+/>
+<Table
+columns={["Irregular", "Comparative", "Superlative"]}
+rows={[
+["bueno (good)", "mejor (better)", "el mejor (the best)"],
+["malo (bad)", "peor (worse)", "el peor (the worst)"],
+["grande (big, for age: old)", "mayor (older)", "el mayor (the oldest)"],
+["pequeño (small, for age: young)", "menor (younger)", "el menor (the youngest)"],
+]}
+/>
+<Table
+columns={["Practice", "Answer key"]}
+rows={[
+["1. Mi perro es ___ grande ___ tu gato. (bigger than)", "más, que"],
+["2. Translate: This is the best restaurant.", "Este es el mejor restaurante."],
+["3. Translate: I have as many friends as you.", "Tengo tantos amigos como tú."],
+["4. Translate: My sister is younger than me.", "Mi hermana es menor que yo."],
+]}
+/>
+<Text>Speaking task: compare two cities you know in four sentences.</Text>
+</Section>
+<Section heading="Unit 3.4 · Negatives and indefinites" collapsible>
+<Text>From the video: How Negatives Work (2:39:27). Spanish allows double negatives: No veo nada. = I don't see anything (literally "I don't see nothing").</Text>
+<Table
+columns={["Positive", "Negative"]}
+rows={[
+["algo = something", "nada = nothing"],
+["alguien = someone", "nadie = no one"],
+["algún / alguna = some / any", "ningún / ninguna = no / none"],
+["siempre = always", "nunca / jamás = never"],
+["también = also", "tampoco = neither / not either"],
+["o… o… = either… or…", "ni… ni… = neither… nor…"],
+]}
+/>
+<BulletList
+items={[
+"If the negative word comes after the verb, put no before the verb: No conozco a nadie.",
+"If it comes before the verb, no no is needed: Nadie vino.",
+"algún/ningún drop the -o before a masculine singular noun: algún día, ningún problema.",
+]}
+/>
+<Table
+columns={["Practice", "Answer key"]}
+rows={[
+["1. Translate: I don't want anything.", "No quiero nada."],
+["2. Translate: Nobody is here.", "No hay nadie. / Nadie está aquí."],
+["3. Translate: I never drink coffee.", "Nunca tomo café. / No tomo café nunca."],
+["4. Translate: I don't have any money.", "No tengo nada de dinero. / No tengo dinero."],
+["5. Translate: Me neither.", "Yo tampoco."],
+]}
+/>
+<Text>Speaking task: answer five yes/no questions about yourself with negative words (¿Conoces a alguien famoso? — No, no conozco a nadie famoso.).</Text>
+</Section>
+<Section heading="Unit 3.5 · Commands: tú, usted, ustedes and nosotros" collapsible>
+<Text>From the video: Familiar Tú Commands (2:43:50) and Nosotros Commands (2:50:50). Added: usted and ustedes commands, which are the polite ones you will hear most in Mexico.</Text>
+<Table
+columns={["Type", "Affirmative", "Negative"]}
+rows={[
+["tú (informal)", "= él form of present: habla, come, vive", "no + present subjunctive: no hables, no comas, no vivas"],
+["usted (formal)", "present subjunctive: hable, coma, viva", "no hable, no coma, no viva"],
+["ustedes", "present subjunctive: hablen, coman, vivan", "no hablen, no coman, no vivan"],
+["nosotros (let's)", "present subjunctive: hablemos; or vamos a + inf.", "no hablemos"],
+]}
+/>
+<Text>Irregular affirmative tú commands (memorize): di (decir), haz (hacer), ve (ir), pon (poner), sal (salir), sé (ser), ten (tener), ven (venir). Example: ¡Ven aquí! = Come here! Dime. = Tell me.</Text>
+<BulletList
+items={[
+"Pronouns attach to affirmative commands: Dímelo. Siéntate. Vámonos.",
+"Pronouns go before negative commands: No me lo digas. No te sientes.",
+"Nosotros commands drop the -s before nos: sentémonos (let's sit down), vámonos (let's go).",
+"Vamos = let's go (very common); the video notes vámonos for \"let's leave / let's get going\".",
+]}
+/>
+<Table
+columns={["Practice", "Answer key"]}
+rows={[
+["1. (tú) Speak more slowly.", "Habla más despacio."],
+["2. (tú) Don't eat that.", "No comas eso."],
+["3. (usted) Please sit down.", "Siéntese, por favor."],
+["4. (nosotros) Let's go to the beach.", "Vamos a la playa."],
+["5. (tú) Tell me. (decir)", "Dime."],
+["6. (tú) Do your homework. (hacer)", "Haz tu tarea."],
+]}
+/>
+<Text>Song: Jesse &amp; Joy – "¡Corre!" Use LyricsTraining and note the tú commands.</Text>
+</Section>
+<Section heading="Unit 3.6 · Past participles and the perfect tenses" collapsible>
+<Text>From the video: Past Participles as Adjectives (2:57:26), Present Perfect (3:01:52), Past Perfect (3:06:10).</Text>
+<BulletList
+items={[
+"Participle: -ar → -ado (hablado), -er/-ir → -ido (comido, vivido).",
+"Irregular participles: abierto, cubierto, dicho, escrito, hecho, muerto, puesto, roto, visto, vuelto.",
+"As adjectives they agree: la puerta está cerrada; los libros están abiertos.",
+"Present perfect = haber (he, has, ha, hemos, han) + participle: He comido. = I have eaten.",
+"Past perfect = imperfect of haber (había, habías, había, habíamos, habían) + participle: Ya había comido. = I had already eaten.",
+"Negatives and pronouns go before haber: No lo he visto. = I haven't seen it.",
+]}
+/>
+<Text>Regional note (Added): in Spain the present perfect is common for recent past (Hoy he comido tarde); in Mexico and much of Latin America people often use the preterite instead (Hoy comí tarde). Understand both.</Text>
+<Table
+columns={["Practice", "Answer key"]}
+rows={[
+["1. Participle of escribir", "escrito"],
+["2. Yo (present perfect: ver) esa película.", "he visto"],
+["3. Translate: We have never been to Mexico.", "Nunca hemos estado en México."],
+["4. Translate: When I arrived, they had already left.", "Cuando llegué, ya se habían ido."],
+["5. Translate: The door is open.", "La puerta está abierta."],
+]}
+/>
+<Text>Speaking task: talk about experiences with ¿Alguna vez has…? (ever): ¿Alguna vez has viajado a México? ¿Has probado el mole?</Text>
+</Section>
+<Section heading="Stage 3 check · Ready for Stage 4?" collapsible>
+<BulletList
+items={[
+"You can tell a short story mixing preterite and imperfect.",
+"You choose por vs para correctly most of the time.",
+"You can give instructions and directions with commands.",
+"You can follow the main points of a learner podcast like Duolingo Spanish Podcast or How to Spanish, and read a graded reader such as Short Stories in Spanish for Beginners.",
+]}
+/>
+</Section>
+</Section>
+<Section id="stage-4" heading="Stage 4 · B2 Upper intermediate">
+<Text>Four units: future and conditional, the perfect forms the video calls "useful to know but not to use", qué vs lo que, and moving into real media: news, podcasts and film.</Text>
+<Section heading="Unit 4.1 · Future tense and future perfect" collapsible>
+<Text>From the video: Future Tense (3:09:41) and Future Perfect Tense (3:14:07). The video's "language hack": ir a + infinitive expresses the future too, and is easier in conversation.</Text>
+<Text>Future = infinitive + endings: -é, -ás, -á, -emos, -án. Hablaré, hablarás, hablará, hablaremos, hablarán.</Text>
+<Table
+columns={["Irregular future stem", "yo form"]}
+rows={[
+["decir → dir-", "diré"],
+["hacer → har-", "haré"],
+["poder → podr-", "podré"],
+["poner → pondr-", "pondré"],
+["querer → querr-", "querré"],
+["saber → sabr-", "sabré"],
+["salir → saldr-", "saldré"],
+["tener → tendr-", "tendré"],
+["venir → vendr-", "vendré"],
+["haber → habr-", "habrá = there will be"],
+]}
+/>
+<BulletList
+items={[
+"Plans: Voy a viajar a México. / Viajaré a México.",
+"Predictions: Mañana lloverá.",
+"Probability about the present: ¿Dónde está Ana? — Estará en casa. = She's probably at home.",
+"Future perfect = future of haber + participle: Para el lunes habré terminado. = By Monday I will have finished.",
+]}
+/>
+<Table
+columns={["Practice", "Answer key"]}
+rows={[
+["1. Yo (hacer, future) la tarea.", "haré"],
+["2. Nosotros (tener, future) tiempo.", "tendremos"],
+["3. Translate: They will come tomorrow.", "Vendrán mañana."],
+["4. Rewrite with ir a: Estudiaré.", "Voy a estudiar."],
+["5. Translate: By Friday I will have finished the book.", "Para el viernes habré terminado el libro."],
+]}
+/>
+<Text>Speaking task: describe your plans for next year in five sentences, using both voy a and the simple future.</Text>
+</Section>
+<Section heading="Unit 4.2 · Conditional and conditional perfect" collapsible>
+<Text>From the video: Conditional Tense (3:16:45) and Conditional Perfect Tense (3:20:51). The conditional uses the same irregular stems as the future, with endings -ía, -ías, -ía, -íamos, -ían.</Text>
+<BulletList
+items={[
+"Would: Yo viajaría a México. = I would travel to Mexico.",
+"Polite requests: ¿Podrías abrir la ventana? = Could you open the window? Me gustaría un café. = I would like a coffee.",
+"Advice: Yo que tú, estudiaría más. = If I were you, I'd study more.",
+"Probability in the past: Serían las diez. = It was probably ten o'clock.",
+"Conditional perfect = habría + participle: Habría ido, pero estaba enfermo. = I would have gone, but I was sick.",
+]}
+/>
+<Table
+columns={["Practice", "Answer key"]}
+rows={[
+["1. Yo (poder, conditional) ayudarte.", "podría"],
+["2. Translate: We would like to eat.", "Nos gustaría comer."],
+["3. Translate: What would you do?", "¿Qué harías?"],
+["4. Translate: I would have called you.", "Te habría llamado."],
+]}
+/>
+<Text>Speaking task: answer ¿Qué harías con un millón de dólares? in five sentences. Listening: an Intermediate episode of News in Slow Spanish Latino.</Text>
+</Section>
+<Section heading="Unit 4.3 · Qué, que and lo que" collapsible>
+<Text>From the video: "Qué" &amp; "Lo que" (3:22:48). The video explains lo que as "what" when it is not a question.</Text>
+<Table
+columns={["Word", "Use", "Example"]}
+rows={[
+["qué (accent)", "question or exclamation", "¿Qué quieres? ¡Qué bonito!"],
+["que (no accent)", "that / which / who (connector)", "Creo que sí. El libro que compré."],
+["lo que", "what = the thing that", "Lo que quiero es descansar. = What I want is to rest."],
+["quien / quienes", "who (after preposition or comma)", "La persona con quien hablé."],
+["cuyo/a", "whose", "El autor cuyo libro leí."],
+]}
+/>
+<Table
+columns={["Practice", "Answer key"]}
+rows={[
+["1. No sé ___ quieres.", "qué"],
+["2. ___ me gusta es la música.", "Lo que"],
+["3. Translate: I think that it's good.", "Creo que es bueno."],
+["4. Translate: What did you say?", "¿Qué dijiste?"],
+]}
+/>
+<Text>Speaking task: finish five sentences starting with Lo que más me gusta de… / Lo que quiero aprender es…</Text>
+</Section>
+<Section heading="Unit 4.4 · Real-world listening: news, podcasts and film" collapsible>
+<Text>Added. At B2 the goal is to move from learner materials to media made for native speakers, with support.</Text>
+<Steps
+steps={[
+{ title: "Pick a short news story", detail: "From BBC News Mundo or CNN en Español. Read it once for the topic." },
+{ title: "Listen or watch the same story", detail: "Use a video version if available, with Spanish subtitles." },
+{ title: "Note 5 new words or phrases", detail: "Write them in a notebook with an example sentence." },
+{ title: "Summarize aloud", detail: "Give a 1-minute summary in Spanish: what's the news, who, where, why it matters." },
+]}
+/>
+<Table
+columns={["News connectors (Added)", "English"]}
+rows={[
+["según", "according to"],
+["sin embargo", "however"],
+["además", "moreover / besides"],
+["por lo tanto", "therefore"],
+["aunque", "although"],
+["mientras", "while"],
+["a pesar de", "despite"],
+["debido a", "due to"],
+]}
+/>
+<Text>Sources for this unit: News in Slow Spanish Latino (bridge), Duolingo Spanish Podcast, BBC News Mundo, CNN en Español. Films: Coco or Instructions Not Included with Spanish subtitles.</Text>
+</Section>
+<Section heading="Stage 4 check · Ready for Stage 5?" collapsible>
+<BulletList
+items={[
+"You can talk about future plans and hypothetical situations (what you would do).",
+"You understand the gist of a news article and can summarize it in Spanish.",
+"You can watch a film with Spanish subtitles and follow the plot.",
+"You can hold a 15-minute conversation on familiar topics without switching to English.",
+]}
+/>
+</Section>
+</Section>
+<Section id="stage-5" heading="Stage 5 · C1 Fluent">
+<Text>The subjunctive in all four tenses, plus the skills that make fluency real: nuanced opinions, debate, formal writing, and native-speed media.</Text>
+<Section heading="Unit 5.1 · Understanding the subjunctive" collapsible>
+<Text>From the video: Understanding the Subjunctive (3:27:32). The video's memory trick is WEIRD: the subjunctive is triggered by verbs of Will, Emotion, Influence, Recommendation, Doubt / disbelief / denial, usually in the pattern subject + verb + que + subject + verb.</Text>
+<Table
+columns={["WEIRD", "Trigger examples", "Sentence"]}
+rows={[
+["Will / wish", "querer, desear, esperar, preferir", "Quiero que vengas. = I want you to come."],
+["Emotion", "alegrarse, sentir, temer, gustar", "Me alegra que estés aquí. = I'm glad you're here."],
+["Influence / request", "pedir, exigir, dejar, permitir", "Te pido que me llames. = I ask you to call me."],
+["Recommendation", "recomendar, sugerir, aconsejar", "Te recomiendo que descanses. = I recommend that you rest."],
+["Doubt / denial", "dudar, no creer, no pensar, negar", "Dudo que sea verdad. = I doubt it's true."],
+["Impersonal expressions", "es necesario, es importante, es posible, ojalá", "Es importante que estudies. = It's important that you study."],
+]}
+/>
+<BulletList
+items={[
+"Same subject in both clauses → infinitive: Quiero ir. (I want to go.) Different subjects → que + subjunctive: Quiero que vayas. (I want you to go.)",
+"Certainty takes the indicative: Creo que es verdad. Sé que viene.",
+"Added triggers: conjunctions of purpose or condition — para que, antes de que, sin que, a menos que, con tal de que.",
+]}
+/>
+<Table
+columns={["Practice", "Answer key"]}
+rows={[
+["1. Subjunctive or indicative: Creo que (llover) mañana.", "llueve (certainty)"],
+["2. Subjunctive or indicative: Espero que (llover) mañana.", "llueva (wish)"],
+["3. Which WEIRD category: Dudo que…", "Doubt"],
+["4. Translate: I want you to come.", "Quiero que vengas."],
+]}
+/>
+<Text>Speaking task: give a friend advice on learning Spanish with three subjunctive triggers (Te recomiendo que…, Es importante que…, Espero que…).</Text>
+</Section>
+<Section heading="Unit 5.2 · Present subjunctive" collapsible>
+<Text>From the video: Verbs in the Present Subjunctive (3:35:21) and Examples (3:44:33). Trick: take the yo form of the present, drop -o, and use the "opposite" vowel: -ar verbs take -e endings, -er/-ir verbs take -a endings.</Text>
+<Table
+columns={["Pronoun", "hablar", "comer", "vivir"]}
+rows={[
+["yo", "hable", "coma", "viva"],
+["tú", "hables", "comas", "vivas"],
+["él / ella / usted", "hable", "coma", "viva"],
+["nosotros/as", "hablemos", "comamos", "vivamos"],
+["ustedes / ellos / ellas", "hablen", "coman", "vivan"],
+]}
+/>
+<Table
+columns={["Irregular", "Forms (yo … ellos)"]}
+rows={[
+["ser", "sea, seas, sea, seamos, sean"],
+["estar", "esté, estés, esté, estemos, estén"],
+["ir", "vaya, vayas, vaya, vayamos, vayan"],
+["haber", "haya"],
+["dar", "dé, des, dé, demos, den"],
+["saber", "sepa, sepas, sepa, sepamos, sepan"],
+["tener", "tenga, tengas, tenga, tengamos, tengan"],
+["hacer", "haga, hagas, haga, hagamos, hagan"],
+]}
+/>
+<BulletList
+items={[
+"Spelling: buscar → busque, llegar → llegue, empezar → empiece.",
+"Stem-changing -ir verbs also change in nosotros: dormir → durmamos; pedir → pidamos.",
+"Ojalá (que) + subjunctive = I hope / hopefully: ¡Ojalá que apruebes! = I hope you pass!",
+"Added: in adjective clauses when the noun is unknown or doesn't exist: Busco un apartamento que tenga dos cuartos.",
+"Added: future time clauses: Cuando llegues, llámame. = When you arrive, call me.",
+]}
+/>
+<Table
+columns={["Practice", "Answer key"]}
+rows={[
+["1. Quiero que tú (estudiar).", "estudies"],
+["2. Espero que ellos (venir).", "vengan"],
+["3. Es necesario que nosotros (ser) puntuales.", "seamos"],
+["4. Cuando (llegar, tú), avísame.", "llegues"],
+["5. Translate: I doubt that he knows.", "Dudo que él sepa."],
+["6. Translate: Hopefully everything goes well.", "Ojalá que todo salga bien."],
+]}
+/>
+<Text>Listening: Easy Spanish street interviews; count how many times speakers use que + subjunctive.</Text>
+</Section>
+<Section heading="Unit 5.3 · Imperfect (past) subjunctive and si clauses" collapsible>
+<Text>From the video: Past Subjunctive (3:51:07). Form: take the ellos form of the preterite, drop -ron, add -ra endings: hablaron → hablara; comieron → comiera; tuvieron → tuviera.</Text>
+<Table
+columns={["Pronoun", "hablar", "tener", "ir / ser"]}
+rows={[
+["yo", "hablara", "tuviera", "fuera"],
+["tú", "hablaras", "tuvieras", "fueras"],
+["él / ella / usted", "hablara", "tuviera", "fuera"],
+["nosotros/as", "habláramos", "tuviéramos", "fuéramos"],
+["ustedes / ellos / ellas", "hablaran", "tuvieran", "fueran"],
+]}
+/>
+<BulletList
+items={[
+"Past trigger: Quería que vinieras. = I wanted you to come.",
+"Politeness: Quisiera un café. = I would like a coffee.",
+"Si + imperfect subjunctive, conditional (hypothetical): Si tuviera dinero, viajaría. = If I had money, I would travel.",
+"Si + present, future/present (real possibility): Si tengo tiempo, iré. = If I have time, I'll go.",
+"Como si + imperfect subjunctive: Habla como si fuera experto.",
+]}
+/>
+<Table
+columns={["Practice", "Answer key"]}
+rows={[
+["1. Si yo (tener) tiempo, estudiaría más.", "tuviera"],
+["2. Mi madre quería que yo (estudiar) medicina.", "estudiara"],
+["3. Translate: If I were you, I would go.", "Si yo fuera tú, iría."],
+["4. Translate: I would like a coffee, please.", "Quisiera un café, por favor."],
+]}
+/>
+<Text>Speaking task: answer Si pudieras vivir en cualquier país, ¿dónde vivirías? with reasons.</Text>
+</Section>
+<Section heading="Unit 5.4 · Perfect subjunctives" collapsible>
+<Text>From the video: Present Perfect Subjunctive (3:58:33) and Past Perfect Subjunctive (4:02:29). Both use haber + participle; the video calls them "more useful to know than to use", but you will meet them in reading and formal speech.</Text>
+<Table
+columns={["Tense", "Form", "Example"]}
+rows={[
+["Present perfect subjunctive", "haya, hayas, haya, hayamos, hayan + participle", "Espero que hayas dormido bien. = I hope you slept well."],
+["Past perfect subjunctive", "hubiera, hubieras, hubiera, hubiéramos, hubieran + participle", "Si hubiera sabido, habría venido. = If I had known, I would have come."],
+]}
+/>
+<Table
+columns={["Practice", "Answer key"]}
+rows={[
+["1. Me alegra que (terminar, tú, present perfect subj.) el curso.", "hayas terminado"],
+["2. Si (estudiar, yo, past perfect subj.) más, habría aprobado.", "hubiera estudiado"],
+["3. Translate: I doubt they have arrived.", "Dudo que hayan llegado."],
+]}
+/>
+<Text>Reading: a BBC News Mundo opinion piece; underline subjunctive forms of any tense.</Text>
+</Section>
+<Section heading="Unit 5.5 · Fluency skills: opinions, debate, register" collapsible>
+<Text>Added. Fluency is more than grammar: it is reacting quickly, organizing ideas and matching register.</Text>
+<Table
+columns={["Function", "Phrases"]}
+rows={[
+["Giving opinions", "En mi opinión…, Creo que…, Me parece que…, Desde mi punto de vista…"],
+["Agreeing", "Estoy de acuerdo. Tienes razón. Exacto."],
+["Disagreeing politely", "No estoy de acuerdo. Entiendo tu punto, pero… No lo veo así."],
+["Adding / contrasting", "Además…, Por otro lado…, Sin embargo…, Aun así…"],
+["Concluding", "En resumen…, En conclusión…, Por todo esto…"],
+["Buying time", "Bueno…, A ver…, Es decir…, O sea…"],
+]}
+/>
+<Steps
+steps={[
+{ title: "Weekly debate", detail: "Pick a news topic, prepare 3 arguments for and 3 against, then argue both sides aloud for 5 minutes." },
+{ title: "Shadowing", detail: "Play a 1-minute native clip (Radio Ambulante, El hilo) and speak along at the same time, copying rhythm." },
+{ title: "Writing", detail: "Write a 200-word opinion paragraph using connectors; check it with a tutor or language exchange." },
+{ title: "Conversation", detail: "Two 30-minute conversations a week with native speakers (italki, language exchange)." },
+]}
+/>
+</Section>
+<Section heading="Stage 5 check · Are you fluent?" collapsible>
+<BulletList
+items={[
+"You use the subjunctive correctly in common triggers without translating from English.",
+"You can follow native-speed podcasts and films without subtitles and catch most of it.",
+"You can argue a point, give examples and respond to counterarguments.",
+"You understand humor, some slang and regional expressions, and can switch between formal and informal register.",
+]}
+/>
+</Section>
+</Section>
+<Section id="mexican-track" heading="Mexican Spanish track">
+<Text>
+Start this track in Stage 3 (B1) and keep it going through C1. The foundation stages stay neutral Latin American Spanish, so everything you learned still works in Mexico. This track adds what makes Mexican Spanish sound Mexican: pronunciation and intonation, diminutives, slang with register notes, vocabulary differences, and Mexican sources.
+</Text>
+<Section heading="M1 · Pronunciation and intonation" collapsible>
+<BulletList
+items={[
+"Seseo: c (before e/i) and z are pronounced s: cinco = SEEN-koh, zapato = sah-PAH-toh.",
+"Clear consonants: final s is pronounced (unlike the Caribbean); d between vowels is usually kept (nada, todo).",
+"Intonation: Mexican Spanish often has a melodic, rising-falling contour, especially in questions and friendly statements. Imitate it with shadowing.",
+"Diminutives and softeners are frequent and change the tone of requests (see M2).",
+]}
+/>
+<Text>Practice: shadow a Mexican speaker for 2 minutes a day. Good sources: Easy Spanish street interviews (mostly filmed in Mexico), How to Spanish Podcast, CuriosaMente.</Text>
+</Section>
+<Section heading="M2 · Diminutives" collapsible>
+<Text>-ito / -ita (and -cito / -cita) make things smaller, sweeter, more polite or more affectionate. Mexico uses them a lot.</Text>
+<Table
+columns={["Word", "Diminutive", "Meaning / use"]}
+rows={[
+["café", "cafecito", "a (nice little) coffee; friendly"],
+["ahora", "ahorita", "right now, in a bit, or later; depends on tone and context"],
+["poco", "poquito", "a little bit"],
+["momento", "momentito", "just a moment"],
+["casa", "casita", "little house; affectionate"],
+["abuela", "abuelita", "grandma (affectionate)"],
+["cerveza", "cervecita", "a beer (casual, friendly)"],
+["adiós", "adiosito", "bye-bye (cute, casual)"],
+]}
+/>
+<Text>Spelling: words ending in -co/-ca change c → qu: chico → chiquito, poco → poquito. Register: diminutives soften requests (¿Me das un momentito?) but can sound childish or sarcastic in formal settings.</Text>
+</Section>
+<Section heading="M3 · Mexicanismos and slang, with register" collapsible>
+<Table
+columns={["Expression", "Meaning", "Register"]}
+rows={[
+["¿Qué onda?", "What's up?", "Informal, friendly"],
+["¿Mande?", "Pardon? What did you say?", "Polite, very common in Mexico"],
+["Órale", "OK / wow / come on (context)", "Informal"],
+["Ándale", "Come on / OK / hurry up", "Informal"],
+["Sale / Sale vale", "OK, sounds good", "Informal"],
+["chido / padre", "cool", "Informal"],
+["padrísimo", "really cool / great", "Informal"],
+["güey (wey)", "dude", "Very informal; among friends; can be rude with strangers"],
+["la neta", "the truth; really", "Informal"],
+["¡No manches!", "No way! / Come on!", "Informal, mild"],
+["¡Híjole!", "Wow! / Oh no!", "Informal, mild"],
+["¿Qué onda con…?", "What's the deal with…?", "Informal"],
+["¡Qué padre!", "How cool!", "Informal"],
+["ahorita", "right now / soon / later", "All registers; meaning depends on context"],
+["platicar", "to chat", "Neutral; more common than charlar in Mexico"],
+["¿Bueno?", "Hello? (answering the phone)", "Neutral in Mexico"],
+["provecho / buen provecho", "enjoy your meal", "Neutral; said to people eating"],
+["¡Salud!", "Cheers! / Bless you!", "Neutral"],
+]}
+/>
+<Text>Strong swear words and crude slang are left out on purpose. Learn passive understanding of them from native media later; avoid using them until you know the social context well.</Text>
+</Section>
+<Section heading="M4 · Vocabulary differences from Spain and other regions" collapsible>
+<Table
+columns={["English", "Mexico", "Spain / other"]}
+rows={[
+["car", "carro, coche", "coche (Spain), auto (Southern Cone)"],
+["computer", "computadora", "ordenador (Spain)"],
+["cell phone", "celular", "móvil (Spain)"],
+["apartment", "departamento", "piso (Spain)"],
+["to drive", "manejar", "conducir (Spain)"],
+["to take (a bus)", "tomar", "coger (Spain; vulgar in Mexico, avoid)"],
+["pen", "pluma", "bolígrafo (Spain)"],
+["juice", "jugo", "zumo (Spain)"],
+["ticket", "boleto", "billete (Spain)"],
+["jacket", "chamarra", "chaqueta"],
+["glasses", "lentes", "gafas (Spain)"],
+["straw (drinking)", "popote", "pajita / pitillo / sorbete"],
+["cake", "pastel", "tarta (Spain)"],
+["you all", "ustedes", "vosotros (Spain)"],
+]}
+/>
+<Text>Grammar notes: in Mexico the preterite is preferred over the present perfect for recent past (Hoy comí tarde). Very common Mexican expression: Échale ganas = give it your all / do your best.</Text>
+</Section>
+<Section heading="M5 · Mexican sources by level" collapsible>
+<Table
+columns={["Level", "Podcasts", "Music", "TV, film & YouTube", "News & politics"]}
+rows={[
+["A2 to B1", "How to Spanish Podcast; Learn Spanish and Go", "Jesse & Joy – ¡Corre!; Selena – Como La Flor; Café Tacvba – Eres", "Mextalki; Why Not Spanish?; El Chavo del Ocho; Coco", "—"],
+["B1 to B2", "Cheleando con Mextalki; Doorway to Mexico", "Vicente Fernández – El Rey; Natalia Lafourcade – Hasta la Raíz; Los Ángeles Azules", "Spring Spanish; Easy Spanish; Instructions Not Included", "—"],
+["B2 to C1", "No Hay Tos (Real Mexican Spanish)", "José José – El Triste; Juan Gabriel – Amor Eterno; Café Tacvba – La Ingrata", "superholly; Luisito Comunica; Club de Cuervos; Nosotros los Nobles", "NMás; MILENIO; Imagen Noticias"],
+["C1", "Leyendas Legendarias; Se Regalan Dudas", "Chavela Vargas – La Llorona", "La casa de las flores; Roma; Y tu mamá también", "El Universal; Reforma; Expansión; Animal Político; Gobierno de México (YouTube); Aristegui Noticias"],
+]}
+/>
+<Text>All of these are in the Resource library below with links.</Text>
+</Section>
+<Section heading="M6 · Mexican track practice" collapsible>
+<Table
+columns={["Practice", "Answer key"]}
+rows={[
+["1. A Mexican friend greets you casually. Greet them back casually.", "¡Qué onda!"],
+["2. You didn't hear someone at a shop. Ask politely to repeat.", "¿Mande?"],
+["3. Say \"cool\" in two Mexican ways.", "chido, padre"],
+["4. Soften \"un momento\" with a diminutive.", "un momentito"],
+["5. Say \"car\" and \"cell phone\" the Mexican way.", "carro, celular"],
+["6. Which verb for \"to take the bus\" should you avoid in Mexico, and what do you use instead?", "Avoid coger; use tomar."],
+]}
+/>
+<Text>Speaking task: record a 1-minute casual conversation with a friend using at least five Mexican expressions from M3, then a 1-minute formal version of the same conversation without slang.</Text>
+</Section>
+</Section>
+<Section
+id="resource-library"
+heading="Resource library"
+caption="Every link was checked on Dec 7, 2026. Level = the stage where it helps most. Use the switch to filter by type."
+actions={
+<Segmented
+options={RES_TYPES.map((t) => ({ value: t, label: t, count: t === "All" ? RESOURCES.length : RESOURCES.filter((r) => r.type === t).length }))}
+value={type}
+onChange={(v: "All" | ResType) => setType(v)}
+/>
+}
+>
+<Table
+columns={["Resource", "Level", "Origin", "How to use it"]}
+rows={rows.map((r) => [r.name, r.level, r.region, r.use])}
+/>
+<LinkCards links={rows.map((r) => ({ title: r.name, site: `${r.type} · ${r.by}`, href: r.href }))} />
+</Section>
+<Floating>
+<BackToTop />
+</Floating>
+</Page>
+);
+}
+
+
+</cursor_untrusted_data_1337>
