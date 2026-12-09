@@ -1,6 +1,7 @@
 import { h, icon, ICONS, badge, toast } from '../util.js';
 import { unitById, stageById, course } from '../data.js';
 import { speak, speakable } from '../speech.js';
+import { vocabText } from '../text.js';
 import * as S from '../store.js';
 import { isDone, lockReason } from '../progress.js';
 import { navigate } from '../router.js';
@@ -69,8 +70,8 @@ export function render({ id }) {
 
   /* vocab */
   if (u.vocab.length) {
-    const list = h('div', { class: 'vocab' }, u.vocab.map((v) => h('div', { class: 'vrow', onclick: () => speak(v.say || v.es) },
-      speakBtn(v.say || v.es),
+    const list = h('div', { class: 'vocab' }, u.vocab.map((v) => h('div', { class: 'vrow', onclick: () => speak(vocabText(v)) },
+      speakBtn(vocabText(v)),
       h('div', { class: 'vtext' },
         h('div', { class: 'ves' }, v.es, v.label ? badge(v.label) : null),
         h('div', { class: 'ven' }, v.en),
@@ -81,6 +82,7 @@ export function render({ id }) {
     el.append(section('Vocabulary & phrases', h('p', { class: 'muted' }, 'This unit has no vocabulary list in the course source.')));
   }
 
+  if (u.stage === 'm') el.append(h('a', { class: 'link-row', href: '#/accents' }, '🌎 Hear it in more accents →'));
   if (u.speaking) el.append(section('Speaking task', h('p', { class: 'prose' }, u.speaking.task)));
 
   if (!isDone(id)) {

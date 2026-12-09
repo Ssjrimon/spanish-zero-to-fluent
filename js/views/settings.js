@@ -1,12 +1,16 @@
 import { h, toast, icon, ICONS, today } from '../util.js';
 import * as S from '../store.js';
-import { pickVoice, speak, ttsSupported, srSupported } from '../speech.js';
+import { speak, srSupported } from '../speech.js';
+import { TEST_PHRASE } from '../text.js';
+import { progressBar } from '../util.js';
+import * as OFF from '../offline.js';
 import { installPrompt, isStandalone } from '../install.js';
 import { applyTheme } from '../theme.js';
 import { checkForUpdate, APP_VERSION } from '../pwa.js';
 
 export function render() {
   const set = S.settings();
+  let refreshOffline = null;
   const el = h('div', { class: 'view settings' }, h('h1', {}, 'Settings'));
   const seg = (key, options, after) => h('div', { class: 'seg', role: 'group' }, options.map(([v, l]) => h('button', {
     class: 'seg-btn' + (set[key] === v ? ' on' : ''), 'aria-pressed': set[key] === v,
@@ -14,14 +18,13 @@ export function render() {
   }, l)));
   const row = (label, control, hint) => h('div', { class: 'srow' }, h('div', { class: 'slabel' }, h('b', {}, label), hint ? h('small', { class: 'muted' }, hint) : null), control);
 
-  const voice = pickVoice();
   el.append(
     h('section', { class: 'card' }, h('h2', {}, 'Appearance & audio'),
       row('Theme', seg('theme', [['auto', 'Auto'], ['light', 'Light'], ['dark', 'Dark']], applyTheme)),
-      row('Speech speed', seg('speed', [['normal', 'Normal'], ['slow', 'Slow (0.7×)']]), 'Used for tap-to-hear'),
-      h('div', { class: 'srow' }, h('div', { class: 'slabel' }, h('b', {}, 'Voice'), h('small', { class: 'muted' }, !ttsSupported ? 'Speech synthesis unavailable in this browser.' : voice ? `${voice.name} (${voice.lang})` : 'No Spanish voice found; using the default with es-MX.')),
-        h('button', { class: 'btn small', onclick: () => speak('Hola, me llamo Simon. Mucho gusto.') }, icon(ICONS.speaker, 18), ' Test')),
+      row('Speech speed', seg('speed', [['normal', 'Normal'], ['slow', 'Slow (0.75×)']]), 'Used for tap-to-hear'),
+      voiceRow(),
       h('p', { class: 'muted small' }, `Speech recognition: ${srSupported ? 'available (es-MX)' : 'not available; speaking uses self-rating'}.`)),
+    offlineCard(),
     h('section', { class: 'card' }, h('h2', {}, 'Learning'),
       row('Flashcard direction', seg('direction', [['es-en', 'Spanish → English'], ['en-es', 'English → Spanish']])),
       row('New cards per day', numSeg(), 'Limits how many new cards enter reviews daily'),
@@ -40,6 +43,57 @@ export function render() {
         h('button', { class: 'btn', onclick: async () => toast(await checkForUpdate()) }, 'Check for updates'),
         installPrompt() ? h('button', { class: 'btn primary', onclick: installPrompt() }, 'Install app') : null)));
 
+  function voiceRow() {
+    const opt = (v, label, preview) => h('label', { class: 'radio' },
+      h('input', { type: 'radio', name: 'voice', value: v, checked: (set.voice || 'dalia') === v, onchange: () => { S.update((s) => (s.settings.voice = v)); refreshOffline?.(); } }),
+      h('span', {}, label),
+      preview ? h('button', { class: 'btn small ghost', type: 'button', 'aria-label': `Preview ${label}`, onclick: (e) => { e.preventDefault(); speak(TEST_PHRASE, { voice: v }); } }, icon(ICONS.speaker, 18)) : null);
+    return h('fieldset', { class: 'voice-set' }, h('legend', {}, h('b', {}, 'Voice'), h('small', { class: 'muted' }, ' Recorded voices (Mexican Spanish)')),
+      opt('dalia', 'Dalia (woman)', true), opt('jorge', 'Jorge (man)', true), opt('alt', 'Alternate (switches on every play)', false),
+      h('p', { class: 'muted small' }, 'If an audio file is missing or unavailable offline, the phone’s own voice is used instead.'));
+  }
+  function offlineCard() {
+    const info = { manifest: null, sizes: null };
+    let mode = 'current';
+    let ctrl = null;
+    const status = h('p', { class: 'muted small', 'aria-live': 'polite' }, 'Checking…');
+    const est = h('p', { class: 'small' });
+    const bar = h('div', { hidden: true });
+    const dl = h('button', { class: 'btn primary', onclick: start }, '⬇️ Download audio');
+    const cancel = h('button', { class: 'btn', hidden: true, onclick: () => ctrl?.abort() }, 'Cancel');
+    const del = h('button', { class: 'btn bad', onclick: async () => { if (!confirm('Delete the downloaded audio from this device? You can download it again later.')) return; await OFF.clearAudio(); toast('Downloaded audio deleted'); refresh(); } }, '🗑️ Delete downloaded audio');
+    const radios = h('div', { class: 'seg-col' });
+    const modes = [['current', 'Current voice'], ['both', 'Both voices'], ['accents', 'Both voices + accents']];
+    modes.forEach(([v, l]) => radios.append(h('label', { class: 'radio' }, h('input', { type: 'radio', name: 'dlmode', value: v, checked: v === mode, onchange: () => { mode = v; refresh(); } }), h('span', {}, l))));
+    async function refresh() {
+      const c = await OFF.cachedInfo();
+      status.textContent = c.files ? `${c.files} audio files are saved on this device for offline use.` : 'No audio downloaded yet. Clips you play are saved automatically; this saves everything in advance.';
+      del.disabled = !c.files;
+      if (!info.manifest) { est.textContent = 'The audio list is not available (offline, or audio has not been generated yet).'; dl.disabled = true; return; }
+      const p = OFF.plan(info, mode, S.settings().voice || 'dalia');
+      est.textContent = `${p.urls.length} files · ${p.bytes == null ? 'size unknown' : '≈ ' + (p.bytes / 1e6).toFixed(1) + ' MB'}`;
+      dl.disabled = !!ctrl || !p.urls.length;
+    }
+    refreshOffline = refresh;
+    async function start() {
+      const p = OFF.plan(info, mode, S.settings().voice || 'dalia');
+      ctrl = new AbortController();
+      dl.disabled = true; cancel.hidden = false; bar.hidden = false;
+      const paint = (st) => { bar.replaceChildren(progressBar(st.done, st.total, 'Download progress'), h('small', { class: 'muted' }, `${st.done} / ${st.total}${st.failed ? ` · ${st.failed} failed` : ''}`)); };
+      paint({ done: 0, total: p.urls.length, failed: 0 });
+      const r = await OFF.download(p.urls, { signal: ctrl.signal, onProgress: paint });
+      ctrl = null; cancel.hidden = true;
+      toast(r.cancelled ? 'Download cancelled (what was saved is kept)' : r.quota ? 'Storage is full: some audio was not saved' : r.failed ? `${r.failed} files could not be downloaded; try again` : 'Audio saved for offline use ✓', 4000);
+      bar.hidden = true;
+      refresh();
+    }
+    if (!OFF.cacheSupported) return h('section', { class: 'card' }, h('h2', {}, 'Offline audio'), h('p', { class: 'muted small' }, 'Offline storage is not available in this browser.'));
+    OFF.loadAudioInfo().then((i) => { Object.assign(info, i); refresh(); });
+    refresh();
+    return h('section', { class: 'card' }, h('h2', {}, 'Offline audio'),
+      h('p', { class: 'muted small' }, 'Voice clips you play are kept for offline use automatically. Download them all in advance on Wi-Fi:'),
+      radios, est, h('div', { class: 'row-actions' }, dl, cancel), bar, status, del);
+  }
   function numSeg() {
     return h('div', { class: 'seg' }, [5, 10, 20, 40].map((n) => h('button', { class: 'seg-btn' + (set.newPerDay === n ? ' on' : ''), onclick: (e) => { S.update((s) => (s.settings.newPerDay = n)); e.currentTarget.parentNode.querySelectorAll('.seg-btn').forEach((b) => b.classList.remove('on')); e.currentTarget.classList.add('on'); } }, String(n))));
   }

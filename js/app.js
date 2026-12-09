@@ -13,7 +13,7 @@ const TABS = [
   ['#/', 'Home', ICONS.home, /^\/$/],
   ['#/course', 'Course', ICONS.course, /^\/(course|unit|practice|cards|check)/],
   ['#/review', 'Review', ICONS.review, /^\/review/],
-  ['#/speak', 'Speak', ICONS.mic, /^\/speak/],
+  ['#/speak', 'Speak', ICONS.mic, /^\/(speak|accents)/],
   ['#/library', 'Library', ICONS.library, /^\/library/],
 ];
 
@@ -27,6 +27,8 @@ route('/check/:n', view('check'));
 route('/review', view('review'));
 route('/speak', view('speak'));
 route('/speak/:id', view('speak'));
+route('/accents', view('accents'));
+route('/accents/:mode', view('accents'));
 route('/library', view('library'));
 route('/settings', view('settings'));
 route('/about', view('about'));

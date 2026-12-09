@@ -2,7 +2,8 @@ import { h, clear, shuffle, icon, ICONS, toast } from '../util.js';
 import { allUnits, unitById } from '../data.js';
 import * as S from '../store.js';
 import { isUnlocked } from '../progress.js';
-import { speak, target, listen, srSupported, stopAll, ttsSupported } from '../speech.js';
+import { speak, target, listen, srSupported, stopAll, SLOW_RATE } from '../speech.js';
+import { vocabText } from '../text.js';
 import { compareSpeech } from '../match.js';
 
 const SESSION = 10;
@@ -15,7 +16,7 @@ export function render({ id }) {
   opts.forEach(([v, l]) => picker.append(h('option', { value: v }, l)));
   picker.value = id && opts.some((o) => o[0] === id) ? id : 'deck';
   picker.addEventListener('change', () => { stopAll(); location.hash = picker.value === 'deck' ? '#/speak' : '#/speak/' + picker.value; });
-  el.append(picker, h('p', { class: 'muted small' }, srSupported
+  el.append(h('a', { class: 'link-row', href: '#/accents' }, '🌎 Accents: hear the same phrase in 7 countries →'), picker, h('p', { class: 'muted small' }, srSupported
     ? 'Tap the mic, say the phrase, and get a score. Your browser may ask for microphone permission.'
     : 'Speech recognition is not available in this browser, so this works as listen-and-repeat with self-rating.'), body);
 
@@ -46,13 +47,13 @@ function runSession(root, makeQueue) {
       return;
     }
     const c = queue[i];
-    const tgt = target(c.say || c.es);
+    const tgt = target(vocabText(c));
     const result = h('div', { class: 'speak-result', 'aria-live': 'polite' });
     const controls = h('div', { class: 'speak-controls' });
     root.append(
       h('div', { class: 'q-head' }, h('span', {}, `Phrase ${i + 1} of ${queue.length}`), h('div', { class: 'progress slim' }, h('div', { class: 'progress-fill', style: `width:${(i / queue.length) * 100}%` }))),
       h('div', { class: 'card speak-card' }, h('div', { class: 'speak-phrase' }, tgt), h('div', { class: 'muted' }, c.say ? `${c.es} → ${c.en}` : c.en),
-        h('button', { class: 'btn ghost', onclick: () => speak(c.say || c.es) }, icon(ICONS.speaker, 20), ' Listen')),
+        h('button', { class: 'btn ghost', onclick: () => speak(vocabText(c)) }, icon(ICONS.speaker, 20), ' Listen')),
       controls, result);
 
     function nextBtn(label = 'Next') {
@@ -68,7 +69,7 @@ function runSession(root, makeQueue) {
       if (msg) result.append(h('p', { class: 'callout warn' }, msg));
       result.append(h('p', {}, 'Listen, say it out loud, then rate yourself.'));
       controls.append(
-        h('button', { class: 'btn ghost', onclick: () => speak(c.say || c.es, { rate: 0.7 }) }, '🐢 Slow'),
+        h('button', { class: 'btn ghost', onclick: () => speak(vocabText(c), { rate: SLOW_RATE }) }, '🐢 Slow'),
         h('button', { class: 'btn good', onclick: () => { record(100); i++; next(); } }, 'Nailed it'),
         h('button', { class: 'btn', onclick: () => { record(65); i++; next(); } }, 'Almost'),
         h('button', { class: 'btn bad', onclick: () => { record(30); i++; next(); } }, 'Need practice'));

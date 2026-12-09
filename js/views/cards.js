@@ -4,6 +4,7 @@ import { unitById } from '../data.js';
 import * as S from '../store.js';
 import * as SRS from '../srs.js';
 import { speak } from '../speech.js';
+import { vocabText } from '../text.js';
 import { lockReason } from '../progress.js';
 
 /**
@@ -39,7 +40,7 @@ export function runCards(root, { cards, schedule = true, onDone }) {
       if (flipped) return;
       flipped = true; paint(); buildRate();
       root.querySelector('.flip-help')?.remove();
-      speak(c.say || c.es);
+      speak(vocabText(c));
     }
     card.addEventListener('keydown', (e) => { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); flip(); } });
     const rate = h('div', { class: 'rate' });
@@ -60,7 +61,7 @@ export function runCards(root, { cards, schedule = true, onDone }) {
     append(root, [
       h('div', { class: 'q-head' }, h('span', {}, `${queue.length} left`), h('div', { class: 'progress slim' }, h('div', { class: 'progress-fill', style: `width:${(seen / (seen + queue.length)) * 100}%` }))),
       card,
-      h('div', { class: 'flash-tools' }, h('button', { class: 'btn ghost', onclick: () => speak(c.say || c.es) }, icon(ICONS.speaker, 20), ' Hear it'),
+      h('div', { class: 'flash-tools' }, h('button', { class: 'btn ghost', onclick: () => speak(vocabText(c)) }, icon(ICONS.speaker, 20), ' Hear it'),
         c.label ? h('span', { class: 'muted small' }, c.label) : null),
       rate,
       h('p', { class: 'muted small center flip-help' }, 'Flip the card, then rate how well you knew it.')]);

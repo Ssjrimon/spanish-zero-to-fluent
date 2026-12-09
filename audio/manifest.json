@@ -1,0 +1,2565 @@
+{
+ "version": 1,
+ "mainVoices": {
+  "dalia": "es-MX-DaliaNeural",
+  "jorge": "es-MX-JorgeNeural"
+ },
+ "count": 562,
+ "items": [
+  {
+   "text": "tú vivas",
+   "hash": "00855ab152a8"
+  },
+  {
+   "text": "Ella me dijo la verdad.",
+   "hash": "00b337910421"
+  },
+  {
+   "text": "tendremos",
+   "hash": "00fcbb706302"
+  },
+  {
+   "text": "ustedes. ellos. ellas hablen",
+   "hash": "0186fa547fd6"
+  },
+  {
+   "text": "el esposo",
+   "hash": "022894edc210"
+  },
+  {
+   "text": "Era alta y tenía el pelo café.",
+   "hash": "02ef29658845"
+  },
+  {
+   "text": "Sin embargo",
+   "hash": "032220947c8b"
+  },
+  {
+   "text": "médico",
+   "hash": "03d7da5929de"
+  },
+  {
+   "text": "el apartamento",
+   "hash": "0436eb91a6ff"
+  },
+  {
+   "text": "tú comas",
+   "hash": "0519fe093249"
+  },
+  {
+   "text": "seamos",
+   "hash": "057a5b6637e0"
+  },
+  {
+   "text": "estoy",
+   "hash": "05e2020f3c82"
+  },
+  {
+   "text": "nosotros hablemos",
+   "hash": "060e82dfd7ba"
+  },
+  {
+   "text": "cerca de. lejos de",
+   "hash": "063e12f02599"
+  },
+  {
+   "text": "encima de",
+   "hash": "07488a1a0a8d"
+  },
+  {
+   "text": "carro, coche",
+   "hash": "07e574ccf89a"
+  },
+  {
+   "text": "hiciste",
+   "hash": "085fd5d3b5f0"
+  },
+  {
+   "text": "yo hablé",
+   "hash": "08f122119f94"
+  },
+  {
+   "text": "Nunca hemos estado en México.",
+   "hash": "096e735a3baa"
+  },
+  {
+   "text": "diré",
+   "hash": "09abcff6dca5"
+  },
+  {
+   "text": "O sea",
+   "hash": "09d39178b47b"
+  },
+  {
+   "text": "siempre",
+   "hash": "0a031d7d7d33"
+  },
+  {
+   "text": "septiembre",
+   "hash": "0a081e5cb2ac"
+  },
+  {
+   "text": "No me gusta el café.",
+   "hash": "0a5050d565e4"
+  },
+  {
+   "text": "yo viva",
+   "hash": "0a62bc32ba28"
+  },
+  {
+   "text": "Ándale",
+   "hash": "0af505bbb79f"
+  },
+  {
+   "text": "sesenta",
+   "hash": "0b6cb1ee3a9a"
+  },
+  {
+   "text": "por favor",
+   "hash": "0b9da24f1241"
+  },
+  {
+   "text": "Por favor",
+   "hash": "0c7adbc41e72"
+  },
+  {
+   "text": "Vamos a la playa.",
+   "hash": "0d0e1223f397"
+  },
+  {
+   "text": "ayer, hoy, mañana",
+   "hash": "0d6fbd3493d8"
+  },
+  {
+   "text": "Gracias",
+   "hash": "0ea09db34ec8"
+  },
+  {
+   "text": "la fruta",
+   "hash": "0ee37787fb3f"
+  },
+  {
+   "text": "Se lo doy.",
+   "hash": "1044f925b083"
+  },
+  {
+   "text": "Cuando era niño, iba al cine.",
+   "hash": "105aab4c545a"
+  },
+  {
+   "text": "Adiós.",
+   "hash": "10851c7cc43d"
+  },
+  {
+   "text": "irse",
+   "hash": "11f37d9c4584"
+  },
+  {
+   "text": "nueve",
+   "hash": "123ac9c884ac"
+  },
+  {
+   "text": "¡Qué onda!",
+   "hash": "126a6dad95da"
+  },
+  {
+   "text": "¡Híjole!",
+   "hash": "128e6f50dc06"
+  },
+  {
+   "text": "No entiendo. Más despacio, por favor.",
+   "hash": "129aa1e05693"
+  },
+  {
+   "text": "el abuelo. la abuela",
+   "hash": "12aa9c796c3a"
+  },
+  {
+   "text": "Espero que hayas dormido bien.",
+   "hash": "13c63594a100"
+  },
+  {
+   "text": "boleto",
+   "hash": "145d4b5da3c5"
+  },
+  {
+   "text": "según",
+   "hash": "151788eab786"
+  },
+  {
+   "text": "¿Dónde está el baño?",
+   "hash": "153436261841"
+  },
+  {
+   "text": "el invierno",
+   "hash": "15f4444b92fc"
+  },
+  {
+   "text": "yo hable",
+   "hash": "1712e78c8b3b"
+  },
+  {
+   "text": "podría",
+   "hash": "178d8295b4c9"
+  },
+  {
+   "text": "caro. barato",
+   "hash": "188bd54805bf"
+  },
+  {
+   "text": "mexicano",
+   "hash": "1982b238d869"
+  },
+  {
+   "text": "¿Qué onda con ?",
+   "hash": "1a067158e8ab"
+  },
+  {
+   "text": "¿Quieres ir conmigo?",
+   "hash": "1a7f54aff727"
+  },
+  {
+   "text": "¿Qué pasa?",
+   "hash": "1b959dddf0c1"
+  },
+  {
+   "text": "chido, padre",
+   "hash": "1bbcbe6fce53"
+  },
+  {
+   "text": "pongo",
+   "hash": "1be1a8e89f4e"
+  },
+  {
+   "text": "el dieciséis de septiembre",
+   "hash": "1c3546be64ec"
+  },
+  {
+   "text": "¿Qué dijiste?",
+   "hash": "1c98e1d4df39"
+  },
+  {
+   "text": "¿Cómo está usted?",
+   "hash": "1ede2713adcc"
+  },
+  {
+   "text": "Conoces",
+   "hash": "1fef84fb5017"
+  },
+  {
+   "text": "Dudo que él sepa.",
+   "hash": "20355bf878f5"
+  },
+  {
+   "text": "sentarse",
+   "hash": "205a932fdef2"
+  },
+  {
+   "text": "Lo que quiero es descansar.",
+   "hash": "20d67d1fdc7f"
+  },
+  {
+   "text": "ochenta. noventa",
+   "hash": "21c0e26e9923"
+  },
+  {
+   "text": "él. ella. usted habla",
+   "hash": "21dbbcc56f64"
+  },
+  {
+   "text": "Eran las ocho.",
+   "hash": "22141b798749"
+  },
+  {
+   "text": "el abuelo",
+   "hash": "221fcf29137d"
+  },
+  {
+   "text": "¿cuándo?",
+   "hash": "226703915646"
+  },
+  {
+   "text": "La puerta está abierta.",
+   "hash": "24397dba0df3"
+  },
+  {
+   "text": "él. ella. usted coma",
+   "hash": "2507b24d855c"
+  },
+  {
+   "text": "bueno. malo",
+   "hash": "26345dc51a1a"
+  },
+  {
+   "text": "Lo compro.",
+   "hash": "266f1dbd3564"
+  },
+  {
+   "text": "doy",
+   "hash": "2678f57f0f1b"
+  },
+  {
+   "text": "ustedes. ellos. ellas vivan",
+   "hash": "267bc655e540"
+  },
+  {
+   "text": "vendré",
+   "hash": "26e8f633fe5e"
+  },
+  {
+   "text": "Este carro es mío.",
+   "hash": "2708b81315d0"
+  },
+  {
+   "text": "Perdón. Disculpe",
+   "hash": "27a8b6a85fcb"
+  },
+  {
+   "text": "Siéntese, por favor.",
+   "hash": "27afce9ff7fe"
+  },
+  {
+   "text": "llave, yo",
+   "hash": "280f3702dfe2"
+  },
+  {
+   "text": "fácil",
+   "hash": "2811dab6f4cc"
+  },
+  {
+   "text": "Es decir",
+   "hash": "285fcc6fe98d"
+  },
+  {
+   "text": "las casas",
+   "hash": "2a68961f98d1"
+  },
+  {
+   "text": "somos",
+   "hash": "2a84fe029009"
+  },
+  {
+   "text": "Quiero que vengas.",
+   "hash": "2b064c21b9b1"
+  },
+  {
+   "text": "el arroz",
+   "hash": "2b334784e014"
+  },
+  {
+   "text": "a",
+   "hash": "2ba782c97901"
+  },
+  {
+   "text": "Órale",
+   "hash": "2c14aedeacff"
+  },
+  {
+   "text": "ochenta",
+   "hash": "2e347ec03ccd"
+  },
+  {
+   "text": "el esposo. la esposa",
+   "hash": "2e6d6ccb33ca"
+  },
+  {
+   "text": "¡Ven aquí!",
+   "hash": "2ed066b63a4c"
+  },
+  {
+   "text": "Me duele la cabeza.",
+   "hash": "2eefbe94f596"
+  },
+  {
+   "text": "por ejemplo",
+   "hash": "2f45a22c6b52"
+  },
+  {
+   "text": "mayor older",
+   "hash": "2f72b9b2deee"
+  },
+  {
+   "text": "Ella lee un libro.",
+   "hash": "2fbec9cd58b3"
+  },
+  {
+   "text": "Ella tiene veinticinco años.",
+   "hash": "30567b3ec8d8"
+  },
+  {
+   "text": "Son las cuatro.",
+   "hash": "30c6c0cf4af4"
+  },
+  {
+   "text": "diez",
+   "hash": "311cd445a810"
+  },
+  {
+   "text": "zapato",
+   "hash": "314f1428f3b7"
+  },
+  {
+   "text": "¿cuánto?. ¿cuánta?. ¿cuántos?. ¿cuántas?",
+   "hash": "31577bdbc34a"
+  },
+  {
+   "text": "Quisiera un café, por favor.",
+   "hash": "326ba3bbdfdf"
+  },
+  {
+   "text": "yo como",
+   "hash": "3279f39335a1"
+  },
+  {
+   "text": "mejor better",
+   "hash": "327c55094168"
+  },
+  {
+   "text": "miércoles",
+   "hash": "3284e13bdb64"
+  },
+  {
+   "text": "No entiendo",
+   "hash": "3298ac5ed9d8"
+  },
+  {
+   "text": "Me levanto",
+   "hash": "3327049b360f"
+  },
+  {
+   "text": "muy",
+   "hash": "34bfffe1b986"
+  },
+  {
+   "text": "salgo",
+   "hash": "34daa2f8b411"
+  },
+  {
+   "text": "usted Ud.",
+   "hash": "3561b194e468"
+  },
+  {
+   "text": "Desde mi punto de vista",
+   "hash": "36179668a686"
+  },
+  {
+   "text": "Bueno",
+   "hash": "36e5a20b7a68"
+  },
+  {
+   "text": "trece",
+   "hash": "371ea167017f"
+  },
+  {
+   "text": "Por todo esto",
+   "hash": "37ac82d4ef3e"
+  },
+  {
+   "text": "He comido.",
+   "hash": "38977c9fc601"
+  },
+  {
+   "text": "hablé",
+   "hash": "38bd08906817"
+  },
+  {
+   "text": "los libros",
+   "hash": "38cd5e3d9604"
+  },
+  {
+   "text": "pero",
+   "hash": "38fdc2d30d1e"
+  },
+  {
+   "text": "Gracias. Muchas gracias",
+   "hash": "39a7fefb892c"
+  },
+  {
+   "text": "¡Salud!",
+   "hash": "3a42a46a581c"
+  },
+  {
+   "text": "Nos vemos todos los días.",
+   "hash": "3a4707b1e729"
+  },
+  {
+   "text": "jueves",
+   "hash": "3a631dec308f"
+  },
+  {
+   "text": "casa, mesa, sí, no, uno",
+   "hash": "3a75569323ac"
+  },
+  {
+   "text": "De nada.",
+   "hash": "3aafe28c6594"
+  },
+  {
+   "text": "yo hablo",
+   "hash": "3ab834033899"
+  },
+  {
+   "text": "cien",
+   "hash": "3b1785061b18"
+  },
+  {
+   "text": "de",
+   "hash": "3b44fdde7e71"
+  },
+  {
+   "text": "Buenas tardes",
+   "hash": "3b8956b8d186"
+  },
+  {
+   "text": "el padre",
+   "hash": "3bb6f97c6c2a"
+  },
+  {
+   "text": "Hasta luego",
+   "hash": "3cc33bd1ebf9"
+  },
+  {
+   "text": "estudies",
+   "hash": "3d0e454933f9"
+  },
+  {
+   "text": "Ojalá que todo salga bien.",
+   "hash": "3da627b4eef1"
+  },
+  {
+   "text": "Llegó a las ocho.",
+   "hash": "3da682646b35"
+  },
+  {
+   "text": "el café",
+   "hash": "3ddf8f204d81"
+  },
+  {
+   "text": "popote",
+   "hash": "3e3ef04212be"
+  },
+  {
+   "text": "Cuando llegues, llámame.",
+   "hash": "3f2fba73d382"
+  },
+  {
+   "text": "leyendo",
+   "hash": "3f623f565435"
+  },
+  {
+   "text": "poquito",
+   "hash": "3fcce60dfc40"
+  },
+  {
+   "text": "delante de. detrás de",
+   "hash": "403c0d377800"
+  },
+  {
+   "text": "¿Qué es esto?",
+   "hash": "40624ffc91e2"
+  },
+  {
+   "text": "comes",
+   "hash": "407dcd886fbb"
+  },
+  {
+   "text": "cerca de",
+   "hash": "407de4ac9565"
+  },
+  {
+   "text": "De repente, sonó el teléfono.",
+   "hash": "41c6a2116fd5"
+  },
+  {
+   "text": "dos",
+   "hash": "42f8c8c42691"
+  },
+  {
+   "text": "aquí",
+   "hash": "431542f1a2ad"
+  },
+  {
+   "text": "cinco, zapato",
+   "hash": "433f6e57ec01"
+  },
+  {
+   "text": "yo vivo",
+   "hash": "4376c3038df8"
+  },
+  {
+   "text": "platicar",
+   "hash": "43bf8e663066"
+  },
+  {
+   "text": "llueva",
+   "hash": "441f68f1c03f"
+  },
+  {
+   "text": "la hora",
+   "hash": "441feb822e4b"
+  },
+  {
+   "text": "Me gusta bailar.",
+   "hash": "4439e01fdff6"
+  },
+  {
+   "text": "manejar",
+   "hash": "44e5853c98f7"
+  },
+  {
+   "text": "alguien",
+   "hash": "44ed13bac4cb"
+  },
+  {
+   "text": "¿dónde?",
+   "hash": "450823326f0c"
+  },
+  {
+   "text": "Le encanta la música.",
+   "hash": "450aeceb7b77"
+  },
+  {
+   "text": "Hola",
+   "hash": "4616bdd07f2c"
+  },
+  {
+   "text": "una casa",
+   "hash": "4663d38518ef"
+  },
+  {
+   "text": "la madre",
+   "hash": "476bffd5438c"
+  },
+  {
+   "text": "enero",
+   "hash": "4843bf73cbf9"
+  },
+  {
+   "text": "fácil. difícil",
+   "hash": "48f580bc63e8"
+  },
+  {
+   "text": "De nada",
+   "hash": "4a60993d2737"
+  },
+  {
+   "text": "ducharse. bañarse",
+   "hash": "4a78dadb7376"
+  },
+  {
+   "text": "Te habría llamado.",
+   "hash": "4ac3d8bb6625"
+  },
+  {
+   "text": "Voy al baño.",
+   "hash": "4b8d2fa31f1b"
+  },
+  {
+   "text": "la puerta",
+   "hash": "4c523da6adfe"
+  },
+  {
+   "text": "a pesar de",
+   "hash": "4d64424b2c3c"
+  },
+  {
+   "text": "habrá = there will be",
+   "hash": "4e0fec883a6b"
+  },
+  {
+   "text": "Ella es médica.",
+   "hash": "4ec2560fc085"
+  },
+  {
+   "text": "por la mañana",
+   "hash": "4f30cc7f9e11"
+  },
+  {
+   "text": "¿Me puede ayudar?",
+   "hash": "4f3ee3cf1e1a"
+  },
+  {
+   "text": "En mi opinión",
+   "hash": "51be05e4876b"
+  },
+  {
+   "text": "diecisiete",
+   "hash": "5367590e59de"
+  },
+  {
+   "text": "once",
+   "hash": "546262103113"
+  },
+  {
+   "text": "llave",
+   "hash": "5468f3965611"
+  },
+  {
+   "text": "la casa roja",
+   "hash": "546d57692704"
+  },
+  {
+   "text": "Estamos comiendo.",
+   "hash": "5480461c64a7"
+  },
+  {
+   "text": "nada",
+   "hash": "556ecfc07c0c"
+  },
+  {
+   "text": "llueve",
+   "hash": "558a1d5e264a"
+  },
+  {
+   "text": "además",
+   "hash": "5594d3775db4"
+  },
+  {
+   "text": "nosotros vivamos",
+   "hash": "55a509887a78"
+  },
+  {
+   "text": "uno",
+   "hash": "55b16f3615c8"
+  },
+  {
+   "text": "vivir",
+   "hash": "563e596b6b50"
+  },
+  {
+   "text": "Este regalo es para mí.",
+   "hash": "5643ec08a185"
+  },
+  {
+   "text": "Es la una.",
+   "hash": "56dc01e05b15"
+  },
+  {
+   "text": "mañana",
+   "hash": "5778de9e3442"
+  },
+  {
+   "text": "sesenta. setenta",
+   "hash": "582a7de33ecd"
+  },
+  {
+   "text": "yo",
+   "hash": "58aa441f8b95"
+  },
+  {
+   "text": "¿cómo?",
+   "hash": "58ad1158b6d5"
+  },
+  {
+   "text": "bonito",
+   "hash": "59010ad22d36"
+  },
+  {
+   "text": "ustedes. ellos. ellas hablan",
+   "hash": "594ce8f61f16"
+  },
+  {
+   "text": "carro, celular",
+   "hash": "5951658e651d"
+  },
+  {
+   "text": "él. ella. usted viva",
+   "hash": "599f967d090a"
+  },
+  {
+   "text": "ellos. ellas",
+   "hash": "59b98d114970"
+  },
+  {
+   "text": "unas casas",
+   "hash": "5a46cc401f1c"
+  },
+  {
+   "text": "la neta",
+   "hash": "5b1c3af4abc3"
+  },
+  {
+   "text": "peor worse. el peor the worst",
+   "hash": "5b96f3e6f954"
+  },
+  {
+   "text": "Sale",
+   "hash": "5c714ff9b5fb"
+  },
+  {
+   "text": "escrito",
+   "hash": "5ccc45a34e02"
+  },
+  {
+   "text": "ingeniero",
+   "hash": "5cd9aa8bb3e7"
+  },
+  {
+   "text": "Buenos días",
+   "hash": "5cdb120dde29"
+  },
+  {
+   "text": "estudiante",
+   "hash": "5d11e8260669"
+  },
+  {
+   "text": "¿Podrías abrir la ventana?",
+   "hash": "5d46665439dd"
+  },
+  {
+   "text": "fui",
+   "hash": "5d750e56480b"
+  },
+  {
+   "text": "cervecita",
+   "hash": "5d9d1ecf1fa0"
+  },
+  {
+   "text": "Nunca tomo café.",
+   "hash": "5e1207e29b89"
+  },
+  {
+   "text": "¿Mande?",
+   "hash": "5e36916b6d48"
+  },
+  {
+   "text": "el libro del profesor",
+   "hash": "5f0a1ed6d1ac"
+  },
+  {
+   "text": "por la mañana. tarde. noche",
+   "hash": "5f0f526905ae"
+  },
+  {
+   "text": "Mi hermana es menor que yo.",
+   "hash": "5f566c1504e7"
+  },
+  {
+   "text": "querré",
+   "hash": "5f9b49805dd3"
+  },
+  {
+   "text": "Comíamos tacos cada domingo.",
+   "hash": "5fd6d4d47a52"
+  },
+  {
+   "text": "llovió",
+   "hash": "601736066340"
+  },
+  {
+   "text": "trabajo",
+   "hash": "609ef4636852"
+  },
+  {
+   "text": "él. ella. usted come",
+   "hash": "60c97416fcbf"
+  },
+  {
+   "text": "Te pido que me llames.",
+   "hash": "60d1311581af"
+  },
+  {
+   "text": "el problema",
+   "hash": "60ebe3be88d9"
+  },
+  {
+   "text": "español",
+   "hash": "6111b3402305"
+  },
+  {
+   "text": "duerme",
+   "hash": "61370420f2fd"
+  },
+  {
+   "text": "tres",
+   "hash": "621a29d770b1"
+  },
+  {
+   "text": "haré",
+   "hash": "62348317c01e"
+  },
+  {
+   "text": "ahorita",
+   "hash": "62f511261251"
+  },
+  {
+   "text": "ustedes. ellos. ellas comieron, vivieron",
+   "hash": "63c1faf23868"
+  },
+  {
+   "text": "¿Por qué? Porque.",
+   "hash": "64a84b102747"
+  },
+  {
+   "text": "Este es el mejor restaurante.",
+   "hash": "66b2d533fe67"
+  },
+  {
+   "text": "sé",
+   "hash": "66ccc8a1a82c"
+  },
+  {
+   "text": "chamarra",
+   "hash": "66ccde1f90b1"
+  },
+  {
+   "text": "Si hubiera sabido, habría venido.",
+   "hash": "672738142a58"
+  },
+  {
+   "text": "Exacto.",
+   "hash": "672f5430ae77"
+  },
+  {
+   "text": "viernes",
+   "hash": "6736c645ba9d"
+  },
+  {
+   "text": "ellos",
+   "hash": "67cdc5877ca7"
+  },
+  {
+   "text": "Quisiera un café.",
+   "hash": "6806fc6d6295"
+  },
+  {
+   "text": "la madre. la mamá",
+   "hash": "68154b61551d"
+  },
+  {
+   "text": "gusta",
+   "hash": "68762fdf8d50"
+  },
+  {
+   "text": "grande",
+   "hash": "68a5e9be285e"
+  },
+  {
+   "text": "dieciocho",
+   "hash": "690eace560e5"
+  },
+  {
+   "text": "Creo que",
+   "hash": "69217005eca1"
+  },
+  {
+   "text": "Estoy de acuerdo.",
+   "hash": "6949fee30664"
+  },
+  {
+   "text": "tú hablas",
+   "hash": "6952d8b92553"
+  },
+  {
+   "text": "dieciséis, veintidós, treinta y cinco",
+   "hash": "6a03678c6d68"
+  },
+  {
+   "text": "Tengo hambre.",
+   "hash": "6a6a03ac006f"
+  },
+  {
+   "text": "aquí. allá",
+   "hash": "6aaab8657c66"
+  },
+  {
+   "text": "¿Cómo estás?",
+   "hash": "6bb6fd664271"
+  },
+  {
+   "text": "Tienes razón.",
+   "hash": "6bc6641fe480"
+  },
+  {
+   "text": "martes",
+   "hash": "6c1e79731af2"
+  },
+  {
+   "text": "nosotros comimos, vivimos",
+   "hash": "722d811ac111"
+  },
+  {
+   "text": "Quisiera",
+   "hash": "7276141384df"
+  },
+  {
+   "text": "lunes",
+   "hash": "7491348ed02d"
+  },
+  {
+   "text": "el hijo",
+   "hash": "763b010281f8"
+  },
+  {
+   "text": "dormirse",
+   "hash": "7643dac78703"
+  },
+  {
+   "text": "Quisiera. Me da",
+   "hash": "7665ef14b591"
+  },
+  {
+   "text": "conozco",
+   "hash": "770de93d285c"
+  },
+  {
+   "text": "tú hablaste",
+   "hash": "771147b27503"
+  },
+  {
+   "text": "dieciséis",
+   "hash": "77d5f483a502"
+  },
+  {
+   "text": "nadie",
+   "hash": "77f4b77fce4b"
+  },
+  {
+   "text": "Por otro lado",
+   "hash": "78040e25159b"
+  },
+  {
+   "text": "o",
+   "hash": "7804a93b7b4a"
+  },
+  {
+   "text": "un momentito",
+   "hash": "79079a25c2bc"
+  },
+  {
+   "text": "febrero",
+   "hash": "793a748eb36d"
+  },
+  {
+   "text": "domingo",
+   "hash": "79620bc5503a"
+  },
+  {
+   "text": "menor younger. el menor the youngest",
+   "hash": "7989b229eea8"
+  },
+  {
+   "text": "Tengo que trabajar mañana.",
+   "hash": "7b859ce2b996"
+  },
+  {
+   "text": "A ver",
+   "hash": "7bef467c303a"
+  },
+  {
+   "text": "hoy",
+   "hash": "7c0eeba9e3e0"
+  },
+  {
+   "text": "junio",
+   "hash": "7c6d073a6447"
+  },
+  {
+   "text": "Sé nadar.",
+   "hash": "7c73bce35503"
+  },
+  {
+   "text": "Hola, me llamo Simon. Mucho gusto.",
+   "hash": "7cab828cec3d"
+  },
+  {
+   "text": "jamón",
+   "hash": "7d5603ae38f0"
+  },
+  {
+   "text": "unas manzanas",
+   "hash": "7e23d660b219"
+  },
+  {
+   "text": "¿cuál?",
+   "hash": "7e80823d1be7"
+  },
+  {
+   "text": "sabré",
+   "hash": "7e8ccd8cdb8b"
+  },
+  {
+   "text": "Nos gusta la comida mexicana.",
+   "hash": "7eaa3c4e81b6"
+  },
+  {
+   "text": "Adiós",
+   "hash": "7ec8ad8cc5b9"
+  },
+  {
+   "text": "¿Qué onda?",
+   "hash": "7f5851f4b651"
+  },
+  {
+   "text": "peinarse",
+   "hash": "7fb3d0d4de8f"
+  },
+  {
+   "text": "debido a",
+   "hash": "8059dfdb6520"
+  },
+  {
+   "text": "el libro",
+   "hash": "80cdbf389a68"
+  },
+  {
+   "text": "tampoco",
+   "hash": "80e569c5617e"
+  },
+  {
+   "text": "Buenos días.",
+   "hash": "81aa1ceb01ce"
+  },
+  {
+   "text": "Adiós. Chao",
+   "hash": "81dac14b6b7f"
+  },
+  {
+   "text": "nosotros comamos",
+   "hash": "8229a8bf8ed7"
+  },
+  {
+   "text": "tú vives",
+   "hash": "822e371605ed"
+  },
+  {
+   "text": "¿Qué harías?",
+   "hash": "82570d4c338f"
+  },
+  {
+   "text": "ayer",
+   "hash": "828a4500e064"
+  },
+  {
+   "text": "chido",
+   "hash": "82a38afd55c3"
+  },
+  {
+   "text": "Aun así",
+   "hash": "82dd947a00af"
+  },
+  {
+   "text": "La cuenta, por favor.",
+   "hash": "842aaf2b65a5"
+  },
+  {
+   "text": "Me alegra que estés aquí.",
+   "hash": "85958afac686"
+  },
+  {
+   "text": "computadora",
+   "hash": "85b5f20275d4"
+  },
+  {
+   "text": "No comas eso.",
+   "hash": "86b08165a9ca"
+  },
+  {
+   "text": "agosto",
+   "hash": "8758796cecaf"
+  },
+  {
+   "text": "veintiuno",
+   "hash": "877b1ef4bbca"
+  },
+  {
+   "text": "algún. alguna",
+   "hash": "87ae556127cd"
+  },
+  {
+   "text": "chido. padre",
+   "hash": "87b3bd67b6e3"
+  },
+  {
+   "text": "cuatro",
+   "hash": "8865e40107a5"
+  },
+  {
+   "text": "unos libros",
+   "hash": "891b82ea5696"
+  },
+  {
+   "text": "Si yo fuera tú, iría.",
+   "hash": "89aa46ab289f"
+  },
+  {
+   "text": "es",
+   "hash": "89df0a48c94c"
+  },
+  {
+   "text": "¿A qué hora?",
+   "hash": "8a12511cf0f5"
+  },
+  {
+   "text": "y",
+   "hash": "8b7c350cf08e"
+  },
+  {
+   "text": "él. ella. usted habló",
+   "hash": "8bdc49664941"
+  },
+  {
+   "text": "en",
+   "hash": "8c6362296423"
+  },
+  {
+   "text": "tendré",
+   "hash": "8c7ba3725335"
+  },
+  {
+   "text": "Hasta luego. Hasta pronto",
+   "hash": "8cd5e341ae55"
+  },
+  {
+   "text": "Muy bien, gracias. ¿Y tú?",
+   "hash": "8cdc37940c9d"
+  },
+  {
+   "text": "por",
+   "hash": "8d1f4c23aaad"
+  },
+  {
+   "text": "Si tengo tiempo, iré.",
+   "hash": "8d8c0b42dd47"
+  },
+  {
+   "text": "ocho",
+   "hash": "8e25abbe3868"
+  },
+  {
+   "text": "mil",
+   "hash": "8ec84f3b246d"
+  },
+  {
+   "text": "él",
+   "hash": "90a9c8ac34e3"
+  },
+  {
+   "text": "comieron",
+   "hash": "90d67fe562de"
+  },
+  {
+   "text": "nosotros vivimos",
+   "hash": "91113a973b37"
+  },
+  {
+   "text": "nunca. jamás",
+   "hash": "9112f6870ece"
+  },
+  {
+   "text": "el hijo. la hija",
+   "hash": "92048d2fd885"
+  },
+  {
+   "text": "mientras",
+   "hash": "92051c53febf"
+  },
+  {
+   "text": "diciembre",
+   "hash": "92ccae71d3f3"
+  },
+  {
+   "text": "diecinueve",
+   "hash": "9318e62c2700"
+  },
+  {
+   "text": "tú comiste, viviste",
+   "hash": "93fc16982924"
+  },
+  {
+   "text": "perro dog, rojo",
+   "hash": "947c6041d2c7"
+  },
+  {
+   "text": "¡Qué padre!",
+   "hash": "9486de166214"
+  },
+  {
+   "text": "está",
+   "hash": "94dc338a5269"
+  },
+  {
+   "text": "abuelita",
+   "hash": "9504298686dc"
+  },
+  {
+   "text": "grande. pequeño",
+   "hash": "950e318bdd49"
+  },
+  {
+   "text": "celular",
+   "hash": "9574ff80f141"
+  },
+  {
+   "text": "catorce",
+   "hash": "95a8323aa739"
+  },
+  {
+   "text": "Tengo tantos amigos como tú.",
+   "hash": "95b940a3fba7"
+  },
+  {
+   "text": "ningún",
+   "hash": "95fe72068aaa"
+  },
+  {
+   "text": "llamarse",
+   "hash": "96ae7fbe6168"
+  },
+  {
+   "text": "ducharse",
+   "hash": "98389e8cceac"
+  },
+  {
+   "text": "Habla más despacio.",
+   "hash": "98ca943369c6"
+  },
+  {
+   "text": "Doubt",
+   "hash": "98dccc1ae37b"
+  },
+  {
+   "text": "Buenas noches",
+   "hash": "9946e86b7a4d"
+  },
+  {
+   "text": "No hay nadie.",
+   "hash": "99b528c8a7c6"
+  },
+  {
+   "text": "Yo que tú, estudiaría más.",
+   "hash": "9a0f30d1a4cf"
+  },
+  {
+   "text": "¿A qué hora ?",
+   "hash": "9a9afbbd12b3"
+  },
+  {
+   "text": "el mes",
+   "hash": "9ab7f3369d05"
+  },
+  {
+   "text": "el pan",
+   "hash": "9b516246d84a"
+  },
+  {
+   "text": "Haz tu tarea.",
+   "hash": "9b623da91211"
+  },
+  {
+   "text": "nosotros. nosotras",
+   "hash": "9b6cc9e7a1c7"
+  },
+  {
+   "text": "conduzco",
+   "hash": "9b9ce36daac5"
+  },
+  {
+   "text": "¿Por qué?",
+   "hash": "9ca01eba0276"
+  },
+  {
+   "text": "Para el viernes habré terminado el libro.",
+   "hash": "9cd465551088"
+  },
+  {
+   "text": "Más despacio, por favor",
+   "hash": "9dcb1e187da1"
+  },
+  {
+   "text": "profesor. profesora",
+   "hash": "9f88d03b0968"
+  },
+  {
+   "text": "veo",
+   "hash": "9fb60ac6a438"
+  },
+  {
+   "text": "En conclusión",
+   "hash": "a01ae1039886"
+  },
+  {
+   "text": "Muchas gracias",
+   "hash": "a11b05dc8b2a"
+  },
+  {
+   "text": "cafecito",
+   "hash": "a337cc569948"
+  },
+  {
+   "text": "despertarse",
+   "hash": "a3608ccdedb3"
+  },
+  {
+   "text": "ni ni",
+   "hash": "a36f1c0b7249"
+  },
+  {
+   "text": "Vamos a comer.",
+   "hash": "a3f45da9bd24"
+  },
+  {
+   "text": "saldré",
+   "hash": "a5748cd6be86"
+  },
+  {
+   "text": "jamón, gente",
+   "hash": "a5bd721a5dd1"
+  },
+  {
+   "text": "vosotros",
+   "hash": "a686a93da9e6"
+  },
+  {
+   "text": "la ciudad",
+   "hash": "a6fafae9ecc8"
+  },
+  {
+   "text": "Vendrán mañana.",
+   "hash": "a7cffcf05b89"
+  },
+  {
+   "text": "la ventana",
+   "hash": "a84cd51d85ce"
+  },
+  {
+   "text": "Me llamo Simon.",
+   "hash": "a84d6aa47a31"
+  },
+  {
+   "text": "canadiense",
+   "hash": "a8b49400ea96"
+  },
+  {
+   "text": "cuarenta. cincuenta",
+   "hash": "a8bdccdedd97"
+  },
+  {
+   "text": "qué, quiero",
+   "hash": "a9364078a56d"
+  },
+  {
+   "text": "Lo que",
+   "hash": "a958d49c48e3"
+  },
+  {
+   "text": "¿qué?",
+   "hash": "aa2b511a280d"
+  },
+  {
+   "text": "el baño",
+   "hash": "aa64cbe2e684"
+  },
+  {
+   "text": "hayas terminado",
+   "hash": "aa78c2194830"
+  },
+  {
+   "text": "Salgo los viernes.",
+   "hash": "aaee894c607c"
+  },
+  {
+   "text": "Dime.",
+   "hash": "ab04779383ed"
+  },
+  {
+   "text": "¿cuánto?",
+   "hash": "ab7b98cbef68"
+  },
+  {
+   "text": "por fin",
+   "hash": "abcc7e7ac3c7"
+  },
+  {
+   "text": "bueno",
+   "hash": "abd614fb878a"
+  },
+  {
+   "text": "treinta",
+   "hash": "ac1355de1caf"
+  },
+  {
+   "text": "Nuestra casa es grande.",
+   "hash": "ad96cbdf86a4"
+  },
+  {
+   "text": "Me gustan los tacos.",
+   "hash": "ad9b96dfc4a1"
+  },
+  {
+   "text": "la casa",
+   "hash": "adc053515793"
+  },
+  {
+   "text": "el hermano. la hermana",
+   "hash": "adcce82e8fa6"
+  },
+  {
+   "text": "Ayer fui al cine.",
+   "hash": "ae0fe50c1f49"
+  },
+  {
+   "text": "él. ella. usted hable",
+   "hash": "af561496e5b3"
+  },
+  {
+   "text": "aquella montaña",
+   "hash": "af5b1e6cd82c"
+  },
+  {
+   "text": "algún",
+   "hash": "af7425470457"
+  },
+  {
+   "text": "¿Sabes qué hora es?",
+   "hash": "af79c49161ea"
+  },
+  {
+   "text": "sin embargo",
+   "hash": "afb6baf57a7f"
+  },
+  {
+   "text": "la leche",
+   "hash": "afd024a93e08"
+  },
+  {
+   "text": "sábado",
+   "hash": "affa10cf04fd"
+  },
+  {
+   "text": "Tuvimos una fiesta.",
+   "hash": "b009ed098f80"
+  },
+  {
+   "text": "los padres",
+   "hash": "b04caddb2528"
+  },
+  {
+   "text": "tuviera",
+   "hash": "b070bb4cb260"
+  },
+  {
+   "text": "No quiero nada.",
+   "hash": "b090ed456d8b"
+  },
+  {
+   "text": "provecho",
+   "hash": "b205fd0838d1"
+  },
+  {
+   "text": "No lo he visto.",
+   "hash": "b228a450a0ec"
+  },
+  {
+   "text": "La fiesta es a las ocho.",
+   "hash": "b2abe6237959"
+  },
+  {
+   "text": "provecho. buen provecho",
+   "hash": "b321ecbc6ec7"
+  },
+  {
+   "text": "el padre. el papá",
+   "hash": "b45bbe5eea5c"
+  },
+  {
+   "text": "siete",
+   "hash": "b4701cf336f4"
+  },
+  {
+   "text": "Yo no hablo francés.",
+   "hash": "b4af81aa697f"
+  },
+  {
+   "text": "tomar",
+   "hash": "b571a641a861"
+  },
+  {
+   "text": "vosotros. vosotras",
+   "hash": "b67a2829fb4a"
+  },
+  {
+   "text": "nosotros comemos",
+   "hash": "b717f2be3449"
+  },
+  {
+   "text": "Voy a comprarlo.",
+   "hash": "b766b9dd1a6f"
+  },
+  {
+   "text": "¿Cuánto cuesta?",
+   "hash": "b77317d9b431"
+  },
+  {
+   "text": "estudiara",
+   "hash": "b7caca54cec9"
+  },
+  {
+   "text": "ningún. ninguna",
+   "hash": "b87b2dab2495"
+  },
+  {
+   "text": "el verano",
+   "hash": "b89462fc5cd0"
+  },
+  {
+   "text": "Entiendo tu punto, pero No lo veo así.",
+   "hash": "b90c17472fde"
+  },
+  {
+   "text": "delante de",
+   "hash": "b922369dd6cf"
+  },
+  {
+   "text": "vivimos",
+   "hash": "b97289679b23"
+  },
+  {
+   "text": "pondré",
+   "hash": "b9fae7c429bc"
+  },
+  {
+   "text": "cinco",
+   "hash": "ba240b759900"
+  },
+  {
+   "text": "¿Qué tal?",
+   "hash": "ba77840b3cf3"
+  },
+  {
+   "text": "Me gustaría un café.",
+   "hash": "ba7bcd3bc876"
+  },
+  {
+   "text": "él. ella. usted comió, vivió",
+   "hash": "ba80cf8b2502"
+  },
+  {
+   "text": "¿Bueno?",
+   "hash": "bb15eeafcd7f"
+  },
+  {
+   "text": "yo coma",
+   "hash": "bc5831e39e87"
+  },
+  {
+   "text": "íbamos",
+   "hash": "bc73e03dce05"
+  },
+  {
+   "text": "puedo",
+   "hash": "bd6a156a1058"
+  },
+  {
+   "text": "menor younger",
+   "hash": "bd6aff29ee7f"
+  },
+  {
+   "text": "Yo tampoco.",
+   "hash": "bd76108315f0"
+  },
+  {
+   "text": "la primavera",
+   "hash": "be63547fa385"
+  },
+  {
+   "text": "¿Hablas español?",
+   "hash": "bf12c9ea4afa"
+  },
+  {
+   "text": "Disculpe",
+   "hash": "bf2b44eca565"
+  },
+  {
+   "text": "Voy a estudiar.",
+   "hash": "bf3cb8c2a4d7"
+  },
+  {
+   "text": "el otoño",
+   "hash": "bfa70b5f50b4"
+  },
+  {
+   "text": "Dudo que sea verdad.",
+   "hash": "c09657ade54b"
+  },
+  {
+   "text": "la semana",
+   "hash": "c0f11ee76e46"
+  },
+  {
+   "text": "Estaba comiendo cuando llamaste.",
+   "hash": "c0f3a63e36d6"
+  },
+  {
+   "text": "Me llamo Simon.. Soy Simon.",
+   "hash": "c135aea33586"
+  },
+  {
+   "text": "te llamas",
+   "hash": "c26b579d7911"
+  },
+  {
+   "text": "el hermano",
+   "hash": "c2d3447c9583"
+  },
+  {
+   "text": "acostarse",
+   "hash": "c3669f556443"
+  },
+  {
+   "text": "algo",
+   "hash": "c3691042583c"
+  },
+  {
+   "text": "qué",
+   "hash": "c397cdf763b2"
+  },
+  {
+   "text": "Es importante que estudies.",
+   "hash": "c42f155f9127"
+  },
+  {
+   "text": "La veo.",
+   "hash": "c43f38265499"
+  },
+  {
+   "text": "Conozco México.",
+   "hash": "c4b03e6a7445"
+  },
+  {
+   "text": "Cuando llegué, ya se habían ido.",
+   "hash": "c4e6fc214d90"
+  },
+  {
+   "text": "Hablo español e inglés.",
+   "hash": "c568f83c906b"
+  },
+  {
+   "text": "podemos",
+   "hash": "c6aefc6a9a4e"
+  },
+  {
+   "text": "No estoy de acuerdo.",
+   "hash": "c92d2af88bef"
+  },
+  {
+   "text": "¿Cómo te llamas?",
+   "hash": "c99d2dfb74de"
+  },
+  {
+   "text": "son",
+   "hash": "ca046308e4b8"
+  },
+  {
+   "text": "profesor",
+   "hash": "cae3425a0a30"
+  },
+  {
+   "text": "vengan",
+   "hash": "caf20f53bb7e"
+  },
+  {
+   "text": "Se acuestan tarde.",
+   "hash": "cb4d9017f508"
+  },
+  {
+   "text": "yo comí, viví",
+   "hash": "cb5410f29745"
+  },
+  {
+   "text": "por lo tanto",
+   "hash": "cb8a10e35ae7"
+  },
+  {
+   "text": "para",
+   "hash": "cc4ad558d038"
+  },
+  {
+   "text": "No tengo nada de dinero.",
+   "hash": "ccd9705db381"
+  },
+  {
+   "text": "encima de. debajo de",
+   "hash": "cd9e53fdeeba"
+  },
+  {
+   "text": "güey wey",
+   "hash": "ce385f0e00a1"
+  },
+  {
+   "text": "levantarse",
+   "hash": "cf5bdeb5f9cc"
+  },
+  {
+   "text": "departamento",
+   "hash": "d03e5a45ba3a"
+  },
+  {
+   "text": "Yo leía cuando sonó el teléfono.",
+   "hash": "d0b4570c6800"
+  },
+  {
+   "text": "ustedes. ellos. ellas viven",
+   "hash": "d0b7ed76b1cf"
+  },
+  {
+   "text": "tú comes",
+   "hash": "d0d11b7b9aa5"
+  },
+  {
+   "text": "Conozco la Ciudad de México.",
+   "hash": "d0dab705e770"
+  },
+  {
+   "text": "¿cuál?. ¿cuáles?",
+   "hash": "d0fdbb6627d0"
+  },
+  {
+   "text": "En resumen",
+   "hash": "d1a51950994d"
+  },
+  {
+   "text": "nuevo. viejo",
+   "hash": "d30ddb256f7f"
+  },
+  {
+   "text": "¿quién?. ¿quiénes?",
+   "hash": "d3f13365e385"
+  },
+  {
+   "text": "momentito",
+   "hash": "d415dcffc97d"
+  },
+  {
+   "text": "casita",
+   "hash": "d47b387dde17"
+  },
+  {
+   "text": "julio",
+   "hash": "d4e49804ae47"
+  },
+  {
+   "text": "mejor better. el mejor the best",
+   "hash": "d4eb9547ebc8"
+  },
+  {
+   "text": "quince",
+   "hash": "d4ed7f02722d"
+  },
+  {
+   "text": "pero but",
+   "hash": "d556de70967a"
+  },
+  {
+   "text": "peor worse",
+   "hash": "d583d486af0f"
+  },
+  {
+   "text": "la mesa",
+   "hash": "d5a374304bfe"
+  },
+  {
+   "text": "abril",
+   "hash": "d5d34cf69010"
+  },
+  {
+   "text": "Ya había comido.",
+   "hash": "d5d4ee8e35e3"
+  },
+  {
+   "text": "Mucho gusto",
+   "hash": "d5e7edac598f"
+  },
+  {
+   "text": "tú",
+   "hash": "d6d5b86cd614"
+  },
+  {
+   "text": "lavarse",
+   "hash": "d76140bfd579"
+  },
+  {
+   "text": "mayor older. el mayor the oldest",
+   "hash": "d7a634078120"
+  },
+  {
+   "text": "pastel",
+   "hash": "d7d80211901d"
+  },
+  {
+   "text": "ustedes. ellos. ellas coman",
+   "hash": "d8c5fd39da64"
+  },
+  {
+   "text": "No miramos la televisión.",
+   "hash": "d8dfe013d252"
+  },
+  {
+   "text": "aunque",
+   "hash": "d93d06f184dd"
+  },
+  {
+   "text": "¡Ojalá que apruebes!",
+   "hash": "d9645be3fb12"
+  },
+  {
+   "text": "quiero",
+   "hash": "da1766fc796c"
+  },
+  {
+   "text": "lentes",
+   "hash": "da218460fee0"
+  },
+  {
+   "text": "pido",
+   "hash": "da25d4c50f7e"
+  },
+  {
+   "text": "cuarenta",
+   "hash": "da45eb965d31"
+  },
+  {
+   "text": "Nos gustaría comer.",
+   "hash": "db9df69539e3"
+  },
+  {
+   "text": "el agua",
+   "hash": "dbe65c6abf8b"
+  },
+  {
+   "text": "padrísimo",
+   "hash": "dc5eee7d7bd3"
+  },
+  {
+   "text": "ustedes Uds.",
+   "hash": "dcc95f2990e9"
+  },
+  {
+   "text": "octubre",
+   "hash": "dd3eee8ec220"
+  },
+  {
+   "text": "la cocina",
+   "hash": "dd636c903230"
+  },
+  {
+   "text": "Sale. Sale vale",
+   "hash": "dea028fe9eb9"
+  },
+  {
+   "text": "caro",
+   "hash": "dee4987381ee"
+  },
+  {
+   "text": "nosotros hablamos",
+   "hash": "deea3161b767"
+  },
+  {
+   "text": "hago",
+   "hash": "df147edd1723"
+  },
+  {
+   "text": "también",
+   "hash": "df961006b17b"
+  },
+  {
+   "text": "o o",
+   "hash": "dfe703f20a20"
+  },
+  {
+   "text": "Voy a ducharme.",
+   "hash": "e0215f2aaa1d"
+  },
+  {
+   "text": "gustan",
+   "hash": "e04bd7cf7704"
+  },
+  {
+   "text": "porque",
+   "hash": "e09712c0f5f9"
+  },
+  {
+   "text": "nuevo",
+   "hash": "e11e3b08c2fc"
+  },
+  {
+   "text": "pluma",
+   "hash": "e1ac25284ebb"
+  },
+  {
+   "text": "bonito. feo",
+   "hash": "e1f07e73bf84"
+  },
+  {
+   "text": "la carne",
+   "hash": "e1fb457d30c3"
+  },
+  {
+   "text": "estadounidense",
+   "hash": "e22f38b92901"
+  },
+  {
+   "text": "estos libros",
+   "hash": "e3b3271e5d29"
+  },
+  {
+   "text": "nosotros",
+   "hash": "e40f78ccd3e9"
+  },
+  {
+   "text": "Me parece que",
+   "hash": "e44f85c52a54"
+  },
+  {
+   "text": "mayo",
+   "hash": "e4b64585a7e8"
+  },
+  {
+   "text": "¡No manches!",
+   "hash": "e4b714af07d3"
+  },
+  {
+   "text": "Creo que es bueno.",
+   "hash": "e4c399bda680"
+  },
+  {
+   "text": "noviembre",
+   "hash": "e509abe8cd1a"
+  },
+  {
+   "text": "¿Cómo se dice en español?",
+   "hash": "e528b584b117"
+  },
+  {
+   "text": "doce",
+   "hash": "e5a159a77b87"
+  },
+  {
+   "text": "vestirse",
+   "hash": "e5ba77362613"
+  },
+  {
+   "text": "Habría ido, pero estaba enfermo.",
+   "hash": "e5d444cb2981"
+  },
+  {
+   "text": "Además",
+   "hash": "e5e12f77dc3f"
+  },
+  {
+   "text": "ustedes. ellos. ellas hablaron",
+   "hash": "e6521c5afbdc"
+  },
+  {
+   "text": "el año",
+   "hash": "e75c70b172fd"
+  },
+  {
+   "text": "hubiera estudiado",
+   "hash": "e7704bb42136"
+  },
+  {
+   "text": "Ella se lo da.",
+   "hash": "e91510e483cd"
+  },
+  {
+   "text": "tú hables",
+   "hash": "e9b3ec694301"
+  },
+  {
+   "text": "Si tuviera dinero, viajaría.",
+   "hash": "ea2bf4f11121"
+  },
+  {
+   "text": "Yo viajaría a México.",
+   "hash": "ea8a64d08f25"
+  },
+  {
+   "text": "¿quién?",
+   "hash": "eab674235b23"
+  },
+  {
+   "text": "mis hermanas",
+   "hash": "ebcb073e6f73"
+  },
+  {
+   "text": "Sabemos la respuesta.",
+   "hash": "ebcbb455f40a"
+  },
+  {
+   "text": "Te recomiendo que descanses.",
+   "hash": "ec1c477f0abc"
+  },
+  {
+   "text": "Dudo que hayan llegado.",
+   "hash": "ec55862dfd2c"
+  },
+  {
+   "text": "ustedes",
+   "hash": "ec7eb7e9b398"
+  },
+  {
+   "text": "adiosito",
+   "hash": "ee5ab5b06201"
+  },
+  {
+   "text": "Comimos tacos.",
+   "hash": "ef19f632add9"
+  },
+  {
+   "text": "español. española",
+   "hash": "eff08671a7ab"
+  },
+  {
+   "text": "Van a la tienda.",
+   "hash": "f07720a8086d"
+  },
+  {
+   "text": "veinte",
+   "hash": "f0d8767507e1"
+  },
+  {
+   "text": "llegues",
+   "hash": "f17522d77a16"
+  },
+  {
+   "text": "Te lo doy.",
+   "hash": "f264ddae7e26"
+  },
+  {
+   "text": "él. ella. usted vive",
+   "hash": "f365bd05a067"
+  },
+  {
+   "text": "jugo",
+   "hash": "f38b5d6522e2"
+  },
+  {
+   "text": "era, jugaba",
+   "hash": "f3900f20e74b"
+  },
+  {
+   "text": "marzo",
+   "hash": "f3a1911cfa4e"
+  },
+  {
+   "text": "gente",
+   "hash": "f3d92d63c6c1"
+  },
+  {
+   "text": "estudian",
+   "hash": "f4318e6020fe"
+  },
+  {
+   "text": "seis",
+   "hash": "f43ae4d84243"
+  },
+  {
+   "text": "he visto",
+   "hash": "f51d229e0bd3"
+  },
+  {
+   "text": "Quería que vinieras.",
+   "hash": "f549af748fe5"
+  },
+  {
+   "text": "el apartamento. departamento",
+   "hash": "f5e6576f4b8f"
+  },
+  {
+   "text": "hola",
+   "hash": "f62169777964"
+  },
+  {
+   "text": "Serían las diez.",
+   "hash": "f65849bd0e5a"
+  },
+  {
+   "text": "el minuto",
+   "hash": "f75b18a1f866"
+  },
+  {
+   "text": "traigo",
+   "hash": "f7b827459484"
+  },
+  {
+   "text": "con",
+   "hash": "f7bb8bfbde61"
+  },
+  {
+   "text": "un libro",
+   "hash": "f857c5f1d195"
+  },
+  {
+   "text": "¿por qué?",
+   "hash": "f85e457821d2"
+  },
+  {
+   "text": "al lado de",
+   "hash": "f8c1559576b5"
+  },
+  {
+   "text": "español, mañana",
+   "hash": "f8d89e0672cd"
+  },
+  {
+   "text": "nunca",
+   "hash": "f90252ff0f81"
+  },
+  {
+   "text": "Trabajé por tres horas.",
+   "hash": "f917fd119a8b"
+  },
+  {
+   "text": "por eso",
+   "hash": "f961ac4b7a1a"
+  },
+  {
+   "text": "¿Conoces a Juan?",
+   "hash": "f976eb43118d"
+  },
+  {
+   "text": "médico. médica",
+   "hash": "fa31c2ddcbb5"
+  },
+  {
+   "text": "ustedes. ellos. ellas comen",
+   "hash": "faa27cef5b04"
+  },
+  {
+   "text": "podré",
+   "hash": "faca519cf4ab"
+  },
+  {
+   "text": "cero",
+   "hash": "fb7a3243fc04"
+  },
+  {
+   "text": "Perdón",
+   "hash": "fd09cd1bbf4f"
+  },
+  {
+   "text": "él. ella",
+   "hash": "fd827a82b742"
+  },
+  {
+   "text": "Me gusta el café.",
+   "hash": "fd839bd72ad3"
+  },
+  {
+   "text": "soy",
+   "hash": "fef8e17df8c9"
+  },
+  {
+   "text": "más, que",
+   "hash": "ff339d3acc9e"
+  }
+ ],
+ "accents": {
+  "count": 58,
+  "voices": [
+   "es-US-PalomaNeural",
+   "es-US-AlonsoNeural",
+   "es-ES-ElviraNeural",
+   "es-ES-AlvaroNeural",
+   "es-CO-SalomeNeural",
+   "es-CO-GonzaloNeural",
+   "es-AR-ElenaNeural",
+   "es-AR-TomasNeural",
+   "es-PR-KarinaNeural",
+   "es-CU-ManuelNeural"
+  ],
+  "phrases": [
+   {
+    "id": "a01",
+    "text": "Hola",
+    "hash": "4616bdd07f2c"
+   },
+   {
+    "id": "a02",
+    "text": "Buenos días",
+    "hash": "5cdb120dde29"
+   },
+   {
+    "id": "a03",
+    "text": "Buenas tardes",
+    "hash": "3b8956b8d186"
+   },
+   {
+    "id": "a04",
+    "text": "Buenas noches",
+    "hash": "9946e86b7a4d"
+   },
+   {
+    "id": "a05",
+    "text": "¿Cómo estás?",
+    "hash": "6bb6fd664271"
+   },
+   {
+    "id": "a06",
+    "text": "¿Qué tal?",
+    "hash": "ba77840b3cf3"
+   },
+   {
+    "id": "a07",
+    "text": "¿Qué pasa?",
+    "hash": "1b959dddf0c1"
+   },
+   {
+    "id": "a08",
+    "text": "Mucho gusto",
+    "hash": "d5e7edac598f"
+   },
+   {
+    "id": "a09",
+    "text": "Me llamo Simon.",
+    "hash": "a84d6aa47a31"
+   },
+   {
+    "id": "a10",
+    "text": "¿Cómo te llamas?",
+    "hash": "c99d2dfb74de"
+   },
+   {
+    "id": "a11",
+    "text": "Muy bien, gracias. ¿Y tú?",
+    "hash": "8cdc37940c9d"
+   },
+   {
+    "id": "a12",
+    "text": "Adiós",
+    "hash": "7ec8ad8cc5b9"
+   },
+   {
+    "id": "a13",
+    "text": "Hasta luego",
+    "hash": "3cc33bd1ebf9"
+   },
+   {
+    "id": "a14",
+    "text": "Por favor",
+    "hash": "0c7adbc41e72"
+   },
+   {
+    "id": "a15",
+    "text": "Gracias",
+    "hash": "0ea09db34ec8"
+   },
+   {
+    "id": "a16",
+    "text": "Muchas gracias",
+    "hash": "a11b05dc8b2a"
+   },
+   {
+    "id": "a17",
+    "text": "De nada",
+    "hash": "4a60993d2737"
+   },
+   {
+    "id": "a18",
+    "text": "Perdón",
+    "hash": "fd09cd1bbf4f"
+   },
+   {
+    "id": "a19",
+    "text": "Disculpe",
+    "hash": "bf2b44eca565"
+   },
+   {
+    "id": "a20",
+    "text": "No entiendo",
+    "hash": "3298ac5ed9d8"
+   },
+   {
+    "id": "a21",
+    "text": "Más despacio, por favor",
+    "hash": "9dcb1e187da1"
+   },
+   {
+    "id": "a22",
+    "text": "¿Cómo se dice en español?",
+    "hash": "e528b584b117"
+   },
+   {
+    "id": "a23",
+    "text": "llave",
+    "hash": "5468f3965611"
+   },
+   {
+    "id": "a24",
+    "text": "yo",
+    "hash": "58aa441f8b95"
+   },
+   {
+    "id": "a25",
+    "text": "cinco",
+    "hash": "ba240b759900"
+   },
+   {
+    "id": "a26",
+    "text": "zapato",
+    "hash": "314f1428f3b7"
+   },
+   {
+    "id": "a27",
+    "text": "jamón",
+    "hash": "7d5603ae38f0"
+   },
+   {
+    "id": "a28",
+    "text": "gente",
+    "hash": "f3d92d63c6c1"
+   },
+   {
+    "id": "a29",
+    "text": "español",
+    "hash": "6111b3402305"
+   },
+   {
+    "id": "a30",
+    "text": "cero",
+    "hash": "fb7a3243fc04"
+   },
+   {
+    "id": "a31",
+    "text": "doce",
+    "hash": "e5a159a77b87"
+   },
+   {
+    "id": "a32",
+    "text": "trece",
+    "hash": "371ea167017f"
+   },
+   {
+    "id": "a33",
+    "text": "quince",
+    "hash": "d4ed7f02722d"
+   },
+   {
+    "id": "a34",
+    "text": "dieciséis",
+    "hash": "77d5f483a502"
+   },
+   {
+    "id": "a35",
+    "text": "veintiuno",
+    "hash": "877b1ef4bbca"
+   },
+   {
+    "id": "a36",
+    "text": "cien",
+    "hash": "3b1785061b18"
+   },
+   {
+    "id": "a37",
+    "text": "mil",
+    "hash": "8ec84f3b246d"
+   },
+   {
+    "id": "a38",
+    "text": "lunes",
+    "hash": "7491348ed02d"
+   },
+   {
+    "id": "a39",
+    "text": "miércoles",
+    "hash": "3284e13bdb64"
+   },
+   {
+    "id": "a40",
+    "text": "sábado",
+    "hash": "affa10cf04fd"
+   },
+   {
+    "id": "a41",
+    "text": "domingo",
+    "hash": "79620bc5503a"
+   },
+   {
+    "id": "a42",
+    "text": "septiembre",
+    "hash": "0a081e5cb2ac"
+   },
+   {
+    "id": "a43",
+    "text": "diciembre",
+    "hash": "92ccae71d3f3"
+   },
+   {
+    "id": "a44",
+    "text": "hoy",
+    "hash": "7c0eeba9e3e0"
+   },
+   {
+    "id": "a45",
+    "text": "ayer",
+    "hash": "828a4500e064"
+   },
+   {
+    "id": "a46",
+    "text": "mañana",
+    "hash": "5778de9e3442"
+   },
+   {
+    "id": "a47",
+    "text": "¿Por qué?",
+    "hash": "9ca01eba0276"
+   },
+   {
+    "id": "a48",
+    "text": "¿Dónde está el baño?",
+    "hash": "153436261841"
+   },
+   {
+    "id": "a49",
+    "text": "¿Cuánto cuesta?",
+    "hash": "b77317d9b431"
+   },
+   {
+    "id": "a50",
+    "text": "¿Me puede ayudar?",
+    "hash": "4f3ee3cf1e1a"
+   },
+   {
+    "id": "a51",
+    "text": "La cuenta, por favor.",
+    "hash": "842aaf2b65a5"
+   },
+   {
+    "id": "a52",
+    "text": "¿A qué hora?",
+    "hash": "8a12511cf0f5"
+   },
+   {
+    "id": "a53",
+    "text": "Me gusta el café.",
+    "hash": "fd839bd72ad3"
+   },
+   {
+    "id": "a54",
+    "text": "Me gustan los tacos.",
+    "hash": "ad9b96dfc4a1"
+   },
+   {
+    "id": "a55",
+    "text": "Tuvimos una fiesta.",
+    "hash": "b009ed098f80"
+   },
+   {
+    "id": "a56",
+    "text": "Ella me dijo la verdad.",
+    "hash": "00b337910421"
+   },
+   {
+    "id": "a57",
+    "text": "¿Sabes qué hora es?",
+    "hash": "af79c49161ea"
+   },
+   {
+    "id": "a58",
+    "text": "Conozco la Ciudad de México.",
+    "hash": "d0dab705e770"
+   }
+  ]
+ }
+}

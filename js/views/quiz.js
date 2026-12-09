@@ -2,6 +2,7 @@
 import { h, clear, shuffle, icon, ICONS, append } from '../util.js';
 import { checkAnswer, variants } from '../match.js';
 import { speak } from '../speech.js';
+import { exerciseText } from '../text.js';
 import * as S from '../store.js';
 
 const CHARS = ['á', 'é', 'í', 'ó', 'ú', 'ñ', 'ü', '¿', '¡'];
@@ -55,7 +56,7 @@ export function runQuiz(root, { questions, pool, onFinish }) {
       }
       if (ok && variants(ex).length > 1 && ex.kind === 'typed') feedback.append(h('p', { class: 'muted small' }, 'Also accepted: ' + variants(ex).slice(0, 4).join(' · ')));
       if (ex.explanation) feedback.append(h('p', { class: 'explain' }, ex.explanation));
-      if (ex.kind === 'typed') feedback.append(h('button', { class: 'btn small ghost', onclick: () => speak(ex.accepted[0] || ex.answer) }, icon(ICONS.speaker, 18), ' Hear it'));
+      if (ex.kind === 'typed') feedback.append(h('button', { class: 'btn small ghost', onclick: () => speak(exerciseText(ex)) }, icon(ICONS.speaker, 18), ' Hear it'));
       finishQuestion(ok, ex);
       const last = i === questions.length - 1;
       const nextBtn = h('button', { class: 'btn primary', autofocus: true, onclick: () => { if (last) onFinish({ correct, total: questions.length, missed }); else { i++; show(); } } }, last ? 'See score' : 'Next');

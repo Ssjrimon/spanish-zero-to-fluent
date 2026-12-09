@@ -1,7 +1,7 @@
 import { h, progressBar, pct, today, addDays, icon, ICONS } from '../util.js';
 import { course } from '../data.js';
 import * as S from '../store.js';
-import { nextTask, nextMexican, overall, isDone } from '../progress.js';
+import { nextTask, nextMexican, overall, isDone, checkPassed } from '../progress.js';
 import { reviewQueue } from '../srs.js';
 import { installPrompt } from '../install.js';
 
@@ -55,6 +55,10 @@ export function render() {
     progressBar(o.done, o.total, 'Overall progress'),
     h('p', { class: 'muted small' }, `${o.done} of ${o.total} units complete across Stages 0–5`),
     h('a', { class: 'link-row', href: '#/course' }, 'Open the course map →')));
+
+  const s1 = checkPassed(1);
+  el.append(h('a', { class: 'card link-card', href: '#/accents' }, h('div', { class: 'row-between' }, h('h2', {}, '🌎 Accents'), h('span', { class: 'chip static' }, s1 ? 'Ready for you' : 'Best after Stage 1')),
+    h('p', { class: 'muted small' }, 'Hear the same phrase from Mexico, Spain, Argentina, Colombia and more, then test your ear.')));
 
   el.append(h('section', { class: 'card' }, h('h2', {}, 'Daily routine (35 min)'),
     h('ol', { class: 'steps' }, course.routine.steps.map((s) => h('li', {}, h('b', {}, s.title), h('span', {}, s.detail)))),

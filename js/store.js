@@ -6,7 +6,7 @@ export const VERSION = 1;
 
 const defaults = () => ({
   v: VERSION,
-  settings: { theme: 'auto', speed: 'normal', unlockAll: false, direction: 'es-en', newPerDay: 10, exStyle: 'type' },
+  settings: { theme: 'auto', speed: 'normal', unlockAll: false, direction: 'es-en', newPerDay: 10, exStyle: 'type', voice: 'dalia' }, // voice: dalia | jorge | alt
   completed: {}, // unitId -> ISO timestamp
   scores: {}, // unitId -> {best, last, at}
   checks: {}, // stageId -> {passed, best, last, at}
@@ -15,6 +15,7 @@ const defaults = () => ({
   newSeen: {}, // date -> count of brand-new cards first graded that day
   activity: {}, // date -> activity count (streak)
   speakBest: {}, // cardId -> best score 0-100
+  accentStats: {}, // accents screen: {rounds, correct, bestStreak, typed:{n, ok}, byCountry:{MX:{n, ok}}}
 });
 
 function normalize(raw) {

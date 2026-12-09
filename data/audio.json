@@ -1,0 +1,3176 @@
+{
+ "version": 1,
+ "description": "Recorded Spanish clips (Microsoft neural voices via edge-tts). Keys of \"clips\" are speakable(text) strings; values map voice key -> mp3 path relative to the site root.",
+ "audioFormat": "mp3, 24 kHz, mono, 48 kbps",
+ "basePath": "",
+ "normalizer": "speakable() in js/text.js (strip parenthetical marks, \"/\" alternates, ellipses, collapse spaces). For a vocab card use vocabText(card) = say || es; for a typed exercise use exerciseText(ex) = accepted[0] || answer, then speakable().",
+ "hash": "cyrb53 of speakable(text), 12 lowercase hex chars (js/hash.js). Path = audio/<dalia|jorge|accents/<edgeVoice>>/<hash>.mp3",
+ "slowMode": "Not separate files: play the same clip with playbackRate 0.75.",
+ "voices": {
+  "dalia": {
+   "edgeVoice": "es-MX-DaliaNeural",
+   "label": "Dalia",
+   "locale": "es-MX",
+   "country": "Mexico",
+   "gender": "F",
+   "main": true
+  },
+  "jorge": {
+   "edgeVoice": "es-MX-JorgeNeural",
+   "label": "Jorge",
+   "locale": "es-MX",
+   "country": "Mexico",
+   "gender": "M",
+   "main": true
+  },
+  "es-US-PalomaNeural": {
+   "edgeVoice": "es-US-PalomaNeural",
+   "label": "Paloma",
+   "locale": "es-US",
+   "country": "United States",
+   "gender": "F",
+   "main": false
+  },
+  "es-US-AlonsoNeural": {
+   "edgeVoice": "es-US-AlonsoNeural",
+   "label": "Alonso",
+   "locale": "es-US",
+   "country": "United States",
+   "gender": "M",
+   "main": false
+  },
+  "es-ES-ElviraNeural": {
+   "edgeVoice": "es-ES-ElviraNeural",
+   "label": "Elvira",
+   "locale": "es-ES",
+   "country": "Spain",
+   "gender": "F",
+   "main": false
+  },
+  "es-ES-AlvaroNeural": {
+   "edgeVoice": "es-ES-AlvaroNeural",
+   "label": "Álvaro",
+   "locale": "es-ES",
+   "country": "Spain",
+   "gender": "M",
+   "main": false
+  },
+  "es-CO-SalomeNeural": {
+   "edgeVoice": "es-CO-SalomeNeural",
+   "label": "Salomé",
+   "locale": "es-CO",
+   "country": "Colombia",
+   "gender": "F",
+   "main": false
+  },
+  "es-CO-GonzaloNeural": {
+   "edgeVoice": "es-CO-GonzaloNeural",
+   "label": "Gonzalo",
+   "locale": "es-CO",
+   "country": "Colombia",
+   "gender": "M",
+   "main": false
+  },
+  "es-AR-ElenaNeural": {
+   "edgeVoice": "es-AR-ElenaNeural",
+   "label": "Elena",
+   "locale": "es-AR",
+   "country": "Argentina",
+   "gender": "F",
+   "main": false
+  },
+  "es-AR-TomasNeural": {
+   "edgeVoice": "es-AR-TomasNeural",
+   "label": "Tomás",
+   "locale": "es-AR",
+   "country": "Argentina",
+   "gender": "M",
+   "main": false
+  },
+  "es-PR-KarinaNeural": {
+   "edgeVoice": "es-PR-KarinaNeural",
+   "label": "Karina",
+   "locale": "es-PR",
+   "country": "Puerto Rico",
+   "gender": "F",
+   "main": false
+  },
+  "es-CU-ManuelNeural": {
+   "edgeVoice": "es-CU-ManuelNeural",
+   "label": "Manuel",
+   "locale": "es-CU",
+   "country": "Cuba",
+   "gender": "M",
+   "main": false
+  }
+ },
+ "accentPhraseIds": [
+  {
+   "id": "a01",
+   "text": "Hola"
+  },
+  {
+   "id": "a02",
+   "text": "Buenos días"
+  },
+  {
+   "id": "a03",
+   "text": "Buenas tardes"
+  },
+  {
+   "id": "a04",
+   "text": "Buenas noches"
+  },
+  {
+   "id": "a05",
+   "text": "¿Cómo estás?"
+  },
+  {
+   "id": "a06",
+   "text": "¿Qué tal?"
+  },
+  {
+   "id": "a07",
+   "text": "¿Qué pasa?"
+  },
+  {
+   "id": "a08",
+   "text": "Mucho gusto"
+  },
+  {
+   "id": "a09",
+   "text": "Me llamo Simon."
+  },
+  {
+   "id": "a10",
+   "text": "¿Cómo te llamas?"
+  },
+  {
+   "id": "a11",
+   "text": "Muy bien, gracias. ¿Y tú?"
+  },
+  {
+   "id": "a12",
+   "text": "Adiós"
+  },
+  {
+   "id": "a13",
+   "text": "Hasta luego"
+  },
+  {
+   "id": "a14",
+   "text": "Por favor"
+  },
+  {
+   "id": "a15",
+   "text": "Gracias"
+  },
+  {
+   "id": "a16",
+   "text": "Muchas gracias"
+  },
+  {
+   "id": "a17",
+   "text": "De nada"
+  },
+  {
+   "id": "a18",
+   "text": "Perdón"
+  },
+  {
+   "id": "a19",
+   "text": "Disculpe"
+  },
+  {
+   "id": "a20",
+   "text": "No entiendo"
+  },
+  {
+   "id": "a21",
+   "text": "Más despacio, por favor"
+  },
+  {
+   "id": "a22",
+   "text": "¿Cómo se dice en español?"
+  },
+  {
+   "id": "a23",
+   "text": "llave"
+  },
+  {
+   "id": "a24",
+   "text": "yo"
+  },
+  {
+   "id": "a25",
+   "text": "cinco"
+  },
+  {
+   "id": "a26",
+   "text": "zapato"
+  },
+  {
+   "id": "a27",
+   "text": "jamón"
+  },
+  {
+   "id": "a28",
+   "text": "gente"
+  },
+  {
+   "id": "a29",
+   "text": "español"
+  },
+  {
+   "id": "a30",
+   "text": "cero"
+  },
+  {
+   "id": "a31",
+   "text": "doce"
+  },
+  {
+   "id": "a32",
+   "text": "trece"
+  },
+  {
+   "id": "a33",
+   "text": "quince"
+  },
+  {
+   "id": "a34",
+   "text": "dieciséis"
+  },
+  {
+   "id": "a35",
+   "text": "veintiuno"
+  },
+  {
+   "id": "a36",
+   "text": "cien"
+  },
+  {
+   "id": "a37",
+   "text": "mil"
+  },
+  {
+   "id": "a38",
+   "text": "lunes"
+  },
+  {
+   "id": "a39",
+   "text": "miércoles"
+  },
+  {
+   "id": "a40",
+   "text": "sábado"
+  },
+  {
+   "id": "a41",
+   "text": "domingo"
+  },
+  {
+   "id": "a42",
+   "text": "septiembre"
+  },
+  {
+   "id": "a43",
+   "text": "diciembre"
+  },
+  {
+   "id": "a44",
+   "text": "hoy"
+  },
+  {
+   "id": "a45",
+   "text": "ayer"
+  },
+  {
+   "id": "a46",
+   "text": "mañana"
+  },
+  {
+   "id": "a47",
+   "text": "¿Por qué?"
+  },
+  {
+   "id": "a48",
+   "text": "¿Dónde está el baño?"
+  },
+  {
+   "id": "a49",
+   "text": "¿Cuánto cuesta?"
+  },
+  {
+   "id": "a50",
+   "text": "¿Me puede ayudar?"
+  },
+  {
+   "id": "a51",
+   "text": "La cuenta, por favor."
+  },
+  {
+   "id": "a52",
+   "text": "¿A qué hora?"
+  },
+  {
+   "id": "a53",
+   "text": "Me gusta el café."
+  },
+  {
+   "id": "a54",
+   "text": "Me gustan los tacos."
+  },
+  {
+   "id": "a55",
+   "text": "Tuvimos una fiesta."
+  },
+  {
+   "id": "a56",
+   "text": "Ella me dijo la verdad."
+  },
+  {
+   "id": "a57",
+   "text": "¿Sabes qué hora es?"
+  },
+  {
+   "id": "a58",
+   "text": "Conozco la Ciudad de México."
+  }
+ ],
+ "stats": {
+  "texts": 562,
+  "clips": 1704,
+  "bytes": 21905568
+ },
+ "clips": {
+  "tú vivas": {
+   "dalia": "audio/dalia/00855ab152a8.mp3",
+   "jorge": "audio/jorge/00855ab152a8.mp3"
+  },
+  "Ella me dijo la verdad.": {
+   "dalia": "audio/dalia/00b337910421.mp3",
+   "jorge": "audio/jorge/00b337910421.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/00b337910421.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/00b337910421.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/00b337910421.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/00b337910421.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/00b337910421.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/00b337910421.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/00b337910421.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/00b337910421.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/00b337910421.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/00b337910421.mp3"
+  },
+  "tendremos": {
+   "dalia": "audio/dalia/00fcbb706302.mp3",
+   "jorge": "audio/jorge/00fcbb706302.mp3"
+  },
+  "ustedes. ellos. ellas hablen": {
+   "dalia": "audio/dalia/0186fa547fd6.mp3",
+   "jorge": "audio/jorge/0186fa547fd6.mp3"
+  },
+  "el esposo": {
+   "dalia": "audio/dalia/022894edc210.mp3",
+   "jorge": "audio/jorge/022894edc210.mp3"
+  },
+  "Era alta y tenía el pelo café.": {
+   "dalia": "audio/dalia/02ef29658845.mp3",
+   "jorge": "audio/jorge/02ef29658845.mp3"
+  },
+  "Sin embargo": {
+   "dalia": "audio/dalia/032220947c8b.mp3",
+   "jorge": "audio/jorge/032220947c8b.mp3"
+  },
+  "médico": {
+   "dalia": "audio/dalia/03d7da5929de.mp3",
+   "jorge": "audio/jorge/03d7da5929de.mp3"
+  },
+  "el apartamento": {
+   "dalia": "audio/dalia/0436eb91a6ff.mp3",
+   "jorge": "audio/jorge/0436eb91a6ff.mp3"
+  },
+  "tú comas": {
+   "dalia": "audio/dalia/0519fe093249.mp3",
+   "jorge": "audio/jorge/0519fe093249.mp3"
+  },
+  "seamos": {
+   "dalia": "audio/dalia/057a5b6637e0.mp3",
+   "jorge": "audio/jorge/057a5b6637e0.mp3"
+  },
+  "estoy": {
+   "dalia": "audio/dalia/05e2020f3c82.mp3",
+   "jorge": "audio/jorge/05e2020f3c82.mp3"
+  },
+  "nosotros hablemos": {
+   "dalia": "audio/dalia/060e82dfd7ba.mp3",
+   "jorge": "audio/jorge/060e82dfd7ba.mp3"
+  },
+  "cerca de. lejos de": {
+   "dalia": "audio/dalia/063e12f02599.mp3",
+   "jorge": "audio/jorge/063e12f02599.mp3"
+  },
+  "encima de": {
+   "dalia": "audio/dalia/07488a1a0a8d.mp3",
+   "jorge": "audio/jorge/07488a1a0a8d.mp3"
+  },
+  "carro, coche": {
+   "dalia": "audio/dalia/07e574ccf89a.mp3",
+   "jorge": "audio/jorge/07e574ccf89a.mp3"
+  },
+  "hiciste": {
+   "dalia": "audio/dalia/085fd5d3b5f0.mp3",
+   "jorge": "audio/jorge/085fd5d3b5f0.mp3"
+  },
+  "yo hablé": {
+   "dalia": "audio/dalia/08f122119f94.mp3",
+   "jorge": "audio/jorge/08f122119f94.mp3"
+  },
+  "Nunca hemos estado en México.": {
+   "dalia": "audio/dalia/096e735a3baa.mp3",
+   "jorge": "audio/jorge/096e735a3baa.mp3"
+  },
+  "diré": {
+   "dalia": "audio/dalia/09abcff6dca5.mp3",
+   "jorge": "audio/jorge/09abcff6dca5.mp3"
+  },
+  "O sea": {
+   "dalia": "audio/dalia/09d39178b47b.mp3",
+   "jorge": "audio/jorge/09d39178b47b.mp3"
+  },
+  "siempre": {
+   "dalia": "audio/dalia/0a031d7d7d33.mp3",
+   "jorge": "audio/jorge/0a031d7d7d33.mp3"
+  },
+  "septiembre": {
+   "dalia": "audio/dalia/0a081e5cb2ac.mp3",
+   "jorge": "audio/jorge/0a081e5cb2ac.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/0a081e5cb2ac.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/0a081e5cb2ac.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/0a081e5cb2ac.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/0a081e5cb2ac.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/0a081e5cb2ac.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/0a081e5cb2ac.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/0a081e5cb2ac.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/0a081e5cb2ac.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/0a081e5cb2ac.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/0a081e5cb2ac.mp3"
+  },
+  "No me gusta el café.": {
+   "dalia": "audio/dalia/0a5050d565e4.mp3",
+   "jorge": "audio/jorge/0a5050d565e4.mp3"
+  },
+  "yo viva": {
+   "dalia": "audio/dalia/0a62bc32ba28.mp3",
+   "jorge": "audio/jorge/0a62bc32ba28.mp3"
+  },
+  "Ándale": {
+   "dalia": "audio/dalia/0af505bbb79f.mp3",
+   "jorge": "audio/jorge/0af505bbb79f.mp3"
+  },
+  "sesenta": {
+   "dalia": "audio/dalia/0b6cb1ee3a9a.mp3",
+   "jorge": "audio/jorge/0b6cb1ee3a9a.mp3"
+  },
+  "por favor": {
+   "dalia": "audio/dalia/0b9da24f1241.mp3",
+   "jorge": "audio/jorge/0b9da24f1241.mp3"
+  },
+  "Por favor": {
+   "dalia": "audio/dalia/0c7adbc41e72.mp3",
+   "jorge": "audio/jorge/0c7adbc41e72.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/0c7adbc41e72.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/0c7adbc41e72.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/0c7adbc41e72.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/0c7adbc41e72.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/0c7adbc41e72.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/0c7adbc41e72.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/0c7adbc41e72.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/0c7adbc41e72.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/0c7adbc41e72.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/0c7adbc41e72.mp3"
+  },
+  "Vamos a la playa.": {
+   "dalia": "audio/dalia/0d0e1223f397.mp3",
+   "jorge": "audio/jorge/0d0e1223f397.mp3"
+  },
+  "ayer, hoy, mañana": {
+   "dalia": "audio/dalia/0d6fbd3493d8.mp3",
+   "jorge": "audio/jorge/0d6fbd3493d8.mp3"
+  },
+  "Gracias": {
+   "dalia": "audio/dalia/0ea09db34ec8.mp3",
+   "jorge": "audio/jorge/0ea09db34ec8.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/0ea09db34ec8.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/0ea09db34ec8.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/0ea09db34ec8.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/0ea09db34ec8.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/0ea09db34ec8.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/0ea09db34ec8.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/0ea09db34ec8.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/0ea09db34ec8.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/0ea09db34ec8.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/0ea09db34ec8.mp3"
+  },
+  "la fruta": {
+   "dalia": "audio/dalia/0ee37787fb3f.mp3",
+   "jorge": "audio/jorge/0ee37787fb3f.mp3"
+  },
+  "Se lo doy.": {
+   "dalia": "audio/dalia/1044f925b083.mp3",
+   "jorge": "audio/jorge/1044f925b083.mp3"
+  },
+  "Cuando era niño, iba al cine.": {
+   "dalia": "audio/dalia/105aab4c545a.mp3",
+   "jorge": "audio/jorge/105aab4c545a.mp3"
+  },
+  "Adiós.": {
+   "dalia": "audio/dalia/10851c7cc43d.mp3",
+   "jorge": "audio/jorge/10851c7cc43d.mp3"
+  },
+  "irse": {
+   "dalia": "audio/dalia/11f37d9c4584.mp3",
+   "jorge": "audio/jorge/11f37d9c4584.mp3"
+  },
+  "nueve": {
+   "dalia": "audio/dalia/123ac9c884ac.mp3",
+   "jorge": "audio/jorge/123ac9c884ac.mp3"
+  },
+  "¡Qué onda!": {
+   "dalia": "audio/dalia/126a6dad95da.mp3",
+   "jorge": "audio/jorge/126a6dad95da.mp3"
+  },
+  "¡Híjole!": {
+   "dalia": "audio/dalia/128e6f50dc06.mp3",
+   "jorge": "audio/jorge/128e6f50dc06.mp3"
+  },
+  "No entiendo. Más despacio, por favor.": {
+   "dalia": "audio/dalia/129aa1e05693.mp3",
+   "jorge": "audio/jorge/129aa1e05693.mp3"
+  },
+  "el abuelo. la abuela": {
+   "dalia": "audio/dalia/12aa9c796c3a.mp3",
+   "jorge": "audio/jorge/12aa9c796c3a.mp3"
+  },
+  "Espero que hayas dormido bien.": {
+   "dalia": "audio/dalia/13c63594a100.mp3",
+   "jorge": "audio/jorge/13c63594a100.mp3"
+  },
+  "boleto": {
+   "dalia": "audio/dalia/145d4b5da3c5.mp3",
+   "jorge": "audio/jorge/145d4b5da3c5.mp3"
+  },
+  "según": {
+   "dalia": "audio/dalia/151788eab786.mp3",
+   "jorge": "audio/jorge/151788eab786.mp3"
+  },
+  "¿Dónde está el baño?": {
+   "dalia": "audio/dalia/153436261841.mp3",
+   "jorge": "audio/jorge/153436261841.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/153436261841.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/153436261841.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/153436261841.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/153436261841.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/153436261841.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/153436261841.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/153436261841.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/153436261841.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/153436261841.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/153436261841.mp3"
+  },
+  "el invierno": {
+   "dalia": "audio/dalia/15f4444b92fc.mp3",
+   "jorge": "audio/jorge/15f4444b92fc.mp3"
+  },
+  "yo hable": {
+   "dalia": "audio/dalia/1712e78c8b3b.mp3",
+   "jorge": "audio/jorge/1712e78c8b3b.mp3"
+  },
+  "podría": {
+   "dalia": "audio/dalia/178d8295b4c9.mp3",
+   "jorge": "audio/jorge/178d8295b4c9.mp3"
+  },
+  "caro. barato": {
+   "dalia": "audio/dalia/188bd54805bf.mp3",
+   "jorge": "audio/jorge/188bd54805bf.mp3"
+  },
+  "mexicano": {
+   "dalia": "audio/dalia/1982b238d869.mp3",
+   "jorge": "audio/jorge/1982b238d869.mp3"
+  },
+  "¿Qué onda con ?": {
+   "dalia": "audio/dalia/1a067158e8ab.mp3",
+   "jorge": "audio/jorge/1a067158e8ab.mp3"
+  },
+  "¿Quieres ir conmigo?": {
+   "dalia": "audio/dalia/1a7f54aff727.mp3",
+   "jorge": "audio/jorge/1a7f54aff727.mp3"
+  },
+  "¿Qué pasa?": {
+   "dalia": "audio/dalia/1b959dddf0c1.mp3",
+   "jorge": "audio/jorge/1b959dddf0c1.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/1b959dddf0c1.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/1b959dddf0c1.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/1b959dddf0c1.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/1b959dddf0c1.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/1b959dddf0c1.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/1b959dddf0c1.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/1b959dddf0c1.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/1b959dddf0c1.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/1b959dddf0c1.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/1b959dddf0c1.mp3"
+  },
+  "chido, padre": {
+   "dalia": "audio/dalia/1bbcbe6fce53.mp3",
+   "jorge": "audio/jorge/1bbcbe6fce53.mp3"
+  },
+  "pongo": {
+   "dalia": "audio/dalia/1be1a8e89f4e.mp3",
+   "jorge": "audio/jorge/1be1a8e89f4e.mp3"
+  },
+  "el dieciséis de septiembre": {
+   "dalia": "audio/dalia/1c3546be64ec.mp3",
+   "jorge": "audio/jorge/1c3546be64ec.mp3"
+  },
+  "¿Qué dijiste?": {
+   "dalia": "audio/dalia/1c98e1d4df39.mp3",
+   "jorge": "audio/jorge/1c98e1d4df39.mp3"
+  },
+  "¿Cómo está usted?": {
+   "dalia": "audio/dalia/1ede2713adcc.mp3",
+   "jorge": "audio/jorge/1ede2713adcc.mp3"
+  },
+  "Conoces": {
+   "dalia": "audio/dalia/1fef84fb5017.mp3",
+   "jorge": "audio/jorge/1fef84fb5017.mp3"
+  },
+  "Dudo que él sepa.": {
+   "dalia": "audio/dalia/20355bf878f5.mp3",
+   "jorge": "audio/jorge/20355bf878f5.mp3"
+  },
+  "sentarse": {
+   "dalia": "audio/dalia/205a932fdef2.mp3",
+   "jorge": "audio/jorge/205a932fdef2.mp3"
+  },
+  "Lo que quiero es descansar.": {
+   "dalia": "audio/dalia/20d67d1fdc7f.mp3",
+   "jorge": "audio/jorge/20d67d1fdc7f.mp3"
+  },
+  "ochenta. noventa": {
+   "dalia": "audio/dalia/21c0e26e9923.mp3",
+   "jorge": "audio/jorge/21c0e26e9923.mp3"
+  },
+  "él. ella. usted habla": {
+   "dalia": "audio/dalia/21dbbcc56f64.mp3",
+   "jorge": "audio/jorge/21dbbcc56f64.mp3"
+  },
+  "Eran las ocho.": {
+   "dalia": "audio/dalia/22141b798749.mp3",
+   "jorge": "audio/jorge/22141b798749.mp3"
+  },
+  "el abuelo": {
+   "dalia": "audio/dalia/221fcf29137d.mp3",
+   "jorge": "audio/jorge/221fcf29137d.mp3"
+  },
+  "¿cuándo?": {
+   "dalia": "audio/dalia/226703915646.mp3",
+   "jorge": "audio/jorge/226703915646.mp3"
+  },
+  "La puerta está abierta.": {
+   "dalia": "audio/dalia/24397dba0df3.mp3",
+   "jorge": "audio/jorge/24397dba0df3.mp3"
+  },
+  "él. ella. usted coma": {
+   "dalia": "audio/dalia/2507b24d855c.mp3",
+   "jorge": "audio/jorge/2507b24d855c.mp3"
+  },
+  "bueno. malo": {
+   "dalia": "audio/dalia/26345dc51a1a.mp3",
+   "jorge": "audio/jorge/26345dc51a1a.mp3"
+  },
+  "Lo compro.": {
+   "dalia": "audio/dalia/266f1dbd3564.mp3",
+   "jorge": "audio/jorge/266f1dbd3564.mp3"
+  },
+  "doy": {
+   "dalia": "audio/dalia/2678f57f0f1b.mp3",
+   "jorge": "audio/jorge/2678f57f0f1b.mp3"
+  },
+  "ustedes. ellos. ellas vivan": {
+   "dalia": "audio/dalia/267bc655e540.mp3",
+   "jorge": "audio/jorge/267bc655e540.mp3"
+  },
+  "vendré": {
+   "dalia": "audio/dalia/26e8f633fe5e.mp3",
+   "jorge": "audio/jorge/26e8f633fe5e.mp3"
+  },
+  "Este carro es mío.": {
+   "dalia": "audio/dalia/2708b81315d0.mp3",
+   "jorge": "audio/jorge/2708b81315d0.mp3"
+  },
+  "Perdón. Disculpe": {
+   "dalia": "audio/dalia/27a8b6a85fcb.mp3",
+   "jorge": "audio/jorge/27a8b6a85fcb.mp3"
+  },
+  "Siéntese, por favor.": {
+   "dalia": "audio/dalia/27afce9ff7fe.mp3",
+   "jorge": "audio/jorge/27afce9ff7fe.mp3"
+  },
+  "llave, yo": {
+   "dalia": "audio/dalia/280f3702dfe2.mp3",
+   "jorge": "audio/jorge/280f3702dfe2.mp3"
+  },
+  "fácil": {
+   "dalia": "audio/dalia/2811dab6f4cc.mp3",
+   "jorge": "audio/jorge/2811dab6f4cc.mp3"
+  },
+  "Es decir": {
+   "dalia": "audio/dalia/285fcc6fe98d.mp3",
+   "jorge": "audio/jorge/285fcc6fe98d.mp3"
+  },
+  "las casas": {
+   "dalia": "audio/dalia/2a68961f98d1.mp3",
+   "jorge": "audio/jorge/2a68961f98d1.mp3"
+  },
+  "somos": {
+   "dalia": "audio/dalia/2a84fe029009.mp3",
+   "jorge": "audio/jorge/2a84fe029009.mp3"
+  },
+  "Quiero que vengas.": {
+   "dalia": "audio/dalia/2b064c21b9b1.mp3",
+   "jorge": "audio/jorge/2b064c21b9b1.mp3"
+  },
+  "el arroz": {
+   "dalia": "audio/dalia/2b334784e014.mp3",
+   "jorge": "audio/jorge/2b334784e014.mp3"
+  },
+  "a": {
+   "dalia": "audio/dalia/2ba782c97901.mp3",
+   "jorge": "audio/jorge/2ba782c97901.mp3"
+  },
+  "Órale": {
+   "dalia": "audio/dalia/2c14aedeacff.mp3",
+   "jorge": "audio/jorge/2c14aedeacff.mp3"
+  },
+  "ochenta": {
+   "dalia": "audio/dalia/2e347ec03ccd.mp3",
+   "jorge": "audio/jorge/2e347ec03ccd.mp3"
+  },
+  "el esposo. la esposa": {
+   "dalia": "audio/dalia/2e6d6ccb33ca.mp3",
+   "jorge": "audio/jorge/2e6d6ccb33ca.mp3"
+  },
+  "¡Ven aquí!": {
+   "dalia": "audio/dalia/2ed066b63a4c.mp3",
+   "jorge": "audio/jorge/2ed066b63a4c.mp3"
+  },
+  "Me duele la cabeza.": {
+   "dalia": "audio/dalia/2eefbe94f596.mp3",
+   "jorge": "audio/jorge/2eefbe94f596.mp3"
+  },
+  "por ejemplo": {
+   "dalia": "audio/dalia/2f45a22c6b52.mp3",
+   "jorge": "audio/jorge/2f45a22c6b52.mp3"
+  },
+  "mayor older": {
+   "dalia": "audio/dalia/2f72b9b2deee.mp3",
+   "jorge": "audio/jorge/2f72b9b2deee.mp3"
+  },
+  "Ella lee un libro.": {
+   "dalia": "audio/dalia/2fbec9cd58b3.mp3",
+   "jorge": "audio/jorge/2fbec9cd58b3.mp3"
+  },
+  "Ella tiene veinticinco años.": {
+   "dalia": "audio/dalia/30567b3ec8d8.mp3",
+   "jorge": "audio/jorge/30567b3ec8d8.mp3"
+  },
+  "Son las cuatro.": {
+   "dalia": "audio/dalia/30c6c0cf4af4.mp3",
+   "jorge": "audio/jorge/30c6c0cf4af4.mp3"
+  },
+  "diez": {
+   "dalia": "audio/dalia/311cd445a810.mp3",
+   "jorge": "audio/jorge/311cd445a810.mp3"
+  },
+  "zapato": {
+   "dalia": "audio/dalia/314f1428f3b7.mp3",
+   "jorge": "audio/jorge/314f1428f3b7.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/314f1428f3b7.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/314f1428f3b7.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/314f1428f3b7.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/314f1428f3b7.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/314f1428f3b7.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/314f1428f3b7.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/314f1428f3b7.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/314f1428f3b7.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/314f1428f3b7.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/314f1428f3b7.mp3"
+  },
+  "¿cuánto?. ¿cuánta?. ¿cuántos?. ¿cuántas?": {
+   "dalia": "audio/dalia/31577bdbc34a.mp3",
+   "jorge": "audio/jorge/31577bdbc34a.mp3"
+  },
+  "Quisiera un café, por favor.": {
+   "dalia": "audio/dalia/326ba3bbdfdf.mp3",
+   "jorge": "audio/jorge/326ba3bbdfdf.mp3"
+  },
+  "yo como": {
+   "dalia": "audio/dalia/3279f39335a1.mp3",
+   "jorge": "audio/jorge/3279f39335a1.mp3"
+  },
+  "mejor better": {
+   "dalia": "audio/dalia/327c55094168.mp3",
+   "jorge": "audio/jorge/327c55094168.mp3"
+  },
+  "miércoles": {
+   "dalia": "audio/dalia/3284e13bdb64.mp3",
+   "jorge": "audio/jorge/3284e13bdb64.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/3284e13bdb64.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/3284e13bdb64.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/3284e13bdb64.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/3284e13bdb64.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/3284e13bdb64.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/3284e13bdb64.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/3284e13bdb64.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/3284e13bdb64.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/3284e13bdb64.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/3284e13bdb64.mp3"
+  },
+  "No entiendo": {
+   "dalia": "audio/dalia/3298ac5ed9d8.mp3",
+   "jorge": "audio/jorge/3298ac5ed9d8.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/3298ac5ed9d8.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/3298ac5ed9d8.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/3298ac5ed9d8.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/3298ac5ed9d8.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/3298ac5ed9d8.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/3298ac5ed9d8.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/3298ac5ed9d8.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/3298ac5ed9d8.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/3298ac5ed9d8.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/3298ac5ed9d8.mp3"
+  },
+  "Me levanto": {
+   "dalia": "audio/dalia/3327049b360f.mp3",
+   "jorge": "audio/jorge/3327049b360f.mp3"
+  },
+  "muy": {
+   "dalia": "audio/dalia/34bfffe1b986.mp3",
+   "jorge": "audio/jorge/34bfffe1b986.mp3"
+  },
+  "salgo": {
+   "dalia": "audio/dalia/34daa2f8b411.mp3",
+   "jorge": "audio/jorge/34daa2f8b411.mp3"
+  },
+  "usted Ud.": {
+   "dalia": "audio/dalia/3561b194e468.mp3",
+   "jorge": "audio/jorge/3561b194e468.mp3"
+  },
+  "Desde mi punto de vista": {
+   "dalia": "audio/dalia/36179668a686.mp3",
+   "jorge": "audio/jorge/36179668a686.mp3"
+  },
+  "Bueno": {
+   "dalia": "audio/dalia/36e5a20b7a68.mp3",
+   "jorge": "audio/jorge/36e5a20b7a68.mp3"
+  },
+  "trece": {
+   "dalia": "audio/dalia/371ea167017f.mp3",
+   "jorge": "audio/jorge/371ea167017f.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/371ea167017f.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/371ea167017f.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/371ea167017f.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/371ea167017f.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/371ea167017f.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/371ea167017f.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/371ea167017f.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/371ea167017f.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/371ea167017f.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/371ea167017f.mp3"
+  },
+  "Por todo esto": {
+   "dalia": "audio/dalia/37ac82d4ef3e.mp3",
+   "jorge": "audio/jorge/37ac82d4ef3e.mp3"
+  },
+  "He comido.": {
+   "dalia": "audio/dalia/38977c9fc601.mp3",
+   "jorge": "audio/jorge/38977c9fc601.mp3"
+  },
+  "hablé": {
+   "dalia": "audio/dalia/38bd08906817.mp3",
+   "jorge": "audio/jorge/38bd08906817.mp3"
+  },
+  "los libros": {
+   "dalia": "audio/dalia/38cd5e3d9604.mp3",
+   "jorge": "audio/jorge/38cd5e3d9604.mp3"
+  },
+  "pero": {
+   "dalia": "audio/dalia/38fdc2d30d1e.mp3",
+   "jorge": "audio/jorge/38fdc2d30d1e.mp3"
+  },
+  "Gracias. Muchas gracias": {
+   "dalia": "audio/dalia/39a7fefb892c.mp3",
+   "jorge": "audio/jorge/39a7fefb892c.mp3"
+  },
+  "¡Salud!": {
+   "dalia": "audio/dalia/3a42a46a581c.mp3",
+   "jorge": "audio/jorge/3a42a46a581c.mp3"
+  },
+  "Nos vemos todos los días.": {
+   "dalia": "audio/dalia/3a4707b1e729.mp3",
+   "jorge": "audio/jorge/3a4707b1e729.mp3"
+  },
+  "jueves": {
+   "dalia": "audio/dalia/3a631dec308f.mp3",
+   "jorge": "audio/jorge/3a631dec308f.mp3"
+  },
+  "casa, mesa, sí, no, uno": {
+   "dalia": "audio/dalia/3a75569323ac.mp3",
+   "jorge": "audio/jorge/3a75569323ac.mp3"
+  },
+  "De nada.": {
+   "dalia": "audio/dalia/3aafe28c6594.mp3",
+   "jorge": "audio/jorge/3aafe28c6594.mp3"
+  },
+  "yo hablo": {
+   "dalia": "audio/dalia/3ab834033899.mp3",
+   "jorge": "audio/jorge/3ab834033899.mp3"
+  },
+  "cien": {
+   "dalia": "audio/dalia/3b1785061b18.mp3",
+   "jorge": "audio/jorge/3b1785061b18.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/3b1785061b18.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/3b1785061b18.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/3b1785061b18.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/3b1785061b18.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/3b1785061b18.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/3b1785061b18.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/3b1785061b18.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/3b1785061b18.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/3b1785061b18.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/3b1785061b18.mp3"
+  },
+  "de": {
+   "dalia": "audio/dalia/3b44fdde7e71.mp3",
+   "jorge": "audio/jorge/3b44fdde7e71.mp3"
+  },
+  "Buenas tardes": {
+   "dalia": "audio/dalia/3b8956b8d186.mp3",
+   "jorge": "audio/jorge/3b8956b8d186.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/3b8956b8d186.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/3b8956b8d186.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/3b8956b8d186.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/3b8956b8d186.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/3b8956b8d186.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/3b8956b8d186.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/3b8956b8d186.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/3b8956b8d186.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/3b8956b8d186.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/3b8956b8d186.mp3"
+  },
+  "el padre": {
+   "dalia": "audio/dalia/3bb6f97c6c2a.mp3",
+   "jorge": "audio/jorge/3bb6f97c6c2a.mp3"
+  },
+  "Hasta luego": {
+   "dalia": "audio/dalia/3cc33bd1ebf9.mp3",
+   "jorge": "audio/jorge/3cc33bd1ebf9.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/3cc33bd1ebf9.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/3cc33bd1ebf9.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/3cc33bd1ebf9.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/3cc33bd1ebf9.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/3cc33bd1ebf9.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/3cc33bd1ebf9.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/3cc33bd1ebf9.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/3cc33bd1ebf9.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/3cc33bd1ebf9.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/3cc33bd1ebf9.mp3"
+  },
+  "estudies": {
+   "dalia": "audio/dalia/3d0e454933f9.mp3",
+   "jorge": "audio/jorge/3d0e454933f9.mp3"
+  },
+  "Ojalá que todo salga bien.": {
+   "dalia": "audio/dalia/3da627b4eef1.mp3",
+   "jorge": "audio/jorge/3da627b4eef1.mp3"
+  },
+  "Llegó a las ocho.": {
+   "dalia": "audio/dalia/3da682646b35.mp3",
+   "jorge": "audio/jorge/3da682646b35.mp3"
+  },
+  "el café": {
+   "dalia": "audio/dalia/3ddf8f204d81.mp3",
+   "jorge": "audio/jorge/3ddf8f204d81.mp3"
+  },
+  "popote": {
+   "dalia": "audio/dalia/3e3ef04212be.mp3",
+   "jorge": "audio/jorge/3e3ef04212be.mp3"
+  },
+  "Cuando llegues, llámame.": {
+   "dalia": "audio/dalia/3f2fba73d382.mp3",
+   "jorge": "audio/jorge/3f2fba73d382.mp3"
+  },
+  "leyendo": {
+   "dalia": "audio/dalia/3f623f565435.mp3",
+   "jorge": "audio/jorge/3f623f565435.mp3"
+  },
+  "poquito": {
+   "dalia": "audio/dalia/3fcce60dfc40.mp3",
+   "jorge": "audio/jorge/3fcce60dfc40.mp3"
+  },
+  "delante de. detrás de": {
+   "dalia": "audio/dalia/403c0d377800.mp3",
+   "jorge": "audio/jorge/403c0d377800.mp3"
+  },
+  "¿Qué es esto?": {
+   "dalia": "audio/dalia/40624ffc91e2.mp3",
+   "jorge": "audio/jorge/40624ffc91e2.mp3"
+  },
+  "comes": {
+   "dalia": "audio/dalia/407dcd886fbb.mp3",
+   "jorge": "audio/jorge/407dcd886fbb.mp3"
+  },
+  "cerca de": {
+   "dalia": "audio/dalia/407de4ac9565.mp3",
+   "jorge": "audio/jorge/407de4ac9565.mp3"
+  },
+  "De repente, sonó el teléfono.": {
+   "dalia": "audio/dalia/41c6a2116fd5.mp3",
+   "jorge": "audio/jorge/41c6a2116fd5.mp3"
+  },
+  "dos": {
+   "dalia": "audio/dalia/42f8c8c42691.mp3",
+   "jorge": "audio/jorge/42f8c8c42691.mp3"
+  },
+  "aquí": {
+   "dalia": "audio/dalia/431542f1a2ad.mp3",
+   "jorge": "audio/jorge/431542f1a2ad.mp3"
+  },
+  "cinco, zapato": {
+   "dalia": "audio/dalia/433f6e57ec01.mp3",
+   "jorge": "audio/jorge/433f6e57ec01.mp3"
+  },
+  "yo vivo": {
+   "dalia": "audio/dalia/4376c3038df8.mp3",
+   "jorge": "audio/jorge/4376c3038df8.mp3"
+  },
+  "platicar": {
+   "dalia": "audio/dalia/43bf8e663066.mp3",
+   "jorge": "audio/jorge/43bf8e663066.mp3"
+  },
+  "llueva": {
+   "dalia": "audio/dalia/441f68f1c03f.mp3",
+   "jorge": "audio/jorge/441f68f1c03f.mp3"
+  },
+  "la hora": {
+   "dalia": "audio/dalia/441feb822e4b.mp3",
+   "jorge": "audio/jorge/441feb822e4b.mp3"
+  },
+  "Me gusta bailar.": {
+   "dalia": "audio/dalia/4439e01fdff6.mp3",
+   "jorge": "audio/jorge/4439e01fdff6.mp3"
+  },
+  "manejar": {
+   "dalia": "audio/dalia/44e5853c98f7.mp3",
+   "jorge": "audio/jorge/44e5853c98f7.mp3"
+  },
+  "alguien": {
+   "dalia": "audio/dalia/44ed13bac4cb.mp3",
+   "jorge": "audio/jorge/44ed13bac4cb.mp3"
+  },
+  "¿dónde?": {
+   "dalia": "audio/dalia/450823326f0c.mp3",
+   "jorge": "audio/jorge/450823326f0c.mp3"
+  },
+  "Le encanta la música.": {
+   "dalia": "audio/dalia/450aeceb7b77.mp3",
+   "jorge": "audio/jorge/450aeceb7b77.mp3"
+  },
+  "Hola": {
+   "dalia": "audio/dalia/4616bdd07f2c.mp3",
+   "jorge": "audio/jorge/4616bdd07f2c.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/4616bdd07f2c.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/4616bdd07f2c.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/4616bdd07f2c.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/4616bdd07f2c.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/4616bdd07f2c.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/4616bdd07f2c.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/4616bdd07f2c.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/4616bdd07f2c.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/4616bdd07f2c.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/4616bdd07f2c.mp3"
+  },
+  "una casa": {
+   "dalia": "audio/dalia/4663d38518ef.mp3",
+   "jorge": "audio/jorge/4663d38518ef.mp3"
+  },
+  "la madre": {
+   "dalia": "audio/dalia/476bffd5438c.mp3",
+   "jorge": "audio/jorge/476bffd5438c.mp3"
+  },
+  "enero": {
+   "dalia": "audio/dalia/4843bf73cbf9.mp3",
+   "jorge": "audio/jorge/4843bf73cbf9.mp3"
+  },
+  "fácil. difícil": {
+   "dalia": "audio/dalia/48f580bc63e8.mp3",
+   "jorge": "audio/jorge/48f580bc63e8.mp3"
+  },
+  "De nada": {
+   "dalia": "audio/dalia/4a60993d2737.mp3",
+   "jorge": "audio/jorge/4a60993d2737.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/4a60993d2737.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/4a60993d2737.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/4a60993d2737.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/4a60993d2737.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/4a60993d2737.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/4a60993d2737.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/4a60993d2737.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/4a60993d2737.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/4a60993d2737.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/4a60993d2737.mp3"
+  },
+  "ducharse. bañarse": {
+   "dalia": "audio/dalia/4a78dadb7376.mp3",
+   "jorge": "audio/jorge/4a78dadb7376.mp3"
+  },
+  "Te habría llamado.": {
+   "dalia": "audio/dalia/4ac3d8bb6625.mp3",
+   "jorge": "audio/jorge/4ac3d8bb6625.mp3"
+  },
+  "Voy al baño.": {
+   "dalia": "audio/dalia/4b8d2fa31f1b.mp3",
+   "jorge": "audio/jorge/4b8d2fa31f1b.mp3"
+  },
+  "la puerta": {
+   "dalia": "audio/dalia/4c523da6adfe.mp3",
+   "jorge": "audio/jorge/4c523da6adfe.mp3"
+  },
+  "a pesar de": {
+   "dalia": "audio/dalia/4d64424b2c3c.mp3",
+   "jorge": "audio/jorge/4d64424b2c3c.mp3"
+  },
+  "habrá = there will be": {
+   "dalia": "audio/dalia/4e0fec883a6b.mp3",
+   "jorge": "audio/jorge/4e0fec883a6b.mp3"
+  },
+  "Ella es médica.": {
+   "dalia": "audio/dalia/4ec2560fc085.mp3",
+   "jorge": "audio/jorge/4ec2560fc085.mp3"
+  },
+  "por la mañana": {
+   "dalia": "audio/dalia/4f30cc7f9e11.mp3",
+   "jorge": "audio/jorge/4f30cc7f9e11.mp3"
+  },
+  "¿Me puede ayudar?": {
+   "dalia": "audio/dalia/4f3ee3cf1e1a.mp3",
+   "jorge": "audio/jorge/4f3ee3cf1e1a.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/4f3ee3cf1e1a.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/4f3ee3cf1e1a.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/4f3ee3cf1e1a.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/4f3ee3cf1e1a.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/4f3ee3cf1e1a.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/4f3ee3cf1e1a.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/4f3ee3cf1e1a.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/4f3ee3cf1e1a.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/4f3ee3cf1e1a.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/4f3ee3cf1e1a.mp3"
+  },
+  "En mi opinión": {
+   "dalia": "audio/dalia/51be05e4876b.mp3",
+   "jorge": "audio/jorge/51be05e4876b.mp3"
+  },
+  "diecisiete": {
+   "dalia": "audio/dalia/5367590e59de.mp3",
+   "jorge": "audio/jorge/5367590e59de.mp3"
+  },
+  "once": {
+   "dalia": "audio/dalia/546262103113.mp3",
+   "jorge": "audio/jorge/546262103113.mp3"
+  },
+  "llave": {
+   "dalia": "audio/dalia/5468f3965611.mp3",
+   "jorge": "audio/jorge/5468f3965611.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/5468f3965611.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/5468f3965611.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/5468f3965611.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/5468f3965611.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/5468f3965611.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/5468f3965611.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/5468f3965611.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/5468f3965611.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/5468f3965611.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/5468f3965611.mp3"
+  },
+  "la casa roja": {
+   "dalia": "audio/dalia/546d57692704.mp3",
+   "jorge": "audio/jorge/546d57692704.mp3"
+  },
+  "Estamos comiendo.": {
+   "dalia": "audio/dalia/5480461c64a7.mp3",
+   "jorge": "audio/jorge/5480461c64a7.mp3"
+  },
+  "nada": {
+   "dalia": "audio/dalia/556ecfc07c0c.mp3",
+   "jorge": "audio/jorge/556ecfc07c0c.mp3"
+  },
+  "llueve": {
+   "dalia": "audio/dalia/558a1d5e264a.mp3",
+   "jorge": "audio/jorge/558a1d5e264a.mp3"
+  },
+  "además": {
+   "dalia": "audio/dalia/5594d3775db4.mp3",
+   "jorge": "audio/jorge/5594d3775db4.mp3"
+  },
+  "nosotros vivamos": {
+   "dalia": "audio/dalia/55a509887a78.mp3",
+   "jorge": "audio/jorge/55a509887a78.mp3"
+  },
+  "uno": {
+   "dalia": "audio/dalia/55b16f3615c8.mp3",
+   "jorge": "audio/jorge/55b16f3615c8.mp3"
+  },
+  "vivir": {
+   "dalia": "audio/dalia/563e596b6b50.mp3",
+   "jorge": "audio/jorge/563e596b6b50.mp3"
+  },
+  "Este regalo es para mí.": {
+   "dalia": "audio/dalia/5643ec08a185.mp3",
+   "jorge": "audio/jorge/5643ec08a185.mp3"
+  },
+  "Es la una.": {
+   "dalia": "audio/dalia/56dc01e05b15.mp3",
+   "jorge": "audio/jorge/56dc01e05b15.mp3"
+  },
+  "mañana": {
+   "dalia": "audio/dalia/5778de9e3442.mp3",
+   "jorge": "audio/jorge/5778de9e3442.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/5778de9e3442.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/5778de9e3442.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/5778de9e3442.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/5778de9e3442.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/5778de9e3442.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/5778de9e3442.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/5778de9e3442.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/5778de9e3442.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/5778de9e3442.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/5778de9e3442.mp3"
+  },
+  "sesenta. setenta": {
+   "dalia": "audio/dalia/582a7de33ecd.mp3",
+   "jorge": "audio/jorge/582a7de33ecd.mp3"
+  },
+  "yo": {
+   "dalia": "audio/dalia/58aa441f8b95.mp3",
+   "jorge": "audio/jorge/58aa441f8b95.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/58aa441f8b95.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/58aa441f8b95.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/58aa441f8b95.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/58aa441f8b95.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/58aa441f8b95.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/58aa441f8b95.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/58aa441f8b95.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/58aa441f8b95.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/58aa441f8b95.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/58aa441f8b95.mp3"
+  },
+  "¿cómo?": {
+   "dalia": "audio/dalia/58ad1158b6d5.mp3",
+   "jorge": "audio/jorge/58ad1158b6d5.mp3"
+  },
+  "bonito": {
+   "dalia": "audio/dalia/59010ad22d36.mp3",
+   "jorge": "audio/jorge/59010ad22d36.mp3"
+  },
+  "ustedes. ellos. ellas hablan": {
+   "dalia": "audio/dalia/594ce8f61f16.mp3",
+   "jorge": "audio/jorge/594ce8f61f16.mp3"
+  },
+  "carro, celular": {
+   "dalia": "audio/dalia/5951658e651d.mp3",
+   "jorge": "audio/jorge/5951658e651d.mp3"
+  },
+  "él. ella. usted viva": {
+   "dalia": "audio/dalia/599f967d090a.mp3",
+   "jorge": "audio/jorge/599f967d090a.mp3"
+  },
+  "ellos. ellas": {
+   "dalia": "audio/dalia/59b98d114970.mp3",
+   "jorge": "audio/jorge/59b98d114970.mp3"
+  },
+  "unas casas": {
+   "dalia": "audio/dalia/5a46cc401f1c.mp3",
+   "jorge": "audio/jorge/5a46cc401f1c.mp3"
+  },
+  "la neta": {
+   "dalia": "audio/dalia/5b1c3af4abc3.mp3",
+   "jorge": "audio/jorge/5b1c3af4abc3.mp3"
+  },
+  "peor worse. el peor the worst": {
+   "dalia": "audio/dalia/5b96f3e6f954.mp3",
+   "jorge": "audio/jorge/5b96f3e6f954.mp3"
+  },
+  "Sale": {
+   "dalia": "audio/dalia/5c714ff9b5fb.mp3",
+   "jorge": "audio/jorge/5c714ff9b5fb.mp3"
+  },
+  "escrito": {
+   "dalia": "audio/dalia/5ccc45a34e02.mp3",
+   "jorge": "audio/jorge/5ccc45a34e02.mp3"
+  },
+  "ingeniero": {
+   "dalia": "audio/dalia/5cd9aa8bb3e7.mp3",
+   "jorge": "audio/jorge/5cd9aa8bb3e7.mp3"
+  },
+  "Buenos días": {
+   "dalia": "audio/dalia/5cdb120dde29.mp3",
+   "jorge": "audio/jorge/5cdb120dde29.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/5cdb120dde29.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/5cdb120dde29.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/5cdb120dde29.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/5cdb120dde29.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/5cdb120dde29.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/5cdb120dde29.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/5cdb120dde29.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/5cdb120dde29.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/5cdb120dde29.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/5cdb120dde29.mp3"
+  },
+  "estudiante": {
+   "dalia": "audio/dalia/5d11e8260669.mp3",
+   "jorge": "audio/jorge/5d11e8260669.mp3"
+  },
+  "¿Podrías abrir la ventana?": {
+   "dalia": "audio/dalia/5d46665439dd.mp3",
+   "jorge": "audio/jorge/5d46665439dd.mp3"
+  },
+  "fui": {
+   "dalia": "audio/dalia/5d750e56480b.mp3",
+   "jorge": "audio/jorge/5d750e56480b.mp3"
+  },
+  "cervecita": {
+   "dalia": "audio/dalia/5d9d1ecf1fa0.mp3",
+   "jorge": "audio/jorge/5d9d1ecf1fa0.mp3"
+  },
+  "Nunca tomo café.": {
+   "dalia": "audio/dalia/5e1207e29b89.mp3",
+   "jorge": "audio/jorge/5e1207e29b89.mp3"
+  },
+  "¿Mande?": {
+   "dalia": "audio/dalia/5e36916b6d48.mp3",
+   "jorge": "audio/jorge/5e36916b6d48.mp3"
+  },
+  "el libro del profesor": {
+   "dalia": "audio/dalia/5f0a1ed6d1ac.mp3",
+   "jorge": "audio/jorge/5f0a1ed6d1ac.mp3"
+  },
+  "por la mañana. tarde. noche": {
+   "dalia": "audio/dalia/5f0f526905ae.mp3",
+   "jorge": "audio/jorge/5f0f526905ae.mp3"
+  },
+  "Mi hermana es menor que yo.": {
+   "dalia": "audio/dalia/5f566c1504e7.mp3",
+   "jorge": "audio/jorge/5f566c1504e7.mp3"
+  },
+  "querré": {
+   "dalia": "audio/dalia/5f9b49805dd3.mp3",
+   "jorge": "audio/jorge/5f9b49805dd3.mp3"
+  },
+  "Comíamos tacos cada domingo.": {
+   "dalia": "audio/dalia/5fd6d4d47a52.mp3",
+   "jorge": "audio/jorge/5fd6d4d47a52.mp3"
+  },
+  "llovió": {
+   "dalia": "audio/dalia/601736066340.mp3",
+   "jorge": "audio/jorge/601736066340.mp3"
+  },
+  "trabajo": {
+   "dalia": "audio/dalia/609ef4636852.mp3",
+   "jorge": "audio/jorge/609ef4636852.mp3"
+  },
+  "él. ella. usted come": {
+   "dalia": "audio/dalia/60c97416fcbf.mp3",
+   "jorge": "audio/jorge/60c97416fcbf.mp3"
+  },
+  "Te pido que me llames.": {
+   "dalia": "audio/dalia/60d1311581af.mp3",
+   "jorge": "audio/jorge/60d1311581af.mp3"
+  },
+  "el problema": {
+   "dalia": "audio/dalia/60ebe3be88d9.mp3",
+   "jorge": "audio/jorge/60ebe3be88d9.mp3"
+  },
+  "español": {
+   "dalia": "audio/dalia/6111b3402305.mp3",
+   "jorge": "audio/jorge/6111b3402305.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/6111b3402305.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/6111b3402305.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/6111b3402305.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/6111b3402305.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/6111b3402305.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/6111b3402305.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/6111b3402305.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/6111b3402305.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/6111b3402305.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/6111b3402305.mp3"
+  },
+  "duerme": {
+   "dalia": "audio/dalia/61370420f2fd.mp3",
+   "jorge": "audio/jorge/61370420f2fd.mp3"
+  },
+  "tres": {
+   "dalia": "audio/dalia/621a29d770b1.mp3",
+   "jorge": "audio/jorge/621a29d770b1.mp3"
+  },
+  "haré": {
+   "dalia": "audio/dalia/62348317c01e.mp3",
+   "jorge": "audio/jorge/62348317c01e.mp3"
+  },
+  "ahorita": {
+   "dalia": "audio/dalia/62f511261251.mp3",
+   "jorge": "audio/jorge/62f511261251.mp3"
+  },
+  "ustedes. ellos. ellas comieron, vivieron": {
+   "dalia": "audio/dalia/63c1faf23868.mp3",
+   "jorge": "audio/jorge/63c1faf23868.mp3"
+  },
+  "¿Por qué? Porque.": {
+   "dalia": "audio/dalia/64a84b102747.mp3",
+   "jorge": "audio/jorge/64a84b102747.mp3"
+  },
+  "Este es el mejor restaurante.": {
+   "dalia": "audio/dalia/66b2d533fe67.mp3",
+   "jorge": "audio/jorge/66b2d533fe67.mp3"
+  },
+  "sé": {
+   "dalia": "audio/dalia/66ccc8a1a82c.mp3",
+   "jorge": "audio/jorge/66ccc8a1a82c.mp3"
+  },
+  "chamarra": {
+   "dalia": "audio/dalia/66ccde1f90b1.mp3",
+   "jorge": "audio/jorge/66ccde1f90b1.mp3"
+  },
+  "Si hubiera sabido, habría venido.": {
+   "dalia": "audio/dalia/672738142a58.mp3",
+   "jorge": "audio/jorge/672738142a58.mp3"
+  },
+  "Exacto.": {
+   "dalia": "audio/dalia/672f5430ae77.mp3",
+   "jorge": "audio/jorge/672f5430ae77.mp3"
+  },
+  "viernes": {
+   "dalia": "audio/dalia/6736c645ba9d.mp3",
+   "jorge": "audio/jorge/6736c645ba9d.mp3"
+  },
+  "ellos": {
+   "dalia": "audio/dalia/67cdc5877ca7.mp3",
+   "jorge": "audio/jorge/67cdc5877ca7.mp3"
+  },
+  "Quisiera un café.": {
+   "dalia": "audio/dalia/6806fc6d6295.mp3",
+   "jorge": "audio/jorge/6806fc6d6295.mp3"
+  },
+  "la madre. la mamá": {
+   "dalia": "audio/dalia/68154b61551d.mp3",
+   "jorge": "audio/jorge/68154b61551d.mp3"
+  },
+  "gusta": {
+   "dalia": "audio/dalia/68762fdf8d50.mp3",
+   "jorge": "audio/jorge/68762fdf8d50.mp3"
+  },
+  "grande": {
+   "dalia": "audio/dalia/68a5e9be285e.mp3",
+   "jorge": "audio/jorge/68a5e9be285e.mp3"
+  },
+  "dieciocho": {
+   "dalia": "audio/dalia/690eace560e5.mp3",
+   "jorge": "audio/jorge/690eace560e5.mp3"
+  },
+  "Creo que": {
+   "dalia": "audio/dalia/69217005eca1.mp3",
+   "jorge": "audio/jorge/69217005eca1.mp3"
+  },
+  "Estoy de acuerdo.": {
+   "dalia": "audio/dalia/6949fee30664.mp3",
+   "jorge": "audio/jorge/6949fee30664.mp3"
+  },
+  "tú hablas": {
+   "dalia": "audio/dalia/6952d8b92553.mp3",
+   "jorge": "audio/jorge/6952d8b92553.mp3"
+  },
+  "dieciséis, veintidós, treinta y cinco": {
+   "dalia": "audio/dalia/6a03678c6d68.mp3",
+   "jorge": "audio/jorge/6a03678c6d68.mp3"
+  },
+  "Tengo hambre.": {
+   "dalia": "audio/dalia/6a6a03ac006f.mp3",
+   "jorge": "audio/jorge/6a6a03ac006f.mp3"
+  },
+  "aquí. allá": {
+   "dalia": "audio/dalia/6aaab8657c66.mp3",
+   "jorge": "audio/jorge/6aaab8657c66.mp3"
+  },
+  "¿Cómo estás?": {
+   "dalia": "audio/dalia/6bb6fd664271.mp3",
+   "jorge": "audio/jorge/6bb6fd664271.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/6bb6fd664271.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/6bb6fd664271.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/6bb6fd664271.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/6bb6fd664271.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/6bb6fd664271.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/6bb6fd664271.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/6bb6fd664271.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/6bb6fd664271.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/6bb6fd664271.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/6bb6fd664271.mp3"
+  },
+  "Tienes razón.": {
+   "dalia": "audio/dalia/6bc6641fe480.mp3",
+   "jorge": "audio/jorge/6bc6641fe480.mp3"
+  },
+  "martes": {
+   "dalia": "audio/dalia/6c1e79731af2.mp3",
+   "jorge": "audio/jorge/6c1e79731af2.mp3"
+  },
+  "nosotros comimos, vivimos": {
+   "dalia": "audio/dalia/722d811ac111.mp3",
+   "jorge": "audio/jorge/722d811ac111.mp3"
+  },
+  "Quisiera": {
+   "dalia": "audio/dalia/7276141384df.mp3",
+   "jorge": "audio/jorge/7276141384df.mp3"
+  },
+  "lunes": {
+   "dalia": "audio/dalia/7491348ed02d.mp3",
+   "jorge": "audio/jorge/7491348ed02d.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/7491348ed02d.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/7491348ed02d.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/7491348ed02d.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/7491348ed02d.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/7491348ed02d.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/7491348ed02d.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/7491348ed02d.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/7491348ed02d.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/7491348ed02d.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/7491348ed02d.mp3"
+  },
+  "el hijo": {
+   "dalia": "audio/dalia/763b010281f8.mp3",
+   "jorge": "audio/jorge/763b010281f8.mp3"
+  },
+  "dormirse": {
+   "dalia": "audio/dalia/7643dac78703.mp3",
+   "jorge": "audio/jorge/7643dac78703.mp3"
+  },
+  "Quisiera. Me da": {
+   "dalia": "audio/dalia/7665ef14b591.mp3",
+   "jorge": "audio/jorge/7665ef14b591.mp3"
+  },
+  "conozco": {
+   "dalia": "audio/dalia/770de93d285c.mp3",
+   "jorge": "audio/jorge/770de93d285c.mp3"
+  },
+  "tú hablaste": {
+   "dalia": "audio/dalia/771147b27503.mp3",
+   "jorge": "audio/jorge/771147b27503.mp3"
+  },
+  "dieciséis": {
+   "dalia": "audio/dalia/77d5f483a502.mp3",
+   "jorge": "audio/jorge/77d5f483a502.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/77d5f483a502.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/77d5f483a502.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/77d5f483a502.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/77d5f483a502.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/77d5f483a502.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/77d5f483a502.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/77d5f483a502.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/77d5f483a502.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/77d5f483a502.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/77d5f483a502.mp3"
+  },
+  "nadie": {
+   "dalia": "audio/dalia/77f4b77fce4b.mp3",
+   "jorge": "audio/jorge/77f4b77fce4b.mp3"
+  },
+  "Por otro lado": {
+   "dalia": "audio/dalia/78040e25159b.mp3",
+   "jorge": "audio/jorge/78040e25159b.mp3"
+  },
+  "o": {
+   "dalia": "audio/dalia/7804a93b7b4a.mp3",
+   "jorge": "audio/jorge/7804a93b7b4a.mp3"
+  },
+  "un momentito": {
+   "dalia": "audio/dalia/79079a25c2bc.mp3",
+   "jorge": "audio/jorge/79079a25c2bc.mp3"
+  },
+  "febrero": {
+   "dalia": "audio/dalia/793a748eb36d.mp3",
+   "jorge": "audio/jorge/793a748eb36d.mp3"
+  },
+  "domingo": {
+   "dalia": "audio/dalia/79620bc5503a.mp3",
+   "jorge": "audio/jorge/79620bc5503a.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/79620bc5503a.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/79620bc5503a.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/79620bc5503a.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/79620bc5503a.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/79620bc5503a.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/79620bc5503a.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/79620bc5503a.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/79620bc5503a.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/79620bc5503a.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/79620bc5503a.mp3"
+  },
+  "menor younger. el menor the youngest": {
+   "dalia": "audio/dalia/7989b229eea8.mp3",
+   "jorge": "audio/jorge/7989b229eea8.mp3"
+  },
+  "Tengo que trabajar mañana.": {
+   "dalia": "audio/dalia/7b859ce2b996.mp3",
+   "jorge": "audio/jorge/7b859ce2b996.mp3"
+  },
+  "A ver": {
+   "dalia": "audio/dalia/7bef467c303a.mp3",
+   "jorge": "audio/jorge/7bef467c303a.mp3"
+  },
+  "hoy": {
+   "dalia": "audio/dalia/7c0eeba9e3e0.mp3",
+   "jorge": "audio/jorge/7c0eeba9e3e0.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/7c0eeba9e3e0.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/7c0eeba9e3e0.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/7c0eeba9e3e0.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/7c0eeba9e3e0.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/7c0eeba9e3e0.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/7c0eeba9e3e0.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/7c0eeba9e3e0.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/7c0eeba9e3e0.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/7c0eeba9e3e0.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/7c0eeba9e3e0.mp3"
+  },
+  "junio": {
+   "dalia": "audio/dalia/7c6d073a6447.mp3",
+   "jorge": "audio/jorge/7c6d073a6447.mp3"
+  },
+  "Sé nadar.": {
+   "dalia": "audio/dalia/7c73bce35503.mp3",
+   "jorge": "audio/jorge/7c73bce35503.mp3"
+  },
+  "Hola, me llamo Simon. Mucho gusto.": {
+   "dalia": "audio/dalia/7cab828cec3d.mp3",
+   "jorge": "audio/jorge/7cab828cec3d.mp3"
+  },
+  "jamón": {
+   "dalia": "audio/dalia/7d5603ae38f0.mp3",
+   "jorge": "audio/jorge/7d5603ae38f0.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/7d5603ae38f0.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/7d5603ae38f0.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/7d5603ae38f0.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/7d5603ae38f0.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/7d5603ae38f0.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/7d5603ae38f0.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/7d5603ae38f0.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/7d5603ae38f0.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/7d5603ae38f0.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/7d5603ae38f0.mp3"
+  },
+  "unas manzanas": {
+   "dalia": "audio/dalia/7e23d660b219.mp3",
+   "jorge": "audio/jorge/7e23d660b219.mp3"
+  },
+  "¿cuál?": {
+   "dalia": "audio/dalia/7e80823d1be7.mp3",
+   "jorge": "audio/jorge/7e80823d1be7.mp3"
+  },
+  "sabré": {
+   "dalia": "audio/dalia/7e8ccd8cdb8b.mp3",
+   "jorge": "audio/jorge/7e8ccd8cdb8b.mp3"
+  },
+  "Nos gusta la comida mexicana.": {
+   "dalia": "audio/dalia/7eaa3c4e81b6.mp3",
+   "jorge": "audio/jorge/7eaa3c4e81b6.mp3"
+  },
+  "Adiós": {
+   "dalia": "audio/dalia/7ec8ad8cc5b9.mp3",
+   "jorge": "audio/jorge/7ec8ad8cc5b9.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/7ec8ad8cc5b9.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/7ec8ad8cc5b9.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/7ec8ad8cc5b9.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/7ec8ad8cc5b9.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/7ec8ad8cc5b9.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/7ec8ad8cc5b9.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/7ec8ad8cc5b9.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/7ec8ad8cc5b9.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/7ec8ad8cc5b9.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/7ec8ad8cc5b9.mp3"
+  },
+  "¿Qué onda?": {
+   "dalia": "audio/dalia/7f5851f4b651.mp3",
+   "jorge": "audio/jorge/7f5851f4b651.mp3"
+  },
+  "peinarse": {
+   "dalia": "audio/dalia/7fb3d0d4de8f.mp3",
+   "jorge": "audio/jorge/7fb3d0d4de8f.mp3"
+  },
+  "debido a": {
+   "dalia": "audio/dalia/8059dfdb6520.mp3",
+   "jorge": "audio/jorge/8059dfdb6520.mp3"
+  },
+  "el libro": {
+   "dalia": "audio/dalia/80cdbf389a68.mp3",
+   "jorge": "audio/jorge/80cdbf389a68.mp3"
+  },
+  "tampoco": {
+   "dalia": "audio/dalia/80e569c5617e.mp3",
+   "jorge": "audio/jorge/80e569c5617e.mp3"
+  },
+  "Buenos días.": {
+   "dalia": "audio/dalia/81aa1ceb01ce.mp3",
+   "jorge": "audio/jorge/81aa1ceb01ce.mp3"
+  },
+  "Adiós. Chao": {
+   "dalia": "audio/dalia/81dac14b6b7f.mp3",
+   "jorge": "audio/jorge/81dac14b6b7f.mp3"
+  },
+  "nosotros comamos": {
+   "dalia": "audio/dalia/8229a8bf8ed7.mp3",
+   "jorge": "audio/jorge/8229a8bf8ed7.mp3"
+  },
+  "tú vives": {
+   "dalia": "audio/dalia/822e371605ed.mp3",
+   "jorge": "audio/jorge/822e371605ed.mp3"
+  },
+  "¿Qué harías?": {
+   "dalia": "audio/dalia/82570d4c338f.mp3",
+   "jorge": "audio/jorge/82570d4c338f.mp3"
+  },
+  "ayer": {
+   "dalia": "audio/dalia/828a4500e064.mp3",
+   "jorge": "audio/jorge/828a4500e064.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/828a4500e064.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/828a4500e064.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/828a4500e064.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/828a4500e064.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/828a4500e064.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/828a4500e064.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/828a4500e064.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/828a4500e064.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/828a4500e064.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/828a4500e064.mp3"
+  },
+  "chido": {
+   "dalia": "audio/dalia/82a38afd55c3.mp3",
+   "jorge": "audio/jorge/82a38afd55c3.mp3"
+  },
+  "Aun así": {
+   "dalia": "audio/dalia/82dd947a00af.mp3",
+   "jorge": "audio/jorge/82dd947a00af.mp3"
+  },
+  "La cuenta, por favor.": {
+   "dalia": "audio/dalia/842aaf2b65a5.mp3",
+   "jorge": "audio/jorge/842aaf2b65a5.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/842aaf2b65a5.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/842aaf2b65a5.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/842aaf2b65a5.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/842aaf2b65a5.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/842aaf2b65a5.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/842aaf2b65a5.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/842aaf2b65a5.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/842aaf2b65a5.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/842aaf2b65a5.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/842aaf2b65a5.mp3"
+  },
+  "Me alegra que estés aquí.": {
+   "dalia": "audio/dalia/85958afac686.mp3",
+   "jorge": "audio/jorge/85958afac686.mp3"
+  },
+  "computadora": {
+   "dalia": "audio/dalia/85b5f20275d4.mp3",
+   "jorge": "audio/jorge/85b5f20275d4.mp3"
+  },
+  "No comas eso.": {
+   "dalia": "audio/dalia/86b08165a9ca.mp3",
+   "jorge": "audio/jorge/86b08165a9ca.mp3"
+  },
+  "agosto": {
+   "dalia": "audio/dalia/8758796cecaf.mp3",
+   "jorge": "audio/jorge/8758796cecaf.mp3"
+  },
+  "veintiuno": {
+   "dalia": "audio/dalia/877b1ef4bbca.mp3",
+   "jorge": "audio/jorge/877b1ef4bbca.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/877b1ef4bbca.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/877b1ef4bbca.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/877b1ef4bbca.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/877b1ef4bbca.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/877b1ef4bbca.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/877b1ef4bbca.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/877b1ef4bbca.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/877b1ef4bbca.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/877b1ef4bbca.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/877b1ef4bbca.mp3"
+  },
+  "algún. alguna": {
+   "dalia": "audio/dalia/87ae556127cd.mp3",
+   "jorge": "audio/jorge/87ae556127cd.mp3"
+  },
+  "chido. padre": {
+   "dalia": "audio/dalia/87b3bd67b6e3.mp3",
+   "jorge": "audio/jorge/87b3bd67b6e3.mp3"
+  },
+  "cuatro": {
+   "dalia": "audio/dalia/8865e40107a5.mp3",
+   "jorge": "audio/jorge/8865e40107a5.mp3"
+  },
+  "unos libros": {
+   "dalia": "audio/dalia/891b82ea5696.mp3",
+   "jorge": "audio/jorge/891b82ea5696.mp3"
+  },
+  "Si yo fuera tú, iría.": {
+   "dalia": "audio/dalia/89aa46ab289f.mp3",
+   "jorge": "audio/jorge/89aa46ab289f.mp3"
+  },
+  "es": {
+   "dalia": "audio/dalia/89df0a48c94c.mp3",
+   "jorge": "audio/jorge/89df0a48c94c.mp3"
+  },
+  "¿A qué hora?": {
+   "dalia": "audio/dalia/8a12511cf0f5.mp3",
+   "jorge": "audio/jorge/8a12511cf0f5.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/8a12511cf0f5.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/8a12511cf0f5.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/8a12511cf0f5.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/8a12511cf0f5.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/8a12511cf0f5.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/8a12511cf0f5.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/8a12511cf0f5.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/8a12511cf0f5.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/8a12511cf0f5.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/8a12511cf0f5.mp3"
+  },
+  "y": {
+   "dalia": "audio/dalia/8b7c350cf08e.mp3",
+   "jorge": "audio/jorge/8b7c350cf08e.mp3"
+  },
+  "él. ella. usted habló": {
+   "dalia": "audio/dalia/8bdc49664941.mp3",
+   "jorge": "audio/jorge/8bdc49664941.mp3"
+  },
+  "en": {
+   "dalia": "audio/dalia/8c6362296423.mp3",
+   "jorge": "audio/jorge/8c6362296423.mp3"
+  },
+  "tendré": {
+   "dalia": "audio/dalia/8c7ba3725335.mp3",
+   "jorge": "audio/jorge/8c7ba3725335.mp3"
+  },
+  "Hasta luego. Hasta pronto": {
+   "dalia": "audio/dalia/8cd5e341ae55.mp3",
+   "jorge": "audio/jorge/8cd5e341ae55.mp3"
+  },
+  "Muy bien, gracias. ¿Y tú?": {
+   "dalia": "audio/dalia/8cdc37940c9d.mp3",
+   "jorge": "audio/jorge/8cdc37940c9d.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/8cdc37940c9d.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/8cdc37940c9d.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/8cdc37940c9d.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/8cdc37940c9d.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/8cdc37940c9d.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/8cdc37940c9d.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/8cdc37940c9d.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/8cdc37940c9d.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/8cdc37940c9d.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/8cdc37940c9d.mp3"
+  },
+  "por": {
+   "dalia": "audio/dalia/8d1f4c23aaad.mp3",
+   "jorge": "audio/jorge/8d1f4c23aaad.mp3"
+  },
+  "Si tengo tiempo, iré.": {
+   "dalia": "audio/dalia/8d8c0b42dd47.mp3",
+   "jorge": "audio/jorge/8d8c0b42dd47.mp3"
+  },
+  "ocho": {
+   "dalia": "audio/dalia/8e25abbe3868.mp3",
+   "jorge": "audio/jorge/8e25abbe3868.mp3"
+  },
+  "mil": {
+   "dalia": "audio/dalia/8ec84f3b246d.mp3",
+   "jorge": "audio/jorge/8ec84f3b246d.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/8ec84f3b246d.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/8ec84f3b246d.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/8ec84f3b246d.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/8ec84f3b246d.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/8ec84f3b246d.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/8ec84f3b246d.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/8ec84f3b246d.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/8ec84f3b246d.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/8ec84f3b246d.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/8ec84f3b246d.mp3"
+  },
+  "él": {
+   "dalia": "audio/dalia/90a9c8ac34e3.mp3",
+   "jorge": "audio/jorge/90a9c8ac34e3.mp3"
+  },
+  "comieron": {
+   "dalia": "audio/dalia/90d67fe562de.mp3",
+   "jorge": "audio/jorge/90d67fe562de.mp3"
+  },
+  "nosotros vivimos": {
+   "dalia": "audio/dalia/91113a973b37.mp3",
+   "jorge": "audio/jorge/91113a973b37.mp3"
+  },
+  "nunca. jamás": {
+   "dalia": "audio/dalia/9112f6870ece.mp3",
+   "jorge": "audio/jorge/9112f6870ece.mp3"
+  },
+  "el hijo. la hija": {
+   "dalia": "audio/dalia/92048d2fd885.mp3",
+   "jorge": "audio/jorge/92048d2fd885.mp3"
+  },
+  "mientras": {
+   "dalia": "audio/dalia/92051c53febf.mp3",
+   "jorge": "audio/jorge/92051c53febf.mp3"
+  },
+  "diciembre": {
+   "dalia": "audio/dalia/92ccae71d3f3.mp3",
+   "jorge": "audio/jorge/92ccae71d3f3.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/92ccae71d3f3.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/92ccae71d3f3.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/92ccae71d3f3.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/92ccae71d3f3.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/92ccae71d3f3.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/92ccae71d3f3.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/92ccae71d3f3.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/92ccae71d3f3.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/92ccae71d3f3.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/92ccae71d3f3.mp3"
+  },
+  "diecinueve": {
+   "dalia": "audio/dalia/9318e62c2700.mp3",
+   "jorge": "audio/jorge/9318e62c2700.mp3"
+  },
+  "tú comiste, viviste": {
+   "dalia": "audio/dalia/93fc16982924.mp3",
+   "jorge": "audio/jorge/93fc16982924.mp3"
+  },
+  "perro dog, rojo": {
+   "dalia": "audio/dalia/947c6041d2c7.mp3",
+   "jorge": "audio/jorge/947c6041d2c7.mp3"
+  },
+  "¡Qué padre!": {
+   "dalia": "audio/dalia/9486de166214.mp3",
+   "jorge": "audio/jorge/9486de166214.mp3"
+  },
+  "está": {
+   "dalia": "audio/dalia/94dc338a5269.mp3",
+   "jorge": "audio/jorge/94dc338a5269.mp3"
+  },
+  "abuelita": {
+   "dalia": "audio/dalia/9504298686dc.mp3",
+   "jorge": "audio/jorge/9504298686dc.mp3"
+  },
+  "grande. pequeño": {
+   "dalia": "audio/dalia/950e318bdd49.mp3",
+   "jorge": "audio/jorge/950e318bdd49.mp3"
+  },
+  "celular": {
+   "dalia": "audio/dalia/9574ff80f141.mp3",
+   "jorge": "audio/jorge/9574ff80f141.mp3"
+  },
+  "catorce": {
+   "dalia": "audio/dalia/95a8323aa739.mp3",
+   "jorge": "audio/jorge/95a8323aa739.mp3"
+  },
+  "Tengo tantos amigos como tú.": {
+   "dalia": "audio/dalia/95b940a3fba7.mp3",
+   "jorge": "audio/jorge/95b940a3fba7.mp3"
+  },
+  "ningún": {
+   "dalia": "audio/dalia/95fe72068aaa.mp3",
+   "jorge": "audio/jorge/95fe72068aaa.mp3"
+  },
+  "llamarse": {
+   "dalia": "audio/dalia/96ae7fbe6168.mp3",
+   "jorge": "audio/jorge/96ae7fbe6168.mp3"
+  },
+  "ducharse": {
+   "dalia": "audio/dalia/98389e8cceac.mp3",
+   "jorge": "audio/jorge/98389e8cceac.mp3"
+  },
+  "Habla más despacio.": {
+   "dalia": "audio/dalia/98ca943369c6.mp3",
+   "jorge": "audio/jorge/98ca943369c6.mp3"
+  },
+  "Doubt": {
+   "dalia": "audio/dalia/98dccc1ae37b.mp3",
+   "jorge": "audio/jorge/98dccc1ae37b.mp3"
+  },
+  "Buenas noches": {
+   "dalia": "audio/dalia/9946e86b7a4d.mp3",
+   "jorge": "audio/jorge/9946e86b7a4d.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/9946e86b7a4d.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/9946e86b7a4d.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/9946e86b7a4d.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/9946e86b7a4d.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/9946e86b7a4d.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/9946e86b7a4d.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/9946e86b7a4d.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/9946e86b7a4d.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/9946e86b7a4d.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/9946e86b7a4d.mp3"
+  },
+  "No hay nadie.": {
+   "dalia": "audio/dalia/99b528c8a7c6.mp3",
+   "jorge": "audio/jorge/99b528c8a7c6.mp3"
+  },
+  "Yo que tú, estudiaría más.": {
+   "dalia": "audio/dalia/9a0f30d1a4cf.mp3",
+   "jorge": "audio/jorge/9a0f30d1a4cf.mp3"
+  },
+  "¿A qué hora ?": {
+   "dalia": "audio/dalia/9a9afbbd12b3.mp3",
+   "jorge": "audio/jorge/9a9afbbd12b3.mp3"
+  },
+  "el mes": {
+   "dalia": "audio/dalia/9ab7f3369d05.mp3",
+   "jorge": "audio/jorge/9ab7f3369d05.mp3"
+  },
+  "el pan": {
+   "dalia": "audio/dalia/9b516246d84a.mp3",
+   "jorge": "audio/jorge/9b516246d84a.mp3"
+  },
+  "Haz tu tarea.": {
+   "dalia": "audio/dalia/9b623da91211.mp3",
+   "jorge": "audio/jorge/9b623da91211.mp3"
+  },
+  "nosotros. nosotras": {
+   "dalia": "audio/dalia/9b6cc9e7a1c7.mp3",
+   "jorge": "audio/jorge/9b6cc9e7a1c7.mp3"
+  },
+  "conduzco": {
+   "dalia": "audio/dalia/9b9ce36daac5.mp3",
+   "jorge": "audio/jorge/9b9ce36daac5.mp3"
+  },
+  "¿Por qué?": {
+   "dalia": "audio/dalia/9ca01eba0276.mp3",
+   "jorge": "audio/jorge/9ca01eba0276.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/9ca01eba0276.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/9ca01eba0276.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/9ca01eba0276.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/9ca01eba0276.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/9ca01eba0276.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/9ca01eba0276.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/9ca01eba0276.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/9ca01eba0276.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/9ca01eba0276.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/9ca01eba0276.mp3"
+  },
+  "Para el viernes habré terminado el libro.": {
+   "dalia": "audio/dalia/9cd465551088.mp3",
+   "jorge": "audio/jorge/9cd465551088.mp3"
+  },
+  "Más despacio, por favor": {
+   "dalia": "audio/dalia/9dcb1e187da1.mp3",
+   "jorge": "audio/jorge/9dcb1e187da1.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/9dcb1e187da1.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/9dcb1e187da1.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/9dcb1e187da1.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/9dcb1e187da1.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/9dcb1e187da1.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/9dcb1e187da1.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/9dcb1e187da1.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/9dcb1e187da1.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/9dcb1e187da1.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/9dcb1e187da1.mp3"
+  },
+  "profesor. profesora": {
+   "dalia": "audio/dalia/9f88d03b0968.mp3",
+   "jorge": "audio/jorge/9f88d03b0968.mp3"
+  },
+  "veo": {
+   "dalia": "audio/dalia/9fb60ac6a438.mp3",
+   "jorge": "audio/jorge/9fb60ac6a438.mp3"
+  },
+  "En conclusión": {
+   "dalia": "audio/dalia/a01ae1039886.mp3",
+   "jorge": "audio/jorge/a01ae1039886.mp3"
+  },
+  "Muchas gracias": {
+   "dalia": "audio/dalia/a11b05dc8b2a.mp3",
+   "jorge": "audio/jorge/a11b05dc8b2a.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/a11b05dc8b2a.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/a11b05dc8b2a.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/a11b05dc8b2a.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/a11b05dc8b2a.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/a11b05dc8b2a.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/a11b05dc8b2a.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/a11b05dc8b2a.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/a11b05dc8b2a.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/a11b05dc8b2a.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/a11b05dc8b2a.mp3"
+  },
+  "cafecito": {
+   "dalia": "audio/dalia/a337cc569948.mp3",
+   "jorge": "audio/jorge/a337cc569948.mp3"
+  },
+  "despertarse": {
+   "dalia": "audio/dalia/a3608ccdedb3.mp3",
+   "jorge": "audio/jorge/a3608ccdedb3.mp3"
+  },
+  "ni ni": {
+   "dalia": "audio/dalia/a36f1c0b7249.mp3",
+   "jorge": "audio/jorge/a36f1c0b7249.mp3"
+  },
+  "Vamos a comer.": {
+   "dalia": "audio/dalia/a3f45da9bd24.mp3",
+   "jorge": "audio/jorge/a3f45da9bd24.mp3"
+  },
+  "saldré": {
+   "dalia": "audio/dalia/a5748cd6be86.mp3",
+   "jorge": "audio/jorge/a5748cd6be86.mp3"
+  },
+  "jamón, gente": {
+   "dalia": "audio/dalia/a5bd721a5dd1.mp3",
+   "jorge": "audio/jorge/a5bd721a5dd1.mp3"
+  },
+  "vosotros": {
+   "dalia": "audio/dalia/a686a93da9e6.mp3",
+   "jorge": "audio/jorge/a686a93da9e6.mp3"
+  },
+  "la ciudad": {
+   "dalia": "audio/dalia/a6fafae9ecc8.mp3",
+   "jorge": "audio/jorge/a6fafae9ecc8.mp3"
+  },
+  "Vendrán mañana.": {
+   "dalia": "audio/dalia/a7cffcf05b89.mp3",
+   "jorge": "audio/jorge/a7cffcf05b89.mp3"
+  },
+  "la ventana": {
+   "dalia": "audio/dalia/a84cd51d85ce.mp3",
+   "jorge": "audio/jorge/a84cd51d85ce.mp3"
+  },
+  "Me llamo Simon.": {
+   "dalia": "audio/dalia/a84d6aa47a31.mp3",
+   "jorge": "audio/jorge/a84d6aa47a31.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/a84d6aa47a31.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/a84d6aa47a31.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/a84d6aa47a31.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/a84d6aa47a31.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/a84d6aa47a31.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/a84d6aa47a31.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/a84d6aa47a31.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/a84d6aa47a31.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/a84d6aa47a31.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/a84d6aa47a31.mp3"
+  },
+  "canadiense": {
+   "dalia": "audio/dalia/a8b49400ea96.mp3",
+   "jorge": "audio/jorge/a8b49400ea96.mp3"
+  },
+  "cuarenta. cincuenta": {
+   "dalia": "audio/dalia/a8bdccdedd97.mp3",
+   "jorge": "audio/jorge/a8bdccdedd97.mp3"
+  },
+  "qué, quiero": {
+   "dalia": "audio/dalia/a9364078a56d.mp3",
+   "jorge": "audio/jorge/a9364078a56d.mp3"
+  },
+  "Lo que": {
+   "dalia": "audio/dalia/a958d49c48e3.mp3",
+   "jorge": "audio/jorge/a958d49c48e3.mp3"
+  },
+  "¿qué?": {
+   "dalia": "audio/dalia/aa2b511a280d.mp3",
+   "jorge": "audio/jorge/aa2b511a280d.mp3"
+  },
+  "el baño": {
+   "dalia": "audio/dalia/aa64cbe2e684.mp3",
+   "jorge": "audio/jorge/aa64cbe2e684.mp3"
+  },
+  "hayas terminado": {
+   "dalia": "audio/dalia/aa78c2194830.mp3",
+   "jorge": "audio/jorge/aa78c2194830.mp3"
+  },
+  "Salgo los viernes.": {
+   "dalia": "audio/dalia/aaee894c607c.mp3",
+   "jorge": "audio/jorge/aaee894c607c.mp3"
+  },
+  "Dime.": {
+   "dalia": "audio/dalia/ab04779383ed.mp3",
+   "jorge": "audio/jorge/ab04779383ed.mp3"
+  },
+  "¿cuánto?": {
+   "dalia": "audio/dalia/ab7b98cbef68.mp3",
+   "jorge": "audio/jorge/ab7b98cbef68.mp3"
+  },
+  "por fin": {
+   "dalia": "audio/dalia/abcc7e7ac3c7.mp3",
+   "jorge": "audio/jorge/abcc7e7ac3c7.mp3"
+  },
+  "bueno": {
+   "dalia": "audio/dalia/abd614fb878a.mp3",
+   "jorge": "audio/jorge/abd614fb878a.mp3"
+  },
+  "treinta": {
+   "dalia": "audio/dalia/ac1355de1caf.mp3",
+   "jorge": "audio/jorge/ac1355de1caf.mp3"
+  },
+  "Nuestra casa es grande.": {
+   "dalia": "audio/dalia/ad96cbdf86a4.mp3",
+   "jorge": "audio/jorge/ad96cbdf86a4.mp3"
+  },
+  "Me gustan los tacos.": {
+   "dalia": "audio/dalia/ad9b96dfc4a1.mp3",
+   "jorge": "audio/jorge/ad9b96dfc4a1.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/ad9b96dfc4a1.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/ad9b96dfc4a1.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/ad9b96dfc4a1.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/ad9b96dfc4a1.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/ad9b96dfc4a1.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/ad9b96dfc4a1.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/ad9b96dfc4a1.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/ad9b96dfc4a1.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/ad9b96dfc4a1.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/ad9b96dfc4a1.mp3"
+  },
+  "la casa": {
+   "dalia": "audio/dalia/adc053515793.mp3",
+   "jorge": "audio/jorge/adc053515793.mp3"
+  },
+  "el hermano. la hermana": {
+   "dalia": "audio/dalia/adcce82e8fa6.mp3",
+   "jorge": "audio/jorge/adcce82e8fa6.mp3"
+  },
+  "Ayer fui al cine.": {
+   "dalia": "audio/dalia/ae0fe50c1f49.mp3",
+   "jorge": "audio/jorge/ae0fe50c1f49.mp3"
+  },
+  "él. ella. usted hable": {
+   "dalia": "audio/dalia/af561496e5b3.mp3",
+   "jorge": "audio/jorge/af561496e5b3.mp3"
+  },
+  "aquella montaña": {
+   "dalia": "audio/dalia/af5b1e6cd82c.mp3",
+   "jorge": "audio/jorge/af5b1e6cd82c.mp3"
+  },
+  "algún": {
+   "dalia": "audio/dalia/af7425470457.mp3",
+   "jorge": "audio/jorge/af7425470457.mp3"
+  },
+  "¿Sabes qué hora es?": {
+   "dalia": "audio/dalia/af79c49161ea.mp3",
+   "jorge": "audio/jorge/af79c49161ea.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/af79c49161ea.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/af79c49161ea.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/af79c49161ea.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/af79c49161ea.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/af79c49161ea.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/af79c49161ea.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/af79c49161ea.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/af79c49161ea.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/af79c49161ea.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/af79c49161ea.mp3"
+  },
+  "sin embargo": {
+   "dalia": "audio/dalia/afb6baf57a7f.mp3",
+   "jorge": "audio/jorge/afb6baf57a7f.mp3"
+  },
+  "la leche": {
+   "dalia": "audio/dalia/afd024a93e08.mp3",
+   "jorge": "audio/jorge/afd024a93e08.mp3"
+  },
+  "sábado": {
+   "dalia": "audio/dalia/affa10cf04fd.mp3",
+   "jorge": "audio/jorge/affa10cf04fd.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/affa10cf04fd.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/affa10cf04fd.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/affa10cf04fd.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/affa10cf04fd.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/affa10cf04fd.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/affa10cf04fd.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/affa10cf04fd.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/affa10cf04fd.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/affa10cf04fd.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/affa10cf04fd.mp3"
+  },
+  "Tuvimos una fiesta.": {
+   "dalia": "audio/dalia/b009ed098f80.mp3",
+   "jorge": "audio/jorge/b009ed098f80.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/b009ed098f80.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/b009ed098f80.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/b009ed098f80.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/b009ed098f80.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/b009ed098f80.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/b009ed098f80.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/b009ed098f80.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/b009ed098f80.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/b009ed098f80.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/b009ed098f80.mp3"
+  },
+  "los padres": {
+   "dalia": "audio/dalia/b04caddb2528.mp3",
+   "jorge": "audio/jorge/b04caddb2528.mp3"
+  },
+  "tuviera": {
+   "dalia": "audio/dalia/b070bb4cb260.mp3",
+   "jorge": "audio/jorge/b070bb4cb260.mp3"
+  },
+  "No quiero nada.": {
+   "dalia": "audio/dalia/b090ed456d8b.mp3",
+   "jorge": "audio/jorge/b090ed456d8b.mp3"
+  },
+  "provecho": {
+   "dalia": "audio/dalia/b205fd0838d1.mp3",
+   "jorge": "audio/jorge/b205fd0838d1.mp3"
+  },
+  "No lo he visto.": {
+   "dalia": "audio/dalia/b228a450a0ec.mp3",
+   "jorge": "audio/jorge/b228a450a0ec.mp3"
+  },
+  "La fiesta es a las ocho.": {
+   "dalia": "audio/dalia/b2abe6237959.mp3",
+   "jorge": "audio/jorge/b2abe6237959.mp3"
+  },
+  "provecho. buen provecho": {
+   "dalia": "audio/dalia/b321ecbc6ec7.mp3",
+   "jorge": "audio/jorge/b321ecbc6ec7.mp3"
+  },
+  "el padre. el papá": {
+   "dalia": "audio/dalia/b45bbe5eea5c.mp3",
+   "jorge": "audio/jorge/b45bbe5eea5c.mp3"
+  },
+  "siete": {
+   "dalia": "audio/dalia/b4701cf336f4.mp3",
+   "jorge": "audio/jorge/b4701cf336f4.mp3"
+  },
+  "Yo no hablo francés.": {
+   "dalia": "audio/dalia/b4af81aa697f.mp3",
+   "jorge": "audio/jorge/b4af81aa697f.mp3"
+  },
+  "tomar": {
+   "dalia": "audio/dalia/b571a641a861.mp3",
+   "jorge": "audio/jorge/b571a641a861.mp3"
+  },
+  "vosotros. vosotras": {
+   "dalia": "audio/dalia/b67a2829fb4a.mp3",
+   "jorge": "audio/jorge/b67a2829fb4a.mp3"
+  },
+  "nosotros comemos": {
+   "dalia": "audio/dalia/b717f2be3449.mp3",
+   "jorge": "audio/jorge/b717f2be3449.mp3"
+  },
+  "Voy a comprarlo.": {
+   "dalia": "audio/dalia/b766b9dd1a6f.mp3",
+   "jorge": "audio/jorge/b766b9dd1a6f.mp3"
+  },
+  "¿Cuánto cuesta?": {
+   "dalia": "audio/dalia/b77317d9b431.mp3",
+   "jorge": "audio/jorge/b77317d9b431.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/b77317d9b431.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/b77317d9b431.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/b77317d9b431.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/b77317d9b431.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/b77317d9b431.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/b77317d9b431.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/b77317d9b431.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/b77317d9b431.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/b77317d9b431.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/b77317d9b431.mp3"
+  },
+  "estudiara": {
+   "dalia": "audio/dalia/b7caca54cec9.mp3",
+   "jorge": "audio/jorge/b7caca54cec9.mp3"
+  },
+  "ningún. ninguna": {
+   "dalia": "audio/dalia/b87b2dab2495.mp3",
+   "jorge": "audio/jorge/b87b2dab2495.mp3"
+  },
+  "el verano": {
+   "dalia": "audio/dalia/b89462fc5cd0.mp3",
+   "jorge": "audio/jorge/b89462fc5cd0.mp3"
+  },
+  "Entiendo tu punto, pero No lo veo así.": {
+   "dalia": "audio/dalia/b90c17472fde.mp3",
+   "jorge": "audio/jorge/b90c17472fde.mp3"
+  },
+  "delante de": {
+   "dalia": "audio/dalia/b922369dd6cf.mp3",
+   "jorge": "audio/jorge/b922369dd6cf.mp3"
+  },
+  "vivimos": {
+   "dalia": "audio/dalia/b97289679b23.mp3",
+   "jorge": "audio/jorge/b97289679b23.mp3"
+  },
+  "pondré": {
+   "dalia": "audio/dalia/b9fae7c429bc.mp3",
+   "jorge": "audio/jorge/b9fae7c429bc.mp3"
+  },
+  "cinco": {
+   "dalia": "audio/dalia/ba240b759900.mp3",
+   "jorge": "audio/jorge/ba240b759900.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/ba240b759900.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/ba240b759900.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/ba240b759900.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/ba240b759900.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/ba240b759900.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/ba240b759900.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/ba240b759900.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/ba240b759900.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/ba240b759900.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/ba240b759900.mp3"
+  },
+  "¿Qué tal?": {
+   "dalia": "audio/dalia/ba77840b3cf3.mp3",
+   "jorge": "audio/jorge/ba77840b3cf3.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/ba77840b3cf3.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/ba77840b3cf3.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/ba77840b3cf3.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/ba77840b3cf3.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/ba77840b3cf3.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/ba77840b3cf3.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/ba77840b3cf3.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/ba77840b3cf3.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/ba77840b3cf3.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/ba77840b3cf3.mp3"
+  },
+  "Me gustaría un café.": {
+   "dalia": "audio/dalia/ba7bcd3bc876.mp3",
+   "jorge": "audio/jorge/ba7bcd3bc876.mp3"
+  },
+  "él. ella. usted comió, vivió": {
+   "dalia": "audio/dalia/ba80cf8b2502.mp3",
+   "jorge": "audio/jorge/ba80cf8b2502.mp3"
+  },
+  "¿Bueno?": {
+   "dalia": "audio/dalia/bb15eeafcd7f.mp3",
+   "jorge": "audio/jorge/bb15eeafcd7f.mp3"
+  },
+  "yo coma": {
+   "dalia": "audio/dalia/bc5831e39e87.mp3",
+   "jorge": "audio/jorge/bc5831e39e87.mp3"
+  },
+  "íbamos": {
+   "dalia": "audio/dalia/bc73e03dce05.mp3",
+   "jorge": "audio/jorge/bc73e03dce05.mp3"
+  },
+  "puedo": {
+   "dalia": "audio/dalia/bd6a156a1058.mp3",
+   "jorge": "audio/jorge/bd6a156a1058.mp3"
+  },
+  "menor younger": {
+   "dalia": "audio/dalia/bd6aff29ee7f.mp3",
+   "jorge": "audio/jorge/bd6aff29ee7f.mp3"
+  },
+  "Yo tampoco.": {
+   "dalia": "audio/dalia/bd76108315f0.mp3",
+   "jorge": "audio/jorge/bd76108315f0.mp3"
+  },
+  "la primavera": {
+   "dalia": "audio/dalia/be63547fa385.mp3",
+   "jorge": "audio/jorge/be63547fa385.mp3"
+  },
+  "¿Hablas español?": {
+   "dalia": "audio/dalia/bf12c9ea4afa.mp3",
+   "jorge": "audio/jorge/bf12c9ea4afa.mp3"
+  },
+  "Disculpe": {
+   "dalia": "audio/dalia/bf2b44eca565.mp3",
+   "jorge": "audio/jorge/bf2b44eca565.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/bf2b44eca565.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/bf2b44eca565.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/bf2b44eca565.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/bf2b44eca565.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/bf2b44eca565.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/bf2b44eca565.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/bf2b44eca565.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/bf2b44eca565.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/bf2b44eca565.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/bf2b44eca565.mp3"
+  },
+  "Voy a estudiar.": {
+   "dalia": "audio/dalia/bf3cb8c2a4d7.mp3",
+   "jorge": "audio/jorge/bf3cb8c2a4d7.mp3"
+  },
+  "el otoño": {
+   "dalia": "audio/dalia/bfa70b5f50b4.mp3",
+   "jorge": "audio/jorge/bfa70b5f50b4.mp3"
+  },
+  "Dudo que sea verdad.": {
+   "dalia": "audio/dalia/c09657ade54b.mp3",
+   "jorge": "audio/jorge/c09657ade54b.mp3"
+  },
+  "la semana": {
+   "dalia": "audio/dalia/c0f11ee76e46.mp3",
+   "jorge": "audio/jorge/c0f11ee76e46.mp3"
+  },
+  "Estaba comiendo cuando llamaste.": {
+   "dalia": "audio/dalia/c0f3a63e36d6.mp3",
+   "jorge": "audio/jorge/c0f3a63e36d6.mp3"
+  },
+  "Me llamo Simon.. Soy Simon.": {
+   "dalia": "audio/dalia/c135aea33586.mp3",
+   "jorge": "audio/jorge/c135aea33586.mp3"
+  },
+  "te llamas": {
+   "dalia": "audio/dalia/c26b579d7911.mp3",
+   "jorge": "audio/jorge/c26b579d7911.mp3"
+  },
+  "el hermano": {
+   "dalia": "audio/dalia/c2d3447c9583.mp3",
+   "jorge": "audio/jorge/c2d3447c9583.mp3"
+  },
+  "acostarse": {
+   "dalia": "audio/dalia/c3669f556443.mp3",
+   "jorge": "audio/jorge/c3669f556443.mp3"
+  },
+  "algo": {
+   "dalia": "audio/dalia/c3691042583c.mp3",
+   "jorge": "audio/jorge/c3691042583c.mp3"
+  },
+  "qué": {
+   "dalia": "audio/dalia/c397cdf763b2.mp3",
+   "jorge": "audio/jorge/c397cdf763b2.mp3"
+  },
+  "Es importante que estudies.": {
+   "dalia": "audio/dalia/c42f155f9127.mp3",
+   "jorge": "audio/jorge/c42f155f9127.mp3"
+  },
+  "La veo.": {
+   "dalia": "audio/dalia/c43f38265499.mp3",
+   "jorge": "audio/jorge/c43f38265499.mp3"
+  },
+  "Conozco México.": {
+   "dalia": "audio/dalia/c4b03e6a7445.mp3",
+   "jorge": "audio/jorge/c4b03e6a7445.mp3"
+  },
+  "Cuando llegué, ya se habían ido.": {
+   "dalia": "audio/dalia/c4e6fc214d90.mp3",
+   "jorge": "audio/jorge/c4e6fc214d90.mp3"
+  },
+  "Hablo español e inglés.": {
+   "dalia": "audio/dalia/c568f83c906b.mp3",
+   "jorge": "audio/jorge/c568f83c906b.mp3"
+  },
+  "podemos": {
+   "dalia": "audio/dalia/c6aefc6a9a4e.mp3",
+   "jorge": "audio/jorge/c6aefc6a9a4e.mp3"
+  },
+  "No estoy de acuerdo.": {
+   "dalia": "audio/dalia/c92d2af88bef.mp3",
+   "jorge": "audio/jorge/c92d2af88bef.mp3"
+  },
+  "¿Cómo te llamas?": {
+   "dalia": "audio/dalia/c99d2dfb74de.mp3",
+   "jorge": "audio/jorge/c99d2dfb74de.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/c99d2dfb74de.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/c99d2dfb74de.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/c99d2dfb74de.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/c99d2dfb74de.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/c99d2dfb74de.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/c99d2dfb74de.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/c99d2dfb74de.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/c99d2dfb74de.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/c99d2dfb74de.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/c99d2dfb74de.mp3"
+  },
+  "son": {
+   "dalia": "audio/dalia/ca046308e4b8.mp3",
+   "jorge": "audio/jorge/ca046308e4b8.mp3"
+  },
+  "profesor": {
+   "dalia": "audio/dalia/cae3425a0a30.mp3",
+   "jorge": "audio/jorge/cae3425a0a30.mp3"
+  },
+  "vengan": {
+   "dalia": "audio/dalia/caf20f53bb7e.mp3",
+   "jorge": "audio/jorge/caf20f53bb7e.mp3"
+  },
+  "Se acuestan tarde.": {
+   "dalia": "audio/dalia/cb4d9017f508.mp3",
+   "jorge": "audio/jorge/cb4d9017f508.mp3"
+  },
+  "yo comí, viví": {
+   "dalia": "audio/dalia/cb5410f29745.mp3",
+   "jorge": "audio/jorge/cb5410f29745.mp3"
+  },
+  "por lo tanto": {
+   "dalia": "audio/dalia/cb8a10e35ae7.mp3",
+   "jorge": "audio/jorge/cb8a10e35ae7.mp3"
+  },
+  "para": {
+   "dalia": "audio/dalia/cc4ad558d038.mp3",
+   "jorge": "audio/jorge/cc4ad558d038.mp3"
+  },
+  "No tengo nada de dinero.": {
+   "dalia": "audio/dalia/ccd9705db381.mp3",
+   "jorge": "audio/jorge/ccd9705db381.mp3"
+  },
+  "encima de. debajo de": {
+   "dalia": "audio/dalia/cd9e53fdeeba.mp3",
+   "jorge": "audio/jorge/cd9e53fdeeba.mp3"
+  },
+  "güey wey": {
+   "dalia": "audio/dalia/ce385f0e00a1.mp3",
+   "jorge": "audio/jorge/ce385f0e00a1.mp3"
+  },
+  "levantarse": {
+   "dalia": "audio/dalia/cf5bdeb5f9cc.mp3",
+   "jorge": "audio/jorge/cf5bdeb5f9cc.mp3"
+  },
+  "departamento": {
+   "dalia": "audio/dalia/d03e5a45ba3a.mp3",
+   "jorge": "audio/jorge/d03e5a45ba3a.mp3"
+  },
+  "Yo leía cuando sonó el teléfono.": {
+   "dalia": "audio/dalia/d0b4570c6800.mp3",
+   "jorge": "audio/jorge/d0b4570c6800.mp3"
+  },
+  "ustedes. ellos. ellas viven": {
+   "dalia": "audio/dalia/d0b7ed76b1cf.mp3",
+   "jorge": "audio/jorge/d0b7ed76b1cf.mp3"
+  },
+  "tú comes": {
+   "dalia": "audio/dalia/d0d11b7b9aa5.mp3",
+   "jorge": "audio/jorge/d0d11b7b9aa5.mp3"
+  },
+  "Conozco la Ciudad de México.": {
+   "dalia": "audio/dalia/d0dab705e770.mp3",
+   "jorge": "audio/jorge/d0dab705e770.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/d0dab705e770.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/d0dab705e770.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/d0dab705e770.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/d0dab705e770.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/d0dab705e770.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/d0dab705e770.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/d0dab705e770.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/d0dab705e770.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/d0dab705e770.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/d0dab705e770.mp3"
+  },
+  "¿cuál?. ¿cuáles?": {
+   "dalia": "audio/dalia/d0fdbb6627d0.mp3",
+   "jorge": "audio/jorge/d0fdbb6627d0.mp3"
+  },
+  "En resumen": {
+   "dalia": "audio/dalia/d1a51950994d.mp3",
+   "jorge": "audio/jorge/d1a51950994d.mp3"
+  },
+  "nuevo. viejo": {
+   "dalia": "audio/dalia/d30ddb256f7f.mp3",
+   "jorge": "audio/jorge/d30ddb256f7f.mp3"
+  },
+  "¿quién?. ¿quiénes?": {
+   "dalia": "audio/dalia/d3f13365e385.mp3",
+   "jorge": "audio/jorge/d3f13365e385.mp3"
+  },
+  "momentito": {
+   "dalia": "audio/dalia/d415dcffc97d.mp3",
+   "jorge": "audio/jorge/d415dcffc97d.mp3"
+  },
+  "casita": {
+   "dalia": "audio/dalia/d47b387dde17.mp3",
+   "jorge": "audio/jorge/d47b387dde17.mp3"
+  },
+  "julio": {
+   "dalia": "audio/dalia/d4e49804ae47.mp3",
+   "jorge": "audio/jorge/d4e49804ae47.mp3"
+  },
+  "mejor better. el mejor the best": {
+   "dalia": "audio/dalia/d4eb9547ebc8.mp3",
+   "jorge": "audio/jorge/d4eb9547ebc8.mp3"
+  },
+  "quince": {
+   "dalia": "audio/dalia/d4ed7f02722d.mp3",
+   "jorge": "audio/jorge/d4ed7f02722d.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/d4ed7f02722d.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/d4ed7f02722d.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/d4ed7f02722d.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/d4ed7f02722d.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/d4ed7f02722d.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/d4ed7f02722d.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/d4ed7f02722d.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/d4ed7f02722d.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/d4ed7f02722d.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/d4ed7f02722d.mp3"
+  },
+  "pero but": {
+   "dalia": "audio/dalia/d556de70967a.mp3",
+   "jorge": "audio/jorge/d556de70967a.mp3"
+  },
+  "peor worse": {
+   "dalia": "audio/dalia/d583d486af0f.mp3",
+   "jorge": "audio/jorge/d583d486af0f.mp3"
+  },
+  "la mesa": {
+   "dalia": "audio/dalia/d5a374304bfe.mp3",
+   "jorge": "audio/jorge/d5a374304bfe.mp3"
+  },
+  "abril": {
+   "dalia": "audio/dalia/d5d34cf69010.mp3",
+   "jorge": "audio/jorge/d5d34cf69010.mp3"
+  },
+  "Ya había comido.": {
+   "dalia": "audio/dalia/d5d4ee8e35e3.mp3",
+   "jorge": "audio/jorge/d5d4ee8e35e3.mp3"
+  },
+  "Mucho gusto": {
+   "dalia": "audio/dalia/d5e7edac598f.mp3",
+   "jorge": "audio/jorge/d5e7edac598f.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/d5e7edac598f.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/d5e7edac598f.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/d5e7edac598f.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/d5e7edac598f.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/d5e7edac598f.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/d5e7edac598f.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/d5e7edac598f.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/d5e7edac598f.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/d5e7edac598f.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/d5e7edac598f.mp3"
+  },
+  "tú": {
+   "dalia": "audio/dalia/d6d5b86cd614.mp3",
+   "jorge": "audio/jorge/d6d5b86cd614.mp3"
+  },
+  "lavarse": {
+   "dalia": "audio/dalia/d76140bfd579.mp3",
+   "jorge": "audio/jorge/d76140bfd579.mp3"
+  },
+  "mayor older. el mayor the oldest": {
+   "dalia": "audio/dalia/d7a634078120.mp3",
+   "jorge": "audio/jorge/d7a634078120.mp3"
+  },
+  "pastel": {
+   "dalia": "audio/dalia/d7d80211901d.mp3",
+   "jorge": "audio/jorge/d7d80211901d.mp3"
+  },
+  "ustedes. ellos. ellas coman": {
+   "dalia": "audio/dalia/d8c5fd39da64.mp3",
+   "jorge": "audio/jorge/d8c5fd39da64.mp3"
+  },
+  "No miramos la televisión.": {
+   "dalia": "audio/dalia/d8dfe013d252.mp3",
+   "jorge": "audio/jorge/d8dfe013d252.mp3"
+  },
+  "aunque": {
+   "dalia": "audio/dalia/d93d06f184dd.mp3",
+   "jorge": "audio/jorge/d93d06f184dd.mp3"
+  },
+  "¡Ojalá que apruebes!": {
+   "dalia": "audio/dalia/d9645be3fb12.mp3",
+   "jorge": "audio/jorge/d9645be3fb12.mp3"
+  },
+  "quiero": {
+   "dalia": "audio/dalia/da1766fc796c.mp3",
+   "jorge": "audio/jorge/da1766fc796c.mp3"
+  },
+  "lentes": {
+   "dalia": "audio/dalia/da218460fee0.mp3",
+   "jorge": "audio/jorge/da218460fee0.mp3"
+  },
+  "pido": {
+   "dalia": "audio/dalia/da25d4c50f7e.mp3",
+   "jorge": "audio/jorge/da25d4c50f7e.mp3"
+  },
+  "cuarenta": {
+   "dalia": "audio/dalia/da45eb965d31.mp3",
+   "jorge": "audio/jorge/da45eb965d31.mp3"
+  },
+  "Nos gustaría comer.": {
+   "dalia": "audio/dalia/db9df69539e3.mp3",
+   "jorge": "audio/jorge/db9df69539e3.mp3"
+  },
+  "el agua": {
+   "dalia": "audio/dalia/dbe65c6abf8b.mp3",
+   "jorge": "audio/jorge/dbe65c6abf8b.mp3"
+  },
+  "padrísimo": {
+   "dalia": "audio/dalia/dc5eee7d7bd3.mp3",
+   "jorge": "audio/jorge/dc5eee7d7bd3.mp3"
+  },
+  "ustedes Uds.": {
+   "dalia": "audio/dalia/dcc95f2990e9.mp3",
+   "jorge": "audio/jorge/dcc95f2990e9.mp3"
+  },
+  "octubre": {
+   "dalia": "audio/dalia/dd3eee8ec220.mp3",
+   "jorge": "audio/jorge/dd3eee8ec220.mp3"
+  },
+  "la cocina": {
+   "dalia": "audio/dalia/dd636c903230.mp3",
+   "jorge": "audio/jorge/dd636c903230.mp3"
+  },
+  "Sale. Sale vale": {
+   "dalia": "audio/dalia/dea028fe9eb9.mp3",
+   "jorge": "audio/jorge/dea028fe9eb9.mp3"
+  },
+  "caro": {
+   "dalia": "audio/dalia/dee4987381ee.mp3",
+   "jorge": "audio/jorge/dee4987381ee.mp3"
+  },
+  "nosotros hablamos": {
+   "dalia": "audio/dalia/deea3161b767.mp3",
+   "jorge": "audio/jorge/deea3161b767.mp3"
+  },
+  "hago": {
+   "dalia": "audio/dalia/df147edd1723.mp3",
+   "jorge": "audio/jorge/df147edd1723.mp3"
+  },
+  "también": {
+   "dalia": "audio/dalia/df961006b17b.mp3",
+   "jorge": "audio/jorge/df961006b17b.mp3"
+  },
+  "o o": {
+   "dalia": "audio/dalia/dfe703f20a20.mp3",
+   "jorge": "audio/jorge/dfe703f20a20.mp3"
+  },
+  "Voy a ducharme.": {
+   "dalia": "audio/dalia/e0215f2aaa1d.mp3",
+   "jorge": "audio/jorge/e0215f2aaa1d.mp3"
+  },
+  "gustan": {
+   "dalia": "audio/dalia/e04bd7cf7704.mp3",
+   "jorge": "audio/jorge/e04bd7cf7704.mp3"
+  },
+  "porque": {
+   "dalia": "audio/dalia/e09712c0f5f9.mp3",
+   "jorge": "audio/jorge/e09712c0f5f9.mp3"
+  },
+  "nuevo": {
+   "dalia": "audio/dalia/e11e3b08c2fc.mp3",
+   "jorge": "audio/jorge/e11e3b08c2fc.mp3"
+  },
+  "pluma": {
+   "dalia": "audio/dalia/e1ac25284ebb.mp3",
+   "jorge": "audio/jorge/e1ac25284ebb.mp3"
+  },
+  "bonito. feo": {
+   "dalia": "audio/dalia/e1f07e73bf84.mp3",
+   "jorge": "audio/jorge/e1f07e73bf84.mp3"
+  },
+  "la carne": {
+   "dalia": "audio/dalia/e1fb457d30c3.mp3",
+   "jorge": "audio/jorge/e1fb457d30c3.mp3"
+  },
+  "estadounidense": {
+   "dalia": "audio/dalia/e22f38b92901.mp3",
+   "jorge": "audio/jorge/e22f38b92901.mp3"
+  },
+  "estos libros": {
+   "dalia": "audio/dalia/e3b3271e5d29.mp3",
+   "jorge": "audio/jorge/e3b3271e5d29.mp3"
+  },
+  "nosotros": {
+   "dalia": "audio/dalia/e40f78ccd3e9.mp3",
+   "jorge": "audio/jorge/e40f78ccd3e9.mp3"
+  },
+  "Me parece que": {
+   "dalia": "audio/dalia/e44f85c52a54.mp3",
+   "jorge": "audio/jorge/e44f85c52a54.mp3"
+  },
+  "mayo": {
+   "dalia": "audio/dalia/e4b64585a7e8.mp3",
+   "jorge": "audio/jorge/e4b64585a7e8.mp3"
+  },
+  "¡No manches!": {
+   "dalia": "audio/dalia/e4b714af07d3.mp3",
+   "jorge": "audio/jorge/e4b714af07d3.mp3"
+  },
+  "Creo que es bueno.": {
+   "dalia": "audio/dalia/e4c399bda680.mp3",
+   "jorge": "audio/jorge/e4c399bda680.mp3"
+  },
+  "noviembre": {
+   "dalia": "audio/dalia/e509abe8cd1a.mp3",
+   "jorge": "audio/jorge/e509abe8cd1a.mp3"
+  },
+  "¿Cómo se dice en español?": {
+   "dalia": "audio/dalia/e528b584b117.mp3",
+   "jorge": "audio/jorge/e528b584b117.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/e528b584b117.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/e528b584b117.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/e528b584b117.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/e528b584b117.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/e528b584b117.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/e528b584b117.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/e528b584b117.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/e528b584b117.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/e528b584b117.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/e528b584b117.mp3"
+  },
+  "doce": {
+   "dalia": "audio/dalia/e5a159a77b87.mp3",
+   "jorge": "audio/jorge/e5a159a77b87.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/e5a159a77b87.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/e5a159a77b87.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/e5a159a77b87.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/e5a159a77b87.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/e5a159a77b87.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/e5a159a77b87.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/e5a159a77b87.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/e5a159a77b87.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/e5a159a77b87.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/e5a159a77b87.mp3"
+  },
+  "vestirse": {
+   "dalia": "audio/dalia/e5ba77362613.mp3",
+   "jorge": "audio/jorge/e5ba77362613.mp3"
+  },
+  "Habría ido, pero estaba enfermo.": {
+   "dalia": "audio/dalia/e5d444cb2981.mp3",
+   "jorge": "audio/jorge/e5d444cb2981.mp3"
+  },
+  "Además": {
+   "dalia": "audio/dalia/e5e12f77dc3f.mp3",
+   "jorge": "audio/jorge/e5e12f77dc3f.mp3"
+  },
+  "ustedes. ellos. ellas hablaron": {
+   "dalia": "audio/dalia/e6521c5afbdc.mp3",
+   "jorge": "audio/jorge/e6521c5afbdc.mp3"
+  },
+  "el año": {
+   "dalia": "audio/dalia/e75c70b172fd.mp3",
+   "jorge": "audio/jorge/e75c70b172fd.mp3"
+  },
+  "hubiera estudiado": {
+   "dalia": "audio/dalia/e7704bb42136.mp3",
+   "jorge": "audio/jorge/e7704bb42136.mp3"
+  },
+  "Ella se lo da.": {
+   "dalia": "audio/dalia/e91510e483cd.mp3",
+   "jorge": "audio/jorge/e91510e483cd.mp3"
+  },
+  "tú hables": {
+   "dalia": "audio/dalia/e9b3ec694301.mp3",
+   "jorge": "audio/jorge/e9b3ec694301.mp3"
+  },
+  "Si tuviera dinero, viajaría.": {
+   "dalia": "audio/dalia/ea2bf4f11121.mp3",
+   "jorge": "audio/jorge/ea2bf4f11121.mp3"
+  },
+  "Yo viajaría a México.": {
+   "dalia": "audio/dalia/ea8a64d08f25.mp3",
+   "jorge": "audio/jorge/ea8a64d08f25.mp3"
+  },
+  "¿quién?": {
+   "dalia": "audio/dalia/eab674235b23.mp3",
+   "jorge": "audio/jorge/eab674235b23.mp3"
+  },
+  "mis hermanas": {
+   "dalia": "audio/dalia/ebcb073e6f73.mp3",
+   "jorge": "audio/jorge/ebcb073e6f73.mp3"
+  },
+  "Sabemos la respuesta.": {
+   "dalia": "audio/dalia/ebcbb455f40a.mp3",
+   "jorge": "audio/jorge/ebcbb455f40a.mp3"
+  },
+  "Te recomiendo que descanses.": {
+   "dalia": "audio/dalia/ec1c477f0abc.mp3",
+   "jorge": "audio/jorge/ec1c477f0abc.mp3"
+  },
+  "Dudo que hayan llegado.": {
+   "dalia": "audio/dalia/ec55862dfd2c.mp3",
+   "jorge": "audio/jorge/ec55862dfd2c.mp3"
+  },
+  "ustedes": {
+   "dalia": "audio/dalia/ec7eb7e9b398.mp3",
+   "jorge": "audio/jorge/ec7eb7e9b398.mp3"
+  },
+  "adiosito": {
+   "dalia": "audio/dalia/ee5ab5b06201.mp3",
+   "jorge": "audio/jorge/ee5ab5b06201.mp3"
+  },
+  "Comimos tacos.": {
+   "dalia": "audio/dalia/ef19f632add9.mp3",
+   "jorge": "audio/jorge/ef19f632add9.mp3"
+  },
+  "español. española": {
+   "dalia": "audio/dalia/eff08671a7ab.mp3",
+   "jorge": "audio/jorge/eff08671a7ab.mp3"
+  },
+  "Van a la tienda.": {
+   "dalia": "audio/dalia/f07720a8086d.mp3",
+   "jorge": "audio/jorge/f07720a8086d.mp3"
+  },
+  "veinte": {
+   "dalia": "audio/dalia/f0d8767507e1.mp3",
+   "jorge": "audio/jorge/f0d8767507e1.mp3"
+  },
+  "llegues": {
+   "dalia": "audio/dalia/f17522d77a16.mp3",
+   "jorge": "audio/jorge/f17522d77a16.mp3"
+  },
+  "Te lo doy.": {
+   "dalia": "audio/dalia/f264ddae7e26.mp3",
+   "jorge": "audio/jorge/f264ddae7e26.mp3"
+  },
+  "él. ella. usted vive": {
+   "dalia": "audio/dalia/f365bd05a067.mp3",
+   "jorge": "audio/jorge/f365bd05a067.mp3"
+  },
+  "jugo": {
+   "dalia": "audio/dalia/f38b5d6522e2.mp3",
+   "jorge": "audio/jorge/f38b5d6522e2.mp3"
+  },
+  "era, jugaba": {
+   "dalia": "audio/dalia/f3900f20e74b.mp3",
+   "jorge": "audio/jorge/f3900f20e74b.mp3"
+  },
+  "marzo": {
+   "dalia": "audio/dalia/f3a1911cfa4e.mp3",
+   "jorge": "audio/jorge/f3a1911cfa4e.mp3"
+  },
+  "gente": {
+   "dalia": "audio/dalia/f3d92d63c6c1.mp3",
+   "jorge": "audio/jorge/f3d92d63c6c1.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/f3d92d63c6c1.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/f3d92d63c6c1.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/f3d92d63c6c1.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/f3d92d63c6c1.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/f3d92d63c6c1.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/f3d92d63c6c1.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/f3d92d63c6c1.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/f3d92d63c6c1.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/f3d92d63c6c1.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/f3d92d63c6c1.mp3"
+  },
+  "estudian": {
+   "dalia": "audio/dalia/f4318e6020fe.mp3",
+   "jorge": "audio/jorge/f4318e6020fe.mp3"
+  },
+  "seis": {
+   "dalia": "audio/dalia/f43ae4d84243.mp3",
+   "jorge": "audio/jorge/f43ae4d84243.mp3"
+  },
+  "he visto": {
+   "dalia": "audio/dalia/f51d229e0bd3.mp3",
+   "jorge": "audio/jorge/f51d229e0bd3.mp3"
+  },
+  "Quería que vinieras.": {
+   "dalia": "audio/dalia/f549af748fe5.mp3",
+   "jorge": "audio/jorge/f549af748fe5.mp3"
+  },
+  "el apartamento. departamento": {
+   "dalia": "audio/dalia/f5e6576f4b8f.mp3",
+   "jorge": "audio/jorge/f5e6576f4b8f.mp3"
+  },
+  "hola": {
+   "dalia": "audio/dalia/f62169777964.mp3",
+   "jorge": "audio/jorge/f62169777964.mp3"
+  },
+  "Serían las diez.": {
+   "dalia": "audio/dalia/f65849bd0e5a.mp3",
+   "jorge": "audio/jorge/f65849bd0e5a.mp3"
+  },
+  "el minuto": {
+   "dalia": "audio/dalia/f75b18a1f866.mp3",
+   "jorge": "audio/jorge/f75b18a1f866.mp3"
+  },
+  "traigo": {
+   "dalia": "audio/dalia/f7b827459484.mp3",
+   "jorge": "audio/jorge/f7b827459484.mp3"
+  },
+  "con": {
+   "dalia": "audio/dalia/f7bb8bfbde61.mp3",
+   "jorge": "audio/jorge/f7bb8bfbde61.mp3"
+  },
+  "un libro": {
+   "dalia": "audio/dalia/f857c5f1d195.mp3",
+   "jorge": "audio/jorge/f857c5f1d195.mp3"
+  },
+  "¿por qué?": {
+   "dalia": "audio/dalia/f85e457821d2.mp3",
+   "jorge": "audio/jorge/f85e457821d2.mp3"
+  },
+  "al lado de": {
+   "dalia": "audio/dalia/f8c1559576b5.mp3",
+   "jorge": "audio/jorge/f8c1559576b5.mp3"
+  },
+  "español, mañana": {
+   "dalia": "audio/dalia/f8d89e0672cd.mp3",
+   "jorge": "audio/jorge/f8d89e0672cd.mp3"
+  },
+  "nunca": {
+   "dalia": "audio/dalia/f90252ff0f81.mp3",
+   "jorge": "audio/jorge/f90252ff0f81.mp3"
+  },
+  "Trabajé por tres horas.": {
+   "dalia": "audio/dalia/f917fd119a8b.mp3",
+   "jorge": "audio/jorge/f917fd119a8b.mp3"
+  },
+  "por eso": {
+   "dalia": "audio/dalia/f961ac4b7a1a.mp3",
+   "jorge": "audio/jorge/f961ac4b7a1a.mp3"
+  },
+  "¿Conoces a Juan?": {
+   "dalia": "audio/dalia/f976eb43118d.mp3",
+   "jorge": "audio/jorge/f976eb43118d.mp3"
+  },
+  "médico. médica": {
+   "dalia": "audio/dalia/fa31c2ddcbb5.mp3",
+   "jorge": "audio/jorge/fa31c2ddcbb5.mp3"
+  },
+  "ustedes. ellos. ellas comen": {
+   "dalia": "audio/dalia/faa27cef5b04.mp3",
+   "jorge": "audio/jorge/faa27cef5b04.mp3"
+  },
+  "podré": {
+   "dalia": "audio/dalia/faca519cf4ab.mp3",
+   "jorge": "audio/jorge/faca519cf4ab.mp3"
+  },
+  "cero": {
+   "dalia": "audio/dalia/fb7a3243fc04.mp3",
+   "jorge": "audio/jorge/fb7a3243fc04.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/fb7a3243fc04.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/fb7a3243fc04.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/fb7a3243fc04.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/fb7a3243fc04.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/fb7a3243fc04.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/fb7a3243fc04.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/fb7a3243fc04.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/fb7a3243fc04.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/fb7a3243fc04.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/fb7a3243fc04.mp3"
+  },
+  "Perdón": {
+   "dalia": "audio/dalia/fd09cd1bbf4f.mp3",
+   "jorge": "audio/jorge/fd09cd1bbf4f.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/fd09cd1bbf4f.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/fd09cd1bbf4f.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/fd09cd1bbf4f.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/fd09cd1bbf4f.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/fd09cd1bbf4f.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/fd09cd1bbf4f.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/fd09cd1bbf4f.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/fd09cd1bbf4f.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/fd09cd1bbf4f.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/fd09cd1bbf4f.mp3"
+  },
+  "él. ella": {
+   "dalia": "audio/dalia/fd827a82b742.mp3",
+   "jorge": "audio/jorge/fd827a82b742.mp3"
+  },
+  "Me gusta el café.": {
+   "dalia": "audio/dalia/fd839bd72ad3.mp3",
+   "jorge": "audio/jorge/fd839bd72ad3.mp3",
+   "es-US-PalomaNeural": "audio/accents/es-US-PalomaNeural/fd839bd72ad3.mp3",
+   "es-US-AlonsoNeural": "audio/accents/es-US-AlonsoNeural/fd839bd72ad3.mp3",
+   "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/fd839bd72ad3.mp3",
+   "es-ES-AlvaroNeural": "audio/accents/es-ES-AlvaroNeural/fd839bd72ad3.mp3",
+   "es-CO-SalomeNeural": "audio/accents/es-CO-SalomeNeural/fd839bd72ad3.mp3",
+   "es-CO-GonzaloNeural": "audio/accents/es-CO-GonzaloNeural/fd839bd72ad3.mp3",
+   "es-AR-ElenaNeural": "audio/accents/es-AR-ElenaNeural/fd839bd72ad3.mp3",
+   "es-AR-TomasNeural": "audio/accents/es-AR-TomasNeural/fd839bd72ad3.mp3",
+   "es-PR-KarinaNeural": "audio/accents/es-PR-KarinaNeural/fd839bd72ad3.mp3",
+   "es-CU-ManuelNeural": "audio/accents/es-CU-ManuelNeural/fd839bd72ad3.mp3"
+  },
+  "soy": {
+   "dalia": "audio/dalia/fef8e17df8c9.mp3",
+   "jorge": "audio/jorge/fef8e17df8c9.mp3"
+  },
+  "más, que": {
+   "dalia": "audio/dalia/ff339d3acc9e.mp3",
+   "jorge": "audio/jorge/ff339d3acc9e.mp3"
+  }
+ }
+}

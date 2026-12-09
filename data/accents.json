@@ -1,0 +1,664 @@
+{
+ "note": "Curated from Stage 0-2 course vocabulary. src = the vocab id the text comes from. Generated audio: Dalia/Jorge reuse audio/dalia and audio/jorge; others live in audio/accents/<voice id>/.",
+ "voices": [
+  {
+   "id": "es-MX-DaliaNeural",
+   "label": "Dalia",
+   "country": "Mexico",
+   "code": "MX",
+   "flag": "🇲🇽",
+   "gender": "F",
+   "main": true
+  },
+  {
+   "id": "es-MX-JorgeNeural",
+   "label": "Jorge",
+   "country": "Mexico",
+   "code": "MX",
+   "flag": "🇲🇽",
+   "gender": "M",
+   "main": true
+  },
+  {
+   "id": "es-US-PalomaNeural",
+   "label": "Paloma",
+   "country": "United States",
+   "code": "US",
+   "flag": "🇺🇸",
+   "gender": "F"
+  },
+  {
+   "id": "es-US-AlonsoNeural",
+   "label": "Alonso",
+   "country": "United States",
+   "code": "US",
+   "flag": "🇺🇸",
+   "gender": "M"
+  },
+  {
+   "id": "es-ES-ElviraNeural",
+   "label": "Elvira",
+   "country": "Spain",
+   "code": "ES",
+   "flag": "🇪🇸",
+   "gender": "F"
+  },
+  {
+   "id": "es-ES-AlvaroNeural",
+   "label": "Álvaro",
+   "country": "Spain",
+   "code": "ES",
+   "flag": "🇪🇸",
+   "gender": "M"
+  },
+  {
+   "id": "es-CO-SalomeNeural",
+   "label": "Salomé",
+   "country": "Colombia",
+   "code": "CO",
+   "flag": "🇨🇴",
+   "gender": "F"
+  },
+  {
+   "id": "es-CO-GonzaloNeural",
+   "label": "Gonzalo",
+   "country": "Colombia",
+   "code": "CO",
+   "flag": "🇨🇴",
+   "gender": "M"
+  },
+  {
+   "id": "es-AR-ElenaNeural",
+   "label": "Elena",
+   "country": "Argentina",
+   "code": "AR",
+   "flag": "🇦🇷",
+   "gender": "F"
+  },
+  {
+   "id": "es-AR-TomasNeural",
+   "label": "Tomás",
+   "country": "Argentina",
+   "code": "AR",
+   "flag": "🇦🇷",
+   "gender": "M"
+  },
+  {
+   "id": "es-PR-KarinaNeural",
+   "label": "Karina",
+   "country": "Puerto Rico",
+   "code": "PR",
+   "flag": "🇵🇷",
+   "gender": "F"
+  },
+  {
+   "id": "es-CU-ManuelNeural",
+   "label": "Manuel",
+   "country": "Cuba",
+   "code": "CU",
+   "flag": "🇨🇺",
+   "gender": "M"
+  }
+ ],
+ "countries": {
+  "MX": {
+   "name": "Mexico",
+   "flag": "🇲🇽",
+   "hint": "Mexico: neutral and clear vowels; c and z sound like s."
+  },
+  "US": {
+   "name": "United States",
+   "flag": "🇺🇸",
+   "hint": "United States: a neutral, widely understood Latin American sound; c and z sound like s."
+  },
+  "ES": {
+   "name": "Spain",
+   "flag": "🇪🇸",
+   "hint": "Spain: c (before e/i) and z sound like English “th”, and the j is raspy."
+  },
+  "CO": {
+   "name": "Colombia",
+   "flag": "🇨🇴",
+   "hint": "Colombia: very clear, even rhythm; every s is pronounced and c/z sound like s."
+  },
+  "AR": {
+   "name": "Argentina",
+   "flag": "🇦🇷",
+   "hint": "Argentina: ll and y sound like English “sh” or “zh”, with a sing-song, Italian-like melody."
+  },
+  "PR": {
+   "name": "Puerto Rico",
+   "flag": "🇵🇷",
+   "hint": "Puerto Rico: Caribbean Spanish where s often fades at the end of a syllable and r can sound like l."
+  },
+  "CU": {
+   "name": "Cuba",
+   "flag": "🇨🇺",
+   "hint": "Cuba: fast and melodic Caribbean Spanish where s often fades or turns into a soft h."
+  }
+ },
+ "phrases": [
+  {
+   "id": "a01",
+   "es": "Hola",
+   "en": "Hello",
+   "src": "0-2-v1",
+   "tags": [
+    "h silent"
+   ]
+  },
+  {
+   "id": "a02",
+   "es": "Buenos días",
+   "en": "Good morning",
+   "src": "0-2-v2",
+   "tags": [
+    "s"
+   ]
+  },
+  {
+   "id": "a03",
+   "es": "Buenas tardes",
+   "en": "Good afternoon",
+   "src": "0-2-v3",
+   "tags": [
+    "s"
+   ]
+  },
+  {
+   "id": "a04",
+   "es": "Buenas noches",
+   "en": "Good evening / night",
+   "src": "0-2-v4",
+   "tags": [
+    "s",
+    "ch"
+   ]
+  },
+  {
+   "id": "a05",
+   "es": "¿Cómo estás?",
+   "en": "How are you?",
+   "src": "0-2-v5",
+   "tags": [
+    "s"
+   ]
+  },
+  {
+   "id": "a06",
+   "es": "¿Qué tal?",
+   "en": "How's it going?",
+   "src": "0-2-v7",
+   "tags": []
+  },
+  {
+   "id": "a07",
+   "es": "¿Qué pasa?",
+   "en": "What's up?",
+   "src": "0-2-v8",
+   "tags": [
+    "s"
+   ]
+  },
+  {
+   "id": "a08",
+   "es": "Mucho gusto",
+   "en": "Nice to meet you",
+   "src": "0-2-v10",
+   "tags": [
+    "ch",
+    "s"
+   ]
+  },
+  {
+   "id": "a09",
+   "es": "Me llamo Simon.",
+   "en": "My name is Simon.",
+   "src": "0-2-v11",
+   "tags": [
+    "ll"
+   ]
+  },
+  {
+   "id": "a10",
+   "es": "¿Cómo te llamas?",
+   "en": "What's your name?",
+   "src": "0-2-v12",
+   "tags": [
+    "ll",
+    "s"
+   ]
+  },
+  {
+   "id": "a11",
+   "es": "Muy bien, gracias. ¿Y tú?",
+   "en": "Very well, thanks. And you?",
+   "src": "0-2-v9",
+   "tags": [
+    "c/z"
+   ]
+  },
+  {
+   "id": "a12",
+   "es": "Adiós",
+   "en": "Goodbye",
+   "src": "0-2-v20",
+   "tags": [
+    "s"
+   ]
+  },
+  {
+   "id": "a13",
+   "es": "Hasta luego",
+   "en": "See you later",
+   "src": "0-2-v21",
+   "tags": [
+    "s",
+    "h silent"
+   ]
+  },
+  {
+   "id": "a14",
+   "es": "Por favor",
+   "en": "Please",
+   "src": "0-2-v13",
+   "tags": [
+    "r",
+    "s"
+   ]
+  },
+  {
+   "id": "a15",
+   "es": "Gracias",
+   "en": "Thank you",
+   "src": "0-2-v14",
+   "tags": [
+    "c/z"
+   ]
+  },
+  {
+   "id": "a16",
+   "es": "Muchas gracias",
+   "en": "Thank you very much",
+   "src": "0-2-v14",
+   "tags": [
+    "c/z",
+    "s"
+   ]
+  },
+  {
+   "id": "a17",
+   "es": "De nada",
+   "en": "You're welcome",
+   "src": "0-2-v15",
+   "tags": []
+  },
+  {
+   "id": "a18",
+   "es": "Perdón",
+   "en": "Sorry / Excuse me",
+   "src": "0-2-v16",
+   "tags": [
+    "r"
+   ]
+  },
+  {
+   "id": "a19",
+   "es": "Disculpe",
+   "en": "Excuse me",
+   "src": "0-2-v16",
+   "tags": [
+    "s",
+    "c/z"
+   ]
+  },
+  {
+   "id": "a20",
+   "es": "No entiendo",
+   "en": "I don't understand",
+   "src": "0-2-v17",
+   "tags": []
+  },
+  {
+   "id": "a21",
+   "es": "Más despacio, por favor",
+   "en": "Slower, please",
+   "src": "0-2-v18",
+   "tags": [
+    "s"
+   ]
+  },
+  {
+   "id": "a22",
+   "es": "¿Cómo se dice en español?",
+   "en": "How do you say it in Spanish?",
+   "src": "0-2-v19",
+   "tags": [
+    "c/z",
+    "ñ"
+   ]
+  },
+  {
+   "id": "a23",
+   "es": "llave",
+   "en": "key",
+   "src": "0-1-v4",
+   "tags": [
+    "ll"
+   ]
+  },
+  {
+   "id": "a24",
+   "es": "yo",
+   "en": "I",
+   "src": "0-1-v4",
+   "tags": [
+    "y"
+   ]
+  },
+  {
+   "id": "a25",
+   "es": "cinco",
+   "en": "five",
+   "src": "0-1-v6",
+   "tags": [
+    "c/z"
+   ]
+  },
+  {
+   "id": "a26",
+   "es": "zapato",
+   "en": "shoe",
+   "src": "0-1-v6",
+   "tags": [
+    "c/z"
+   ]
+  },
+  {
+   "id": "a27",
+   "es": "jamón",
+   "en": "ham",
+   "src": "0-1-v3",
+   "tags": [
+    "j"
+   ]
+  },
+  {
+   "id": "a28",
+   "es": "gente",
+   "en": "people",
+   "src": "0-1-v3",
+   "tags": [
+    "g/j"
+   ]
+  },
+  {
+   "id": "a29",
+   "es": "español",
+   "en": "Spanish",
+   "src": "0-1-v5",
+   "tags": [
+    "ñ"
+   ]
+  },
+  {
+   "id": "a30",
+   "es": "cero",
+   "en": "zero",
+   "src": "0-3-v1",
+   "tags": [
+    "c/z"
+   ]
+  },
+  {
+   "id": "a31",
+   "es": "doce",
+   "en": "twelve",
+   "src": "0-3-v4",
+   "tags": [
+    "c/z"
+   ]
+  },
+  {
+   "id": "a32",
+   "es": "trece",
+   "en": "thirteen",
+   "src": "0-3-v6",
+   "tags": [
+    "c/z"
+   ]
+  },
+  {
+   "id": "a33",
+   "es": "quince",
+   "en": "fifteen",
+   "src": "0-3-v10",
+   "tags": [
+    "c/z"
+   ]
+  },
+  {
+   "id": "a34",
+   "es": "dieciséis",
+   "en": "sixteen",
+   "src": "0-3-v12",
+   "tags": [
+    "s"
+   ]
+  },
+  {
+   "id": "a35",
+   "es": "veintiuno",
+   "en": "twenty-one",
+   "src": "0-3-v22",
+   "tags": []
+  },
+  {
+   "id": "a36",
+   "es": "cien",
+   "en": "one hundred",
+   "src": "0-3-v27",
+   "tags": [
+    "c/z"
+   ]
+  },
+  {
+   "id": "a37",
+   "es": "mil",
+   "en": "one thousand",
+   "src": "0-3-v28",
+   "tags": []
+  },
+  {
+   "id": "a38",
+   "es": "lunes",
+   "en": "Monday",
+   "src": "0-3-v29",
+   "tags": [
+    "s"
+   ]
+  },
+  {
+   "id": "a39",
+   "es": "miércoles",
+   "en": "Wednesday",
+   "src": "0-3-v35",
+   "tags": [
+    "c/z",
+    "s"
+   ]
+  },
+  {
+   "id": "a40",
+   "es": "sábado",
+   "en": "Saturday",
+   "src": "0-3-v44",
+   "tags": [
+    "b/v"
+   ]
+  },
+  {
+   "id": "a41",
+   "es": "domingo",
+   "en": "Sunday",
+   "src": "0-3-v47",
+   "tags": [
+    "g"
+   ]
+  },
+  {
+   "id": "a42",
+   "es": "septiembre",
+   "en": "September",
+   "src": "0-3-v52",
+   "tags": [
+    "s"
+   ]
+  },
+  {
+   "id": "a43",
+   "es": "diciembre",
+   "en": "December",
+   "src": "0-3-v58",
+   "tags": [
+    "c/z"
+   ]
+  },
+  {
+   "id": "a44",
+   "es": "hoy",
+   "en": "today",
+   "src": "0-3-v43",
+   "tags": []
+  },
+  {
+   "id": "a45",
+   "es": "ayer",
+   "en": "yesterday",
+   "src": "0-3-v46",
+   "tags": [
+    "y"
+   ]
+  },
+  {
+   "id": "a46",
+   "es": "mañana",
+   "en": "tomorrow",
+   "src": "0-3-v49",
+   "tags": [
+    "ñ"
+   ]
+  },
+  {
+   "id": "a47",
+   "es": "¿Por qué?",
+   "en": "Why?",
+   "src": "0-4-v13",
+   "tags": [
+    "r"
+   ]
+  },
+  {
+   "id": "a48",
+   "es": "¿Dónde está el baño?",
+   "en": "Where is the bathroom?",
+   "src": "1-6-v4",
+   "tags": [
+    "s"
+   ]
+  },
+  {
+   "id": "a49",
+   "es": "¿Cuánto cuesta?",
+   "en": "How much does it cost?",
+   "src": "1-6-v1",
+   "tags": [
+    "s"
+   ]
+  },
+  {
+   "id": "a50",
+   "es": "¿Me puede ayudar?",
+   "en": "Can you help me?",
+   "src": "1-6-v5",
+   "tags": [
+    "y"
+   ]
+  },
+  {
+   "id": "a51",
+   "es": "La cuenta, por favor.",
+   "en": "The check, please.",
+   "src": "1-6-v3",
+   "tags": [
+    "c/z"
+   ]
+  },
+  {
+   "id": "a52",
+   "es": "¿A qué hora?",
+   "en": "At what time?",
+   "src": "1-6-v6",
+   "tags": [
+    "h silent"
+   ]
+  },
+  {
+   "id": "a53",
+   "es": "Me gusta el café.",
+   "en": "I like coffee.",
+   "src": "2-2-v1",
+   "tags": [
+    "s"
+   ]
+  },
+  {
+   "id": "a54",
+   "es": "Me gustan los tacos.",
+   "en": "I like tacos.",
+   "src": "2-2-v2",
+   "tags": [
+    "s"
+   ]
+  },
+  {
+   "id": "a55",
+   "es": "Tuvimos una fiesta.",
+   "en": "We had a party.",
+   "src": "2-5-v11",
+   "tags": [
+    "s"
+   ]
+  },
+  {
+   "id": "a56",
+   "es": "Ella me dijo la verdad.",
+   "en": "She told me the truth.",
+   "src": "2-5-v12",
+   "tags": [
+    "ll/y",
+    "j",
+    "b/v"
+   ]
+  },
+  {
+   "id": "a57",
+   "es": "¿Sabes qué hora es?",
+   "en": "Do you know what time it is?",
+   "src": "2-4-v2",
+   "tags": [
+    "s"
+   ]
+  },
+  {
+   "id": "a58",
+   "es": "Conozco la Ciudad de México.",
+   "en": "I know Mexico City.",
+   "src": "2-4-v4",
+   "tags": [
+    "c/z",
+    "x"
+   ]
+  }
+ ]
+}

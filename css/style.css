@@ -173,3 +173,16 @@ details > summary { cursor: pointer; min-height: 44px; display: flex; align-item
 
 mark { background: #fde68a; color: #422006; padding: 0 3px; border-radius: 4px; font-weight: 700; }
 .feedback .note { color: inherit; }
+
+/* ---- recorded voices, accents, offline audio ---- */
+.link-card { display: block; text-decoration: none; color: inherit; } .link-card h2 { margin: 0; }
+.tabs-seg { display: flex; margin: 8px 0 12px; } .tabs-seg .seg-btn { flex: 1; display: flex; align-items: center; justify-content: center; text-align: center; text-decoration: none; font-size: .92rem; padding: 6px 4px; }
+.acc-phrase { text-align: center; } .acc-phrase .chips-row { justify-content: center; margin-top: 8px; }
+.acc-rows { display: flex; flex-direction: column; gap: 8px; margin: 12px 0; }
+.acc-row { display: flex; align-items: center; gap: 12px; padding: 8px 12px; border: 1.5px solid var(--line); border-radius: 14px; background: var(--surface); } .acc-row.playing { border-color: var(--accent); background: var(--surface2); }
+.acc-flag { font-size: 1.8rem; line-height: 1; } .acc-name { flex: 1; display: flex; flex-direction: column; }
+.btn.ghost.on { background: var(--surface2); border-color: var(--accent); }
+.voice-set { border: 0; padding: 10px 0; margin: 0; border-bottom: 1px solid var(--line); } .voice-set legend { padding: 0; margin-bottom: 4px; }
+.radio { display: flex; align-items: center; gap: 10px; min-height: 44px; } .radio input { width: 22px; height: 22px; accent-color: var(--accent); } .radio span { flex: 1; }
+.seg-col { display: flex; flex-direction: column; margin: 6px 0; }
+.radio .btn { min-height: 40px; padding: 4px 10px; flex: none; }

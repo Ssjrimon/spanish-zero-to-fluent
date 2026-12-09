@@ -1,5 +1,7 @@
-// Text-to-speech (prefers es-MX, then es-US, then any es-*) and speech recognition (es-MX).
+// Recorded voices (audio/*.mp3; speechSynthesis fallback prefers es-MX, then es-US, then any es-*) and speech recognition (es-MX).
 import { settings } from './store.js';
+import { speakable, target } from './text.js';
+import { audioPath, MAIN_VOICES } from './voices.js';
 
 export const ttsSupported = 'speechSynthesis' in window;
 let voices = [];
@@ -9,37 +11,97 @@ if (ttsSupported) {
   speechSynthesis.addEventListener?.('voiceschanged', loadVoices);
 }
 
-export function pickVoice() {
+export function pickVoice(lang) {
   if (!voices.length) loadVoices();
   const es = voices.filter((v) => /^es([-_]|$)/i.test(v.lang));
   const by = (re) => es.find((v) => re.test(v.lang.replace('_', '-')));
-  return by(/^es-MX$/i) || by(/^es-US$/i) || es[0] || null;
+  return (lang && by(new RegExp('^' + lang + '$', 'i'))) || by(/^es-MX$/i) || by(/^es-US$/i) || es[0] || null;
 }
 
-/** Strip display-only marks so the voice (and speech compare) get clean Spanish. */
-export function speakable(es) {
-  return es
-    .replace(/\(([^)]*)\)/g, '$1')
-    .replace(/\b(\p{L}+)\/[a-z]{1,2}\b/gu, '$1')
-    .replace(/…/g, ' ')
-    .replace(/\s+\/\s+/g, '. ')
-    .replace(/\s+/g, ' ')
-    .trim();
+export { speakable, target };
+
+/* ---------- recorded voices (audio files), speechSynthesis only as a fallback ---------- */
+export const SLOW_RATE = 0.75; // audio.playbackRate for slow mode (pitch preserved)
+let audioEl = null;
+let cur = null; // the play in progress: {done, finish(ok)}
+let altFlip = false;
+
+function getAudio() {
+  if (!audioEl) {
+    audioEl = new Audio();
+    audioEl.preload = 'auto';
+    audioEl.preservesPitch = true;
+    audioEl.webkitPreservesPitch = true;
+  }
+  return audioEl;
 }
-/** The single phrase used as a speaking target (first alternative). */
-export function target(es) {
-  return speakable(es.split(/\s+\/\s+/)[0]);
+/** Which main voice to use for this play: Dalia, Jorge, or alternating on every play. */
+function chooseVoice() {
+  const v = settings().voice;
+  if (v === 'jorge') return 'jorge';
+  if (v === 'alt') { altFlip = !altFlip; return altFlip ? 'dalia' : 'jorge'; }
+  return 'dalia';
+}
+/** Stops any audio/synthesis in progress; the pending speak() promise resolves false. */
+export function stopPlayback() {
+  const c = cur; cur = null;
+  c?.finish(false);
+  if (audioEl) { audioEl.onended = audioEl.onerror = null; try { audioEl.pause(); } catch { /* ignore */ } }
+  if (ttsSupported) speechSynthesis.cancel();
 }
 
-export function speak(text, opts = {}) {
-  if (!ttsSupported) return false;
-  const u = new SpeechSynthesisUtterance(speakable(text));
-  const v = pickVoice();
-  if (v) { u.voice = v; u.lang = v.lang; } else u.lang = 'es-MX';
-  u.rate = opts.rate ?? (settings().speed === 'slow' ? 0.7 : 1);
+function synthSpeak(text, rate, lang, done) {
+  if (!ttsSupported) { done(false); return; }
+  const u = new SpeechSynthesisUtterance(text);
+  const v = pickVoice(lang);
+  if (v) { u.voice = v; u.lang = v.lang; } else u.lang = lang || 'es-MX';
+  u.rate = rate;
+  u.onend = () => done(true);
+  u.onerror = () => done(false);
   speechSynthesis.cancel();
   speechSynthesis.speak(u);
-  return true;
+}
+
+/**
+ * Plays the recorded voice for `text`. Resolves true when it played to the end, false when it was
+ * stopped/interrupted or could not be played at all.
+ * opts: {voice: 'dalia'|'jorge'|<edge voice id, e.g. 'es-AR-TomasNeural'>, rate: playbackRate (e.g. SLOW_RATE)}
+ */
+export function speak(text, opts = {}) {
+  const t = speakable(text);
+  stopPlayback();
+  if (!t) return Promise.resolve(false);
+  const voice = opts.voice || chooseVoice();
+  const rate = opts.rate ?? (settings().speed === 'slow' ? SLOW_RATE : 1);
+  const url = audioPath(voice, text);
+  return new Promise((resolve) => {
+    const my = {
+      done: false,
+      finish(ok) { if (my.done) return; my.done = true; if (cur === my) cur = null; resolve(ok); },
+    };
+    cur = my;
+    let fell = false; // error event and play() rejection can both fire for one failure
+    const fallback = () => {
+      if (cur !== my || fell) return;
+      fell = true;
+      if (audioEl) audioEl.onended = audioEl.onerror = null;
+      const lang = MAIN_VOICES[voice] ? 'es-MX' : voice.slice(0, 5);
+      synthSpeak(t, opts.rate ?? (settings().speed === 'slow' ? 0.7 : 1), lang, (ok) => { if (cur === my) my.finish(ok); });
+    };
+    const a = getAudio();
+    a.onended = () => { if (cur === my) my.finish(true); };
+    a.onerror = fallback; // missing file (404), offline and not cached, undecodable...
+    a.defaultPlaybackRate = rate; // setting src resets playbackRate to the default
+    a.src = url;
+    a.playbackRate = rate;
+    a.preservesPitch = true;
+    const p = a.play();
+    p?.catch((err) => {
+      if (cur !== my || err?.name === 'AbortError') return; // superseded
+      if (err?.name === 'NotAllowedError') { my.finish(false); return; } // autoplay blocked: needs a tap
+      fallback();
+    });
+  });
 }
 
 /* ---------- recognition ---------- */
@@ -48,7 +110,7 @@ export const srSupported = !!SR;
 let active = null;
 export function stopAll() {
   if (active) { try { active.abort(); } catch { /* ignore */ } active = null; }
-  if (ttsSupported) speechSynthesis.cancel();
+  stopPlayback();
 }
 /** cb({type:'result', alternatives:[...]}|{type:'error', code}|{type:'end'}) */
 export function listen(cb) {
