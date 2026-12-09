@@ -95,3 +95,15 @@ Portable manifest for other apps (e.g. a Convex/React rewrite) that seed from `d
   clips: { "<speakable(text)>": { dalia: "audio/dalia/<hash>.mp3", jorge: "...", "es-ES-ElviraNeural": "audio/accents/es-ES-ElviraNeural/<hash>.mp3", ... } } }
 ```
 Look up a clip by `speakable(vocab.say || vocab.es)` (see `js/text.js`). `data/accents.json` holds the 58 accent phrases (`id, es, en, src, tags`), the 12 voices and per-country hints. Rebuild with `node tools/audio-manifest.mjs && node tools/gen-audio.mjs && node tools/build-audio-json.mjs`.
+
+## Added content and schema additions (`data/course.json`)
+Everything the original video source lacked lives in `tools/additions.mjs` (labelled "Added") and is merged by `tools/apply-additions.mjs`, which `tools/extract.mjs` runs automatically. Pipeline: `node tools/extract.mjs` (extract + merge) → `node tools/audio-manifest.mjs && node tools/gen-audio.mjs && node tools/build-audio-json.mjs` → `node tools/update-sw.mjs`.
+
+Existing shapes are unchanged. New, backward-compatible fields:
+- `unit.goals` (string[], now filled for every unit) plus `unit.goalsLabel: "Added"`. Goals read as "You can… <goal>".
+- New exercises (4.4, 5.5, M1–M5) and new vocab (M1, M5) use the existing shapes and carry `label: "Added"`; units that gained content have `"Added"` in `unit.sources`; filled-in vocab sets `unit.vocabSource: "added"`.
+- `stage.check.questions[]` for stages 0–5 and `mexicanTrack.check` = `{title, items, itemsLabel, questions[], questionsLabel}` (route `#/check/m`). A question is `{id ("chk-<stage|m>-q<n>"), prompt, answer, explanation, kind, accepted[], choices?[], label: "Added"}` with `kind` one of:
+  - `typed`: type the answer (`accepted[0]` is the spoken form); optional `choices` gives tap options.
+  - `choice`: tap one of `choices` (includes `answer`); no audio.
+  - `reveal`: show answer, self-rate.
+  Stages without `check.questions` fall back to 10 random unit exercises.

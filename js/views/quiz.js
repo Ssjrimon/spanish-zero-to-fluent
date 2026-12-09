@@ -9,6 +9,7 @@ const CHARS = ['á', 'é', 'í', 'ó', 'ú', 'ñ', 'ü', '¿', '¡'];
 
 /** Build up to 3 distractors from other typed answers (same pool). */
 function choicesFor(ex, pool) {
+  if (ex.choices?.length > 1) return shuffle([...ex.choices]); // authored options (stage-check questions)
   const right = ex.accepted[0] || ex.answer;
   const others = [...new Set(pool.filter((e) => e.kind === 'typed' && e.id !== ex.id).map((e) => e.accepted[0] || e.answer))]
     .filter((a) => a.toLowerCase() !== right.toLowerCase());
@@ -76,6 +77,21 @@ export function runQuiz(root, { questions, pool, onFinish }) {
             h('button', { class: 'btn bad', onclick: () => done(false) }, 'Not yet'));
         },
       }, 'Show answer'));
+      return;
+    }
+
+    if (ex.kind === 'choice') {
+      const choiceUI = h('div', { class: 'choices' });
+      shuffle([...ex.choices]).forEach((o) => choiceUI.append(h('button', {
+        class: 'btn choice',
+        onclick: (e) => {
+          const ok = o === ex.answer;
+          choiceUI.querySelectorAll('button').forEach((b) => (b.disabled = true));
+          e.currentTarget.classList.add(ok ? 'right' : 'wrong');
+          done(ok);
+        },
+      }, o)));
+      card.append(choiceUI);
       return;
     }
 

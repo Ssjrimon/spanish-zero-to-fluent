@@ -2,6 +2,7 @@
 // Extracts data/course.json and data/resources.json from tools/course-source.txt.
 // Usage: node tools/extract.mjs
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseTree, decode } from './parse-tree.mjs';
@@ -449,6 +450,8 @@ const course = {
 
 writeFileSync(join(root, 'data', 'course.json'), JSON.stringify(course, null, 1));
 writeFileSync(join(root, 'data', 'resources.json'), JSON.stringify(resources, null, 1));
+// Added content (goals, missing vocab/exercises, stage-check questions) is merged in afterwards.
+execFileSync(process.execPath, [join(root, 'tools', 'apply-additions.mjs')], { stdio: 'inherit' });
 
 /* ------------------------------------------------------------------ */
 /* Verification report                                                 */
@@ -481,5 +484,6 @@ for (const u of allUnits) {
 }
 const suspicious = allUnits.flatMap((u) => u.vocab.filter((c) => !c.es || !c.en || (/[áéíóúñ¿¡]/i.test(c.en) && !/Same meaning|·|yo form/.test(c.en) && !/practice/.test(c.notes))).map((c) => `${u.id}: ${c.es} | ${c.en}`));
 suspicious.forEach((x) => warn('check card face: ' + x));
+console.log("(report above is of the source before tools/additions.mjs is merged in)");
 console.log(`\ntotals: ${allUnits.length} units, ${nVocab} vocab/phrase cards, ${nExercises} exercises`);
 console.log(problems ? `\n${problems} note(s) above (content absent from the source is reported, not invented).` : '\nAll checks passed.');

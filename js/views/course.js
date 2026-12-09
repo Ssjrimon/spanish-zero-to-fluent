@@ -12,6 +12,17 @@ function unitRow(u) {
   return h('a', attrs, mark, h('div', { class: 'utext' }, h('div', { class: 'utitle' }, h('b', {}, label), ' ', u.title), h('div', { class: 'umeta' }, `${u.vocab.length} cards · ${u.exercises.length} exercises`)));
 }
 
+function mexCheckRow(mt) {
+  if (!mt.check) return null;
+  const cr = checkReason('m');
+  const passed = checkPassed('m');
+  const attrs = cr ? { class: 'urow check locked', href: '#', onclick: (e) => { e.preventDefault(); toast(cr, 3200); } } : { class: 'urow check' + (passed ? ' done' : ''), href: '#/check/m' };
+  return h('a', attrs,
+    passed ? h('span', { class: 'mark ok' }, icon(ICONS.check, 20)) : cr ? h('span', { class: 'mark lock' }, icon(ICONS.lock, 18)) : h('span', { class: 'mark open' }, '★'),
+    h('div', { class: 'utext' }, h('div', { class: 'utitle' }, h('b', {}, 'Track check'), ' ', mt.check.title.replace(/^Mexican track check · /, '')),
+      h('div', { class: 'umeta' }, passed ? `Passed · best ${S.get().checks.m.best}%` : 'Quiz · pass at 70%')));
+}
+
 export function render() {
   const el = h('div', { class: 'view course' }, h('h1', {}, 'Course map'),
     h('p', { class: 'muted' }, 'Units unlock one after another. Pass each stage check to open the next stage.'));
@@ -37,6 +48,6 @@ export function render() {
     h('div', { class: 'row-between' }, h('h2', {}, '🇲🇽 ' + mt.title), h('span', { class: 'lvl' }, 'from Stage 3')),
     h('p', { class: 'muted small' }, mt.intro.split('\n\n')[0].slice(0, 200) + '…'),
     progressBar(done, mt.units.length, 'Mexican track progress'), h('p', { class: 'muted small' }, `${done}/${mt.units.length} units`),
-    h('div', { class: 'ulist' }, mt.units.map(unitRow))));
+    h('div', { class: 'ulist' }, [...mt.units.map(unitRow), mexCheckRow(mt)])));
   return el;
 }

@@ -18,6 +18,9 @@ export async function loadData() {
   allUnits = [...mainUnits, ...mexUnits];
   allUnits.forEach((u) => (unitById[u.id] = u));
 }
-export const stageById = (n) => course.stages.find((s) => s.id === Number(n));
+/** Stage by id (0-5); 'm' returns a stage-like object for the Mexican track (units + check). */
+export const stageById = (n) => (String(n) === 'm'
+  ? (course.mexicanTrack.check ? { id: 'm', title: course.mexicanTrack.title, units: course.mexicanTrack.units, check: course.mexicanTrack.check } : null)
+  : course.stages.find((s) => s.id === Number(n)));
 export const stageOfUnit = (u) => (u.stage === 'm' ? null : stageById(u.stage));
 export const cardIndex = () => Object.fromEntries(allUnits.flatMap((u) => u.vocab.map((c) => [c.id, { ...c, unit: u.id }])));

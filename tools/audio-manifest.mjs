@@ -43,6 +43,9 @@ for (const u of units) {
   }
   for (const ex of u.exercises) if (ex.kind === 'typed') add(exerciseText(ex), 'exercise');
 }
+// stage-check questions (typed ones have a "Hear it" button)
+const checkQs = [...course.stages.flatMap((s) => s.check?.questions || []), ...(course.mexicanTrack.check?.questions || [])];
+for (const ex of checkQs) if (ex.kind === 'typed') add(exerciseText(ex), 'check');
 add(TEST_PHRASE, 'settings');
 
 // accents: every phrase must really come from the course vocabulary

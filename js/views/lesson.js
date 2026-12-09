@@ -59,7 +59,7 @@ export function render({ id }) {
   }
 
   /* goals */
-  if (u.goals.length) el.append(section('Goals', h('ul', { class: 'prose-list' }, u.goals.map((g) => h('li', {}, g)))));
+  if (u.goals.length) el.append(section('Goals', h('div', {}, h('p', { class: 'muted small' }, 'You can…', u.goalsLabel ? [' ', badge(u.goalsLabel)] : null), h('ul', { class: 'prose-list' }, u.goals.map((g) => h('li', {}, g))))));
   else if (st) el.append(section('Stage goal', h('p', { class: 'prose' }, h('b', {}, `${st.level}: `), st.canDo)));
   if (u.sourceNote) el.append(h('p', { class: 'source-note' }, u.sourceNote));
   if (u.videoChapters?.length) el.append(h('p', { class: 'chips-row small' }, h('span', { class: 'muted' }, 'Video chapters: '), u.videoChapters.map((c) => h('span', { class: 'chip static' }, `${c.chapter} ${c.time}`))));
@@ -76,7 +76,7 @@ export function render({ id }) {
         h('div', { class: 'ves' }, v.es, v.label ? badge(v.label) : null),
         h('div', { class: 'ven' }, v.en),
         v.notes ? h('div', { class: 'vnote' }, v.notes) : null))));
-    const title = u.vocabSource === 'tables' ? 'Vocabulary & phrases' : 'Phrases & drills';
+    const title = u.vocabSource === 'tables' || u.vocabSource === 'added' ? 'Vocabulary & phrases' : 'Phrases & drills';
     el.append(section(`${title} (${u.vocab.length})`, [h('p', { class: 'muted small' }, 'Tap any row to hear it.'), list]));
   } else {
     el.append(section('Vocabulary & phrases', h('p', { class: 'muted' }, 'This unit has no vocabulary list in the course source.')));

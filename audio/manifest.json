@@ -4,7 +4,7 @@
   "dalia": "es-MX-DaliaNeural",
   "jorge": "es-MX-JorgeNeural"
  },
- "count": 562,
+ "count": 640,
  "items": [
   {
    "text": "tú vivas",
@@ -15,16 +15,32 @@
    "hash": "00b337910421"
   },
   {
+   "text": "Manejo al trabajo.",
+   "hash": "00d5cc412c27"
+  },
+  {
    "text": "tendremos",
    "hash": "00fcbb706302"
+  },
+  {
+   "text": "ciudad",
+   "hash": "0138a0096b39"
   },
   {
    "text": "ustedes. ellos. ellas hablen",
    "hash": "0186fa547fd6"
   },
   {
+   "text": "Buen provecho.",
+   "hash": "01a78f0340c4"
+  },
+  {
    "text": "el esposo",
    "hash": "022894edc210"
+  },
+  {
+   "text": "tuve",
+   "hash": "0241d38c05ea"
   },
   {
    "text": "Era alta y tenía el pelo café.",
@@ -67,6 +83,10 @@
    "hash": "07488a1a0a8d"
   },
   {
+   "text": "la serie",
+   "hash": "07512405ed5c"
+  },
+  {
    "text": "carro, coche",
    "hash": "07e574ccf89a"
   },
@@ -75,12 +95,20 @@
    "hash": "085fd5d3b5f0"
   },
   {
+   "text": "Buenas tardes.",
+   "hash": "0865f4e3c4ca"
+  },
+  {
    "text": "yo hablé",
    "hash": "08f122119f94"
   },
   {
    "text": "Nunca hemos estado en México.",
    "hash": "096e735a3baa"
+  },
+  {
+   "text": "quieren",
+   "hash": "0981ea4f7636"
   },
   {
    "text": "diré",
@@ -107,6 +135,10 @@
    "hash": "0a62bc32ba28"
   },
   {
+   "text": "habló",
+   "hash": "0a6dba0faf60"
+  },
+  {
    "text": "Ándale",
    "hash": "0af505bbb79f"
   },
@@ -117,6 +149,10 @@
   {
    "text": "por favor",
    "hash": "0b9da24f1241"
+  },
+  {
+   "text": "Ella es tan alta como su madre.",
+   "hash": "0c21fb8932d0"
   },
   {
    "text": "Por favor",
@@ -137,6 +173,10 @@
   {
    "text": "la fruta",
    "hash": "0ee37787fb3f"
+  },
+  {
+   "text": "la letra",
+   "hash": "1018361c2c48"
   },
   {
    "text": "Se lo doy.",
@@ -191,8 +231,16 @@
    "hash": "153436261841"
   },
   {
+   "text": "bonitas",
+   "hash": "154152e7ab94"
+  },
+  {
    "text": "el invierno",
    "hash": "15f4444b92fc"
+  },
+  {
+   "text": "¡Vamos!",
+   "hash": "169bb6693e00"
   },
   {
    "text": "yo hable",
@@ -239,6 +287,14 @@
    "hash": "1c98e1d4df39"
   },
   {
+   "text": "hayan llegado",
+   "hash": "1d07a37d207c"
+  },
+  {
+   "text": "hiciera",
+   "hash": "1e3a24782b70"
+  },
+  {
    "text": "¿Cómo está usted?",
    "hash": "1ede2713adcc"
   },
@@ -257,6 +313,10 @@
   {
    "text": "Lo que quiero es descansar.",
    "hash": "20d67d1fdc7f"
+  },
+  {
+   "text": "vengas",
+   "hash": "216a12b86c42"
   },
   {
    "text": "ochenta. noventa",
@@ -283,6 +343,14 @@
    "hash": "24397dba0df3"
   },
   {
+   "text": "tenga",
+   "hash": "2497e403d21a"
+  },
+  {
+   "text": "Manejo un carro.",
+   "hash": "24d31e557153"
+  },
+  {
    "text": "él. ella. usted coma",
    "hash": "2507b24d855c"
   },
@@ -301,6 +369,10 @@
   {
    "text": "ustedes. ellos. ellas vivan",
    "hash": "267bc655e540"
+  },
+  {
+   "text": "estudiando",
+   "hash": "26974869d3af"
   },
   {
    "text": "vendré",
@@ -331,6 +403,10 @@
    "hash": "285fcc6fe98d"
   },
   {
+   "text": "No hablo francés.",
+   "hash": "29473cbfe4b8"
+  },
+  {
    "text": "las casas",
    "hash": "2a68961f98d1"
   },
@@ -355,12 +431,20 @@
    "hash": "2c14aedeacff"
   },
   {
+   "text": "hubiera sabido",
+   "hash": "2d8a8ba500ed"
+  },
+  {
    "text": "ochenta",
    "hash": "2e347ec03ccd"
   },
   {
    "text": "el esposo. la esposa",
    "hash": "2e6d6ccb33ca"
+  },
+  {
+   "text": "Por lo tanto, necesitamos más tiempo.",
+   "hash": "2eb827055cfa"
   },
   {
    "text": "¡Ven aquí!",
@@ -385,6 +469,10 @@
   {
    "text": "Ella tiene veinticinco años.",
    "hash": "30567b3ec8d8"
+  },
+  {
+   "text": "No hables.",
+   "hash": "30874b649862"
   },
   {
    "text": "Son las cuatro.",
@@ -455,6 +543,10 @@
    "hash": "37ac82d4ef3e"
   },
   {
+   "text": "la telenovela",
+   "hash": "3834fabc8b70"
+  },
+  {
    "text": "He comido.",
    "hash": "38977c9fc601"
   },
@@ -473,6 +565,10 @@
   {
    "text": "Gracias. Muchas gracias",
    "hash": "39a7fefb892c"
+  },
+  {
+   "text": "los subtítulos",
+   "hash": "39e81b0676e2"
   },
   {
    "text": "¡Salud!",
@@ -515,8 +611,16 @@
    "hash": "3bb6f97c6c2a"
   },
   {
+   "text": "Son las tres y media.",
+   "hash": "3cb37a9129c0"
+  },
+  {
    "text": "Hasta luego",
    "hash": "3cc33bd1ebf9"
+  },
+  {
+   "text": "la canción",
+   "hash": "3ce1da1d9be1"
   },
   {
    "text": "estudies",
@@ -571,6 +675,14 @@
    "hash": "41c6a2116fd5"
   },
   {
+   "text": "¡Qué bonito!",
+   "hash": "41d89f9e454e"
+  },
+  {
+   "text": "dirá",
+   "hash": "4225392478d2"
+  },
+  {
    "text": "dos",
    "hash": "42f8c8c42691"
   },
@@ -591,6 +703,14 @@
    "hash": "43bf8e663066"
   },
   {
+   "text": "el mariachi",
+   "hash": "43caeb2a39f7"
+  },
+  {
+   "text": "habré",
+   "hash": "4410b0bc73d7"
+  },
+  {
    "text": "llueva",
    "hash": "441f68f1c03f"
   },
@@ -607,6 +727,10 @@
    "hash": "44e5853c98f7"
   },
   {
+   "text": "Sale.",
+   "hash": "44eb2a54c9f3"
+  },
+  {
    "text": "alguien",
    "hash": "44ed13bac4cb"
   },
@@ -619,6 +743,10 @@
    "hash": "450aeceb7b77"
   },
   {
+   "text": "era, vivía",
+   "hash": "45c1e25bb727"
+  },
+  {
    "text": "Hola",
    "hash": "4616bdd07f2c"
   },
@@ -629,6 +757,10 @@
   {
    "text": "la madre",
    "hash": "476bffd5438c"
+  },
+  {
+   "text": "Necesito una chamarra.",
+   "hash": "47b059bab67b"
   },
   {
    "text": "enero",
@@ -667,6 +799,10 @@
    "hash": "4e0fec883a6b"
   },
   {
+   "text": "vayan",
+   "hash": "4e5d52bac0ca"
+  },
+  {
    "text": "Ella es médica.",
    "hash": "4ec2560fc085"
   },
@@ -681,6 +817,14 @@
   {
    "text": "En mi opinión",
    "hash": "51be05e4876b"
+  },
+  {
+   "text": "el canal",
+   "hash": "52c774765227"
+  },
+  {
+   "text": "Mientras",
+   "hash": "532950e9a73e"
   },
   {
    "text": "diecisiete",
@@ -705,6 +849,10 @@
   {
    "text": "nada",
    "hash": "556ecfc07c0c"
+  },
+  {
+   "text": "chiquito",
+   "hash": "5585bbba62ac"
   },
   {
    "text": "llueve",
@@ -963,6 +1111,10 @@
    "hash": "6aaab8657c66"
   },
   {
+   "text": "el podcast",
+   "hash": "6b50fa43d91a"
+  },
+  {
    "text": "¿Cómo estás?",
    "hash": "6bb6fd664271"
   },
@@ -1037,6 +1189,10 @@
   {
    "text": "menor younger. el menor the youngest",
    "hash": "7989b229eea8"
+  },
+  {
+   "text": "Según",
+   "hash": "7a4f61d1d3ee"
   },
   {
    "text": "Tengo que trabajar mañana.",
@@ -1139,6 +1295,10 @@
    "hash": "82dd947a00af"
   },
   {
+   "text": "Mucho gusto.",
+   "hash": "8407ec639eb7"
+  },
+  {
    "text": "La cuenta, por favor.",
    "hash": "842aaf2b65a5"
   },
@@ -1191,8 +1351,16 @@
    "hash": "8a12511cf0f5"
   },
   {
+   "text": "Habría ido.",
+   "hash": "8a3274bf4d60"
+  },
+  {
    "text": "y",
    "hash": "8b7c350cf08e"
+  },
+  {
+   "text": "el noticiero",
+   "hash": "8ba4b0ef41cd"
   },
   {
    "text": "él. ella. usted habló",
@@ -1205,6 +1373,10 @@
   {
    "text": "tendré",
    "hash": "8c7ba3725335"
+  },
+  {
+   "text": "viajaría",
+   "hash": "8cb8d81113dc"
   },
   {
    "text": "Hasta luego. Hasta pronto",
@@ -1223,12 +1395,32 @@
    "hash": "8d8c0b42dd47"
   },
   {
+   "text": "estés",
+   "hash": "8dc7282a341c"
+  },
+  {
+   "text": "el periódico",
+   "hash": "8df42e9a281f"
+  },
+  {
    "text": "ocho",
    "hash": "8e25abbe3868"
   },
   {
    "text": "mil",
    "hash": "8ec84f3b246d"
+  },
+  {
+   "text": "la película",
+   "hash": "8fb8237ebc0d"
+  },
+  {
+   "text": "Nunca como carne.",
+   "hash": "8fb87c4466a6"
+  },
+  {
+   "text": "cerveza",
+   "hash": "90012278fd64"
   },
   {
    "text": "él",
@@ -1261,6 +1453,18 @@
   {
    "text": "diecinueve",
    "hash": "9318e62c2700"
+  },
+  {
+   "text": "¿Puedes ayudarme?",
+   "hash": "93368f3c9d51"
+  },
+  {
+   "text": "Creo que la idea es buena, pero es cara.",
+   "hash": "93904b9d109b"
+  },
+  {
+   "text": "gracias",
+   "hash": "93ae9852eb77"
   },
   {
    "text": "tú comiste, viviste",
@@ -1301,6 +1505,10 @@
   {
    "text": "ningún",
    "hash": "95fe72068aaa"
+  },
+  {
+   "text": "la entrevista",
+   "hash": "96a92d1970df"
   },
   {
    "text": "llamarse",
@@ -1351,6 +1559,10 @@
    "hash": "9b6cc9e7a1c7"
   },
   {
+   "text": "Entiendo tu punto, pero no lo veo así.",
+   "hash": "9b825058bcdc"
+  },
+  {
    "text": "conduzco",
    "hash": "9b9ce36daac5"
   },
@@ -1379,6 +1591,10 @@
    "hash": "a01ae1039886"
   },
   {
+   "text": "apruebes",
+   "hash": "a1010767444d"
+  },
+  {
    "text": "Muchas gracias",
    "hash": "a11b05dc8b2a"
   },
@@ -1399,12 +1615,28 @@
    "hash": "a3f45da9bd24"
   },
   {
+   "text": "Aunque",
+   "hash": "a4c43125b96b"
+  },
+  {
    "text": "saldré",
    "hash": "a5748cd6be86"
   },
   {
+   "text": "viniéramos",
+   "hash": "a59f4f8682c7"
+  },
+  {
    "text": "jamón, gente",
    "hash": "a5bd721a5dd1"
+  },
+  {
+   "text": "el corrido",
+   "hash": "a5c9dbf70a17"
+  },
+  {
+   "text": "el capítulo",
+   "hash": "a5df289231ce"
   },
   {
    "text": "vosotros",
@@ -1467,6 +1699,10 @@
    "hash": "ab7b98cbef68"
   },
   {
+   "text": "Escucho un podcast todos los días.",
+   "hash": "ab83808785c0"
+  },
+  {
    "text": "por fin",
    "hash": "abcc7e7ac3c7"
   },
@@ -1477,6 +1713,10 @@
   {
    "text": "treinta",
    "hash": "ac1355de1caf"
+  },
+  {
+   "text": "fuimos",
+   "hash": "ac261d98e9f2"
   },
   {
    "text": "Nuestra casa es grande.",
@@ -1591,6 +1831,10 @@
    "hash": "b77317d9b431"
   },
   {
+   "text": "Veo la serie con subtítulos.",
+   "hash": "b7aeaa6c25c3"
+  },
+  {
    "text": "estudiara",
    "hash": "b7caca54cec9"
   },
@@ -1645,6 +1889,10 @@
   {
    "text": "íbamos",
    "hash": "bc73e03dce05"
+  },
+  {
+   "text": "A pesar de la lluvia, el partido continuó.",
+   "hash": "bcd5709ff0de"
   },
   {
    "text": "puedo",
@@ -1735,6 +1983,14 @@
    "hash": "c568f83c906b"
   },
   {
+   "text": "No conozco a nadie aquí.",
+   "hash": "c56ce1edcb9b"
+  },
+  {
+   "text": "podrán",
+   "hash": "c5a4c787301c"
+  },
+  {
    "text": "podemos",
    "hash": "c6aefc6a9a4e"
   },
@@ -1749,6 +2005,10 @@
   {
    "text": "son",
    "hash": "ca046308e4b8"
+  },
+  {
+   "text": "Un momentito, por favor.",
+   "hash": "ca317daf4942"
   },
   {
    "text": "profesor",
@@ -1815,6 +2075,10 @@
    "hash": "d0fdbb6627d0"
   },
   {
+   "text": "todo",
+   "hash": "d15d3f93f832"
+  },
+  {
    "text": "En resumen",
    "hash": "d1a51950994d"
   },
@@ -1825,6 +2089,10 @@
   {
    "text": "¿quién?. ¿quiénes?",
    "hash": "d3f13365e385"
+  },
+  {
+   "text": "he comido",
+   "hash": "d3fe6c3b5953"
   },
   {
    "text": "momentito",
@@ -1875,6 +2143,10 @@
    "hash": "d6d5b86cd614"
   },
   {
+   "text": "me levanto",
+   "hash": "d73c3e3c076c"
+  },
+  {
    "text": "lavarse",
    "hash": "d76140bfd579"
   },
@@ -1893,6 +2165,10 @@
   {
    "text": "No miramos la televisión.",
    "hash": "d8dfe013d252"
+  },
+  {
+   "text": "México",
+   "hash": "d8e05e6d3895"
   },
   {
    "text": "aunque",
@@ -1919,8 +2195,20 @@
    "hash": "da45eb965d31"
   },
   {
+   "text": "Ella habla inglés y español.",
+   "hash": "da513d82cef3"
+  },
+  {
    "text": "Nos gustaría comer.",
    "hash": "db9df69539e3"
+  },
+  {
+   "text": "¡Échale ganas!",
+   "hash": "db9f1d06eec7"
+  },
+  {
+   "text": "comí",
+   "hash": "dba7d795c408"
   },
   {
    "text": "el agua",
@@ -1929,6 +2217,10 @@
   {
    "text": "padrísimo",
    "hash": "dc5eee7d7bd3"
+  },
+  {
+   "text": "Ana es mayor que Luis.",
+   "hash": "dcc4c60ea425"
   },
   {
    "text": "ustedes Uds.",
@@ -1957,6 +2249,10 @@
   {
    "text": "hago",
    "hash": "df147edd1723"
+  },
+  {
+   "text": "comemos",
+   "hash": "df34925906db"
   },
   {
    "text": "también",
@@ -2057,6 +2353,10 @@
   {
    "text": "hubiera estudiado",
    "hash": "e7704bb42136"
+  },
+  {
+   "text": "Ayer me desperté temprano.",
+   "hash": "e7b95d049983"
   },
   {
    "text": "Ella se lo da.",
@@ -2175,6 +2475,10 @@
    "hash": "f65849bd0e5a"
   },
   {
+   "text": "el cinco de mayo",
+   "hash": "f6c301303a2e"
+  },
+  {
    "text": "el minuto",
    "hash": "f75b18a1f866"
   },
@@ -2235,6 +2539,10 @@
    "hash": "fb7a3243fc04"
   },
   {
+   "text": "¿Me das un momentito?",
+   "hash": "fcb5c4bbc37c"
+  },
+  {
    "text": "Perdón",
    "hash": "fd09cd1bbf4f"
   },
@@ -2245,6 +2553,10 @@
   {
    "text": "Me gusta el café.",
    "hash": "fd839bd72ad3"
+  },
+  {
+   "text": "No lo veo así.",
+   "hash": "fe0974ec5423"
   },
   {
    "text": "soy",
