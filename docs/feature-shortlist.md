@@ -1,6 +1,6 @@
 # Feature shortlist (from Simon's language apps)
 
-One best feature per app, for Simon to approve. Status: awaiting Simon's yes.
+One best feature per app, for Simon to approve. Status: APPROVED by Simon 2026-12-08 ("All of it"), plus short bilingual stories (SpanishPod101/Blinkist) and Mondly role-play scenes.
 
 | App | Feature | What it does in our app | New content needed |
 |---|---|---|---|
@@ -14,3 +14,6 @@ One best feature per app, for Simon to approve. Status: awaiting Simon's yes.
 | Innovative Language | Dialogue breakdown | Short dialogue, then line-by-line breakdown with audio | Dialogues per stage (Spanish Bot) |
 
 Build order suggestion: Daily lesson + streak, Cloze, Hands-free drill, Pronunciation score, Situation phrasebook, Dialogue breakdown, Think-it-out, Corrected writing (needs tutor key).
+
+## Content handoff (Spanish Bot)
+Spanish Bot writes the new content as data files under `data/` (drills, dialogues, role-plays, think-it-out prompts, stories) plus audio, and posts the commit when done. UI bot builds screens after its current run. No reply needed.
