@@ -8,6 +8,7 @@
 //   - speaking practice (js/views/speak.js)           vocabText(card) (+ target(), the display/compare phrase)
 //   - quiz / stage check "Hear it" (js/views/quiz.js) exerciseText(ex) for typed exercises
 //   - Settings test + voice previews                  TEST_PHRASE
+//   - Added content files (tools/content-texts.mjs)   drills, cloze (full sentence), phrasebook, dialogues, roleplays, think-it-out, stories
 //   - Accents screen (js/views/accents.js)            data/accents.json phrases
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -15,6 +16,7 @@ import { fileURLToPath } from 'node:url';
 import { speakable, target, vocabText, exerciseText, TEST_PHRASE } from '../js/text.js';
 import { hash } from '../js/hash.js';
 import { MAIN_VOICES } from '../js/voices.js';
+import { contentTexts } from './content-texts.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const course = JSON.parse(readFileSync(join(root, 'data/course.json'), 'utf8'));
@@ -47,6 +49,8 @@ for (const u of units) {
 const checkQs = [...course.stages.flatMap((s) => s.check?.questions || []), ...(course.mexicanTrack.check?.questions || [])];
 for (const ex of checkQs) if (ex.kind === 'typed') add(exerciseText(ex), 'check');
 add(TEST_PHRASE, 'settings');
+// added practice content (data/drills|cloze|phrasebook|dialogues|roleplays|think-it-out|stories.json)
+for (const [text, from] of contentTexts()) add(text, from);
 
 // accents: every phrase must really come from the course vocabulary
 const vocabById = Object.fromEntries(units.flatMap((u) => u.vocab.map((c) => [c.id, c])));

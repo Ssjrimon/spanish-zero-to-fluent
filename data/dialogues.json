@@ -1,0 +1,570 @@
+{
+ "version": 1,
+ "label": "Added",
+ "description": "Short model dialogues, one per stage 0-5 plus two Mexican-track dialogues.",
+ "dialogues": [
+  {
+   "id": "dlg-0-1",
+   "stage": 0,
+   "titleEs": "Conociendo a alguien",
+   "titleEn": "Meeting someone",
+   "setting": "Simon meets Ana at a language meetup.",
+   "label": "Added",
+   "lines": [
+    {
+     "id": "dlg-0-1-01",
+     "speaker": "Ana",
+     "es": "Hola, buenos días.",
+     "en": "Hello, good morning.",
+     "notes": "Buenos días is used until about noon."
+    },
+    {
+     "id": "dlg-0-1-02",
+     "speaker": "Simon",
+     "es": "Buenos días. ¿Cómo estás?",
+     "en": "Good morning. How are you?",
+     "notes": "Informal tú question: ¿Cómo estás?"
+    },
+    {
+     "id": "dlg-0-1-03",
+     "speaker": "Ana",
+     "es": "Muy bien, gracias. ¿Y tú?",
+     "en": "Very well, thanks. And you?",
+     "notes": "¿Y tú? turns the question back."
+    },
+    {
+     "id": "dlg-0-1-04",
+     "speaker": "Simon",
+     "es": "Bien, gracias. Me llamo Simon. ¿Cómo te llamas?",
+     "en": "Fine, thanks. My name is Simon. What is your name?",
+     "notes": "Me llamo = I call myself."
+    },
+    {
+     "id": "dlg-0-1-05",
+     "speaker": "Ana",
+     "es": "Me llamo Ana. Mucho gusto.",
+     "en": "My name is Ana. Nice to meet you.",
+     "notes": "Mucho gusto is the standard reply."
+    },
+    {
+     "id": "dlg-0-1-06",
+     "speaker": "Simon",
+     "es": "Mucho gusto, Ana. ¿Hablas inglés?",
+     "en": "Nice to meet you, Ana. Do you speak English?",
+     "notes": "A question is just the statement with rising intonation."
+    },
+    {
+     "id": "dlg-0-1-07",
+     "speaker": "Ana",
+     "es": "Un poco. ¿Y tú? ¿Hablas español?",
+     "en": "A little. And you? Do you speak Spanish?",
+     "notes": "un poco = a little."
+    },
+    {
+     "id": "dlg-0-1-08",
+     "speaker": "Simon",
+     "es": "Un poquito. Hasta luego, Ana.",
+     "en": "A tiny bit. See you later, Ana.",
+     "notes": "poquito is the friendly diminutive of poco."
+    }
+   ]
+  },
+  {
+   "id": "dlg-1-1",
+   "stage": 1,
+   "titleEs": "En la taquería",
+   "titleEn": "At the taquería",
+   "setting": "Simon orders lunch at a small taquería.",
+   "label": "Added",
+   "lines": [
+    {
+     "id": "dlg-1-1-01",
+     "speaker": "Camarero",
+     "es": "Buenas tardes. ¿Qué desea?",
+     "en": "Good afternoon. What would you like?",
+     "notes": "¿Qué desea? is the formal usted way to take an order."
+    },
+    {
+     "id": "dlg-1-1-02",
+     "speaker": "Simon",
+     "es": "Buenas tardes. Quisiera dos tacos, por favor.",
+     "en": "Good afternoon. I would like two tacos, please.",
+     "notes": "Quisiera is a polite way to say I would like."
+    },
+    {
+     "id": "dlg-1-1-03",
+     "speaker": "Camarero",
+     "es": "¿De qué? Tenemos pollo, carne y pescado.",
+     "en": "Of what? We have chicken, beef and fish.",
+     "notes": "tenemos = we have."
+    },
+    {
+     "id": "dlg-1-1-04",
+     "speaker": "Simon",
+     "es": "Uno de pollo y uno de carne.",
+     "en": "One chicken and one beef.",
+     "notes": "Uno de… = one of…"
+    },
+    {
+     "id": "dlg-1-1-05",
+     "speaker": "Camarero",
+     "es": "¿Algo de beber?",
+     "en": "Anything to drink?",
+     "notes": "algo = something."
+    },
+    {
+     "id": "dlg-1-1-06",
+     "speaker": "Simon",
+     "es": "Sí, un agua, por favor. ¿Cuánto cuesta todo?",
+     "en": "Yes, a water, please. How much is everything?",
+     "notes": "un agua: agua is feminine but takes el/un in the singular."
+    },
+    {
+     "id": "dlg-1-1-07",
+     "speaker": "Camarero",
+     "es": "Son cuarenta pesos.",
+     "en": "It is forty pesos.",
+     "notes": "Prices use son for plural amounts."
+    },
+    {
+     "id": "dlg-1-1-08",
+     "speaker": "Simon",
+     "es": "Aquí tiene. Gracias.",
+     "en": "Here you are. Thank you.",
+     "notes": "Aquí tiene is the formal way to hand something over."
+    },
+    {
+     "id": "dlg-1-1-09",
+     "speaker": "Camarero",
+     "es": "De nada. Buen provecho.",
+     "en": "You are welcome. Enjoy your meal.",
+     "notes": "Buen provecho is said to someone about to eat."
+    }
+   ]
+  },
+  {
+   "id": "dlg-2-1",
+   "stage": 2,
+   "titleEs": "El fin de semana",
+   "titleEn": "The weekend",
+   "setting": "Two friends chat on Monday morning.",
+   "label": "Added",
+   "lines": [
+    {
+     "id": "dlg-2-1-01",
+     "speaker": "Ana",
+     "es": "¿Qué hiciste el fin de semana?",
+     "en": "What did you do over the weekend?",
+     "notes": "hiciste is the tú form of hacer in the preterite."
+    },
+    {
+     "id": "dlg-2-1-02",
+     "speaker": "Simon",
+     "es": "El sábado fui al mercado y compré frutas.",
+     "en": "On Saturday I went to the market and bought fruit.",
+     "notes": "fui = I went (ir); compré = I bought."
+    },
+    {
+     "id": "dlg-2-1-03",
+     "speaker": "Ana",
+     "es": "¿Y el domingo?",
+     "en": "And Sunday?",
+     "notes": "Y + noun is a quick way to ask about the next thing."
+    },
+    {
+     "id": "dlg-2-1-04",
+     "speaker": "Simon",
+     "es": "Me levanté tarde y cociné. ¿Y tú?",
+     "en": "I got up late and cooked. And you?",
+     "notes": "me levanté = reflexive preterite."
+    },
+    {
+     "id": "dlg-2-1-05",
+     "speaker": "Ana",
+     "es": "Fui al cine. Vi una película con mi hermana.",
+     "en": "I went to the movies. I watched a movie with my sister.",
+     "notes": "vi = I saw (ver)."
+    },
+    {
+     "id": "dlg-2-1-06",
+     "speaker": "Simon",
+     "es": "¿Te gustó?",
+     "en": "Did you like it?",
+     "notes": "gustar in the preterite: gustó for one thing."
+    },
+    {
+     "id": "dlg-2-1-07",
+     "speaker": "Ana",
+     "es": "Sí, me encantó. ¿Quieres ir conmigo el próximo sábado?",
+     "en": "Yes, I loved it. Do you want to go with me next Saturday?",
+     "notes": "conmigo = with me."
+    },
+    {
+     "id": "dlg-2-1-08",
+     "speaker": "Simon",
+     "es": "¡Claro que sí! ¿A qué hora?",
+     "en": "Of course! At what time?",
+     "notes": "Claro que sí = of course."
+    },
+    {
+     "id": "dlg-2-1-09",
+     "speaker": "Ana",
+     "es": "A las siete. Te lo envío por mensaje.",
+     "en": "At seven. I will send it to you by message.",
+     "notes": "te lo = it to you (indirect before direct)."
+    }
+   ]
+  },
+  {
+   "id": "dlg-3-1",
+   "stage": 3,
+   "titleEs": "Un recuerdo de la infancia",
+   "titleEn": "A childhood memory",
+   "setting": "Luis tells Simon about growing up in a small town.",
+   "label": "Added",
+   "lines": [
+    {
+     "id": "dlg-3-1-01",
+     "speaker": "Luis",
+     "es": "Cuando era niño, vivía en un pueblo pequeño.",
+     "en": "When I was a child, I lived in a small town.",
+     "notes": "era and vivía are imperfect: background."
+    },
+    {
+     "id": "dlg-3-1-02",
+     "speaker": "Simon",
+     "es": "¿Cómo era tu vida allí?",
+     "en": "What was your life like there?",
+     "notes": "The imperfect era describes how life used to be."
+    },
+    {
+     "id": "dlg-3-1-03",
+     "speaker": "Luis",
+     "es": "Muy tranquila. Todos los días jugaba fútbol con mis primos.",
+     "en": "Very quiet. Every day I played soccer with my cousins.",
+     "notes": "jugaba = habitual past."
+    },
+    {
+     "id": "dlg-3-1-04",
+     "speaker": "Simon",
+     "es": "¿Y qué pasó un día?",
+     "en": "And what happened one day?",
+     "notes": "pasó is preterite: a single event."
+    },
+    {
+     "id": "dlg-3-1-05",
+     "speaker": "Luis",
+     "es": "Un día, mientras jugábamos, empezó a llover muy fuerte.",
+     "en": "One day, while we were playing, it started to rain very hard.",
+     "notes": "jugábamos (imperfect) is interrupted by empezó (preterite)."
+    },
+    {
+     "id": "dlg-3-1-06",
+     "speaker": "Simon",
+     "es": "¿Qué hicieron?",
+     "en": "What did you do?",
+     "notes": "hicieron = you (plural) did, preterite of hacer."
+    },
+    {
+     "id": "dlg-3-1-07",
+     "speaker": "Luis",
+     "es": "Corrimos a la casa de mi abuela. Ella nos preparó chocolate caliente.",
+     "en": "We ran to my grandmother’s house. She made us hot chocolate.",
+     "notes": "nos preparó = she prepared for us."
+    },
+    {
+     "id": "dlg-3-1-08",
+     "speaker": "Simon",
+     "es": "¡Qué bonito recuerdo!",
+     "en": "What a lovely memory!",
+     "notes": "¡Qué + adjective + noun!"
+    },
+    {
+     "id": "dlg-3-1-09",
+     "speaker": "Luis",
+     "es": "Sí, ¡no lo olvidaré nunca!",
+     "en": "Yes, I will never forget it!",
+     "notes": "olvidaré is the future; no lo … nunca is a double negative."
+    }
+   ]
+  },
+  {
+   "id": "dlg-4-1",
+   "stage": 4,
+   "titleEs": "Planes para Oaxaca",
+   "titleEn": "Plans for Oaxaca",
+   "setting": "Simon tells Ana about his upcoming trip.",
+   "label": "Added",
+   "lines": [
+    {
+     "id": "dlg-4-1-01",
+     "speaker": "Simon",
+     "es": "Ana, el año que viene viajaré a Oaxaca.",
+     "en": "Ana, next year I will travel to Oaxaca.",
+     "notes": "viajaré is the simple future."
+    },
+    {
+     "id": "dlg-4-1-02",
+     "speaker": "Ana",
+     "es": "¡Qué bien! ¿Cuánto tiempo te quedarás?",
+     "en": "How nice! How long will you stay?",
+     "notes": "quedarse = to stay."
+    },
+    {
+     "id": "dlg-4-1-03",
+     "speaker": "Simon",
+     "es": "Me quedaré dos semanas. Me gustaría conocer el mercado y las playas.",
+     "en": "I will stay two weeks. I would like to see the market and the beaches.",
+     "notes": "Me gustaría = conditional, polite wish."
+    },
+    {
+     "id": "dlg-4-1-04",
+     "speaker": "Ana",
+     "es": "Yo que tú, visitaría también Monte Albán.",
+     "en": "If I were you, I would also visit Monte Albán.",
+     "notes": "Yo que tú + conditional gives advice."
+    },
+    {
+     "id": "dlg-4-1-05",
+     "speaker": "Simon",
+     "es": "¿Podrías recomendarme un hotel?",
+     "en": "Could you recommend a hotel to me?",
+     "notes": "Podrías is a softer request than puedes."
+    },
+    {
+     "id": "dlg-4-1-06",
+     "speaker": "Ana",
+     "es": "Claro. Según mi prima, hay uno muy bueno en el centro. Además, es barato.",
+     "en": "Sure. According to my cousin, there is a very good one downtown. Besides, it is cheap.",
+     "notes": "según and además are connectors."
+    },
+    {
+     "id": "dlg-4-1-07",
+     "speaker": "Simon",
+     "es": "Perfecto. Lo que más voy a disfrutar es la comida.",
+     "en": "Perfect. What I am going to enjoy most is the food.",
+     "notes": "lo que = what / the thing that."
+    },
+    {
+     "id": "dlg-4-1-08",
+     "speaker": "Ana",
+     "es": "Seguro que sí. Habrás probado el mole antes de volver.",
+     "en": "I am sure you will. You will have tried mole before you return.",
+     "notes": "Habrás probado = future perfect."
+    }
+   ]
+  },
+  {
+   "id": "dlg-5-1",
+   "stage": 5,
+   "titleEs": "Un debate amistoso",
+   "titleEn": "A friendly debate",
+   "setting": "Ana and Simon discuss working from home.",
+   "label": "Added",
+   "lines": [
+    {
+     "id": "dlg-5-1-01",
+     "speaker": "Ana",
+     "es": "En mi opinión, trabajar desde casa es mejor para todos.",
+     "en": "In my opinion, working from home is better for everyone.",
+     "notes": "En mi opinión introduces a view."
+    },
+    {
+     "id": "dlg-5-1-02",
+     "speaker": "Simon",
+     "es": "No estoy de acuerdo del todo. Entiendo tu punto, pero es importante que la gente se vea en persona.",
+     "en": "I do not completely agree. I understand your point, but it is important that people see each other in person.",
+     "notes": "Es importante que + subjunctive."
+    },
+    {
+     "id": "dlg-5-1-03",
+     "speaker": "Ana",
+     "es": "Por otro lado, ahorramos tiempo en el transporte. Dudo que alguien prefiera el tráfico.",
+     "en": "On the other hand, we save time on transportation. I doubt anyone prefers traffic.",
+     "notes": "Dudo que + subjunctive."
+    },
+    {
+     "id": "dlg-5-1-04",
+     "speaker": "Simon",
+     "es": "Tienes razón. Aun así, si trabajara siempre solo, me sentiría aislado.",
+     "en": "You are right. Even so, if I always worked alone, I would feel isolated.",
+     "notes": "si + imperfect subjunctive, conditional."
+    },
+    {
+     "id": "dlg-5-1-05",
+     "speaker": "Ana",
+     "es": "A ver… quizá lo ideal sea combinar las dos cosas.",
+     "en": "Let’s see… maybe the ideal is to combine both.",
+     "notes": "quizá + subjunctive; a ver buys thinking time."
+    },
+    {
+     "id": "dlg-5-1-06",
+     "speaker": "Simon",
+     "es": "Estoy de acuerdo. Ojalá mi empresa lo permita.",
+     "en": "I agree. I hope my company allows it.",
+     "notes": "Ojalá + subjunctive."
+    },
+    {
+     "id": "dlg-5-1-07",
+     "speaker": "Ana",
+     "es": "En conclusión, necesitamos flexibilidad.",
+     "en": "In conclusion, we need flexibility.",
+     "notes": "En conclusión closes an argument."
+    },
+    {
+     "id": "dlg-5-1-08",
+     "speaker": "Simon",
+     "es": "Exacto.",
+     "en": "Exactly.",
+     "notes": "Exacto is a short way to agree."
+    }
+   ]
+  },
+  {
+   "id": "dlg-m-1",
+   "stage": "m",
+   "titleEs": "Una invitación a los tacos",
+   "titleEn": "A taco invitation",
+   "setting": "Mateo and Simon, friends in Mexico City, make quick plans.",
+   "label": "Added",
+   "lines": [
+    {
+     "id": "dlg-m-1-01",
+     "speaker": "Mateo",
+     "es": "¿Qué onda, Simon? ¿Cómo andas?",
+     "en": "What’s up, Simon? How are you doing?",
+     "notes": "¿Qué onda? is a casual greeting; ¿Cómo andas? = how are you doing."
+    },
+    {
+     "id": "dlg-m-1-02",
+     "speaker": "Simon",
+     "es": "¡Qué onda, Mateo! Bien, ¿y tú?",
+     "en": "What’s up, Mateo! Good, and you?",
+     "notes": "Qué onda is the Mexican casual greeting."
+    },
+    {
+     "id": "dlg-m-1-03",
+     "speaker": "Mateo",
+     "es": "Muy bien. Oye, ¿vamos por unos tacos?",
+     "en": "Very well. Hey, shall we go get some tacos?",
+     "notes": "ir por = to go get."
+    },
+    {
+     "id": "dlg-m-1-04",
+     "speaker": "Simon",
+     "es": "¡Órale! Sale. ¿A qué hora?",
+     "en": "Wow, great! Sounds good. What time?",
+     "notes": "Órale and Sale show enthusiasm and agreement."
+    },
+    {
+     "id": "dlg-m-1-05",
+     "speaker": "Mateo",
+     "es": "Ahorita mismo, si puedes.",
+     "en": "Right now, if you can.",
+     "notes": "ahorita mismo = right this minute."
+    },
+    {
+     "id": "dlg-m-1-06",
+     "speaker": "Simon",
+     "es": "Dame un momentito. Voy por mi chamarra y mi celular.",
+     "en": "Give me a moment. I will get my jacket and my cell phone.",
+     "notes": "chamarra and celular are Mexican words."
+    },
+    {
+     "id": "dlg-m-1-07",
+     "speaker": "Mateo",
+     "es": "Ándale, que ya tengo hambre.",
+     "en": "Come on, I am already hungry.",
+     "notes": "Ándale = hurry up / come on."
+    },
+    {
+     "id": "dlg-m-1-08",
+     "speaker": "Simon",
+     "es": "¡Ya voy! ¿Vamos en mi carro?",
+     "en": "I’m coming! Shall we go in my car?",
+     "notes": "carro = car."
+    },
+    {
+     "id": "dlg-m-1-09",
+     "speaker": "Mateo",
+     "es": "¡Qué padre!",
+     "en": "How cool!",
+     "notes": "padre = cool."
+    }
+   ]
+  },
+  {
+   "id": "dlg-m-2",
+   "stage": "m",
+   "titleEs": "Una llamada por teléfono",
+   "titleEn": "A phone call",
+   "setting": "Simon answers Mateo’s phone while Mateo is out.",
+   "label": "Added",
+   "lines": [
+    {
+     "id": "dlg-m-2-01",
+     "speaker": "Simon",
+     "es": "¿Bueno?",
+     "en": "Hello?",
+     "notes": "Mexicans answer the phone with ¿Bueno?"
+    },
+    {
+     "id": "dlg-m-2-02",
+     "speaker": "Lucía",
+     "es": "Hola, ¿está Mateo? Habla Lucía.",
+     "en": "Hello, is Mateo there? This is Lucía.",
+     "notes": "habla Lucía = Lucía speaking."
+    },
+    {
+     "id": "dlg-m-2-03",
+     "speaker": "Simon",
+     "es": "¿Mande? No te escuché bien.",
+     "en": "Pardon? I did not hear you well.",
+     "notes": "¿Mande? is the polite “what?”."
+    },
+    {
+     "id": "dlg-m-2-04",
+     "speaker": "Lucía",
+     "es": "Que si está Mateo.",
+     "en": "I asked if Mateo is there.",
+     "notes": "Que si… repeats a question."
+    },
+    {
+     "id": "dlg-m-2-05",
+     "speaker": "Simon",
+     "es": "No, ahorita no está. ¿Quieres dejarle un recado?",
+     "en": "No, he is not here right now. Do you want to leave him a message?",
+     "notes": "recado = message."
+    },
+    {
+     "id": "dlg-m-2-06",
+     "speaker": "Lucía",
+     "es": "Sí, dile que me llame cuando llegue.",
+     "en": "Yes, tell him to call me when he arrives.",
+     "notes": "dile que me llame cuando llegue: subjunctive after que and cuando."
+    },
+    {
+     "id": "dlg-m-2-07",
+     "speaker": "Simon",
+     "es": "Sale. Yo le digo.",
+     "en": "OK. I will tell him.",
+     "notes": "Sale = OK."
+    },
+    {
+     "id": "dlg-m-2-08",
+     "speaker": "Lucía",
+     "es": "Gracias, qué amable. Nos vemos.",
+     "en": "Thanks, how kind. See you.",
+     "notes": "Nos vemos = see you (we will see each other)."
+    },
+    {
+     "id": "dlg-m-2-09",
+     "speaker": "Simon",
+     "es": "Con gusto. ¡Cuídate!",
+     "en": "My pleasure. Take care!",
+     "notes": "Con gusto is a friendly “you are welcome”."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,975 @@
+{
+ "version": 1,
+ "label": "Added",
+ "description": "Travel/real-life phrasebook by situation. src (optional) = course vocab id when the phrase already exists in data/course.json. stage = earliest stage 0-5 or \"m\".",
+ "situations": [
+  {
+   "id": "greetings",
+   "titleEn": "Greetings and introductions",
+   "titleEs": "Saludos y presentaciones",
+   "label": "Added",
+   "phrases": [
+    {
+     "id": "pb-greetings-01",
+     "es": "Hola.",
+     "en": "Hello.",
+     "stage": 0,
+     "src": "0-1-v2"
+    },
+    {
+     "id": "pb-greetings-02",
+     "es": "Buenos días.",
+     "en": "Good morning.",
+     "stage": 0,
+     "src": "0-2-v2"
+    },
+    {
+     "id": "pb-greetings-03",
+     "es": "Buenas tardes.",
+     "en": "Good afternoon.",
+     "stage": 0,
+     "src": "0-2-v3"
+    },
+    {
+     "id": "pb-greetings-04",
+     "es": "Buenas noches.",
+     "en": "Good evening. / Good night.",
+     "stage": 0,
+     "src": "0-2-v4"
+    },
+    {
+     "id": "pb-greetings-05",
+     "es": "¿Cómo estás?",
+     "en": "How are you? (informal)",
+     "stage": 0,
+     "src": "0-2-v5"
+    },
+    {
+     "id": "pb-greetings-06",
+     "es": "Muy bien, gracias. ¿Y tú?",
+     "en": "Very well, thanks. And you?",
+     "stage": 0,
+     "src": "0-2-v9"
+    },
+    {
+     "id": "pb-greetings-07",
+     "es": "Me llamo Simon.",
+     "en": "My name is Simon.",
+     "stage": 0,
+     "src": "0-2-v11"
+    },
+    {
+     "id": "pb-greetings-08",
+     "es": "¿Cómo te llamas?",
+     "en": "What is your name? (informal)",
+     "stage": 0,
+     "src": "0-2-v12"
+    },
+    {
+     "id": "pb-greetings-09",
+     "es": "Mucho gusto.",
+     "en": "Nice to meet you.",
+     "stage": 0,
+     "src": "0-2-v10"
+    },
+    {
+     "id": "pb-greetings-10",
+     "es": "Igualmente.",
+     "en": "Likewise.",
+     "stage": 0
+    },
+    {
+     "id": "pb-greetings-11",
+     "es": "¿De dónde eres?",
+     "en": "Where are you from?",
+     "stage": 1
+    },
+    {
+     "id": "pb-greetings-12",
+     "es": "Soy de Estados Unidos.",
+     "en": "I am from the United States.",
+     "stage": 1
+    },
+    {
+     "id": "pb-greetings-13",
+     "es": "Nos vemos mañana.",
+     "en": "See you tomorrow.",
+     "stage": 2
+    },
+    {
+     "id": "pb-greetings-14",
+     "es": "Hasta luego.",
+     "en": "See you later.",
+     "stage": 0,
+     "src": "0-2-v21"
+    },
+    {
+     "id": "pb-greetings-15",
+     "es": "Adiós.",
+     "en": "Goodbye.",
+     "stage": 0,
+     "src": "0-2-v20"
+    }
+   ]
+  },
+  {
+   "id": "cafe-restaurant",
+   "titleEn": "Café and restaurant",
+   "titleEs": "Café y restaurante",
+   "label": "Added",
+   "phrases": [
+    {
+     "id": "pb-cafe-restaurant-01",
+     "es": "Una mesa para dos, por favor.",
+     "en": "A table for two, please.",
+     "stage": 1
+    },
+    {
+     "id": "pb-cafe-restaurant-02",
+     "es": "¿Me trae el menú, por favor?",
+     "en": "Could you bring me the menu, please?",
+     "stage": 2
+    },
+    {
+     "id": "pb-cafe-restaurant-03",
+     "es": "Quisiera un café con leche.",
+     "en": "I would like a coffee with milk.",
+     "stage": 2
+    },
+    {
+     "id": "pb-cafe-restaurant-04",
+     "es": "Me da un agua, por favor.",
+     "en": "Could I have a water, please?",
+     "stage": 1
+    },
+    {
+     "id": "pb-cafe-restaurant-05",
+     "es": "¿Qué recomienda?",
+     "en": "What do you recommend?",
+     "stage": 2
+    },
+    {
+     "id": "pb-cafe-restaurant-06",
+     "es": "No como carne.",
+     "en": "I do not eat meat.",
+     "stage": 1
+    },
+    {
+     "id": "pb-cafe-restaurant-07",
+     "es": "Soy vegetariano.",
+     "en": "I am vegetarian. (male speaker)",
+     "stage": 1
+    },
+    {
+     "id": "pb-cafe-restaurant-08",
+     "es": "Sin cebolla, por favor.",
+     "en": "Without onion, please.",
+     "stage": 2
+    },
+    {
+     "id": "pb-cafe-restaurant-09",
+     "es": "Para llevar, por favor.",
+     "en": "To go, please.",
+     "stage": 2
+    },
+    {
+     "id": "pb-cafe-restaurant-10",
+     "es": "Está muy rico.",
+     "en": "It is delicious.",
+     "stage": 1
+    },
+    {
+     "id": "pb-cafe-restaurant-11",
+     "es": "Buen provecho.",
+     "en": "Enjoy your meal.",
+     "stage": 1
+    },
+    {
+     "id": "pb-cafe-restaurant-12",
+     "es": "La cuenta, por favor.",
+     "en": "The check, please.",
+     "stage": 1,
+     "src": "1-6-v3"
+    },
+    {
+     "id": "pb-cafe-restaurant-13",
+     "es": "¿Se puede pagar con tarjeta?",
+     "en": "Can I pay by card?",
+     "stage": 2
+    },
+    {
+     "id": "pb-cafe-restaurant-14",
+     "es": "¿Tiene algo sin gluten?",
+     "en": "Do you have anything gluten-free?",
+     "stage": 2
+    }
+   ]
+  },
+  {
+   "id": "directions",
+   "titleEn": "Directions",
+   "titleEs": "Direcciones",
+   "label": "Added",
+   "phrases": [
+    {
+     "id": "pb-directions-01",
+     "es": "¿Dónde está el baño?",
+     "en": "Where is the bathroom?",
+     "stage": 1,
+     "src": "1-6-v4"
+    },
+    {
+     "id": "pb-directions-02",
+     "es": "¿Dónde está la estación?",
+     "en": "Where is the station?",
+     "stage": 1
+    },
+    {
+     "id": "pb-directions-03",
+     "es": "Disculpe, ¿cómo llego al centro?",
+     "en": "Excuse me, how do I get downtown?",
+     "stage": 2
+    },
+    {
+     "id": "pb-directions-04",
+     "es": "Está cerca.",
+     "en": "It is near.",
+     "stage": 1
+    },
+    {
+     "id": "pb-directions-05",
+     "es": "Está lejos.",
+     "en": "It is far.",
+     "stage": 1
+    },
+    {
+     "id": "pb-directions-06",
+     "es": "Siga todo derecho.",
+     "en": "Go straight ahead. (formal)",
+     "stage": 3
+    },
+    {
+     "id": "pb-directions-07",
+     "es": "Gire a la derecha.",
+     "en": "Turn right. (formal)",
+     "stage": 3
+    },
+    {
+     "id": "pb-directions-08",
+     "es": "Gire a la izquierda.",
+     "en": "Turn left. (formal)",
+     "stage": 3
+    },
+    {
+     "id": "pb-directions-09",
+     "es": "Está a dos cuadras.",
+     "en": "It is two blocks away.",
+     "stage": 2
+    },
+    {
+     "id": "pb-directions-10",
+     "es": "Está al lado del banco.",
+     "en": "It is next to the bank.",
+     "stage": 1
+    },
+    {
+     "id": "pb-directions-11",
+     "es": "Está enfrente de la farmacia.",
+     "en": "It is across from the pharmacy.",
+     "stage": 2
+    },
+    {
+     "id": "pb-directions-12",
+     "es": "¿Hay una farmacia por aquí?",
+     "en": "Is there a pharmacy around here?",
+     "stage": 2
+    },
+    {
+     "id": "pb-directions-13",
+     "es": "¿Puede repetir, por favor?",
+     "en": "Can you repeat that, please?",
+     "stage": 2
+    },
+    {
+     "id": "pb-directions-14",
+     "es": "Más despacio, por favor.",
+     "en": "More slowly, please.",
+     "stage": 0,
+     "src": "0-2-v18"
+    },
+    {
+     "id": "pb-directions-15",
+     "es": "No entiendo.",
+     "en": "I do not understand.",
+     "stage": 0,
+     "src": "0-2-v17"
+    }
+   ]
+  },
+  {
+   "id": "shopping",
+   "titleEn": "Shopping",
+   "titleEs": "De compras",
+   "label": "Added",
+   "phrases": [
+    {
+     "id": "pb-shopping-01",
+     "es": "¿Cuánto cuesta?",
+     "en": "How much does it cost?",
+     "stage": 1,
+     "src": "1-6-v1"
+    },
+    {
+     "id": "pb-shopping-02",
+     "es": "Es muy caro.",
+     "en": "It is very expensive.",
+     "stage": 1
+    },
+    {
+     "id": "pb-shopping-03",
+     "es": "Es muy barato.",
+     "en": "It is very cheap.",
+     "stage": 1
+    },
+    {
+     "id": "pb-shopping-04",
+     "es": "Solo estoy mirando.",
+     "en": "I am just looking.",
+     "stage": 2
+    },
+    {
+     "id": "pb-shopping-05",
+     "es": "Me lo llevo.",
+     "en": "I will take it.",
+     "stage": 2
+    },
+    {
+     "id": "pb-shopping-06",
+     "es": "¿Aceptan tarjeta?",
+     "en": "Do you accept cards?",
+     "stage": 2
+    },
+    {
+     "id": "pb-shopping-07",
+     "es": "¿Hay descuento?",
+     "en": "Is there a discount?",
+     "stage": 2
+    },
+    {
+     "id": "pb-shopping-08",
+     "es": "¿Tiene una talla más grande?",
+     "en": "Do you have a bigger size?",
+     "stage": 2
+    },
+    {
+     "id": "pb-shopping-09",
+     "es": "¿Tiene otro color?",
+     "en": "Do you have another color?",
+     "stage": 2
+    },
+    {
+     "id": "pb-shopping-10",
+     "es": "¿Dónde están los probadores?",
+     "en": "Where are the fitting rooms?",
+     "stage": 2
+    },
+    {
+     "id": "pb-shopping-11",
+     "es": "Quisiera probármelo.",
+     "en": "I would like to try it on.",
+     "stage": 3
+    },
+    {
+     "id": "pb-shopping-12",
+     "es": "Necesito una bolsa.",
+     "en": "I need a bag.",
+     "stage": 1
+    },
+    {
+     "id": "pb-shopping-13",
+     "es": "¿Puede darme el recibo?",
+     "en": "Can you give me the receipt?",
+     "stage": 2
+    },
+    {
+     "id": "pb-shopping-14",
+     "es": "¿A qué hora cierran?",
+     "en": "What time do you close?",
+     "stage": 2
+    }
+   ]
+  },
+  {
+   "id": "airport-travel",
+   "titleEn": "Airport and travel",
+   "titleEs": "Aeropuerto y viajes",
+   "label": "Added",
+   "phrases": [
+    {
+     "id": "pb-airport-travel-01",
+     "es": "Aquí está mi pasaporte.",
+     "en": "Here is my passport.",
+     "stage": 1
+    },
+    {
+     "id": "pb-airport-travel-02",
+     "es": "Tengo una reservación.",
+     "en": "I have a reservation.",
+     "stage": 1
+    },
+    {
+     "id": "pb-airport-travel-03",
+     "es": "¿A qué hora sale el vuelo?",
+     "en": "What time does the flight leave?",
+     "stage": 2
+    },
+    {
+     "id": "pb-airport-travel-04",
+     "es": "¿Dónde está la puerta de embarque?",
+     "en": "Where is the boarding gate?",
+     "stage": 2
+    },
+    {
+     "id": "pb-airport-travel-05",
+     "es": "Perdí mi maleta.",
+     "en": "I lost my suitcase.",
+     "stage": 2
+    },
+    {
+     "id": "pb-airport-travel-06",
+     "es": "Mi vuelo se retrasó.",
+     "en": "My flight was delayed.",
+     "stage": 3
+    },
+    {
+     "id": "pb-airport-travel-07",
+     "es": "Un boleto de ida y vuelta, por favor.",
+     "en": "A round-trip ticket, please.",
+     "stage": 2
+    },
+    {
+     "id": "pb-airport-travel-08",
+     "es": "¿Cuánto tarda el viaje?",
+     "en": "How long does the trip take?",
+     "stage": 2
+    },
+    {
+     "id": "pb-airport-travel-09",
+     "es": "¿Dónde puedo tomar un taxi?",
+     "en": "Where can I take a taxi?",
+     "stage": 2
+    },
+    {
+     "id": "pb-airport-travel-10",
+     "es": "¿Esta es la parada del autobús?",
+     "en": "Is this the bus stop?",
+     "stage": 1
+    },
+    {
+     "id": "pb-airport-travel-11",
+     "es": "Quiero cambiar mi boleto.",
+     "en": "I want to change my ticket.",
+     "stage": 2
+    },
+    {
+     "id": "pb-airport-travel-12",
+     "es": "No tengo nada que declarar.",
+     "en": "I have nothing to declare.",
+     "stage": 3
+    },
+    {
+     "id": "pb-airport-travel-13",
+     "es": "Voy de vacaciones.",
+     "en": "I am going on vacation.",
+     "stage": 2
+    },
+    {
+     "id": "pb-airport-travel-14",
+     "es": "Estoy aquí por trabajo.",
+     "en": "I am here for work.",
+     "stage": 2
+    }
+   ]
+  },
+  {
+   "id": "doctor-pharmacy",
+   "titleEn": "Doctor and pharmacy",
+   "titleEs": "Médico y farmacia",
+   "label": "Added",
+   "phrases": [
+    {
+     "id": "pb-doctor-pharmacy-01",
+     "es": "Necesito un médico.",
+     "en": "I need a doctor.",
+     "stage": 1
+    },
+    {
+     "id": "pb-doctor-pharmacy-02",
+     "es": "Me duele la cabeza.",
+     "en": "My head hurts.",
+     "stage": 2,
+     "src": "2-2-v4"
+    },
+    {
+     "id": "pb-doctor-pharmacy-03",
+     "es": "Me duele el estómago.",
+     "en": "My stomach hurts.",
+     "stage": 2
+    },
+    {
+     "id": "pb-doctor-pharmacy-04",
+     "es": "Tengo fiebre.",
+     "en": "I have a fever.",
+     "stage": 2
+    },
+    {
+     "id": "pb-doctor-pharmacy-05",
+     "es": "Tengo tos.",
+     "en": "I have a cough.",
+     "stage": 2
+    },
+    {
+     "id": "pb-doctor-pharmacy-06",
+     "es": "Estoy enfermo.",
+     "en": "I am sick. (male speaker)",
+     "stage": 1
+    },
+    {
+     "id": "pb-doctor-pharmacy-07",
+     "es": "Me siento mareado.",
+     "en": "I feel dizzy.",
+     "stage": 2
+    },
+    {
+     "id": "pb-doctor-pharmacy-08",
+     "es": "Soy alérgico a la penicilina.",
+     "en": "I am allergic to penicillin.",
+     "stage": 2
+    },
+    {
+     "id": "pb-doctor-pharmacy-09",
+     "es": "¿Tiene algo para el dolor?",
+     "en": "Do you have something for the pain?",
+     "stage": 2
+    },
+    {
+     "id": "pb-doctor-pharmacy-10",
+     "es": "Necesito una receta.",
+     "en": "I need a prescription.",
+     "stage": 2
+    },
+    {
+     "id": "pb-doctor-pharmacy-11",
+     "es": "¿Cuántas veces al día debo tomarlo?",
+     "en": "How many times a day should I take it?",
+     "stage": 3
+    },
+    {
+     "id": "pb-doctor-pharmacy-12",
+     "es": "¿Dónde está la farmacia?",
+     "en": "Where is the pharmacy?",
+     "stage": 1
+    },
+    {
+     "id": "pb-doctor-pharmacy-13",
+     "es": "Me lastimé el pie.",
+     "en": "I hurt my foot.",
+     "stage": 3
+    },
+    {
+     "id": "pb-doctor-pharmacy-14",
+     "es": "¿Es grave?",
+     "en": "Is it serious?",
+     "stage": 2
+    }
+   ]
+  },
+  {
+   "id": "hotel",
+   "titleEn": "Hotel",
+   "titleEs": "Hotel",
+   "label": "Added",
+   "phrases": [
+    {
+     "id": "pb-hotel-01",
+     "es": "Tengo una reservación a nombre de Simon.",
+     "en": "I have a reservation under the name Simon.",
+     "stage": 2
+    },
+    {
+     "id": "pb-hotel-02",
+     "es": "¿Tiene una habitación libre?",
+     "en": "Do you have a free room?",
+     "stage": 2
+    },
+    {
+     "id": "pb-hotel-03",
+     "es": "Una habitación para dos personas.",
+     "en": "A room for two people.",
+     "stage": 2
+    },
+    {
+     "id": "pb-hotel-04",
+     "es": "Me quedo tres noches.",
+     "en": "I am staying three nights.",
+     "stage": 2
+    },
+    {
+     "id": "pb-hotel-05",
+     "es": "¿A qué hora es el desayuno?",
+     "en": "What time is breakfast?",
+     "stage": 2
+    },
+    {
+     "id": "pb-hotel-06",
+     "es": "¿Cuál es la contraseña del wifi?",
+     "en": "What is the wifi password?",
+     "stage": 3
+    },
+    {
+     "id": "pb-hotel-07",
+     "es": "¿A qué hora es la salida?",
+     "en": "What time is check-out?",
+     "stage": 2
+    },
+    {
+     "id": "pb-hotel-08",
+     "es": "¿Puedo dejar mis maletas aquí?",
+     "en": "Can I leave my suitcases here?",
+     "stage": 3
+    },
+    {
+     "id": "pb-hotel-09",
+     "es": "Necesito más toallas.",
+     "en": "I need more towels.",
+     "stage": 2
+    },
+    {
+     "id": "pb-hotel-10",
+     "es": "El aire acondicionado no funciona.",
+     "en": "The air conditioning does not work.",
+     "stage": 3
+    },
+    {
+     "id": "pb-hotel-11",
+     "es": "Mi habitación no tiene agua caliente.",
+     "en": "My room has no hot water.",
+     "stage": 3
+    },
+    {
+     "id": "pb-hotel-12",
+     "es": "¿Hay servicio a la habitación?",
+     "en": "Is there room service?",
+     "stage": 3
+    },
+    {
+     "id": "pb-hotel-13",
+     "es": "Quisiera una habitación más tranquila.",
+     "en": "I would like a quieter room.",
+     "stage": 3
+    },
+    {
+     "id": "pb-hotel-14",
+     "es": "¿Me puede llamar un taxi?",
+     "en": "Can you call me a taxi?",
+     "stage": 2
+    },
+    {
+     "id": "pb-hotel-15",
+     "es": "Gracias por todo.",
+     "en": "Thanks for everything.",
+     "stage": 1
+    }
+   ]
+  },
+  {
+   "id": "emergencies",
+   "titleEn": "Emergencies",
+   "titleEs": "Emergencias",
+   "label": "Added",
+   "phrases": [
+    {
+     "id": "pb-emergencies-01",
+     "es": "¡Ayuda!",
+     "en": "Help!",
+     "stage": 0
+    },
+    {
+     "id": "pb-emergencies-02",
+     "es": "Necesito ayuda, por favor.",
+     "en": "I need help, please.",
+     "stage": 1
+    },
+    {
+     "id": "pb-emergencies-03",
+     "es": "Es una emergencia.",
+     "en": "It is an emergency.",
+     "stage": 1
+    },
+    {
+     "id": "pb-emergencies-04",
+     "es": "¡Llame a la policía!",
+     "en": "Call the police!",
+     "stage": 2
+    },
+    {
+     "id": "pb-emergencies-05",
+     "es": "Necesito una ambulancia.",
+     "en": "I need an ambulance.",
+     "stage": 2
+    },
+    {
+     "id": "pb-emergencies-06",
+     "es": "Llame a un médico, por favor.",
+     "en": "Call a doctor, please.",
+     "stage": 2
+    },
+    {
+     "id": "pb-emergencies-07",
+     "es": "¿Dónde está el hospital?",
+     "en": "Where is the hospital?",
+     "stage": 1
+    },
+    {
+     "id": "pb-emergencies-08",
+     "es": "Me robaron la cartera.",
+     "en": "They stole my wallet.",
+     "stage": 3
+    },
+    {
+     "id": "pb-emergencies-09",
+     "es": "Perdí mi pasaporte.",
+     "en": "I lost my passport.",
+     "stage": 2
+    },
+    {
+     "id": "pb-emergencies-10",
+     "es": "Estoy perdido.",
+     "en": "I am lost. (male speaker)",
+     "stage": 1
+    },
+    {
+     "id": "pb-emergencies-11",
+     "es": "Hay un accidente.",
+     "en": "There is an accident.",
+     "stage": 1
+    },
+    {
+     "id": "pb-emergencies-12",
+     "es": "No puedo respirar.",
+     "en": "I cannot breathe.",
+     "stage": 2
+    },
+    {
+     "id": "pb-emergencies-13",
+     "es": "Me siento mal.",
+     "en": "I feel sick.",
+     "stage": 1
+    },
+    {
+     "id": "pb-emergencies-14",
+     "es": "¡Fuego!",
+     "en": "Fire!",
+     "stage": 1
+    },
+    {
+     "id": "pb-emergencies-15",
+     "es": "¿Puede ayudarme?",
+     "en": "Can you help me?",
+     "stage": 1
+    }
+   ]
+  },
+  {
+   "id": "small-talk",
+   "titleEn": "Small talk",
+   "titleEs": "Conversación casual",
+   "label": "Added",
+   "phrases": [
+    {
+     "id": "pb-small-talk-01",
+     "es": "¿A qué te dedicas?",
+     "en": "What do you do for a living?",
+     "stage": 2
+    },
+    {
+     "id": "pb-small-talk-02",
+     "es": "Trabajo en una oficina.",
+     "en": "I work in an office.",
+     "stage": 1
+    },
+    {
+     "id": "pb-small-talk-03",
+     "es": "Estoy aprendiendo español.",
+     "en": "I am learning Spanish.",
+     "stage": 2
+    },
+    {
+     "id": "pb-small-talk-04",
+     "es": "Hablo un poco de español.",
+     "en": "I speak a little Spanish.",
+     "stage": 1
+    },
+    {
+     "id": "pb-small-talk-05",
+     "es": "¿Cuántos años tienes?",
+     "en": "How old are you?",
+     "stage": 1
+    },
+    {
+     "id": "pb-small-talk-06",
+     "es": "¿Tienes hermanos?",
+     "en": "Do you have siblings?",
+     "stage": 1
+    },
+    {
+     "id": "pb-small-talk-07",
+     "es": "Tengo dos hermanos.",
+     "en": "I have two siblings.",
+     "stage": 1
+    },
+    {
+     "id": "pb-small-talk-08",
+     "es": "Me gusta la música.",
+     "en": "I like music.",
+     "stage": 2
+    },
+    {
+     "id": "pb-small-talk-09",
+     "es": "¿Qué haces en tu tiempo libre?",
+     "en": "What do you do in your free time?",
+     "stage": 3
+    },
+    {
+     "id": "pb-small-talk-10",
+     "es": "¿Qué hiciste el fin de semana?",
+     "en": "What did you do over the weekend?",
+     "stage": 2
+    },
+    {
+     "id": "pb-small-talk-11",
+     "es": "Hace buen tiempo hoy.",
+     "en": "The weather is nice today.",
+     "stage": 1
+    },
+    {
+     "id": "pb-small-talk-12",
+     "es": "Hace mucho calor.",
+     "en": "It is very hot.",
+     "stage": 1
+    },
+    {
+     "id": "pb-small-talk-13",
+     "es": "¡Qué bonito lugar!",
+     "en": "What a pretty place!",
+     "stage": 2
+    },
+    {
+     "id": "pb-small-talk-14",
+     "es": "Fue un placer conocerte.",
+     "en": "It was a pleasure to meet you.",
+     "stage": 3
+    },
+    {
+     "id": "pb-small-talk-15",
+     "es": "Nos vemos pronto.",
+     "en": "See you soon.",
+     "stage": 1
+    }
+   ]
+  },
+  {
+   "id": "phone",
+   "titleEn": "On the phone",
+   "titleEs": "Por teléfono",
+   "label": "Added",
+   "phrases": [
+    {
+     "id": "pb-phone-01",
+     "es": "¿Bueno?",
+     "en": "Hello? (answering the phone in Mexico)",
+     "stage": "m",
+     "src": "1-5-v2"
+    },
+    {
+     "id": "pb-phone-02",
+     "es": "Hola, habla Simon.",
+     "en": "Hello, this is Simon.",
+     "stage": 2
+    },
+    {
+     "id": "pb-phone-03",
+     "es": "¿Está Ana, por favor?",
+     "en": "Is Ana there, please?",
+     "stage": 2
+    },
+    {
+     "id": "pb-phone-04",
+     "es": "¿Con quién hablo?",
+     "en": "Who am I speaking with?",
+     "stage": 3
+    },
+    {
+     "id": "pb-phone-05",
+     "es": "Un momento, por favor.",
+     "en": "One moment, please.",
+     "stage": 1
+    },
+    {
+     "id": "pb-phone-06",
+     "es": "No se escucha bien.",
+     "en": "I cannot hear well.",
+     "stage": 3
+    },
+    {
+     "id": "pb-phone-07",
+     "es": "¿Puede hablar más despacio?",
+     "en": "Can you speak more slowly?",
+     "stage": 2
+    },
+    {
+     "id": "pb-phone-08",
+     "es": "¿Puede repetir, por favor?",
+     "en": "Can you repeat, please?",
+     "stage": 2
+    },
+    {
+     "id": "pb-phone-09",
+     "es": "Le llamo más tarde.",
+     "en": "I will call you later. (formal)",
+     "stage": 3
+    },
+    {
+     "id": "pb-phone-10",
+     "es": "Me equivoqué de número.",
+     "en": "I dialed the wrong number.",
+     "stage": 3
+    },
+    {
+     "id": "pb-phone-11",
+     "es": "¿Me puede devolver la llamada?",
+     "en": "Can you call me back?",
+     "stage": 3
+    },
+    {
+     "id": "pb-phone-12",
+     "es": "Se cortó la llamada.",
+     "en": "The call got cut off.",
+     "stage": 3
+    },
+    {
+     "id": "pb-phone-13",
+     "es": "Te mando un mensaje.",
+     "en": "I will send you a message.",
+     "stage": 3
+    },
+    {
+     "id": "pb-phone-14",
+     "es": "Gracias por llamar.",
+     "en": "Thanks for calling.",
+     "stage": 2
+    }
+   ]
+  }
+ ]
+}

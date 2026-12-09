@@ -1,0 +1,5937 @@
+{
+ "version": 1,
+ "label": "Added",
+ "description": "Fill-in-the-blank items on the most common words. choices are shuffled; answerIndex points at the answer.",
+ "cloze": [
+  {
+   "id": "cloze-0-1-01",
+   "unit": "0-1",
+   "sentenceEs": "Mi ___ es grande.",
+   "answer": "casa",
+   "choices": [
+    "casa",
+    "sí",
+    "uno",
+    "gracias"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Mi casa es grande.",
+   "translationEn": "My house is big.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-1-02",
+   "unit": "0-1",
+   "sentenceEs": "El ___ es mi amigo.",
+   "answer": "perro",
+   "choices": [
+    "casa",
+    "gracias",
+    "perro",
+    "mesa"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "El perro es mi amigo.",
+   "translationEn": "The dog is my friend.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-1-03",
+   "unit": "0-1",
+   "sentenceEs": "Hay una ___ en la cocina.",
+   "answer": "mesa",
+   "choices": [
+    "sí",
+    "perro",
+    "uno",
+    "mesa"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Hay una mesa en la cocina.",
+   "translationEn": "There is a table in the kitchen.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-1-04",
+   "unit": "0-1",
+   "sentenceEs": "¿Hablas español? ___, hablo un poco.",
+   "answer": "Sí",
+   "choices": [
+    "Uno",
+    "México",
+    "Gracias",
+    "Sí"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "¿Hablas español? Sí, hablo un poco.",
+   "translationEn": "Do you speak Spanish? Yes, I speak a little.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-1-05",
+   "unit": "0-1",
+   "sentenceEs": "Uno, dos, ___.",
+   "answer": "tres",
+   "choices": [
+    "sí",
+    "casa",
+    "hola",
+    "tres"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Uno, dos, tres.",
+   "translationEn": "One, two, three.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-1-06",
+   "unit": "0-1",
+   "sentenceEs": "___, me llamo Simon.",
+   "answer": "Hola",
+   "choices": [
+    "Perro",
+    "Casa",
+    "Hola",
+    "Uno"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Hola, me llamo Simon.",
+   "translationEn": "Hello, my name is Simon.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-1-07",
+   "unit": "0-1",
+   "sentenceEs": "___ por la ayuda.",
+   "answer": "Gracias",
+   "choices": [
+    "Perro",
+    "Mesa",
+    "Gracias",
+    "Hola"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Gracias por la ayuda.",
+   "translationEn": "Thanks for the help.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-1-08",
+   "unit": "0-1",
+   "sentenceEs": "Vivo en ___.",
+   "answer": "México",
+   "choices": [
+    "gracias",
+    "sí",
+    "uno",
+    "México"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Vivo en México.",
+   "translationEn": "I live in Mexico.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-1-09",
+   "unit": "0-1",
+   "sentenceEs": "Tengo ___ perro.",
+   "answer": "un",
+   "choices": [
+    "las",
+    "una",
+    "uno",
+    "un"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Tengo un perro.",
+   "translationEn": "I have a dog.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-1-10",
+   "unit": "0-1",
+   "sentenceEs": "Es ___ casa bonita.",
+   "answer": "una",
+   "choices": [
+    "una",
+    "el",
+    "los",
+    "uno"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Es una casa bonita.",
+   "translationEn": "It is a pretty house.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-2-01",
+   "unit": "0-2",
+   "sentenceEs": "Buenos ___.",
+   "answer": "días",
+   "choices": [
+    "días",
+    "gracias",
+    "tardes",
+    "noches"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Buenos días.",
+   "translationEn": "Good morning.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-2-02",
+   "unit": "0-2",
+   "sentenceEs": "Buenas ___.",
+   "answer": "tardes",
+   "choices": [
+    "hola",
+    "días",
+    "tardes",
+    "mucho"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Buenas tardes.",
+   "translationEn": "Good afternoon.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-2-03",
+   "unit": "0-2",
+   "sentenceEs": "¿Cómo ___?",
+   "answer": "estás",
+   "choices": [
+    "estás",
+    "hola",
+    "gracias",
+    "llamas"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "¿Cómo estás?",
+   "translationEn": "How are you?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-2-04",
+   "unit": "0-2",
+   "sentenceEs": "Me ___ Simon.",
+   "answer": "llamo",
+   "choices": [
+    "llamo",
+    "llama",
+    "llamas",
+    "estoy"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Me llamo Simon.",
+   "translationEn": "My name is Simon.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-2-05",
+   "unit": "0-2",
+   "sentenceEs": "¿Cómo te ___?",
+   "answer": "llamas",
+   "choices": [
+    "llamar",
+    "llamas",
+    "llamo",
+    "llama"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "¿Cómo te llamas?",
+   "translationEn": "What is your name?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-2-06",
+   "unit": "0-2",
+   "sentenceEs": "Muy bien, ___.",
+   "answer": "gracias",
+   "choices": [
+    "gracias",
+    "hola",
+    "adiós",
+    "perdón"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Muy bien, gracias.",
+   "translationEn": "Very well, thank you.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-2-07",
+   "unit": "0-2",
+   "sentenceEs": "___ gusto.",
+   "answer": "Mucho",
+   "choices": [
+    "Mucha",
+    "Muy",
+    "Poco",
+    "Mucho"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Mucho gusto.",
+   "translationEn": "Nice to meet you.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-2-08",
+   "unit": "0-2",
+   "sentenceEs": "De ___.",
+   "answer": "nada",
+   "choices": [
+    "gracias",
+    "hola",
+    "nada",
+    "bien"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "De nada.",
+   "translationEn": "You are welcome.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-2-09",
+   "unit": "0-2",
+   "sentenceEs": "Hasta ___.",
+   "answer": "luego",
+   "choices": [
+    "luego",
+    "bien",
+    "gracias",
+    "nada"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Hasta luego.",
+   "translationEn": "See you later.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-2-10",
+   "unit": "0-2",
+   "sentenceEs": "Por ___, ¿dónde está el baño?",
+   "answer": "favor",
+   "choices": [
+    "gracias",
+    "hola",
+    "nada",
+    "favor"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Por favor, ¿dónde está el baño?",
+   "translationEn": "Please, where is the bathroom?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-3-01",
+   "unit": "0-3",
+   "sentenceEs": "Uno, dos, tres, cuatro, ___.",
+   "answer": "cinco",
+   "choices": [
+    "cinco",
+    "lunes",
+    "hola",
+    "enero"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Uno, dos, tres, cuatro, cinco.",
+   "translationEn": "One, two, three, four, five.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-3-02",
+   "unit": "0-3",
+   "sentenceEs": "Hoy es ___.",
+   "answer": "lunes",
+   "choices": [
+    "verano",
+    "enero",
+    "mayo",
+    "lunes"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Hoy es lunes.",
+   "translationEn": "Today is Monday.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-3-03",
+   "unit": "0-3",
+   "sentenceEs": "Es la ___.",
+   "answer": "una",
+   "choices": [
+    "cuatro",
+    "una",
+    "tres",
+    "dos"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Es la una.",
+   "translationEn": "It is one o’clock.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-3-04",
+   "unit": "0-3",
+   "sentenceEs": "___ las tres y media.",
+   "answer": "Son",
+   "choices": [
+    "Son",
+    "Eres",
+    "Es",
+    "Soy"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Son las tres y media.",
+   "translationEn": "It is half past three.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-3-05",
+   "unit": "0-3",
+   "sentenceEs": "El cinco ___ mayo.",
+   "answer": "de",
+   "choices": [
+    "en",
+    "por",
+    "a",
+    "de"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "El cinco de mayo.",
+   "translationEn": "May fifth.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-3-06",
+   "unit": "0-3",
+   "sentenceEs": "Tengo veinte ___.",
+   "answer": "años",
+   "choices": [
+    "gracias",
+    "años",
+    "lunes",
+    "hoy"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Tengo veinte años.",
+   "translationEn": "I am twenty years old.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-3-07",
+   "unit": "0-3",
+   "sentenceEs": "La semana tiene siete ___.",
+   "answer": "días",
+   "choices": [
+    "meses",
+    "días",
+    "horas",
+    "años"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "La semana tiene siete días.",
+   "translationEn": "The week has seven days.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-3-08",
+   "unit": "0-3",
+   "sentenceEs": "Marzo es un ___.",
+   "answer": "mes",
+   "choices": [
+    "mes",
+    "día",
+    "año",
+    "lunes"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Marzo es un mes.",
+   "translationEn": "March is a month.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-3-09",
+   "unit": "0-3",
+   "sentenceEs": "Diciembre es en el ___.",
+   "answer": "invierno",
+   "choices": [
+    "primavera",
+    "hoy",
+    "invierno",
+    "verano"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Diciembre es en el invierno.",
+   "translationEn": "December is in the winter.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-3-10",
+   "unit": "0-3",
+   "sentenceEs": "El sábado y el ___ son el fin de semana.",
+   "answer": "domingo",
+   "choices": [
+    "viernes",
+    "lunes",
+    "domingo",
+    "martes"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "El sábado y el domingo son el fin de semana.",
+   "translationEn": "Saturday and Sunday are the weekend.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-4-01",
+   "unit": "0-4",
+   "sentenceEs": "Yo ___ español.",
+   "answer": "hablo",
+   "choices": [
+    "hablo",
+    "hablan",
+    "hablamos",
+    "hablas"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Yo hablo español.",
+   "translationEn": "I speak Spanish.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-4-02",
+   "unit": "0-4",
+   "sentenceEs": "Tú ___ inglés.",
+   "answer": "hablas",
+   "choices": [
+    "habla",
+    "hablas",
+    "hablo",
+    "hablamos"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Tú hablas inglés.",
+   "translationEn": "You speak English.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-4-03",
+   "unit": "0-4",
+   "sentenceEs": "Ella ___ en México.",
+   "answer": "vive",
+   "choices": [
+    "vivo",
+    "vivimos",
+    "vives",
+    "vive"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Ella vive en México.",
+   "translationEn": "She lives in Mexico.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-4-04",
+   "unit": "0-4",
+   "sentenceEs": "Nosotros ___ aquí.",
+   "answer": "vivimos",
+   "choices": [
+    "vivimos",
+    "vive",
+    "vivo",
+    "viven"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Nosotros vivimos aquí.",
+   "translationEn": "We live here.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-4-05",
+   "unit": "0-4",
+   "sentenceEs": "¿___ vives?",
+   "answer": "Dónde",
+   "choices": [
+    "Dónde",
+    "Qué",
+    "Cuál",
+    "Quién"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "¿Dónde vives?",
+   "translationEn": "Where do you live?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-4-06",
+   "unit": "0-4",
+   "sentenceEs": "¿___ te llamas?",
+   "answer": "Cómo",
+   "choices": [
+    "Quién",
+    "Cuándo",
+    "Dónde",
+    "Cómo"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "¿Cómo te llamas?",
+   "translationEn": "What is your name?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-4-07",
+   "unit": "0-4",
+   "sentenceEs": "Yo no ___ francés.",
+   "answer": "hablo",
+   "choices": [
+    "hablo",
+    "habla",
+    "hablas",
+    "hablan"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Yo no hablo francés.",
+   "translationEn": "I do not speak French.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-4-08",
+   "unit": "0-4",
+   "sentenceEs": "¿Usted ___ español?",
+   "answer": "habla",
+   "choices": [
+    "hablamos",
+    "hablo",
+    "habla",
+    "hablas"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "¿Usted habla español?",
+   "translationEn": "Do you speak Spanish? (formal)",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-4-09",
+   "unit": "0-4",
+   "sentenceEs": "Ellos ___ en la casa.",
+   "answer": "viven",
+   "choices": [
+    "vives",
+    "vivimos",
+    "viven",
+    "vivo"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Ellos viven en la casa.",
+   "translationEn": "They live in the house.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-0-4-10",
+   "unit": "0-4",
+   "sentenceEs": "¿___ tú español?",
+   "answer": "Hablas",
+   "choices": [
+    "Hablo",
+    "Habla",
+    "Hablamos",
+    "Hablas"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "¿Hablas tú español?",
+   "translationEn": "Do you speak Spanish?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-1-01",
+   "unit": "1-1",
+   "sentenceEs": "___ casa es grande.",
+   "answer": "La",
+   "choices": [
+    "La",
+    "Los",
+    "El",
+    "Un"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "La casa es grande.",
+   "translationEn": "The house is big.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-1-02",
+   "unit": "1-1",
+   "sentenceEs": "___ libro es nuevo.",
+   "answer": "El",
+   "choices": [
+    "Una",
+    "El",
+    "Las",
+    "La"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "El libro es nuevo.",
+   "translationEn": "The book is new.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-1-03",
+   "unit": "1-1",
+   "sentenceEs": "Tengo ___ hermana.",
+   "answer": "una",
+   "choices": [
+    "los",
+    "un",
+    "el",
+    "una"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Tengo una hermana.",
+   "translationEn": "I have a sister.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-1-04",
+   "unit": "1-1",
+   "sentenceEs": "___ libros son baratos.",
+   "answer": "Los",
+   "choices": [
+    "La",
+    "El",
+    "Las",
+    "Los"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Los libros son baratos.",
+   "translationEn": "The books are cheap.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-1-05",
+   "unit": "1-1",
+   "sentenceEs": "Voy ___ baño.",
+   "answer": "al",
+   "choices": [
+    "al",
+    "la",
+    "a la",
+    "del"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Voy al baño.",
+   "translationEn": "I am going to the bathroom.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-1-06",
+   "unit": "1-1",
+   "sentenceEs": "La casa ___ abuelo es vieja.",
+   "answer": "del",
+   "choices": [
+    "a",
+    "al",
+    "del",
+    "el"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "La casa del abuelo es vieja.",
+   "translationEn": "The grandfather’s house is old.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-1-07",
+   "unit": "1-1",
+   "sentenceEs": "___ problema es difícil.",
+   "answer": "El",
+   "choices": [
+    "La",
+    "El",
+    "Los",
+    "Una"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "El problema es difícil.",
+   "translationEn": "The problem is difficult.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-1-08",
+   "unit": "1-1",
+   "sentenceEs": "Mi ___ es doctora.",
+   "answer": "madre",
+   "choices": [
+    "hermano",
+    "madre",
+    "padre",
+    "papá"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Mi madre es doctora.",
+   "translationEn": "My mother is a doctor.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-1-09",
+   "unit": "1-1",
+   "sentenceEs": "Quiero un vaso de ___.",
+   "answer": "agua",
+   "choices": [
+    "casa",
+    "libro",
+    "agua",
+    "carro"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Quiero un vaso de agua.",
+   "translationEn": "I want a glass of water.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-1-10",
+   "unit": "1-1",
+   "sentenceEs": "Bebo un ___ por la mañana.",
+   "answer": "café",
+   "choices": [
+    "mesa",
+    "casa",
+    "libro",
+    "café"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Bebo un café por la mañana.",
+   "translationEn": "I drink a coffee in the morning.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-2-01",
+   "unit": "1-2",
+   "sentenceEs": "Yo ___ de Estados Unidos.",
+   "answer": "soy",
+   "choices": [
+    "somos",
+    "es",
+    "soy",
+    "eres"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Yo soy de Estados Unidos.",
+   "translationEn": "I am from the United States.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-2-02",
+   "unit": "1-2",
+   "sentenceEs": "Tú ___ mi amigo.",
+   "answer": "eres",
+   "choices": [
+    "son",
+    "soy",
+    "es",
+    "eres"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Tú eres mi amigo.",
+   "translationEn": "You are my friend.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-2-03",
+   "unit": "1-2",
+   "sentenceEs": "Ella ___ profesora.",
+   "answer": "es",
+   "choices": [
+    "soy",
+    "eres",
+    "es",
+    "somos"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Ella es profesora.",
+   "translationEn": "She is a teacher.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-2-04",
+   "unit": "1-2",
+   "sentenceEs": "Nosotros ___ amigos.",
+   "answer": "somos",
+   "choices": [
+    "soy",
+    "son",
+    "somos",
+    "es"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Nosotros somos amigos.",
+   "translationEn": "We are friends.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-2-05",
+   "unit": "1-2",
+   "sentenceEs": "Ellos ___ de México.",
+   "answer": "son",
+   "choices": [
+    "es",
+    "son",
+    "soy",
+    "somos"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Ellos son de México.",
+   "translationEn": "They are from Mexico.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-2-06",
+   "unit": "1-2",
+   "sentenceEs": "¿De dónde ___ tú?",
+   "answer": "eres",
+   "choices": [
+    "eres",
+    "es",
+    "somos",
+    "soy"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "¿De dónde eres tú?",
+   "translationEn": "Where are you from?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-2-07",
+   "unit": "1-2",
+   "sentenceEs": "Mi hermano ___ ingeniero.",
+   "answer": "es",
+   "choices": [
+    "eres",
+    "es",
+    "soy",
+    "son"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Mi hermano es ingeniero.",
+   "translationEn": "My brother is an engineer.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-2-08",
+   "unit": "1-2",
+   "sentenceEs": "Ustedes ___ muy simpáticos.",
+   "answer": "son",
+   "choices": [
+    "es",
+    "soy",
+    "son",
+    "eres"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Ustedes son muy simpáticos.",
+   "translationEn": "You (all) are very friendly.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-2-09",
+   "unit": "1-2",
+   "sentenceEs": "Hoy ___ lunes.",
+   "answer": "es",
+   "choices": [
+    "soy",
+    "es",
+    "eres",
+    "son"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Hoy es lunes.",
+   "translationEn": "Today is Monday.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-2-10",
+   "unit": "1-2",
+   "sentenceEs": "___ las dos de la tarde.",
+   "answer": "Son",
+   "choices": [
+    "Soy",
+    "Eres",
+    "Son",
+    "Es"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Son las dos de la tarde.",
+   "translationEn": "It is two in the afternoon.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-3-01",
+   "unit": "1-3",
+   "sentenceEs": "Yo ___ en una oficina.",
+   "answer": "trabajo",
+   "choices": [
+    "trabajamos",
+    "trabajas",
+    "trabajo",
+    "trabaja"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Yo trabajo en una oficina.",
+   "translationEn": "I work in an office.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-3-02",
+   "unit": "1-3",
+   "sentenceEs": "Tú ___ tacos.",
+   "answer": "comes",
+   "choices": [
+    "comes",
+    "como",
+    "comemos",
+    "come"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Tú comes tacos.",
+   "translationEn": "You eat tacos.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-3-03",
+   "unit": "1-3",
+   "sentenceEs": "Ella ___ en Houston.",
+   "answer": "vive",
+   "choices": [
+    "vive",
+    "vives",
+    "vivo",
+    "vivimos"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Ella vive en Houston.",
+   "translationEn": "She lives in Houston.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-3-04",
+   "unit": "1-3",
+   "sentenceEs": "Nosotros ___ español.",
+   "answer": "estudiamos",
+   "choices": [
+    "estudian",
+    "estudio",
+    "estudias",
+    "estudiamos"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Nosotros estudiamos español.",
+   "translationEn": "We study Spanish.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-3-05",
+   "unit": "1-3",
+   "sentenceEs": "Yo ___ agua.",
+   "answer": "bebo",
+   "choices": [
+    "bebe",
+    "bebo",
+    "bebemos",
+    "bebes"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Yo bebo agua.",
+   "translationEn": "I drink water.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-3-06",
+   "unit": "1-3",
+   "sentenceEs": "Ellos ___ un libro.",
+   "answer": "leen",
+   "choices": [
+    "lee",
+    "leen",
+    "leo",
+    "lees"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Ellos leen un libro.",
+   "translationEn": "They read a book.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-3-07",
+   "unit": "1-3",
+   "sentenceEs": "¿___ tú café?",
+   "answer": "Bebes",
+   "choices": [
+    "Bebe",
+    "Bebo",
+    "Bebemos",
+    "Bebes"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "¿Bebes tú café?",
+   "translationEn": "Do you drink coffee?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-3-08",
+   "unit": "1-3",
+   "sentenceEs": "Mi madre ___ en casa.",
+   "answer": "trabaja",
+   "choices": [
+    "trabajas",
+    "trabajo",
+    "trabajamos",
+    "trabaja"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Mi madre trabaja en casa.",
+   "translationEn": "My mother works at home.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-3-09",
+   "unit": "1-3",
+   "sentenceEs": "Yo ___ un correo.",
+   "answer": "escribo",
+   "choices": [
+    "escribimos",
+    "escribo",
+    "escribes",
+    "escribe"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Yo escribo un correo.",
+   "translationEn": "I write an email.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-3-10",
+   "unit": "1-3",
+   "sentenceEs": "Nosotros ___ a las ocho.",
+   "answer": "comemos",
+   "choices": [
+    "comes",
+    "comemos",
+    "como",
+    "come"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Nosotros comemos a las ocho.",
+   "translationEn": "We eat at eight.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-4-01",
+   "unit": "1-4",
+   "sentenceEs": "Yo ___ en casa.",
+   "answer": "estoy",
+   "choices": [
+    "estoy",
+    "soy",
+    "eres",
+    "es"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Yo estoy en casa.",
+   "translationEn": "I am at home.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-4-02",
+   "unit": "1-4",
+   "sentenceEs": "¿Dónde ___ tú?",
+   "answer": "estás",
+   "choices": [
+    "somos",
+    "estás",
+    "eres",
+    "es"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "¿Dónde estás tú?",
+   "translationEn": "Where are you?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-4-03",
+   "unit": "1-4",
+   "sentenceEs": "Ella ___ cansada.",
+   "answer": "está",
+   "choices": [
+    "son",
+    "es",
+    "está",
+    "soy"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Ella está cansada.",
+   "translationEn": "She is tired.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-4-04",
+   "unit": "1-4",
+   "sentenceEs": "Nosotros ___ estudiando.",
+   "answer": "estamos",
+   "choices": [
+    "somos",
+    "estás",
+    "están",
+    "estamos"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Nosotros estamos estudiando.",
+   "translationEn": "We are studying.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-4-05",
+   "unit": "1-4",
+   "sentenceEs": "Mi hermano está ___.",
+   "answer": "comiendo",
+   "choices": [
+    "comido",
+    "comer",
+    "comiendo",
+    "come"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Mi hermano está comiendo.",
+   "translationEn": "My brother is eating.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-4-06",
+   "unit": "1-4",
+   "sentenceEs": "Estoy ___ español.",
+   "answer": "estudiando",
+   "choices": [
+    "estudiar",
+    "estudia",
+    "estudiando",
+    "estudio"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Estoy estudiando español.",
+   "translationEn": "I am studying Spanish.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-4-07",
+   "unit": "1-4",
+   "sentenceEs": "El banco ___ cerca de aquí.",
+   "answer": "está",
+   "choices": [
+    "soy",
+    "estoy",
+    "está",
+    "es"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "El banco está cerca de aquí.",
+   "translationEn": "The bank is near here.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-4-08",
+   "unit": "1-4",
+   "sentenceEs": "Ellos ___ en la oficina.",
+   "answer": "están",
+   "choices": [
+    "son",
+    "estoy",
+    "están",
+    "es"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Ellos están en la oficina.",
+   "translationEn": "They are in the office.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-4-09",
+   "unit": "1-4",
+   "sentenceEs": "¿Cómo ___ usted?",
+   "answer": "está",
+   "choices": [
+    "estoy",
+    "está",
+    "estás",
+    "son"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "¿Cómo está usted?",
+   "translationEn": "How are you? (formal)",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-4-10",
+   "unit": "1-4",
+   "sentenceEs": "Hoy no ___ trabajando.",
+   "answer": "estoy",
+   "choices": [
+    "soy",
+    "estoy",
+    "somos",
+    "es"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Hoy no estoy trabajando.",
+   "translationEn": "Today I am not working.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-5-01",
+   "unit": "1-5",
+   "sentenceEs": "La casa es ___.",
+   "answer": "blanca",
+   "choices": [
+    "blancos",
+    "blancas",
+    "blanco",
+    "blanca"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "La casa es blanca.",
+   "translationEn": "The house is white.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-5-02",
+   "unit": "1-5",
+   "sentenceEs": "El carro es ___.",
+   "answer": "rojo",
+   "choices": [
+    "rojas",
+    "rojo",
+    "roja",
+    "rojos"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "El carro es rojo.",
+   "translationEn": "The car is red.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-5-03",
+   "unit": "1-5",
+   "sentenceEs": "Mis hermanas son ___.",
+   "answer": "altas",
+   "choices": [
+    "altas",
+    "altos",
+    "alta",
+    "alto"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Mis hermanas son altas.",
+   "translationEn": "My sisters are tall.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-5-04",
+   "unit": "1-5",
+   "sentenceEs": "Tengo ___ libros.",
+   "answer": "muchos",
+   "choices": [
+    "mucha",
+    "muchos",
+    "mucho",
+    "muchas"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Tengo muchos libros.",
+   "translationEn": "I have many books.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-5-05",
+   "unit": "1-5",
+   "sentenceEs": "___ casa es mía.",
+   "answer": "Esta",
+   "choices": [
+    "Estos",
+    "Esta",
+    "Estas",
+    "Este"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Esta casa es mía.",
+   "translationEn": "This house is mine.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-5-06",
+   "unit": "1-5",
+   "sentenceEs": "___ libro es interesante.",
+   "answer": "Ese",
+   "choices": [
+    "Esos",
+    "Esas",
+    "Esa",
+    "Ese"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Ese libro es interesante.",
+   "translationEn": "That book is interesting.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-5-07",
+   "unit": "1-5",
+   "sentenceEs": "Nuestra ___ es pequeña.",
+   "answer": "casa",
+   "choices": [
+    "casa",
+    "carro",
+    "perro",
+    "libro"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Nuestra casa es pequeña.",
+   "translationEn": "Our house is small.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-5-08",
+   "unit": "1-5",
+   "sentenceEs": "Mi madre es muy ___.",
+   "answer": "simpática",
+   "choices": [
+    "simpático",
+    "simpáticas",
+    "simpática",
+    "simpáticos"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Mi madre es muy simpática.",
+   "translationEn": "My mother is very friendly.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-5-09",
+   "unit": "1-5",
+   "sentenceEs": "Los zapatos son ___.",
+   "answer": "caros",
+   "choices": [
+    "caras",
+    "cara",
+    "caros",
+    "caro"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Los zapatos son caros.",
+   "translationEn": "The shoes are expensive.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-5-10",
+   "unit": "1-5",
+   "sentenceEs": "¿___ es esto?",
+   "answer": "Qué",
+   "choices": [
+    "Cuándo",
+    "Qué",
+    "Dónde",
+    "Quién"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "¿Qué es esto?",
+   "translationEn": "What is this?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-6-01",
+   "unit": "1-6",
+   "sentenceEs": "Yo ___ dos hermanos.",
+   "answer": "tengo",
+   "choices": [
+    "tienes",
+    "tengo",
+    "tenemos",
+    "tiene"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Yo tengo dos hermanos.",
+   "translationEn": "I have two brothers.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-6-02",
+   "unit": "1-6",
+   "sentenceEs": "Tú ___ hambre.",
+   "answer": "tienes",
+   "choices": [
+    "tengo",
+    "tenemos",
+    "tienes",
+    "tiene"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Tú tienes hambre.",
+   "translationEn": "You are hungry.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-6-03",
+   "unit": "1-6",
+   "sentenceEs": "Nosotros ___ a la playa.",
+   "answer": "vamos",
+   "choices": [
+    "vas",
+    "van",
+    "voy",
+    "vamos"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Nosotros vamos a la playa.",
+   "translationEn": "We are going to the beach.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-6-04",
+   "unit": "1-6",
+   "sentenceEs": "Yo ___ ayudarte.",
+   "answer": "puedo",
+   "choices": [
+    "puedes",
+    "puedo",
+    "puede",
+    "podemos"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Yo puedo ayudarte.",
+   "translationEn": "I can help you.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-6-05",
+   "unit": "1-6",
+   "sentenceEs": "¿___ tú ayudarme?",
+   "answer": "Puedes",
+   "choices": [
+    "Puedes",
+    "Puede",
+    "Puedo",
+    "Podemos"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "¿Puedes tú ayudarme?",
+   "translationEn": "Can you help me?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-6-06",
+   "unit": "1-6",
+   "sentenceEs": "Ella ___ treinta años.",
+   "answer": "tiene",
+   "choices": [
+    "tienen",
+    "tengo",
+    "tienes",
+    "tiene"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Ella tiene treinta años.",
+   "translationEn": "She is thirty years old.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-6-07",
+   "unit": "1-6",
+   "sentenceEs": "Voy ___ estudiar.",
+   "answer": "a",
+   "choices": [
+    "por",
+    "a",
+    "de",
+    "en"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Voy a estudiar.",
+   "translationEn": "I am going to study.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-6-08",
+   "unit": "1-6",
+   "sentenceEs": "Tengo ___ trabajar hoy.",
+   "answer": "que",
+   "choices": [
+    "a",
+    "que",
+    "de",
+    "por"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Tengo que trabajar hoy.",
+   "translationEn": "I have to work today.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-6-09",
+   "unit": "1-6",
+   "sentenceEs": "¿___ cuesta esto?",
+   "answer": "Cuánto",
+   "choices": [
+    "Cuánto",
+    "Cuántos",
+    "Quién",
+    "Cuándo"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "¿Cuánto cuesta esto?",
+   "translationEn": "How much does this cost?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-1-6-10",
+   "unit": "1-6",
+   "sentenceEs": "La ___, por favor.",
+   "answer": "cuenta",
+   "choices": [
+    "hambre",
+    "hola",
+    "cuenta",
+    "gracias"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "La cuenta, por favor.",
+   "translationEn": "The check, please.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-1-01",
+   "unit": "2-1",
+   "sentenceEs": "Compro el libro. ___ compro.",
+   "answer": "Lo",
+   "choices": [
+    "La",
+    "Los",
+    "Lo",
+    "Las"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Compro el libro. Lo compro.",
+   "translationEn": "I buy the book. I buy it.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-1-02",
+   "unit": "2-1",
+   "sentenceEs": "Veo a María. ___ veo.",
+   "answer": "La",
+   "choices": [
+    "Las",
+    "La",
+    "Lo",
+    "Los"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Veo a María. La veo.",
+   "translationEn": "I see María. I see her.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-1-03",
+   "unit": "2-1",
+   "sentenceEs": "Tengo los boletos. ___ tengo aquí.",
+   "answer": "Los",
+   "choices": [
+    "Los",
+    "Las",
+    "Lo",
+    "La"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Tengo los boletos. Los tengo aquí.",
+   "translationEn": "I have the tickets. I have them here.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-1-04",
+   "unit": "2-1",
+   "sentenceEs": "Ella ___ llama todos los días.",
+   "answer": "me",
+   "choices": [
+    "me",
+    "mí",
+    "mi",
+    "yo"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Ella me llama todos los días.",
+   "translationEn": "She calls me every day.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-1-05",
+   "unit": "2-1",
+   "sentenceEs": "Este regalo es para ___.",
+   "answer": "ti",
+   "choices": [
+    "te",
+    "ti",
+    "tu",
+    "tú"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Este regalo es para ti.",
+   "translationEn": "This gift is for you.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-1-06",
+   "unit": "2-1",
+   "sentenceEs": "¿Quieres ir ___?",
+   "answer": "conmigo",
+   "choices": [
+    "con yo",
+    "con mí",
+    "con me",
+    "conmigo"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "¿Quieres ir conmigo?",
+   "translationEn": "Do you want to go with me?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-1-07",
+   "unit": "2-1",
+   "sentenceEs": "Te doy el libro: te ___ doy.",
+   "answer": "lo",
+   "choices": [
+    "lo",
+    "se",
+    "le",
+    "la"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Te doy el libro: te lo doy.",
+   "translationEn": "I give you the book: I give it to you.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-1-08",
+   "unit": "2-1",
+   "sentenceEs": "Le doy el regalo. Se ___ doy.",
+   "answer": "lo",
+   "choices": [
+    "me",
+    "lo",
+    "te",
+    "la"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Le doy el regalo. Se lo doy.",
+   "translationEn": "I give him the gift. I give it to him.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-1-09",
+   "unit": "2-1",
+   "sentenceEs": "Quiero ver a mis padres. Quiero ___ hoy.",
+   "answer": "verlos",
+   "choices": [
+    "verlos",
+    "verles",
+    "verla",
+    "verlo"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Quiero ver a mis padres. Quiero verlos hoy.",
+   "translationEn": "I want to see my parents. I want to see them today.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-1-10",
+   "unit": "2-1",
+   "sentenceEs": "¿Conoces a Pedro? No ___ conozco.",
+   "answer": "lo",
+   "choices": [
+    "le",
+    "lo",
+    "la",
+    "los"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "¿Conoces a Pedro? No lo conozco.",
+   "translationEn": "Do you know Pedro? I do not know him.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-2-01",
+   "unit": "2-2",
+   "sentenceEs": "Me ___ el café.",
+   "answer": "gusta",
+   "choices": [
+    "gusta",
+    "gustas",
+    "gustan",
+    "gusto"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Me gusta el café.",
+   "translationEn": "I like coffee.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-2-02",
+   "unit": "2-2",
+   "sentenceEs": "Me ___ los tacos.",
+   "answer": "gustan",
+   "choices": [
+    "gusta",
+    "gusto",
+    "gustas",
+    "gustan"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Me gustan los tacos.",
+   "translationEn": "I like tacos.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-2-03",
+   "unit": "2-2",
+   "sentenceEs": "¿Te gusta ___?",
+   "answer": "bailar",
+   "choices": [
+    "baila",
+    "bailar",
+    "bailas",
+    "bailo"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "¿Te gusta bailar?",
+   "translationEn": "Do you like to dance?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-2-04",
+   "unit": "2-2",
+   "sentenceEs": "A ella le ___ la música.",
+   "answer": "gusta",
+   "choices": [
+    "gustas",
+    "gusta",
+    "gusto",
+    "gustan"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "A ella le gusta la música.",
+   "translationEn": "She likes music.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-2-05",
+   "unit": "2-2",
+   "sentenceEs": "Nos ___ viajar.",
+   "answer": "encanta",
+   "choices": [
+    "encantan",
+    "encanta",
+    "encanto",
+    "encantamos"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Nos encanta viajar.",
+   "translationEn": "We love to travel.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-2-06",
+   "unit": "2-2",
+   "sentenceEs": "A mí ___ gusta el té.",
+   "answer": "me",
+   "choices": [
+    "te",
+    "me",
+    "le",
+    "nos"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "A mí me gusta el té.",
+   "translationEn": "I like tea.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-2-07",
+   "unit": "2-2",
+   "sentenceEs": "¿A ti ___ gustan las películas?",
+   "answer": "te",
+   "choices": [
+    "me",
+    "nos",
+    "le",
+    "te"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "¿A ti te gustan las películas?",
+   "translationEn": "Do you like movies?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-2-08",
+   "unit": "2-2",
+   "sentenceEs": "Me ___ la cabeza.",
+   "answer": "duele",
+   "choices": [
+    "duelo",
+    "duele",
+    "dolemos",
+    "duelen"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Me duele la cabeza.",
+   "translationEn": "My head hurts.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-2-09",
+   "unit": "2-2",
+   "sentenceEs": "A mis padres ___ gusta cocinar.",
+   "answer": "les",
+   "choices": [
+    "nos",
+    "me",
+    "les",
+    "le"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "A mis padres les gusta cocinar.",
+   "translationEn": "My parents like to cook.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-2-10",
+   "unit": "2-2",
+   "sentenceEs": "No me gusta ___ frío.",
+   "answer": "el",
+   "choices": [
+    "la",
+    "los",
+    "las",
+    "el"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "No me gusta el frío.",
+   "translationEn": "I do not like the cold.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-3-01",
+   "unit": "2-3",
+   "sentenceEs": "Yo ___ la tarea.",
+   "answer": "hago",
+   "choices": [
+    "hace",
+    "hacemos",
+    "haces",
+    "hago"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Yo hago la tarea.",
+   "translationEn": "I do the homework.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-3-02",
+   "unit": "2-3",
+   "sentenceEs": "Yo ___ a las ocho.",
+   "answer": "salgo",
+   "choices": [
+    "sale",
+    "salimos",
+    "sales",
+    "salgo"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Yo salgo a las ocho.",
+   "translationEn": "I leave at eight.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-3-03",
+   "unit": "2-3",
+   "sentenceEs": "Yo ___ un café.",
+   "answer": "quiero",
+   "choices": [
+    "quiere",
+    "quiero",
+    "queremos",
+    "quieres"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Yo quiero un café.",
+   "translationEn": "I want a coffee.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-3-04",
+   "unit": "2-3",
+   "sentenceEs": "Tú ___ venir hoy.",
+   "answer": "puedes",
+   "choices": [
+    "puede",
+    "puedo",
+    "podemos",
+    "puedes"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Tú puedes venir hoy.",
+   "translationEn": "You can come today.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-3-05",
+   "unit": "2-3",
+   "sentenceEs": "Ella ___ el té.",
+   "answer": "prefiere",
+   "choices": [
+    "prefiere",
+    "prefiero",
+    "preferimos",
+    "prefieres"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Ella prefiere el té.",
+   "translationEn": "She prefers tea.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-3-06",
+   "unit": "2-3",
+   "sentenceEs": "Nosotros ___ a las diez.",
+   "answer": "dormimos",
+   "choices": [
+    "duermo",
+    "duermes",
+    "duermen",
+    "dormimos"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Nosotros dormimos a las diez.",
+   "translationEn": "We sleep at ten.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-3-07",
+   "unit": "2-3",
+   "sentenceEs": "Ellos ___ pizza.",
+   "answer": "quieren",
+   "choices": [
+    "queremos",
+    "quieren",
+    "quieres",
+    "quiero"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Ellos quieren pizza.",
+   "translationEn": "They want pizza.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-3-08",
+   "unit": "2-3",
+   "sentenceEs": "Yo ___ las llaves en la mesa.",
+   "answer": "pongo",
+   "choices": [
+    "ponemos",
+    "pongo",
+    "pone",
+    "pones"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Yo pongo las llaves en la mesa.",
+   "translationEn": "I put the keys on the table.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-3-09",
+   "unit": "2-3",
+   "sentenceEs": "Yo ___ que es buena idea.",
+   "answer": "pienso",
+   "choices": [
+    "pienso",
+    "piensas",
+    "pensamos",
+    "piensa"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Yo pienso que es buena idea.",
+   "translationEn": "I think it is a good idea.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-3-10",
+   "unit": "2-3",
+   "sentenceEs": "¿Qué ___ tú?",
+   "answer": "quieres",
+   "choices": [
+    "quieres",
+    "quiero",
+    "queremos",
+    "quiere"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "¿Qué quieres tú?",
+   "translationEn": "What do you want?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-4-01",
+   "unit": "2-4",
+   "sentenceEs": "Yo ___ nadar.",
+   "answer": "sé",
+   "choices": [
+    "sé",
+    "conozco",
+    "conoces",
+    "sabes"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Yo sé nadar.",
+   "translationEn": "I know how to swim.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-4-02",
+   "unit": "2-4",
+   "sentenceEs": "¿___ tú a Juan?",
+   "answer": "Conoces",
+   "choices": [
+    "Sabes",
+    "Conozco",
+    "Conoces",
+    "Sabe"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "¿Conoces tú a Juan?",
+   "translationEn": "Do you know Juan?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-4-03",
+   "unit": "2-4",
+   "sentenceEs": "Yo ___ la ciudad.",
+   "answer": "conozco",
+   "choices": [
+    "sé",
+    "conozco",
+    "sabes",
+    "conoces"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Yo conozco la ciudad.",
+   "translationEn": "I know the city.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-4-04",
+   "unit": "2-4",
+   "sentenceEs": "¿___ qué hora es?",
+   "answer": "Sabes",
+   "choices": [
+    "Sabes",
+    "Sé",
+    "Conoces",
+    "Conozco"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "¿Sabes qué hora es?",
+   "translationEn": "Do you know what time it is?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-4-05",
+   "unit": "2-4",
+   "sentenceEs": "Ella ___ cocinar muy bien.",
+   "answer": "sabe",
+   "choices": [
+    "conozco",
+    "conoce",
+    "sé",
+    "sabe"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Ella sabe cocinar muy bien.",
+   "translationEn": "She knows how to cook very well.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-4-06",
+   "unit": "2-4",
+   "sentenceEs": "Nosotros ___ el restaurante.",
+   "answer": "conocemos",
+   "choices": [
+    "conocemos",
+    "sé",
+    "conozco",
+    "sabemos"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Nosotros conocemos el restaurante.",
+   "translationEn": "We know the restaurant.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-4-07",
+   "unit": "2-4",
+   "sentenceEs": "No ___.",
+   "answer": "sé",
+   "choices": [
+    "soy",
+    "sé",
+    "conozco",
+    "sabo"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "No sé.",
+   "translationEn": "I do not know.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-4-08",
+   "unit": "2-4",
+   "sentenceEs": "Conozco ___ tu hermana.",
+   "answer": "a",
+   "choices": [
+    "de",
+    "a",
+    "por",
+    "en"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Conozco a tu hermana.",
+   "translationEn": "I know your sister.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-4-09",
+   "unit": "2-4",
+   "sentenceEs": "¿Ustedes ___ hablar inglés?",
+   "answer": "saben",
+   "choices": [
+    "saben",
+    "conocen",
+    "conozco",
+    "sé"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "¿Ustedes saben hablar inglés?",
+   "translationEn": "Do you (all) know how to speak English?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-4-10",
+   "unit": "2-4",
+   "sentenceEs": "Ellos ___ a mi familia.",
+   "answer": "conocen",
+   "choices": [
+    "conocen",
+    "conozco",
+    "sabemos",
+    "saben"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Ellos conocen a mi familia.",
+   "translationEn": "They know my family.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-5-01",
+   "unit": "2-5",
+   "sentenceEs": "Ayer yo ___ tacos.",
+   "answer": "comí",
+   "choices": [
+    "comimos",
+    "como",
+    "comí",
+    "comió"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Ayer yo comí tacos.",
+   "translationEn": "Yesterday I ate tacos.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-5-02",
+   "unit": "2-5",
+   "sentenceEs": "Ayer ella ___ con Ana.",
+   "answer": "habló",
+   "choices": [
+    "hablamos",
+    "habló",
+    "hablé",
+    "hablaste"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Ayer ella habló con Ana.",
+   "translationEn": "Yesterday she spoke with Ana.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-5-03",
+   "unit": "2-5",
+   "sentenceEs": "Anoche nosotros ___ al cine.",
+   "answer": "fuimos",
+   "choices": [
+    "fui",
+    "fue",
+    "fueron",
+    "fuimos"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Anoche nosotros fuimos al cine.",
+   "translationEn": "Last night we went to the movies.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-5-04",
+   "unit": "2-5",
+   "sentenceEs": "Ayer yo ___ un examen.",
+   "answer": "tuve",
+   "choices": [
+    "tuve",
+    "tuvimos",
+    "tuviste",
+    "tuvo"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Ayer yo tuve un examen.",
+   "translationEn": "Yesterday I had a test.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-5-05",
+   "unit": "2-5",
+   "sentenceEs": "¿Qué ___ tú ayer?",
+   "answer": "hiciste",
+   "choices": [
+    "hiciste",
+    "hice",
+    "hizo",
+    "hicimos"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "¿Qué hiciste tú ayer?",
+   "translationEn": "What did you do yesterday?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-5-06",
+   "unit": "2-5",
+   "sentenceEs": "Yo ___ mis llaves.",
+   "answer": "busqué",
+   "choices": [
+    "busqué",
+    "buscó",
+    "buscaste",
+    "busco"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Yo busqué mis llaves.",
+   "translationEn": "I looked for my keys.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-5-07",
+   "unit": "2-5",
+   "sentenceEs": "Ellos ___ en Chicago el año pasado.",
+   "answer": "vivieron",
+   "choices": [
+    "vivimos",
+    "vivieron",
+    "vivió",
+    "viví"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Ellos vivieron en Chicago el año pasado.",
+   "translationEn": "They lived in Chicago last year.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-5-08",
+   "unit": "2-5",
+   "sentenceEs": "La semana pasada ella ___ en casa.",
+   "answer": "estuvo",
+   "choices": [
+    "estuve",
+    "estuvo",
+    "estuvimos",
+    "estuviste"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "La semana pasada ella estuvo en casa.",
+   "translationEn": "Last week she was at home.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-5-09",
+   "unit": "2-5",
+   "sentenceEs": "Ayer yo ___ a las seis.",
+   "answer": "salí",
+   "choices": [
+    "salgo",
+    "salí",
+    "salió",
+    "salimos"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Ayer yo salí a las seis.",
+   "translationEn": "Yesterday I left at six.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-5-10",
+   "unit": "2-5",
+   "sentenceEs": "¿Cuándo ___ ustedes a México?",
+   "answer": "fueron",
+   "choices": [
+    "fuimos",
+    "fue",
+    "fueron",
+    "fuiste"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "¿Cuándo fueron ustedes a México?",
+   "translationEn": "When did you (all) go to Mexico?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-6-01",
+   "unit": "2-6",
+   "sentenceEs": "Yo ___ levanto a las seis.",
+   "answer": "me",
+   "choices": [
+    "te",
+    "nos",
+    "me",
+    "se"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Yo me levanto a las seis.",
+   "translationEn": "I get up at six.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-6-02",
+   "unit": "2-6",
+   "sentenceEs": "Ella ___ ducha por la mañana.",
+   "answer": "se",
+   "choices": [
+    "te",
+    "nos",
+    "me",
+    "se"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Ella se ducha por la mañana.",
+   "translationEn": "She showers in the morning.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-6-03",
+   "unit": "2-6",
+   "sentenceEs": "Nosotros ___ despertamos temprano.",
+   "answer": "nos",
+   "choices": [
+    "te",
+    "nos",
+    "me",
+    "se"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Nosotros nos despertamos temprano.",
+   "translationEn": "We wake up early.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-6-04",
+   "unit": "2-6",
+   "sentenceEs": "¿A qué hora ___ acuestas?",
+   "answer": "te",
+   "choices": [
+    "te",
+    "me",
+    "se",
+    "nos"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "¿A qué hora te acuestas?",
+   "translationEn": "What time do you go to bed?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-6-05",
+   "unit": "2-6",
+   "sentenceEs": "Me ___ a las siete.",
+   "answer": "levanto",
+   "choices": [
+    "levanta",
+    "levanto",
+    "levantamos",
+    "levantas"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Me levanto a las siete.",
+   "translationEn": "I get up at seven.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-6-06",
+   "unit": "2-6",
+   "sentenceEs": "Ellos se ___ tarde.",
+   "answer": "acuestan",
+   "choices": [
+    "acuesta",
+    "acuesto",
+    "acuestan",
+    "acuestas"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Ellos se acuestan tarde.",
+   "translationEn": "They go to bed late.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-6-07",
+   "unit": "2-6",
+   "sentenceEs": "Voy a ___.",
+   "answer": "levantarme",
+   "choices": [
+    "levantas",
+    "levantarme",
+    "levanto",
+    "levantarse"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Voy a levantarme.",
+   "translationEn": "I am going to get up.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-6-08",
+   "unit": "2-6",
+   "sentenceEs": "Ella se ___ rápido.",
+   "answer": "viste",
+   "choices": [
+    "vistes",
+    "vestimos",
+    "visto",
+    "viste"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Ella se viste rápido.",
+   "translationEn": "She gets dressed quickly.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-6-09",
+   "unit": "2-6",
+   "sentenceEs": "¿Cómo ___ llamas?",
+   "answer": "te",
+   "choices": [
+    "me",
+    "nos",
+    "se",
+    "te"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "¿Cómo te llamas?",
+   "translationEn": "What is your name?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-2-6-10",
+   "unit": "2-6",
+   "sentenceEs": "Nos ___ mucho.",
+   "answer": "ayudamos",
+   "choices": [
+    "ayudas",
+    "ayudamos",
+    "ayudo",
+    "ayudan"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Nos ayudamos mucho.",
+   "translationEn": "We help each other a lot.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-1-01",
+   "unit": "3-1",
+   "sentenceEs": "Cuando yo ___ niño, vivía en Texas.",
+   "answer": "era",
+   "choices": [
+    "eres",
+    "era",
+    "soy",
+    "fui"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Cuando yo era niño, vivía en Texas.",
+   "translationEn": "When I was a kid, I lived in Texas.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-1-02",
+   "unit": "3-1",
+   "sentenceEs": "Nosotros ___ tacos los domingos.",
+   "answer": "comíamos",
+   "choices": [
+    "comimos",
+    "comemos",
+    "comían",
+    "comíamos"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Nosotros comíamos tacos los domingos.",
+   "translationEn": "We used to eat tacos on Sundays.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-1-03",
+   "unit": "3-1",
+   "sentenceEs": "Ella ___ cuando llamaste.",
+   "answer": "leía",
+   "choices": [
+    "lee",
+    "leí",
+    "leía",
+    "leyó"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Ella leía cuando llamaste.",
+   "translationEn": "She was reading when you called.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-1-04",
+   "unit": "3-1",
+   "sentenceEs": "___ las ocho de la noche.",
+   "answer": "Eran",
+   "choices": [
+    "Era",
+    "Fueron",
+    "Eran",
+    "Son"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Eran las ocho de la noche.",
+   "translationEn": "It was eight at night.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-1-05",
+   "unit": "3-1",
+   "sentenceEs": "Yo ___ cansado.",
+   "answer": "estaba",
+   "choices": [
+    "estabas",
+    "estuve",
+    "estoy",
+    "estaba"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Yo estaba cansado.",
+   "translationEn": "I was tired.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-1-06",
+   "unit": "3-1",
+   "sentenceEs": "Mis abuelos ___ en un pueblo.",
+   "answer": "vivían",
+   "choices": [
+    "vivían",
+    "vivieron",
+    "vivía",
+    "viven"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Mis abuelos vivían en un pueblo.",
+   "translationEn": "My grandparents lived in a town.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-1-07",
+   "unit": "3-1",
+   "sentenceEs": "Antes yo ___ al cine cada semana.",
+   "answer": "iba",
+   "choices": [
+    "ibas",
+    "iba",
+    "fui",
+    "voy"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Antes yo iba al cine cada semana.",
+   "translationEn": "I used to go to the movies every week.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-1-08",
+   "unit": "3-1",
+   "sentenceEs": "___ mucha gente en la fiesta.",
+   "answer": "Había",
+   "choices": [
+    "Había",
+    "Hay",
+    "Habían",
+    "Haya"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Había mucha gente en la fiesta.",
+   "translationEn": "There were many people at the party.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-1-09",
+   "unit": "3-1",
+   "sentenceEs": "Tú ___ muy pequeño.",
+   "answer": "eras",
+   "choices": [
+    "fuiste",
+    "eres",
+    "eras",
+    "era"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Tú eras muy pequeño.",
+   "translationEn": "You were very little.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-1-10",
+   "unit": "3-1",
+   "sentenceEs": "Mientras ella ___, yo cocinaba.",
+   "answer": "estudiaba",
+   "choices": [
+    "estudió",
+    "estudia",
+    "estudiaban",
+    "estudiaba"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Mientras ella estudiaba, yo cocinaba.",
+   "translationEn": "While she studied, I cooked.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-2-01",
+   "unit": "3-2",
+   "sentenceEs": "Gracias ___ tu ayuda.",
+   "answer": "por",
+   "choices": [
+    "de",
+    "para",
+    "con",
+    "por"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Gracias por tu ayuda.",
+   "translationEn": "Thanks for your help.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-2-02",
+   "unit": "3-2",
+   "sentenceEs": "Este regalo es ___ ti.",
+   "answer": "para",
+   "choices": [
+    "en",
+    "de",
+    "para",
+    "por"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Este regalo es para ti.",
+   "translationEn": "This gift is for you.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-2-03",
+   "unit": "3-2",
+   "sentenceEs": "Estudio ___ ser médico.",
+   "answer": "para",
+   "choices": [
+    "en",
+    "para",
+    "de",
+    "por"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Estudio para ser médico.",
+   "translationEn": "I study to be a doctor.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-2-04",
+   "unit": "3-2",
+   "sentenceEs": "Pagué diez dólares ___ el libro.",
+   "answer": "por",
+   "choices": [
+    "por",
+    "para",
+    "de",
+    "hacia"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Pagué diez dólares por el libro.",
+   "translationEn": "I paid ten dollars for the book.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-2-05",
+   "unit": "3-2",
+   "sentenceEs": "La tarea es ___ el lunes.",
+   "answer": "para",
+   "choices": [
+    "para",
+    "de",
+    "en",
+    "por"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "La tarea es para el lunes.",
+   "translationEn": "The homework is for Monday.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-2-06",
+   "unit": "3-2",
+   "sentenceEs": "___ ejemplo, el pan.",
+   "answer": "Por",
+   "choices": [
+    "En",
+    "Para",
+    "De",
+    "Por"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Por ejemplo, el pan.",
+   "translationEn": "For example, bread.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-2-07",
+   "unit": "3-2",
+   "sentenceEs": "Estudié ___ tres horas.",
+   "answer": "por",
+   "choices": [
+    "por",
+    "de",
+    "para",
+    "a"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Estudié por tres horas.",
+   "translationEn": "I studied for three hours.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-2-08",
+   "unit": "3-2",
+   "sentenceEs": "No fui ___ la lluvia.",
+   "answer": "por",
+   "choices": [
+    "para",
+    "hacia",
+    "de",
+    "por"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "No fui por la lluvia.",
+   "translationEn": "I did not go because of the rain.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-2-09",
+   "unit": "3-2",
+   "sentenceEs": "Este libro es ___.",
+   "answer": "mío",
+   "choices": [
+    "yo",
+    "mi",
+    "mío",
+    "me"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Este libro es mío.",
+   "translationEn": "This book is mine.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-2-10",
+   "unit": "3-2",
+   "sentenceEs": "Un amigo ___ vive aquí.",
+   "answer": "mío",
+   "choices": [
+    "mi",
+    "mío",
+    "mis",
+    "me"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Un amigo mío vive aquí.",
+   "translationEn": "A friend of mine lives here.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-3-01",
+   "unit": "3-3",
+   "sentenceEs": "México es ___ grande que Guatemala.",
+   "answer": "más",
+   "choices": [
+    "tanto",
+    "tan",
+    "mucho",
+    "más"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "México es más grande que Guatemala.",
+   "translationEn": "Mexico is bigger than Guatemala.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-3-02",
+   "unit": "3-3",
+   "sentenceEs": "Soy tan alto ___ mi hermano.",
+   "answer": "como",
+   "choices": [
+    "de",
+    "a",
+    "como",
+    "que"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Soy tan alto como mi hermano.",
+   "translationEn": "I am as tall as my brother.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-3-03",
+   "unit": "3-3",
+   "sentenceEs": "Este libro es ___ caro que ese.",
+   "answer": "menos",
+   "choices": [
+    "menos",
+    "tan",
+    "tanto",
+    "mucho"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Este libro es menos caro que ese.",
+   "translationEn": "This book is less expensive than that one.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-3-04",
+   "unit": "3-3",
+   "sentenceEs": "Tengo ___ libros como tú.",
+   "answer": "tantos",
+   "choices": [
+    "tanto",
+    "tan",
+    "tanta",
+    "tantos"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Tengo tantos libros como tú.",
+   "translationEn": "I have as many books as you.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-3-05",
+   "unit": "3-3",
+   "sentenceEs": "Esta pizza es ___ que la otra.",
+   "answer": "mejor",
+   "choices": [
+    "bueno",
+    "buena",
+    "mejor",
+    "más bueno"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Esta pizza es mejor que la otra.",
+   "translationEn": "This pizza is better than the other one.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-3-06",
+   "unit": "3-3",
+   "sentenceEs": "La película de hoy es ___ que la de ayer.",
+   "answer": "peor",
+   "choices": [
+    "malos",
+    "mal",
+    "más peor",
+    "peor"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "La película de hoy es peor que la de ayer.",
+   "translationEn": "Today’s movie is worse than yesterday’s.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-3-07",
+   "unit": "3-3",
+   "sentenceEs": "Él es el ___ estudiante de la clase.",
+   "answer": "mejor",
+   "choices": [
+    "bien",
+    "buen",
+    "mejor",
+    "más bueno"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Él es el mejor estudiante de la clase.",
+   "translationEn": "He is the best student in the class.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-3-08",
+   "unit": "3-3",
+   "sentenceEs": "Ella es ___ inteligente como tú.",
+   "answer": "tan",
+   "choices": [
+    "mucho",
+    "más",
+    "tan",
+    "tanto"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Ella es tan inteligente como tú.",
+   "translationEn": "She is as intelligent as you.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-3-09",
+   "unit": "3-3",
+   "sentenceEs": "Hay ___ gente aquí como allá.",
+   "answer": "tanta",
+   "choices": [
+    "tantas",
+    "tanto",
+    "tan",
+    "tanta"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Hay tanta gente aquí como allá.",
+   "translationEn": "There are as many people here as there.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-3-10",
+   "unit": "3-3",
+   "sentenceEs": "Madrid es ___ pequeña que Ciudad de México.",
+   "answer": "más",
+   "choices": [
+    "tan",
+    "más",
+    "tanto",
+    "como"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Madrid es más pequeña que Ciudad de México.",
+   "translationEn": "Madrid is smaller than Mexico City.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-4-01",
+   "unit": "3-4",
+   "sentenceEs": "No quiero ___.",
+   "answer": "nada",
+   "choices": [
+    "siempre",
+    "algo",
+    "nadie",
+    "nada"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "No quiero nada.",
+   "translationEn": "I do not want anything.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-4-02",
+   "unit": "3-4",
+   "sentenceEs": "No hay ___ aquí.",
+   "answer": "nadie",
+   "choices": [
+    "algo",
+    "alguien",
+    "nadie",
+    "siempre"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "No hay nadie aquí.",
+   "translationEn": "There is nobody here.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-4-03",
+   "unit": "3-4",
+   "sentenceEs": "___ como carne.",
+   "answer": "Nunca",
+   "choices": [
+    "Nunca",
+    "Nada",
+    "Ninguno",
+    "Nadie"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Nunca como carne.",
+   "translationEn": "I never eat meat.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-4-04",
+   "unit": "3-4",
+   "sentenceEs": "¿Quieres ___ de beber?",
+   "answer": "algo",
+   "choices": [
+    "nadie",
+    "nada",
+    "nunca",
+    "algo"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "¿Quieres algo de beber?",
+   "translationEn": "Do you want something to drink?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-4-05",
+   "unit": "3-4",
+   "sentenceEs": "¿Conoces a ___ famoso?",
+   "answer": "alguien",
+   "choices": [
+    "siempre",
+    "alguien",
+    "nunca",
+    "algo"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "¿Conoces a alguien famoso?",
+   "translationEn": "Do you know someone famous?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-4-06",
+   "unit": "3-4",
+   "sentenceEs": "No tengo ___ problema.",
+   "answer": "ningún",
+   "choices": [
+    "nadie",
+    "ninguna",
+    "nada",
+    "ningún"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "No tengo ningún problema.",
+   "translationEn": "I do not have any problem.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-4-07",
+   "unit": "3-4",
+   "sentenceEs": "___ vino a la fiesta.",
+   "answer": "Nadie",
+   "choices": [
+    "Nadie",
+    "Algo",
+    "Nada",
+    "Ningún"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Nadie vino a la fiesta.",
+   "translationEn": "Nobody came to the party.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-4-08",
+   "unit": "3-4",
+   "sentenceEs": "No hay ___ problema.",
+   "answer": "ningún",
+   "choices": [
+    "nada",
+    "nunca",
+    "ningún",
+    "nadie"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "No hay ningún problema.",
+   "translationEn": "There is no problem.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-4-09",
+   "unit": "3-4",
+   "sentenceEs": "Hay ___ libro en la mesa.",
+   "answer": "algún",
+   "choices": [
+    "algo",
+    "algún",
+    "nada",
+    "alguno"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Hay algún libro en la mesa.",
+   "translationEn": "There is a book on the table.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-4-10",
+   "unit": "3-4",
+   "sentenceEs": "___ llego tarde.",
+   "answer": "Nunca",
+   "choices": [
+    "Nadie",
+    "Ninguno",
+    "Nada",
+    "Nunca"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Nunca llego tarde.",
+   "translationEn": "I never arrive late.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-5-01",
+   "unit": "3-5",
+   "sentenceEs": "¡___ aquí!",
+   "answer": "Ven",
+   "choices": [
+    "Venir",
+    "Ven",
+    "Vienes",
+    "Viene"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "¡Ven aquí!",
+   "translationEn": "Come here!",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-5-02",
+   "unit": "3-5",
+   "sentenceEs": "___ más despacio.",
+   "answer": "Habla",
+   "choices": [
+    "Hablas",
+    "Hablo",
+    "Hablar",
+    "Habla"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Habla más despacio.",
+   "translationEn": "Speak more slowly.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-5-03",
+   "unit": "3-5",
+   "sentenceEs": "No ___ eso.",
+   "answer": "comas",
+   "choices": [
+    "comer",
+    "come",
+    "comas",
+    "comes"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "No comas eso.",
+   "translationEn": "Do not eat that.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-5-04",
+   "unit": "3-5",
+   "sentenceEs": "___ la puerta, por favor.",
+   "answer": "Abre",
+   "choices": [
+    "Abre",
+    "Abro",
+    "Abres",
+    "Abrir"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Abre la puerta, por favor.",
+   "translationEn": "Open the door, please.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-5-05",
+   "unit": "3-5",
+   "sentenceEs": "___, por favor.",
+   "answer": "Siéntese",
+   "choices": [
+    "Sientas",
+    "Sentarse",
+    "Siéntese",
+    "Siéntate"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Siéntese, por favor.",
+   "hint": "usted",
+   "translationEn": "Sit down, please.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-5-06",
+   "unit": "3-5",
+   "sentenceEs": "¡___ a la playa, amigos!",
+   "answer": "Vamos",
+   "choices": [
+    "Vas",
+    "Voy",
+    "Vamos",
+    "Va"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "¡Vamos a la playa, amigos!",
+   "translationEn": "Let’s go to the beach, friends!",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-5-07",
+   "unit": "3-5",
+   "sentenceEs": "No ___ tarde.",
+   "answer": "llegues",
+   "choices": [
+    "llega",
+    "llegues",
+    "llegar",
+    "llegas"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "No llegues tarde.",
+   "hint": "tú",
+   "translationEn": "Do not arrive late.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-5-08",
+   "unit": "3-5",
+   "sentenceEs": "¡___ la verdad!",
+   "answer": "Di",
+   "choices": [
+    "Dice",
+    "Di",
+    "Decir",
+    "Dices"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "¡Di la verdad!",
+   "hint": "tú",
+   "translationEn": "Tell the truth!",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-5-09",
+   "unit": "3-5",
+   "sentenceEs": "___ el libro, por favor.",
+   "answer": "Lea",
+   "choices": [
+    "Lea",
+    "Lees",
+    "Lee",
+    "Leer"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Lea el libro, por favor.",
+   "hint": "usted",
+   "translationEn": "Read the book, please.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-5-10",
+   "unit": "3-5",
+   "sentenceEs": "___ aquí.",
+   "answer": "Espera",
+   "choices": [
+    "Esperas",
+    "Espero",
+    "Espera",
+    "Esperar"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Espera aquí.",
+   "hint": "tú",
+   "translationEn": "Wait here.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-6-01",
+   "unit": "3-6",
+   "sentenceEs": "Yo ___ comido.",
+   "answer": "he",
+   "choices": [
+    "ha",
+    "he",
+    "hemos",
+    "has"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Yo he comido.",
+   "translationEn": "I have eaten.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-6-02",
+   "unit": "3-6",
+   "sentenceEs": "¿Tú ___ estado en México?",
+   "answer": "has",
+   "choices": [
+    "ha",
+    "han",
+    "he",
+    "has"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "¿Tú has estado en México?",
+   "translationEn": "Have you been to Mexico?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-6-03",
+   "unit": "3-6",
+   "sentenceEs": "Ella no ___ llegado.",
+   "answer": "ha",
+   "choices": [
+    "he",
+    "has",
+    "ha",
+    "hemos"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Ella no ha llegado.",
+   "translationEn": "She has not arrived.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-6-04",
+   "unit": "3-6",
+   "sentenceEs": "Nosotros ___ visto la película.",
+   "answer": "hemos",
+   "choices": [
+    "hemos",
+    "he",
+    "han",
+    "ha"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Nosotros hemos visto la película.",
+   "translationEn": "We have seen the movie.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-6-05",
+   "unit": "3-6",
+   "sentenceEs": "Ya ___ comido cuando llegaste.",
+   "answer": "había",
+   "choices": [
+    "hay",
+    "habría",
+    "había",
+    "he"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Ya había comido cuando llegaste.",
+   "translationEn": "I had already eaten when you arrived.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-6-06",
+   "unit": "3-6",
+   "sentenceEs": "Yo he ___ la tarea.",
+   "answer": "hecho",
+   "choices": [
+    "haciendo",
+    "hecho",
+    "hacido",
+    "hago"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Yo he hecho la tarea.",
+   "translationEn": "I have done the homework.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-6-07",
+   "unit": "3-6",
+   "sentenceEs": "¿Has ___ el correo?",
+   "answer": "escrito",
+   "choices": [
+    "escrito",
+    "escribido",
+    "escribir",
+    "escribe"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "¿Has escrito el correo?",
+   "translationEn": "Have you written the email?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-6-08",
+   "unit": "3-6",
+   "sentenceEs": "Nunca he ___ el mole.",
+   "answer": "probado",
+   "choices": [
+    "probar",
+    "probado",
+    "probando",
+    "pruebo"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Nunca he probado el mole.",
+   "translationEn": "I have never tried mole.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-6-09",
+   "unit": "3-6",
+   "sentenceEs": "Ellos ya se ___ ido.",
+   "answer": "habían",
+   "choices": [
+    "había",
+    "habrían",
+    "han",
+    "habían"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Ellos ya se habían ido.",
+   "translationEn": "They had already left.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-3-6-10",
+   "unit": "3-6",
+   "sentenceEs": "Hoy hemos ___ en casa.",
+   "answer": "comido",
+   "choices": [
+    "comemos",
+    "comer",
+    "comido",
+    "comimos"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Hoy hemos comido en casa.",
+   "translationEn": "Today we have eaten at home.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-1-01",
+   "unit": "4-1",
+   "sentenceEs": "Mañana yo ___ a México.",
+   "answer": "viajaré",
+   "choices": [
+    "viajaré",
+    "viajo",
+    "viajaría",
+    "viajé"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Mañana yo viajaré a México.",
+   "translationEn": "Tomorrow I will travel to Mexico.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-1-02",
+   "unit": "4-1",
+   "sentenceEs": "Ella ___ a las ocho.",
+   "answer": "vendrá",
+   "choices": [
+    "vino",
+    "viene",
+    "vendrá",
+    "vendría"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Ella vendrá a las ocho.",
+   "translationEn": "She will come at eight.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-1-03",
+   "unit": "4-1",
+   "sentenceEs": "Yo lo ___ mañana.",
+   "answer": "haré",
+   "choices": [
+    "hice",
+    "hago",
+    "haría",
+    "haré"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Yo lo haré mañana.",
+   "translationEn": "I will do it tomorrow.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-1-04",
+   "unit": "4-1",
+   "sentenceEs": "¿Qué ___ tú el fin de semana?",
+   "answer": "harás",
+   "choices": [
+    "harías",
+    "haces",
+    "hiciste",
+    "harás"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "¿Qué harás tú el fin de semana?",
+   "translationEn": "What will you do this weekend?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-1-05",
+   "unit": "4-1",
+   "sentenceEs": "Nosotros ___ la verdad.",
+   "answer": "diremos",
+   "choices": [
+    "decimos",
+    "dijimos",
+    "diríamos",
+    "diremos"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Nosotros diremos la verdad.",
+   "translationEn": "We will tell the truth.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-1-06",
+   "unit": "4-1",
+   "sentenceEs": "Mañana ___ mucho.",
+   "answer": "lloverá",
+   "choices": [
+    "llovió",
+    "lloverá",
+    "llovería",
+    "llueve"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Mañana lloverá mucho.",
+   "translationEn": "Tomorrow it will rain a lot.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-1-07",
+   "unit": "4-1",
+   "sentenceEs": "Yo ___ ayudarte.",
+   "answer": "podré",
+   "choices": [
+    "pude",
+    "podría",
+    "podré",
+    "puedo"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Yo podré ayudarte.",
+   "translationEn": "I will be able to help you.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-1-08",
+   "unit": "4-1",
+   "sentenceEs": "Ellos ___ en casa.",
+   "answer": "estarán",
+   "choices": [
+    "estuvieron",
+    "estaban",
+    "están",
+    "estarán"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Ellos estarán en casa.",
+   "hint": "probably",
+   "translationEn": "They are probably at home.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-1-09",
+   "unit": "4-1",
+   "sentenceEs": "El año que viene ___ más español.",
+   "answer": "sabré",
+   "choices": [
+    "sabría",
+    "supe",
+    "sé",
+    "sabré"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "El año que viene sabré más español.",
+   "translationEn": "Next year I will know more Spanish.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-1-10",
+   "unit": "4-1",
+   "sentenceEs": "Para el lunes ya ___ terminado.",
+   "answer": "habré",
+   "choices": [
+    "había",
+    "he",
+    "habré",
+    "habría"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Para el lunes ya habré terminado.",
+   "translationEn": "By Monday I will have finished.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-2-01",
+   "unit": "4-2",
+   "sentenceEs": "Yo ___ a México.",
+   "answer": "viajaría",
+   "choices": [
+    "viajaría",
+    "viajaré",
+    "viajé",
+    "viajo"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Yo viajaría a México.",
+   "translationEn": "I would travel to Mexico.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-2-02",
+   "unit": "4-2",
+   "sentenceEs": "¿___ abrir la ventana?",
+   "answer": "Podrías",
+   "choices": [
+    "Poder",
+    "Podido",
+    "Podrías",
+    "Pude"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "¿Podrías abrir la ventana?",
+   "translationEn": "Could you open the window?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-2-03",
+   "unit": "4-2",
+   "sentenceEs": "Me ___ un café.",
+   "answer": "gustaría",
+   "choices": [
+    "gustó",
+    "gustará",
+    "gusta",
+    "gustaría"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Me gustaría un café.",
+   "translationEn": "I would like a coffee.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-2-04",
+   "unit": "4-2",
+   "sentenceEs": "Yo que tú, ___ más.",
+   "answer": "estudiaría",
+   "choices": [
+    "estudiaré",
+    "estudiaría",
+    "estudio",
+    "estudié"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Yo que tú, estudiaría más.",
+   "translationEn": "If I were you, I would study more.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-2-05",
+   "unit": "4-2",
+   "sentenceEs": "¿Qué ___ tú en mi lugar?",
+   "answer": "harías",
+   "choices": [
+    "harás",
+    "haces",
+    "hiciste",
+    "harías"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "¿Qué harías tú en mi lugar?",
+   "translationEn": "What would you do in my place?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-2-06",
+   "unit": "4-2",
+   "sentenceEs": "Nosotros ___ aquí.",
+   "answer": "comeríamos",
+   "choices": [
+    "comeremos",
+    "comimos",
+    "comeríamos",
+    "comemos"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Nosotros comeríamos aquí.",
+   "translationEn": "We would eat here.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-2-07",
+   "unit": "4-2",
+   "sentenceEs": "Él dijo que ___ mañana.",
+   "answer": "vendría",
+   "choices": [
+    "vino",
+    "vendría",
+    "viene",
+    "vendrá"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Él dijo que vendría mañana.",
+   "translationEn": "He said he would come tomorrow.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-2-08",
+   "unit": "4-2",
+   "sentenceEs": "Yo ___ ido, pero estaba enfermo.",
+   "answer": "habría",
+   "choices": [
+    "he",
+    "habría",
+    "haya",
+    "había"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Yo habría ido, pero estaba enfermo.",
+   "translationEn": "I would have gone, but I was sick.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-2-09",
+   "unit": "4-2",
+   "sentenceEs": "Con un millón de dólares, ___ una casa.",
+   "answer": "compraría",
+   "choices": [
+    "compraré",
+    "compré",
+    "compraría",
+    "compro"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Con un millón de dólares, compraría una casa.",
+   "translationEn": "With a million dollars, I would buy a house.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-2-10",
+   "unit": "4-2",
+   "sentenceEs": "Ellos ___ viajar más.",
+   "answer": "querrían",
+   "choices": [
+    "quisieron",
+    "querrán",
+    "querrían",
+    "quieren"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Ellos querrían viajar más.",
+   "translationEn": "They would like to travel more.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-3-01",
+   "unit": "4-3",
+   "sentenceEs": "¿___ quieres?",
+   "answer": "Qué",
+   "choices": [
+    "Que",
+    "Quien",
+    "Lo que",
+    "Qué"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "¿Qué quieres?",
+   "translationEn": "What do you want?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-3-02",
+   "unit": "4-3",
+   "sentenceEs": "Creo ___ es bueno.",
+   "answer": "que",
+   "choices": [
+    "que",
+    "quien",
+    "lo que",
+    "qué"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Creo que es bueno.",
+   "translationEn": "I think it is good.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-3-03",
+   "unit": "4-3",
+   "sentenceEs": "___ quiero es descansar.",
+   "answer": "Lo que",
+   "choices": [
+    "Quien",
+    "Que",
+    "Qué",
+    "Lo que"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Lo que quiero es descansar.",
+   "translationEn": "What I want is to rest.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-3-04",
+   "unit": "4-3",
+   "sentenceEs": "¡___ bonito!",
+   "answer": "Qué",
+   "choices": [
+    "Que",
+    "Quien",
+    "Lo que",
+    "Qué"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "¡Qué bonito!",
+   "translationEn": "How pretty!",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-3-05",
+   "unit": "4-3",
+   "sentenceEs": "El libro ___ compré es bueno.",
+   "answer": "que",
+   "choices": [
+    "que",
+    "quien",
+    "lo que",
+    "qué"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "El libro que compré es bueno.",
+   "translationEn": "The book that I bought is good.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-3-06",
+   "unit": "4-3",
+   "sentenceEs": "No sé ___ quieres.",
+   "answer": "qué",
+   "choices": [
+    "qué",
+    "quien",
+    "lo",
+    "que"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "No sé qué quieres.",
+   "translationEn": "I do not know what you want.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-3-07",
+   "unit": "4-3",
+   "sentenceEs": "La persona con ___ hablé es mi jefa.",
+   "answer": "quien",
+   "choices": [
+    "quien",
+    "qué",
+    "que",
+    "lo que"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "La persona con quien hablé es mi jefa.",
+   "translationEn": "The person I spoke with is my boss.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-3-08",
+   "unit": "4-3",
+   "sentenceEs": "¿___ dijiste?",
+   "answer": "Qué",
+   "choices": [
+    "Que",
+    "Quien",
+    "Lo que",
+    "Qué"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "¿Qué dijiste?",
+   "translationEn": "What did you say?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-3-09",
+   "unit": "4-3",
+   "sentenceEs": "Dime ___ necesitas.",
+   "answer": "lo que",
+   "choices": [
+    "lo que",
+    "cual",
+    "quienes",
+    "quien"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Dime lo que necesitas.",
+   "translationEn": "Tell me what you need.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-3-10",
+   "unit": "4-3",
+   "sentenceEs": "Es el amigo de ___ te hablé.",
+   "answer": "quien",
+   "choices": [
+    "lo que",
+    "qué",
+    "que",
+    "quien"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Es el amigo de quien te hablé.",
+   "translationEn": "He is the friend I told you about.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-4-01",
+   "unit": "4-4",
+   "sentenceEs": "___ el periódico, subió el precio.",
+   "answer": "Según",
+   "choices": [
+    "Aunque",
+    "Mientras",
+    "Según",
+    "Además"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Según el periódico, subió el precio.",
+   "translationEn": "According to the newspaper, the price went up.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-4-02",
+   "unit": "4-4",
+   "sentenceEs": "Estudió mucho; ___, no aprobó.",
+   "answer": "sin embargo",
+   "choices": [
+    "mientras",
+    "sin embargo",
+    "según",
+    "por lo tanto"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Estudió mucho; sin embargo, no aprobó.",
+   "translationEn": "He studied a lot; however, he did not pass.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-4-03",
+   "unit": "4-4",
+   "sentenceEs": "Es barato; ___, es muy bueno.",
+   "answer": "además",
+   "choices": [
+    "mientras",
+    "aunque",
+    "según",
+    "además"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Es barato; además, es muy bueno.",
+   "translationEn": "It is cheap; besides, it is very good.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-4-04",
+   "unit": "4-4",
+   "sentenceEs": "Llovió; ___, cancelaron el partido.",
+   "answer": "por lo tanto",
+   "choices": [
+    "aunque",
+    "mientras",
+    "por lo tanto",
+    "sin embargo"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Llovió; por lo tanto, cancelaron el partido.",
+   "translationEn": "It rained; therefore, they canceled the game.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-4-05",
+   "unit": "4-4",
+   "sentenceEs": "___ es tarde, voy a ayudarte.",
+   "answer": "Aunque",
+   "choices": [
+    "Debido",
+    "Según",
+    "Aunque",
+    "Además"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Aunque es tarde, voy a ayudarte.",
+   "translationEn": "Although it is late, I am going to help you.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-4-06",
+   "unit": "4-4",
+   "sentenceEs": "___ yo cocino, tú lavas los platos.",
+   "answer": "Mientras",
+   "choices": [
+    "Mientras",
+    "Según",
+    "Además",
+    "Aunque"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Mientras yo cocino, tú lavas los platos.",
+   "translationEn": "While I cook, you wash the dishes.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-4-07",
+   "unit": "4-4",
+   "sentenceEs": "___ la lluvia, salimos.",
+   "answer": "A pesar de",
+   "choices": [
+    "A pesar de",
+    "Según",
+    "Además",
+    "Mientras"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "A pesar de la lluvia, salimos.",
+   "translationEn": "Despite the rain, we went out.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-4-08",
+   "unit": "4-4",
+   "sentenceEs": "Llegamos tarde debido ___ tráfico.",
+   "answer": "al",
+   "choices": [
+    "el",
+    "a",
+    "de",
+    "al"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Llegamos tarde debido al tráfico.",
+   "translationEn": "We arrived late due to the traffic.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-4-09",
+   "unit": "4-4",
+   "sentenceEs": "El vuelo se canceló ___ una tormenta.",
+   "answer": "debido a",
+   "choices": [
+    "además",
+    "aunque",
+    "según",
+    "debido a"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "El vuelo se canceló debido a una tormenta.",
+   "translationEn": "The flight was canceled due to a storm.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-4-4-10",
+   "unit": "4-4",
+   "sentenceEs": "___ lo que dijo la presidenta, habrá cambios.",
+   "answer": "Según",
+   "choices": [
+    "Además",
+    "Según",
+    "Mientras",
+    "Aunque"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Según lo que dijo la presidenta, habrá cambios.",
+   "translationEn": "According to what the president said, there will be changes.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-1-01",
+   "unit": "5-1",
+   "sentenceEs": "Quiero que tú ___.",
+   "answer": "vengas",
+   "choices": [
+    "vienes",
+    "venir",
+    "vendrás",
+    "vengas"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Quiero que tú vengas.",
+   "translationEn": "I want you to come.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-1-02",
+   "unit": "5-1",
+   "sentenceEs": "Me alegra que ___ aquí.",
+   "answer": "estés",
+   "choices": [
+    "estarás",
+    "estar",
+    "estés",
+    "estás"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Me alegra que estés aquí.",
+   "translationEn": "I am glad you are here.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-1-03",
+   "unit": "5-1",
+   "sentenceEs": "Te recomiendo que ___.",
+   "answer": "descanses",
+   "choices": [
+    "descansarás",
+    "descansas",
+    "descansar",
+    "descanses"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Te recomiendo que descanses.",
+   "translationEn": "I recommend that you rest.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-1-04",
+   "unit": "5-1",
+   "sentenceEs": "Dudo que ___ verdad.",
+   "answer": "sea",
+   "choices": [
+    "sea",
+    "será",
+    "es",
+    "fue"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Dudo que sea verdad.",
+   "translationEn": "I doubt it is true.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-1-05",
+   "unit": "5-1",
+   "sentenceEs": "Es importante que ___.",
+   "answer": "estudies",
+   "choices": [
+    "estudiar",
+    "estudiarás",
+    "estudias",
+    "estudies"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Es importante que estudies.",
+   "translationEn": "It is important that you study.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-1-06",
+   "unit": "5-1",
+   "sentenceEs": "Creo que ___ verdad.",
+   "answer": "es",
+   "choices": [
+    "seas",
+    "es",
+    "sea",
+    "fuera"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Creo que es verdad.",
+   "translationEn": "I think it is true.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-1-07",
+   "unit": "5-1",
+   "sentenceEs": "Quiero ___ a México.",
+   "answer": "ir",
+   "choices": [
+    "voy",
+    "que ir",
+    "ir",
+    "vaya"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Quiero ir a México.",
+   "translationEn": "I want to go to Mexico.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-1-08",
+   "unit": "5-1",
+   "sentenceEs": "Te lo digo para que ___.",
+   "answer": "sepas",
+   "choices": [
+    "sepas",
+    "saber",
+    "sabrás",
+    "sabes"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Te lo digo para que sepas.",
+   "translationEn": "I tell you so that you know.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-1-09",
+   "unit": "5-1",
+   "sentenceEs": "Espero que ellos ___ pronto.",
+   "answer": "lleguen",
+   "choices": [
+    "llegar",
+    "lleguen",
+    "llegarán",
+    "llegan"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Espero que ellos lleguen pronto.",
+   "translationEn": "I hope they arrive soon.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-1-10",
+   "unit": "5-1",
+   "sentenceEs": "No creo que ___ difícil.",
+   "answer": "sea",
+   "choices": [
+    "fue",
+    "será",
+    "sea",
+    "es"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "No creo que sea difícil.",
+   "translationEn": "I do not think it is difficult.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-2-01",
+   "unit": "5-2",
+   "sentenceEs": "Ojalá que ___ el examen.",
+   "answer": "apruebes",
+   "choices": [
+    "apruebe",
+    "aprobarás",
+    "apruebes",
+    "apruebas"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Ojalá que apruebes el examen.",
+   "hint": "tú",
+   "translationEn": "I hope you pass the exam.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-2-02",
+   "unit": "5-2",
+   "sentenceEs": "Quiero que ___ bien.",
+   "answer": "estés",
+   "choices": [
+    "estés",
+    "estar",
+    "estarás",
+    "estás"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Quiero que estés bien.",
+   "translationEn": "I want you to be well.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-2-03",
+   "unit": "5-2",
+   "sentenceEs": "Cuando ___, llámame.",
+   "answer": "llegues",
+   "choices": [
+    "llegaste",
+    "llegas",
+    "llegues",
+    "llegarás"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Cuando llegues, llámame.",
+   "hint": "tú",
+   "translationEn": "When you arrive, call me.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-2-04",
+   "unit": "5-2",
+   "sentenceEs": "Busco un apartamento que ___ dos cuartos.",
+   "answer": "tenga",
+   "choices": [
+    "tuvo",
+    "tendrá",
+    "tenga",
+    "tiene"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Busco un apartamento que tenga dos cuartos.",
+   "translationEn": "I am looking for an apartment that has two bedrooms.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-2-05",
+   "unit": "5-2",
+   "sentenceEs": "Espero que no ___.",
+   "answer": "llueva",
+   "choices": [
+    "lloverá",
+    "llueva",
+    "llovió",
+    "llueve"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Espero que no llueva.",
+   "translationEn": "I hope it does not rain.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-2-06",
+   "unit": "5-2",
+   "sentenceEs": "Es necesario que nosotros ___.",
+   "answer": "vayamos",
+   "choices": [
+    "vamos",
+    "iremos",
+    "vayamos",
+    "fuimos"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Es necesario que nosotros vayamos.",
+   "translationEn": "It is necessary that we go.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-2-07",
+   "unit": "5-2",
+   "sentenceEs": "Quiero que me ___ la verdad.",
+   "answer": "digas",
+   "choices": [
+    "dirás",
+    "dices",
+    "digas",
+    "dijiste"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Quiero que me digas la verdad.",
+   "translationEn": "I want you to tell me the truth.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-2-08",
+   "unit": "5-2",
+   "sentenceEs": "Que ___ buen viaje.",
+   "answer": "tengas",
+   "choices": [
+    "tengas",
+    "tienes",
+    "tuviste",
+    "tendrás"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Que tengas buen viaje.",
+   "translationEn": "Have a good trip.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-2-09",
+   "unit": "5-2",
+   "sentenceEs": "Es importante que ellos ___ aquí.",
+   "answer": "estén",
+   "choices": [
+    "están",
+    "estén",
+    "estarán",
+    "estaban"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Es importante que ellos estén aquí.",
+   "translationEn": "It is important that they be here.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-2-10",
+   "unit": "5-2",
+   "sentenceEs": "Antes de que ___, hablemos.",
+   "answer": "salgas",
+   "choices": [
+    "salgo",
+    "salgas",
+    "saldrás",
+    "sales"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Antes de que salgas, hablemos.",
+   "hint": "tú",
+   "translationEn": "Before you leave, let’s talk.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-3-01",
+   "unit": "5-3",
+   "sentenceEs": "Si yo ___ dinero, viajaría.",
+   "answer": "tuviera",
+   "choices": [
+    "tendré",
+    "tuviera",
+    "tenía",
+    "tengo"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Si yo tuviera dinero, viajaría.",
+   "translationEn": "If I had money, I would travel.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-3-02",
+   "unit": "5-3",
+   "sentenceEs": "Quería que tú ___.",
+   "answer": "vinieras",
+   "choices": [
+    "vienes",
+    "vinieras",
+    "vengas",
+    "vendrás"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Quería que tú vinieras.",
+   "translationEn": "I wanted you to come.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-3-03",
+   "unit": "5-3",
+   "sentenceEs": "___ un café, por favor.",
+   "answer": "Quisiera",
+   "choices": [
+    "Quise",
+    "Quieras",
+    "Quisiera",
+    "Querré"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Quisiera un café, por favor.",
+   "translationEn": "I would like a coffee, please.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-3-04",
+   "unit": "5-3",
+   "sentenceEs": "Si yo ___ tú, estudiaría.",
+   "answer": "fuera",
+   "choices": [
+    "fui",
+    "fuera",
+    "seré",
+    "soy"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Si yo fuera tú, estudiaría.",
+   "translationEn": "If I were you, I would study.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-3-05",
+   "unit": "5-3",
+   "sentenceEs": "Si ___, nos quedaríamos en casa.",
+   "answer": "lloviera",
+   "choices": [
+    "lloviera",
+    "llueve",
+    "llovió",
+    "lloverá"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Si lloviera, nos quedaríamos en casa.",
+   "translationEn": "If it rained, we would stay home.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-3-06",
+   "unit": "5-3",
+   "sentenceEs": "Habla como si ___ experto.",
+   "answer": "fuera",
+   "choices": [
+    "fue",
+    "fuera",
+    "será",
+    "es"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Habla como si fuera experto.",
+   "translationEn": "He speaks as if he were an expert.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-3-07",
+   "unit": "5-3",
+   "sentenceEs": "Mi madre quería que yo ___ medicina.",
+   "answer": "estudiara",
+   "choices": [
+    "estudie",
+    "estudiaré",
+    "estudiara",
+    "estudio"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Mi madre quería que yo estudiara medicina.",
+   "translationEn": "My mother wanted me to study medicine.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-3-08",
+   "unit": "5-3",
+   "sentenceEs": "Si tengo tiempo, ___.",
+   "answer": "iré",
+   "choices": [
+    "iría",
+    "fue",
+    "fuera",
+    "iré"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Si tengo tiempo, iré.",
+   "translationEn": "If I have time, I will go.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-3-09",
+   "unit": "5-3",
+   "sentenceEs": "Si ___ más tiempo, aprenderíamos más.",
+   "answer": "tuviéramos",
+   "choices": [
+    "teníamos",
+    "tuviéramos",
+    "tendremos",
+    "tenemos"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Si tuviéramos más tiempo, aprenderíamos más.",
+   "translationEn": "If we had more time, we would learn more.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-3-10",
+   "unit": "5-3",
+   "sentenceEs": "Me pidió que ___ temprano.",
+   "answer": "llegara",
+   "choices": [
+    "llego",
+    "llegaré",
+    "llegara",
+    "llegue"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Me pidió que llegara temprano.",
+   "translationEn": "He asked me to arrive early.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-4-01",
+   "unit": "5-4",
+   "sentenceEs": "Espero que ___ dormido bien.",
+   "answer": "hayas",
+   "choices": [
+    "has",
+    "hayas",
+    "habrás",
+    "hubieras"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Espero que hayas dormido bien.",
+   "translationEn": "I hope you have slept well.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-4-02",
+   "unit": "5-4",
+   "sentenceEs": "Si ___ sabido, habría venido.",
+   "answer": "hubiera",
+   "choices": [
+    "haya",
+    "hubiera",
+    "había",
+    "habré"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Si hubiera sabido, habría venido.",
+   "translationEn": "If I had known, I would have come.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-4-03",
+   "unit": "5-4",
+   "sentenceEs": "Dudo que ellos ___ llegado.",
+   "answer": "hayan",
+   "choices": [
+    "hayan",
+    "han",
+    "hubieran",
+    "habían"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Dudo que ellos hayan llegado.",
+   "translationEn": "I doubt they have arrived.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-4-04",
+   "unit": "5-4",
+   "sentenceEs": "Me alegra que tú ___ venido.",
+   "answer": "hayas",
+   "choices": [
+    "hubieras",
+    "habías",
+    "has",
+    "hayas"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Me alegra que tú hayas venido.",
+   "translationEn": "I am glad you have come.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-4-05",
+   "unit": "5-4",
+   "sentenceEs": "Si hubiera estudiado, ___ aprobado.",
+   "answer": "habría",
+   "choices": [
+    "haya",
+    "hube",
+    "habría",
+    "he"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Si hubiera estudiado, habría aprobado.",
+   "translationEn": "If I had studied, I would have passed.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-4-06",
+   "unit": "5-4",
+   "sentenceEs": "No creo que él ___ terminado.",
+   "answer": "haya",
+   "choices": [
+    "ha",
+    "había",
+    "hubo",
+    "haya"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "No creo que él haya terminado.",
+   "translationEn": "I do not think he has finished.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-4-07",
+   "unit": "5-4",
+   "sentenceEs": "Ojalá ___ ido contigo.",
+   "answer": "hubiera",
+   "choices": [
+    "hube",
+    "he",
+    "habré",
+    "hubiera"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Ojalá hubiera ido contigo.",
+   "translationEn": "I wish I had gone with you.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-4-08",
+   "unit": "5-4",
+   "sentenceEs": "Es posible que ella se ___ ido.",
+   "answer": "haya",
+   "choices": [
+    "hubo",
+    "había",
+    "haya",
+    "ha"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Es posible que ella se haya ido.",
+   "translationEn": "It is possible that she has left.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-4-09",
+   "unit": "5-4",
+   "sentenceEs": "Si ___ llegado antes, habríamos comido.",
+   "answer": "hubiéramos",
+   "choices": [
+    "hubiéramos",
+    "habíamos",
+    "hayamos",
+    "hemos"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Si hubiéramos llegado antes, habríamos comido.",
+   "translationEn": "If we had arrived earlier, we would have eaten.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-4-10",
+   "unit": "5-4",
+   "sentenceEs": "Dudo que lo ___ visto.",
+   "answer": "hayan",
+   "choices": [
+    "hubieron",
+    "habían",
+    "hayan",
+    "han"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Dudo que lo hayan visto.",
+   "translationEn": "I doubt they have seen it.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-5-01",
+   "unit": "5-5",
+   "sentenceEs": "En mi ___, es una buena idea.",
+   "answer": "opinión",
+   "choices": [
+    "razón",
+    "acuerdo",
+    "vista",
+    "opinión"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "En mi opinión, es una buena idea.",
+   "translationEn": "In my opinion, it is a good idea.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-5-02",
+   "unit": "5-5",
+   "sentenceEs": "Estoy de ___.",
+   "answer": "acuerdo",
+   "choices": [
+    "punto",
+    "opinión",
+    "razón",
+    "acuerdo"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Estoy de acuerdo.",
+   "translationEn": "I agree.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-5-03",
+   "unit": "5-5",
+   "sentenceEs": "Tienes ___.",
+   "answer": "razón",
+   "choices": [
+    "opinión",
+    "acuerdo",
+    "razón",
+    "vista"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Tienes razón.",
+   "translationEn": "You are right.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-5-04",
+   "unit": "5-5",
+   "sentenceEs": "Por otro ___, es caro.",
+   "answer": "lado",
+   "choices": [
+    "tema",
+    "punto",
+    "día",
+    "lado"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Por otro lado, es caro.",
+   "translationEn": "On the other hand, it is expensive.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-5-05",
+   "unit": "5-5",
+   "sentenceEs": "En ___, necesitamos más tiempo.",
+   "answer": "conclusión",
+   "choices": [
+    "acuerdo",
+    "opinión",
+    "lado",
+    "conclusión"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "En conclusión, necesitamos más tiempo.",
+   "translationEn": "In conclusion, we need more time.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-5-06",
+   "unit": "5-5",
+   "sentenceEs": "A ___, déjame pensar.",
+   "answer": "ver",
+   "choices": [
+    "estar",
+    "ir",
+    "ser",
+    "ver"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "A ver, déjame pensar.",
+   "translationEn": "Let’s see, let me think.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-5-07",
+   "unit": "5-5",
+   "sentenceEs": "Desde mi punto de ___.",
+   "answer": "vista",
+   "choices": [
+    "opinión",
+    "vista",
+    "razón",
+    "lado"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Desde mi punto de vista.",
+   "translationEn": "From my point of view.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-5-08",
+   "unit": "5-5",
+   "sentenceEs": "No estoy de acuerdo; ___, entiendo tu punto.",
+   "answer": "sin embargo",
+   "choices": [
+    "según",
+    "mientras",
+    "además",
+    "sin embargo"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "No estoy de acuerdo; sin embargo, entiendo tu punto.",
+   "translationEn": "I do not agree; however, I understand your point.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-5-09",
+   "unit": "5-5",
+   "sentenceEs": "Me ___ que es una buena idea.",
+   "answer": "parece",
+   "choices": [
+    "parece",
+    "parecen",
+    "parecer",
+    "parezco"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Me parece que es una buena idea.",
+   "translationEn": "It seems to me that it is a good idea.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-5-5-10",
+   "unit": "5-5",
+   "sentenceEs": "Entiendo tu punto, ___ no lo veo así.",
+   "answer": "pero",
+   "choices": [
+    "o",
+    "porque",
+    "y",
+    "pero"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Entiendo tu punto, pero no lo veo así.",
+   "translationEn": "I understand your point, but I do not see it that way.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-1-01",
+   "unit": "m-1",
+   "sentenceEs": "Tengo ___ libros.",
+   "answer": "cinco",
+   "choices": [
+    "diez",
+    "siete",
+    "seis",
+    "cinco"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Tengo cinco libros.",
+   "translationEn": "I have five books.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-1-02",
+   "unit": "m-1",
+   "sentenceEs": "Necesito unos ___ nuevos.",
+   "answer": "zapatos",
+   "choices": [
+    "casas",
+    "zapatos",
+    "mesas",
+    "personas"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Necesito unos zapatos nuevos.",
+   "translationEn": "I need some new shoes.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-1-03",
+   "unit": "m-1",
+   "sentenceEs": "No hay ___ en la mesa.",
+   "answer": "nada",
+   "choices": [
+    "nadie",
+    "algo",
+    "nada",
+    "siempre"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "No hay nada en la mesa.",
+   "translationEn": "There is nothing on the table.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-1-04",
+   "unit": "m-1",
+   "sentenceEs": "Mucho ___.",
+   "answer": "gusto",
+   "choices": [
+    "bien",
+    "gracias",
+    "hola",
+    "gusto"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Mucho gusto.",
+   "translationEn": "Nice to meet you.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-1-05",
+   "unit": "m-1",
+   "sentenceEs": "¿Cómo ___?",
+   "answer": "estás",
+   "choices": [
+    "estás",
+    "estoy",
+    "está",
+    "estar"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "¿Cómo estás?",
+   "translationEn": "How are you?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-1-06",
+   "unit": "m-1",
+   "sentenceEs": "Vivo en la ___ de México.",
+   "answer": "ciudad",
+   "choices": [
+    "gusto",
+    "ciudad",
+    "todo",
+    "nada"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Vivo en la ciudad de México.",
+   "translationEn": "I live in Mexico City.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-1-07",
+   "unit": "m-1",
+   "sentenceEs": "Me gusta ___ la comida.",
+   "answer": "toda",
+   "choices": [
+    "todo",
+    "toda",
+    "todos",
+    "todas"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Me gusta toda la comida.",
+   "translationEn": "I like all the food.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-1-08",
+   "unit": "m-1",
+   "sentenceEs": "¡___ bonito!",
+   "answer": "Qué",
+   "choices": [
+    "Qué",
+    "Cual",
+    "Que",
+    "Quien"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "¡Qué bonito!",
+   "translationEn": "How pretty!",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-1-09",
+   "unit": "m-1",
+   "sentenceEs": "Quiero una ___ fría.",
+   "answer": "cerveza",
+   "choices": [
+    "perro",
+    "libro",
+    "zapato",
+    "cerveza"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Quiero una cerveza fría.",
+   "translationEn": "I want a cold beer.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-1-10",
+   "unit": "m-1",
+   "sentenceEs": "Las ___ son grandes.",
+   "answer": "casas",
+   "choices": [
+    "perro",
+    "libro",
+    "casa",
+    "casas"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Las casas son grandes.",
+   "translationEn": "The houses are big.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-2-01",
+   "unit": "m-2",
+   "sentenceEs": "Un ___ de agua, por favor.",
+   "answer": "poquito",
+   "choices": [
+    "poquito",
+    "poquitos",
+    "poquita",
+    "pocito"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Un poquito de agua, por favor.",
+   "translationEn": "A little bit of water, please.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-2-02",
+   "unit": "m-2",
+   "sentenceEs": "Quiero un ___.",
+   "answer": "cafecito",
+   "choices": [
+    "cafecito",
+    "cafito",
+    "cafeito",
+    "cafesito"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Quiero un cafecito.",
+   "translationEn": "I would like a little coffee.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-2-03",
+   "unit": "m-2",
+   "sentenceEs": "Mi ___ es muy cariñosa.",
+   "answer": "abuelita",
+   "choices": [
+    "abuelita",
+    "abuelitos",
+    "abuelitas",
+    "abuelito"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Mi abuelita es muy cariñosa.",
+   "translationEn": "My grandma is very affectionate.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-2-04",
+   "unit": "m-2",
+   "sentenceEs": "Es una ___ muy bonita.",
+   "answer": "casita",
+   "choices": [
+    "casita",
+    "casota",
+    "casito",
+    "casitas"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Es una casita muy bonita.",
+   "translationEn": "It is a very pretty little house.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-2-05",
+   "unit": "m-2",
+   "sentenceEs": "Ven ___, por favor.",
+   "answer": "ahorita",
+   "choices": [
+    "ahoris",
+    "ahorita",
+    "ahorada",
+    "ahorota"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Ven ahorita, por favor.",
+   "translationEn": "Come in a moment, please.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-2-06",
+   "unit": "m-2",
+   "sentenceEs": "Un ___, por favor.",
+   "answer": "momentito",
+   "choices": [
+    "momentita",
+    "momentote",
+    "momentito",
+    "momentoso"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Un momentito, por favor.",
+   "translationEn": "Just a moment, please.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-2-07",
+   "unit": "m-2",
+   "sentenceEs": "Tengo un perro ___.",
+   "answer": "chiquito",
+   "choices": [
+    "chiquito",
+    "chiquita",
+    "chicito",
+    "chiquitos"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Tengo un perro chiquito.",
+   "translationEn": "I have a tiny dog.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-2-08",
+   "unit": "m-2",
+   "sentenceEs": "Una ___ fría, por favor.",
+   "answer": "cervecita",
+   "choices": [
+    "cervecito",
+    "cervecitas",
+    "cervezita",
+    "cervecita"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Una cervecita fría, por favor.",
+   "translationEn": "A cold beer, please.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-2-09",
+   "unit": "m-2",
+   "sentenceEs": "Es una niña ___.",
+   "answer": "chiquita",
+   "choices": [
+    "chiquito",
+    "chiquita",
+    "chiquitas",
+    "chiquitos"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Es una niña chiquita.",
+   "translationEn": "She is a little girl.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-2-10",
+   "unit": "m-2",
+   "sentenceEs": "Una ___ de agua.",
+   "answer": "gotita",
+   "choices": [
+    "gotito",
+    "gotas",
+    "gotitos",
+    "gotita"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Una gotita de agua.",
+   "translationEn": "A little drop of water.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-3-01",
+   "unit": "m-3",
+   "sentenceEs": "¿Qué ___?",
+   "answer": "onda",
+   "choices": [
+    "onda",
+    "sale",
+    "mande",
+    "padre"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "¿Qué onda?",
+   "translationEn": "What’s up?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-3-02",
+   "unit": "m-3",
+   "sentenceEs": "¿___? No te escuché.",
+   "answer": "Mande",
+   "choices": [
+    "Onda",
+    "Mande",
+    "Chido",
+    "Sale"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "¿Mande? No te escuché.",
+   "translationEn": "Pardon? I did not hear you.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-3-03",
+   "unit": "m-3",
+   "sentenceEs": "¡Qué ___!",
+   "answer": "chido",
+   "choices": [
+    "mande",
+    "chido",
+    "órale",
+    "sale"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "¡Qué chido!",
+   "translationEn": "How cool!",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-3-04",
+   "unit": "m-3",
+   "sentenceEs": "¡No ___!",
+   "answer": "manches",
+   "choices": [
+    "mandes",
+    "manchas",
+    "sales",
+    "manches"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "¡No manches!",
+   "translationEn": "No way!",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-3-05",
+   "unit": "m-3",
+   "sentenceEs": "¿Vamos al cine? ___, nos vemos a las ocho.",
+   "answer": "Sale",
+   "choices": [
+    "Bueno",
+    "Mande",
+    "Sale",
+    "Provecho"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "¿Vamos al cine? Sale, nos vemos a las ocho.",
+   "translationEn": "Shall we go to the movies? — Sounds good, see you at eight.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-3-06",
+   "unit": "m-3",
+   "sentenceEs": "Buen ___.",
+   "answer": "provecho",
+   "choices": [
+    "provecho",
+    "padre",
+    "mande",
+    "chido"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Buen provecho.",
+   "translationEn": "Enjoy your meal.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-3-07",
+   "unit": "m-3",
+   "sentenceEs": "Al contestar el teléfono en México dices: ¿___?",
+   "answer": "Bueno",
+   "choices": [
+    "Sale",
+    "Mande",
+    "Bueno",
+    "Chido"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Al contestar el teléfono en México dices: ¿Bueno?",
+   "translationEn": "When answering the phone in Mexico you say: Hello?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-3-08",
+   "unit": "m-3",
+   "sentenceEs": "¡___! Eso sí es una sorpresa.",
+   "answer": "Órale",
+   "choices": [
+    "Órale",
+    "Bueno",
+    "Salud",
+    "Provecho"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "¡Órale! Eso sí es una sorpresa.",
+   "translationEn": "Wow! That is a surprise.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-3-09",
+   "unit": "m-3",
+   "sentenceEs": "¡___!",
+   "answer": "Salud",
+   "choices": [
+    "Chido",
+    "Salud",
+    "Provecho",
+    "Sale"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "¡Salud!",
+   "hint": "when someone sneezes",
+   "translationEn": "Bless you!",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-3-10",
+   "unit": "m-3",
+   "sentenceEs": "Vamos a ___ un rato.",
+   "answer": "platicar",
+   "choices": [
+    "platico",
+    "platicas",
+    "plática",
+    "platicar"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Vamos a platicar un rato.",
+   "translationEn": "Let’s chat for a while.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-4-01",
+   "unit": "m-4",
+   "sentenceEs": "Mi ___ es nuevo.",
+   "answer": "celular",
+   "choices": [
+    "ordenador",
+    "piso",
+    "celular",
+    "móvil"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Mi celular es nuevo.",
+   "translationEn": "My cell phone is new. (Mexican word)",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-4-02",
+   "unit": "m-4",
+   "sentenceEs": "Necesito una ___.",
+   "answer": "computadora",
+   "choices": [
+    "computadora",
+    "coche",
+    "computador",
+    "ordenador"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Necesito una computadora.",
+   "translationEn": "I need a computer. (Mexican word)",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-4-03",
+   "unit": "m-4",
+   "sentenceEs": "Vivo en un ___.",
+   "answer": "departamento",
+   "choices": [
+    "pisos",
+    "piso",
+    "departamento",
+    "departamentos"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Vivo en un departamento.",
+   "translationEn": "I live in an apartment. (Mexican word)",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-4-04",
+   "unit": "m-4",
+   "sentenceEs": "Yo ___ un carro.",
+   "answer": "manejo",
+   "choices": [
+    "conduzco",
+    "manejo",
+    "conduces",
+    "cojo"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Yo manejo un carro.",
+   "translationEn": "I drive a car. (Mexican verb)",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-4-05",
+   "unit": "m-4",
+   "sentenceEs": "Quiero un ___ de naranja.",
+   "answer": "jugo",
+   "choices": [
+    "jugo",
+    "zumo",
+    "jugos",
+    "juego"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Quiero un jugo de naranja.",
+   "translationEn": "I want an orange juice. (Mexican word)",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-4-06",
+   "unit": "m-4",
+   "sentenceEs": "Compré un ___ para el concierto.",
+   "answer": "boleto",
+   "choices": [
+    "billete",
+    "boleto",
+    "boletos",
+    "bolo"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Compré un boleto para el concierto.",
+   "translationEn": "I bought a ticket for the concert. (Mexican word)",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-4-07",
+   "unit": "m-4",
+   "sentenceEs": "Hace frío; necesito una ___.",
+   "answer": "chamarra",
+   "choices": [
+    "chamarra",
+    "chaqueta",
+    "chamarras",
+    "chamarro"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Hace frío; necesito una chamarra.",
+   "translationEn": "It is cold; I need a jacket. (Mexican word)",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-4-08",
+   "unit": "m-4",
+   "sentenceEs": "Uso ___ para leer.",
+   "answer": "lentes",
+   "choices": [
+    "gafas",
+    "lentes",
+    "lentas",
+    "lente"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Uso lentes para leer.",
+   "translationEn": "I wear glasses to read. (Mexican word)",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-4-09",
+   "unit": "m-4",
+   "sentenceEs": "¡___ ganas!",
+   "answer": "Échale",
+   "choices": [
+    "Échale",
+    "Échala",
+    "Échame",
+    "Échate"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "¡Échale ganas!",
+   "translationEn": "Do your best!",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-4-10",
+   "unit": "m-4",
+   "sentenceEs": "Quiero un ___ de chocolate.",
+   "answer": "pastel",
+   "choices": [
+    "pastel",
+    "pasteles",
+    "pastelero",
+    "tarta"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Quiero un pastel de chocolate.",
+   "translationEn": "I want a chocolate cake. (Mexican word)",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-5-01",
+   "unit": "m-5",
+   "sentenceEs": "Escucho un ___ todos los días.",
+   "answer": "podcast",
+   "choices": [
+    "canción",
+    "serie",
+    "letra",
+    "podcast"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Escucho un podcast todos los días.",
+   "translationEn": "I listen to a podcast every day.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-5-02",
+   "unit": "m-5",
+   "sentenceEs": "Mi abuela ve una ___.",
+   "answer": "telenovela",
+   "choices": [
+    "entrevistas",
+    "telenovela",
+    "noticiero",
+    "subtítulos"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Mi abuela ve una telenovela.",
+   "translationEn": "My grandma watches a soap opera.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-5-03",
+   "unit": "m-5",
+   "sentenceEs": "Veo el ___ en la noche.",
+   "answer": "noticiero",
+   "choices": [
+    "telenovela",
+    "entrevista",
+    "noticiero",
+    "canción"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Veo el noticiero en la noche.",
+   "translationEn": "I watch the news in the evening.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-5-04",
+   "unit": "m-5",
+   "sentenceEs": "Me gusta esta ___.",
+   "answer": "canción",
+   "choices": [
+    "canciones",
+    "podcast",
+    "noticiero",
+    "canción"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Me gusta esta canción.",
+   "translationEn": "I like this song.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-5-05",
+   "unit": "m-5",
+   "sentenceEs": "Quiero leer la ___ de la canción.",
+   "answer": "letra",
+   "choices": [
+    "letra",
+    "entrevista",
+    "serie",
+    "subtítulos"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Quiero leer la letra de la canción.",
+   "translationEn": "I want to read the lyrics of the song.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-5-06",
+   "unit": "m-5",
+   "sentenceEs": "Veo la ___ con mis amigos.",
+   "answer": "serie",
+   "choices": [
+    "noticiero",
+    "serie",
+    "series",
+    "podcast"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Veo la serie con mis amigos.",
+   "translationEn": "I watch the series with my friends.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-5-07",
+   "unit": "m-5",
+   "sentenceEs": "Veo la película con ___.",
+   "answer": "subtítulos",
+   "choices": [
+    "subtitular",
+    "subtítula",
+    "subtítulo",
+    "subtítulos"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Veo la película con subtítulos.",
+   "translationEn": "I watch the movie with subtitles.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-5-08",
+   "unit": "m-5",
+   "sentenceEs": "Leo el ___ cada mañana.",
+   "answer": "periódico",
+   "choices": [
+    "periódica",
+    "periódicos",
+    "canción",
+    "periódico"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Leo el periódico cada mañana.",
+   "translationEn": "I read the newspaper every morning.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-5-09",
+   "unit": "m-5",
+   "sentenceEs": "La ___ con el presidente fue interesante.",
+   "answer": "entrevista",
+   "choices": [
+    "entrevistar",
+    "entrevista",
+    "entrevistas",
+    "entrevistó"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "La entrevista con el presidente fue interesante.",
+   "translationEn": "The interview with the president was interesting.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-5-10",
+   "unit": "m-5",
+   "sentenceEs": "Escuchamos al ___ en la plaza.",
+   "answer": "mariachi",
+   "choices": [
+    "podcast",
+    "mariachi",
+    "mariachis",
+    "serie"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Escuchamos al mariachi en la plaza.",
+   "translationEn": "We listen to the mariachi in the plaza.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-6-01",
+   "unit": "m-6",
+   "sentenceEs": "¿Qué ___, amigo?",
+   "answer": "onda",
+   "choices": [
+    "mande",
+    "onda",
+    "padre",
+    "sale"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "¿Qué onda, amigo?",
+   "translationEn": "What’s up, friend?",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-6-02",
+   "unit": "m-6",
+   "sentenceEs": "¿___? No te escuché bien.",
+   "answer": "Mande",
+   "choices": [
+    "Onda",
+    "Sale",
+    "Mande",
+    "Provecho"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "¿Mande? No te escuché bien.",
+   "translationEn": "Pardon? I did not hear you well.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-6-03",
+   "unit": "m-6",
+   "sentenceEs": "Un ___, por favor.",
+   "answer": "momentito",
+   "choices": [
+    "momentitos",
+    "momentito",
+    "momentísimo",
+    "momentita"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Un momentito, por favor.",
+   "translationEn": "Just a moment, please.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-6-04",
+   "unit": "m-6",
+   "sentenceEs": "Mi ___ está en el carro.",
+   "answer": "celular",
+   "choices": [
+    "ordenador",
+    "piso",
+    "móvil",
+    "celular"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Mi celular está en el carro.",
+   "translationEn": "My cell phone is in the car.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-6-05",
+   "unit": "m-6",
+   "sentenceEs": "¡Qué ___, me encanta!",
+   "answer": "chido",
+   "choices": [
+    "sale",
+    "chido",
+    "mande",
+    "bueno"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "¡Qué chido, me encanta!",
+   "translationEn": "How cool, I love it!",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-6-06",
+   "unit": "m-6",
+   "sentenceEs": "Voy a ___ con ella un rato.",
+   "answer": "platicar",
+   "choices": [
+    "platicar",
+    "platicó",
+    "plática",
+    "platica"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Voy a platicar con ella un rato.",
+   "translationEn": "I am going to chat with her for a while.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-6-07",
+   "unit": "m-6",
+   "sentenceEs": "Quiero un ___, por favor.",
+   "answer": "cafecito",
+   "choices": [
+    "cafecita",
+    "cafesito",
+    "cafeito",
+    "cafecito"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Quiero un cafecito, por favor.",
+   "translationEn": "I would like a little coffee, please.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-6-08",
+   "unit": "m-6",
+   "sentenceEs": "¡___ ganas en el examen!",
+   "answer": "Échale",
+   "choices": [
+    "Échate",
+    "Échale",
+    "Échame",
+    "Échala"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "¡Échale ganas en el examen!",
+   "translationEn": "Do your best on the exam!",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-6-09",
+   "unit": "m-6",
+   "sentenceEs": "Hace frío: necesito mi ___.",
+   "answer": "chamarra",
+   "choices": [
+    "chamarra",
+    "chamarro",
+    "chaqueta",
+    "chamarras"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Hace frío: necesito mi chamarra.",
+   "translationEn": "It is cold: I need my jacket.",
+   "label": "Added"
+  },
+  {
+   "id": "cloze-m-6-10",
+   "unit": "m-6",
+   "sentenceEs": "Compré dos ___ para el concierto.",
+   "answer": "boletos",
+   "choices": [
+    "boleto",
+    "boleta",
+    "billetes",
+    "boletos"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Compré dos boletos para el concierto.",
+   "translationEn": "I bought two tickets for the concert.",
+   "label": "Added"
+  }
+ ]
+}

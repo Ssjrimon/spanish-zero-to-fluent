@@ -1,0 +1,5859 @@
+{
+ "version": 1,
+ "label": "Added",
+ "description": "Hands-free Pimsleur-style drills: cue in English, learner says the Spanish within pauseSec. reaskOf marks a spaced re-ask of an earlier item.",
+ "drills": [
+  {
+   "id": "drill-0-1-01",
+   "unit": "0-1",
+   "order": 1,
+   "cueEn": "house",
+   "answerEs": "la casa",
+   "accepted": [
+    "la casa"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-1-02",
+   "unit": "0-1",
+   "order": 2,
+   "cueEn": "table",
+   "answerEs": "la mesa",
+   "accepted": [
+    "la mesa"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-1-03",
+   "unit": "0-1",
+   "order": 3,
+   "cueEn": "the dog",
+   "answerEs": "el perro",
+   "accepted": [
+    "el perro"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-1-01-r",
+   "unit": "0-1",
+   "order": 4,
+   "cueEn": "house",
+   "answerEs": "la casa",
+   "accepted": [
+    "la casa"
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-0-1-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-1-04",
+   "unit": "0-1",
+   "order": 5,
+   "cueEn": "yes",
+   "answerEs": "sí",
+   "accepted": [
+    "sí"
+   ],
+   "pauseSec": 3,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-1-02-r",
+   "unit": "0-1",
+   "order": 6,
+   "cueEn": "table",
+   "answerEs": "la mesa",
+   "accepted": [
+    "la mesa"
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-0-1-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-1-05",
+   "unit": "0-1",
+   "order": 7,
+   "cueEn": "no",
+   "answerEs": "no",
+   "accepted": [
+    "no"
+   ],
+   "pauseSec": 3,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-1-03-r",
+   "unit": "0-1",
+   "order": 8,
+   "cueEn": "the dog",
+   "answerEs": "el perro",
+   "accepted": [
+    "el perro"
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-0-1-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-1-06",
+   "unit": "0-1",
+   "order": 9,
+   "cueEn": "one",
+   "answerEs": "uno",
+   "accepted": [
+    "uno"
+   ],
+   "pauseSec": 3,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-1-04-r",
+   "unit": "0-1",
+   "order": 10,
+   "cueEn": "yes",
+   "answerEs": "sí",
+   "accepted": [
+    "sí"
+   ],
+   "pauseSec": 3,
+   "reaskOf": "drill-0-1-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-1-07",
+   "unit": "0-1",
+   "order": 11,
+   "cueEn": "thank you",
+   "answerEs": "gracias",
+   "accepted": [
+    "gracias"
+   ],
+   "pauseSec": 3,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-1-08",
+   "unit": "0-1",
+   "order": 12,
+   "cueEn": "Mexico",
+   "answerEs": "México",
+   "accepted": [
+    "México"
+   ],
+   "pauseSec": 3,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-2-01",
+   "unit": "0-2",
+   "order": 1,
+   "cueEn": "Hello.",
+   "answerEs": "Hola.",
+   "accepted": [
+    "Hola."
+   ],
+   "pauseSec": 3,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-2-02",
+   "unit": "0-2",
+   "order": 2,
+   "cueEn": "Good morning.",
+   "answerEs": "Buenos días.",
+   "accepted": [
+    "Buenos días."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-2-03",
+   "unit": "0-2",
+   "order": 3,
+   "cueEn": "Good afternoon.",
+   "answerEs": "Buenas tardes.",
+   "accepted": [
+    "Buenas tardes."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-2-01-r",
+   "unit": "0-2",
+   "order": 4,
+   "cueEn": "Hello.",
+   "answerEs": "Hola.",
+   "accepted": [
+    "Hola."
+   ],
+   "pauseSec": 3,
+   "reaskOf": "drill-0-2-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-2-04",
+   "unit": "0-2",
+   "order": 5,
+   "cueEn": "How are you? (informal)",
+   "answerEs": "¿Cómo estás?",
+   "accepted": [
+    "¿Cómo estás?"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-2-02-r",
+   "unit": "0-2",
+   "order": 6,
+   "cueEn": "Good morning.",
+   "answerEs": "Buenos días.",
+   "accepted": [
+    "Buenos días."
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-0-2-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-2-05",
+   "unit": "0-2",
+   "order": 7,
+   "cueEn": "I am fine, thank you.",
+   "answerEs": "Estoy bien, gracias.",
+   "accepted": [
+    "Estoy bien, gracias.",
+    "Muy bien, gracias."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-2-03-r",
+   "unit": "0-2",
+   "order": 8,
+   "cueEn": "Good afternoon.",
+   "answerEs": "Buenas tardes.",
+   "accepted": [
+    "Buenas tardes."
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-0-2-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-2-06",
+   "unit": "0-2",
+   "order": 9,
+   "cueEn": "My name is Simon.",
+   "answerEs": "Me llamo Simon.",
+   "accepted": [
+    "Me llamo Simon.",
+    "Mi nombre es Simon."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-2-04-r",
+   "unit": "0-2",
+   "order": 10,
+   "cueEn": "How are you? (informal)",
+   "answerEs": "¿Cómo estás?",
+   "accepted": [
+    "¿Cómo estás?"
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-0-2-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-2-07",
+   "unit": "0-2",
+   "order": 11,
+   "cueEn": "Nice to meet you.",
+   "answerEs": "Mucho gusto.",
+   "accepted": [
+    "Mucho gusto."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-2-08",
+   "unit": "0-2",
+   "order": 12,
+   "cueEn": "See you later.",
+   "answerEs": "Hasta luego.",
+   "accepted": [
+    "Hasta luego."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-3-01",
+   "unit": "0-3",
+   "order": 1,
+   "cueEn": "Five.",
+   "answerEs": "Cinco.",
+   "accepted": [
+    "Cinco."
+   ],
+   "pauseSec": 3,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-3-02",
+   "unit": "0-3",
+   "order": 2,
+   "cueEn": "Ten.",
+   "answerEs": "Diez.",
+   "accepted": [
+    "Diez."
+   ],
+   "pauseSec": 3,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-3-03",
+   "unit": "0-3",
+   "order": 3,
+   "cueEn": "Twenty-one.",
+   "answerEs": "Veintiuno.",
+   "accepted": [
+    "Veintiuno."
+   ],
+   "pauseSec": 3,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-3-01-r",
+   "unit": "0-3",
+   "order": 4,
+   "cueEn": "Five.",
+   "answerEs": "Cinco.",
+   "accepted": [
+    "Cinco."
+   ],
+   "pauseSec": 3,
+   "reaskOf": "drill-0-3-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-3-04",
+   "unit": "0-3",
+   "order": 5,
+   "cueEn": "Today is Monday.",
+   "answerEs": "Hoy es lunes.",
+   "accepted": [
+    "Hoy es lunes."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-3-02-r",
+   "unit": "0-3",
+   "order": 6,
+   "cueEn": "Ten.",
+   "answerEs": "Diez.",
+   "accepted": [
+    "Diez."
+   ],
+   "pauseSec": 3,
+   "reaskOf": "drill-0-3-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-3-05",
+   "unit": "0-3",
+   "order": 7,
+   "cueEn": "Tomorrow is Tuesday.",
+   "answerEs": "Mañana es martes.",
+   "accepted": [
+    "Mañana es martes."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-3-03-r",
+   "unit": "0-3",
+   "order": 8,
+   "cueEn": "Twenty-one.",
+   "answerEs": "Veintiuno.",
+   "accepted": [
+    "Veintiuno."
+   ],
+   "pauseSec": 3,
+   "reaskOf": "drill-0-3-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-3-06",
+   "unit": "0-3",
+   "order": 9,
+   "cueEn": "It is one o’clock.",
+   "answerEs": "Es la una.",
+   "accepted": [
+    "Es la una."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-3-04-r",
+   "unit": "0-3",
+   "order": 10,
+   "cueEn": "Today is Monday.",
+   "answerEs": "Hoy es lunes.",
+   "accepted": [
+    "Hoy es lunes."
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-0-3-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-3-07",
+   "unit": "0-3",
+   "order": 11,
+   "cueEn": "It is three thirty.",
+   "answerEs": "Son las tres y media.",
+   "accepted": [
+    "Son las tres y media."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-3-08",
+   "unit": "0-3",
+   "order": 12,
+   "cueEn": "It is May fifth.",
+   "answerEs": "Es el cinco de mayo.",
+   "accepted": [
+    "Es el cinco de mayo.",
+    "Hoy es el cinco de mayo."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-4-01",
+   "unit": "0-4",
+   "order": 1,
+   "cueEn": "I speak Spanish.",
+   "answerEs": "Hablo español.",
+   "accepted": [
+    "Hablo español.",
+    "Yo hablo español."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-4-02",
+   "unit": "0-4",
+   "order": 2,
+   "cueEn": "I do not speak French.",
+   "answerEs": "No hablo francés.",
+   "accepted": [
+    "No hablo francés."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-4-03",
+   "unit": "0-4",
+   "order": 3,
+   "cueEn": "Do you speak English?",
+   "answerEs": "¿Hablas inglés?",
+   "accepted": [
+    "¿Hablas inglés?"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-4-01-r",
+   "unit": "0-4",
+   "order": 4,
+   "cueEn": "I speak Spanish.",
+   "answerEs": "Hablo español.",
+   "accepted": [
+    "Hablo español.",
+    "Yo hablo español."
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-0-4-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-4-04",
+   "unit": "0-4",
+   "order": 5,
+   "cueEn": "We live here.",
+   "answerEs": "Vivimos aquí.",
+   "accepted": [
+    "Vivimos aquí."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-4-02-r",
+   "unit": "0-4",
+   "order": 6,
+   "cueEn": "I do not speak French.",
+   "answerEs": "No hablo francés.",
+   "accepted": [
+    "No hablo francés."
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-0-4-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-4-05",
+   "unit": "0-4",
+   "order": 7,
+   "cueEn": "I do not understand.",
+   "answerEs": "No entiendo.",
+   "accepted": [
+    "No entiendo."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-4-03-r",
+   "unit": "0-4",
+   "order": 8,
+   "cueEn": "Do you speak English?",
+   "answerEs": "¿Hablas inglés?",
+   "accepted": [
+    "¿Hablas inglés?"
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-0-4-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-4-06",
+   "unit": "0-4",
+   "order": 9,
+   "cueEn": "Where do you live?",
+   "answerEs": "¿Dónde vives?",
+   "accepted": [
+    "¿Dónde vives?"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-4-04-r",
+   "unit": "0-4",
+   "order": 10,
+   "cueEn": "We live here.",
+   "answerEs": "Vivimos aquí.",
+   "accepted": [
+    "Vivimos aquí."
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-0-4-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-4-07",
+   "unit": "0-4",
+   "order": 11,
+   "cueEn": "I live in Texas.",
+   "answerEs": "Vivo en Texas.",
+   "accepted": [
+    "Vivo en Texas."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-0-4-08",
+   "unit": "0-4",
+   "order": 12,
+   "cueEn": "What do you want?",
+   "answerEs": "¿Qué quieres?",
+   "accepted": [
+    "¿Qué quieres?"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-1-01",
+   "unit": "1-1",
+   "order": 1,
+   "cueEn": "the book",
+   "answerEs": "el libro",
+   "accepted": [
+    "el libro"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-1-02",
+   "unit": "1-1",
+   "order": 2,
+   "cueEn": "the house",
+   "answerEs": "la casa",
+   "accepted": [
+    "la casa"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-1-03",
+   "unit": "1-1",
+   "order": 3,
+   "cueEn": "the books",
+   "answerEs": "los libros",
+   "accepted": [
+    "los libros"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-1-01-r",
+   "unit": "1-1",
+   "order": 4,
+   "cueEn": "the book",
+   "answerEs": "el libro",
+   "accepted": [
+    "el libro"
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-1-1-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-1-04",
+   "unit": "1-1",
+   "order": 5,
+   "cueEn": "a sister",
+   "answerEs": "una hermana",
+   "accepted": [
+    "una hermana"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-1-02-r",
+   "unit": "1-1",
+   "order": 6,
+   "cueEn": "the house",
+   "answerEs": "la casa",
+   "accepted": [
+    "la casa"
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-1-1-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-1-05",
+   "unit": "1-1",
+   "order": 7,
+   "cueEn": "the water",
+   "answerEs": "el agua",
+   "accepted": [
+    "el agua"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-1-03-r",
+   "unit": "1-1",
+   "order": 8,
+   "cueEn": "the books",
+   "answerEs": "los libros",
+   "accepted": [
+    "los libros"
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-1-1-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-1-06",
+   "unit": "1-1",
+   "order": 9,
+   "cueEn": "the mother",
+   "answerEs": "la madre",
+   "accepted": [
+    "la madre"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-1-04-r",
+   "unit": "1-1",
+   "order": 10,
+   "cueEn": "a sister",
+   "answerEs": "una hermana",
+   "accepted": [
+    "una hermana"
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-1-1-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-1-07",
+   "unit": "1-1",
+   "order": 11,
+   "cueEn": "I am going to the bathroom.",
+   "answerEs": "Voy al baño.",
+   "accepted": [
+    "Voy al baño."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-1-08",
+   "unit": "1-1",
+   "order": 12,
+   "cueEn": "coffee with milk",
+   "answerEs": "café con leche",
+   "accepted": [
+    "café con leche",
+    "el café con leche"
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-2-01",
+   "unit": "1-2",
+   "order": 1,
+   "cueEn": "I am Simon.",
+   "answerEs": "Soy Simon.",
+   "accepted": [
+    "Soy Simon."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-2-02",
+   "unit": "1-2",
+   "order": 2,
+   "cueEn": "You are from Mexico.",
+   "answerEs": "Eres de México.",
+   "accepted": [
+    "Eres de México."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-2-03",
+   "unit": "1-2",
+   "order": 3,
+   "cueEn": "She is a teacher.",
+   "answerEs": "Ella es profesora.",
+   "accepted": [
+    "Ella es profesora.",
+    "Es profesora."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-2-01-r",
+   "unit": "1-2",
+   "order": 4,
+   "cueEn": "I am Simon.",
+   "answerEs": "Soy Simon.",
+   "accepted": [
+    "Soy Simon."
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-1-2-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-2-04",
+   "unit": "1-2",
+   "order": 5,
+   "cueEn": "We are friends.",
+   "answerEs": "Somos amigos.",
+   "accepted": [
+    "Somos amigos."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-2-02-r",
+   "unit": "1-2",
+   "order": 6,
+   "cueEn": "You are from Mexico.",
+   "answerEs": "Eres de México.",
+   "accepted": [
+    "Eres de México."
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-1-2-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-2-05",
+   "unit": "1-2",
+   "order": 7,
+   "cueEn": "I am American.",
+   "answerEs": "Soy estadounidense.",
+   "accepted": [
+    "Soy estadounidense."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-2-03-r",
+   "unit": "1-2",
+   "order": 8,
+   "cueEn": "She is a teacher.",
+   "answerEs": "Ella es profesora.",
+   "accepted": [
+    "Ella es profesora.",
+    "Es profesora."
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-1-2-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-2-06",
+   "unit": "1-2",
+   "order": 9,
+   "cueEn": "Where are you from?",
+   "answerEs": "¿De dónde eres?",
+   "accepted": [
+    "¿De dónde eres?"
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-2-04-r",
+   "unit": "1-2",
+   "order": 10,
+   "cueEn": "We are friends.",
+   "answerEs": "Somos amigos.",
+   "accepted": [
+    "Somos amigos."
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-1-2-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-2-07",
+   "unit": "1-2",
+   "order": 11,
+   "cueEn": "He is a doctor.",
+   "answerEs": "Él es médico.",
+   "accepted": [
+    "Él es médico.",
+    "Es médico."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-2-08",
+   "unit": "1-2",
+   "order": 12,
+   "cueEn": "They are tall.",
+   "answerEs": "Ellos son altos.",
+   "accepted": [
+    "Ellos son altos.",
+    "Son altos."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-3-01",
+   "unit": "1-3",
+   "order": 1,
+   "cueEn": "I work in an office.",
+   "answerEs": "Trabajo en una oficina.",
+   "accepted": [
+    "Trabajo en una oficina."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-3-02",
+   "unit": "1-3",
+   "order": 2,
+   "cueEn": "You eat tacos.",
+   "answerEs": "Comes tacos.",
+   "accepted": [
+    "Comes tacos."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-3-03",
+   "unit": "1-3",
+   "order": 3,
+   "cueEn": "She lives in Houston.",
+   "answerEs": "Vive en Houston.",
+   "accepted": [
+    "Vive en Houston.",
+    "Ella vive en Houston."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-3-01-r",
+   "unit": "1-3",
+   "order": 4,
+   "cueEn": "I work in an office.",
+   "answerEs": "Trabajo en una oficina.",
+   "accepted": [
+    "Trabajo en una oficina."
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-1-3-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-3-04",
+   "unit": "1-3",
+   "order": 5,
+   "cueEn": "We study Spanish.",
+   "answerEs": "Estudiamos español.",
+   "accepted": [
+    "Estudiamos español."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-3-02-r",
+   "unit": "1-3",
+   "order": 6,
+   "cueEn": "You eat tacos.",
+   "answerEs": "Comes tacos.",
+   "accepted": [
+    "Comes tacos."
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-1-3-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-3-05",
+   "unit": "1-3",
+   "order": 7,
+   "cueEn": "I drink water.",
+   "answerEs": "Bebo agua.",
+   "accepted": [
+    "Bebo agua."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-3-03-r",
+   "unit": "1-3",
+   "order": 8,
+   "cueEn": "She lives in Houston.",
+   "answerEs": "Vive en Houston.",
+   "accepted": [
+    "Vive en Houston.",
+    "Ella vive en Houston."
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-1-3-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-3-06",
+   "unit": "1-3",
+   "order": 9,
+   "cueEn": "They read a book.",
+   "answerEs": "Leen un libro.",
+   "accepted": [
+    "Leen un libro.",
+    "Ellos leen un libro."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-3-04-r",
+   "unit": "1-3",
+   "order": 10,
+   "cueEn": "We study Spanish.",
+   "answerEs": "Estudiamos español.",
+   "accepted": [
+    "Estudiamos español."
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-1-3-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-3-07",
+   "unit": "1-3",
+   "order": 11,
+   "cueEn": "Do you work today?",
+   "answerEs": "¿Trabajas hoy?",
+   "accepted": [
+    "¿Trabajas hoy?"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-3-08",
+   "unit": "1-3",
+   "order": 12,
+   "cueEn": "I write an email.",
+   "answerEs": "Escribo un correo.",
+   "accepted": [
+    "Escribo un correo."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-4-01",
+   "unit": "1-4",
+   "order": 1,
+   "cueEn": "I am fine.",
+   "answerEs": "Estoy bien.",
+   "accepted": [
+    "Estoy bien."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-4-02",
+   "unit": "1-4",
+   "order": 2,
+   "cueEn": "Where are you?",
+   "answerEs": "¿Dónde estás?",
+   "accepted": [
+    "¿Dónde estás?"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-4-03",
+   "unit": "1-4",
+   "order": 3,
+   "cueEn": "I am at home.",
+   "answerEs": "Estoy en casa.",
+   "accepted": [
+    "Estoy en casa."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-4-01-r",
+   "unit": "1-4",
+   "order": 4,
+   "cueEn": "I am fine.",
+   "answerEs": "Estoy bien.",
+   "accepted": [
+    "Estoy bien."
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-1-4-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-4-04",
+   "unit": "1-4",
+   "order": 5,
+   "cueEn": "She is tired.",
+   "answerEs": "Ella está cansada.",
+   "accepted": [
+    "Ella está cansada.",
+    "Está cansada."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-4-02-r",
+   "unit": "1-4",
+   "order": 6,
+   "cueEn": "Where are you?",
+   "answerEs": "¿Dónde estás?",
+   "accepted": [
+    "¿Dónde estás?"
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-1-4-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-4-05",
+   "unit": "1-4",
+   "order": 7,
+   "cueEn": "We are studying.",
+   "answerEs": "Estamos estudiando.",
+   "accepted": [
+    "Estamos estudiando."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-4-03-r",
+   "unit": "1-4",
+   "order": 8,
+   "cueEn": "I am at home.",
+   "answerEs": "Estoy en casa.",
+   "accepted": [
+    "Estoy en casa."
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-1-4-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-4-06",
+   "unit": "1-4",
+   "order": 9,
+   "cueEn": "He is eating.",
+   "answerEs": "Está comiendo.",
+   "accepted": [
+    "Está comiendo.",
+    "Él está comiendo."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-4-04-r",
+   "unit": "1-4",
+   "order": 10,
+   "cueEn": "She is tired.",
+   "answerEs": "Ella está cansada.",
+   "accepted": [
+    "Ella está cansada.",
+    "Está cansada."
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-1-4-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-4-07",
+   "unit": "1-4",
+   "order": 11,
+   "cueEn": "The bank is near here.",
+   "answerEs": "El banco está cerca.",
+   "accepted": [
+    "El banco está cerca.",
+    "El banco está cerca de aquí."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-4-08",
+   "unit": "1-4",
+   "order": 12,
+   "cueEn": "The book is on top of the table.",
+   "answerEs": "El libro está encima de la mesa.",
+   "accepted": [
+    "El libro está encima de la mesa."
+   ],
+   "pauseSec": 8,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-5-01",
+   "unit": "1-5",
+   "order": 1,
+   "cueEn": "a big house",
+   "answerEs": "una casa grande",
+   "accepted": [
+    "una casa grande"
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-5-02",
+   "unit": "1-5",
+   "order": 2,
+   "cueEn": "My sister is tall.",
+   "answerEs": "Mi hermana es alta.",
+   "accepted": [
+    "Mi hermana es alta."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-5-03",
+   "unit": "1-5",
+   "order": 3,
+   "cueEn": "the red car",
+   "answerEs": "el carro rojo",
+   "accepted": [
+    "el carro rojo",
+    "el coche rojo"
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-5-01-r",
+   "unit": "1-5",
+   "order": 4,
+   "cueEn": "a big house",
+   "answerEs": "una casa grande",
+   "accepted": [
+    "una casa grande"
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-1-5-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-5-04",
+   "unit": "1-5",
+   "order": 5,
+   "cueEn": "these books",
+   "answerEs": "estos libros",
+   "accepted": [
+    "estos libros"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-5-02-r",
+   "unit": "1-5",
+   "order": 6,
+   "cueEn": "My sister is tall.",
+   "answerEs": "Mi hermana es alta.",
+   "accepted": [
+    "Mi hermana es alta."
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-1-5-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-5-05",
+   "unit": "1-5",
+   "order": 7,
+   "cueEn": "that house",
+   "answerEs": "esa casa",
+   "accepted": [
+    "esa casa"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-5-03-r",
+   "unit": "1-5",
+   "order": 8,
+   "cueEn": "the red car",
+   "answerEs": "el carro rojo",
+   "accepted": [
+    "el carro rojo",
+    "el coche rojo"
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-1-5-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-5-06",
+   "unit": "1-5",
+   "order": 9,
+   "cueEn": "our friends",
+   "answerEs": "nuestros amigos",
+   "accepted": [
+    "nuestros amigos"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-5-04-r",
+   "unit": "1-5",
+   "order": 10,
+   "cueEn": "these books",
+   "answerEs": "estos libros",
+   "accepted": [
+    "estos libros"
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-1-5-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-5-07",
+   "unit": "1-5",
+   "order": 11,
+   "cueEn": "The food is cheap.",
+   "answerEs": "La comida es barata.",
+   "accepted": [
+    "La comida es barata."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-5-08",
+   "unit": "1-5",
+   "order": 12,
+   "cueEn": "My brothers are friendly.",
+   "answerEs": "Mis hermanos son simpáticos.",
+   "accepted": [
+    "Mis hermanos son simpáticos."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-6-01",
+   "unit": "1-6",
+   "order": 1,
+   "cueEn": "I can help you.",
+   "answerEs": "Puedo ayudarte.",
+   "accepted": [
+    "Puedo ayudarte.",
+    "Te puedo ayudar."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-6-02",
+   "unit": "1-6",
+   "order": 2,
+   "cueEn": "I am going to the store.",
+   "answerEs": "Voy a la tienda.",
+   "accepted": [
+    "Voy a la tienda."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-6-03",
+   "unit": "1-6",
+   "order": 3,
+   "cueEn": "I have two brothers.",
+   "answerEs": "Tengo dos hermanos.",
+   "accepted": [
+    "Tengo dos hermanos."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-6-01-r",
+   "unit": "1-6",
+   "order": 4,
+   "cueEn": "I can help you.",
+   "answerEs": "Puedo ayudarte.",
+   "accepted": [
+    "Puedo ayudarte.",
+    "Te puedo ayudar."
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-1-6-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-6-04",
+   "unit": "1-6",
+   "order": 5,
+   "cueEn": "I am hungry.",
+   "answerEs": "Tengo hambre.",
+   "accepted": [
+    "Tengo hambre."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-6-02-r",
+   "unit": "1-6",
+   "order": 6,
+   "cueEn": "I am going to the store.",
+   "answerEs": "Voy a la tienda.",
+   "accepted": [
+    "Voy a la tienda."
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-1-6-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-6-05",
+   "unit": "1-6",
+   "order": 7,
+   "cueEn": "Can you help me?",
+   "answerEs": "¿Puedes ayudarme?",
+   "accepted": [
+    "¿Puedes ayudarme?",
+    "¿Me puedes ayudar?"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-6-03-r",
+   "unit": "1-6",
+   "order": 8,
+   "cueEn": "I have two brothers.",
+   "answerEs": "Tengo dos hermanos.",
+   "accepted": [
+    "Tengo dos hermanos."
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-1-6-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-6-06",
+   "unit": "1-6",
+   "order": 9,
+   "cueEn": "We are going to eat.",
+   "answerEs": "Vamos a comer.",
+   "accepted": [
+    "Vamos a comer."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-6-04-r",
+   "unit": "1-6",
+   "order": 10,
+   "cueEn": "I am hungry.",
+   "answerEs": "Tengo hambre.",
+   "accepted": [
+    "Tengo hambre."
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-1-6-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-6-07",
+   "unit": "1-6",
+   "order": 11,
+   "cueEn": "How much does it cost?",
+   "answerEs": "¿Cuánto cuesta?",
+   "accepted": [
+    "¿Cuánto cuesta?"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-1-6-08",
+   "unit": "1-6",
+   "order": 12,
+   "cueEn": "The check, please.",
+   "answerEs": "La cuenta, por favor.",
+   "accepted": [
+    "La cuenta, por favor."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-1-01",
+   "unit": "2-1",
+   "order": 1,
+   "cueEn": "I buy it. (the book)",
+   "answerEs": "Lo compro.",
+   "accepted": [
+    "Lo compro."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-1-02",
+   "unit": "2-1",
+   "order": 2,
+   "cueEn": "I see her.",
+   "answerEs": "La veo.",
+   "accepted": [
+    "La veo."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-1-03",
+   "unit": "2-1",
+   "order": 3,
+   "cueEn": "I give it to you.",
+   "answerEs": "Te lo doy.",
+   "accepted": [
+    "Te lo doy."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-1-01-r",
+   "unit": "2-1",
+   "order": 4,
+   "cueEn": "I buy it. (the book)",
+   "answerEs": "Lo compro.",
+   "accepted": [
+    "Lo compro."
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-2-1-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-1-04",
+   "unit": "2-1",
+   "order": 5,
+   "cueEn": "I am going to buy it.",
+   "answerEs": "Voy a comprarlo.",
+   "accepted": [
+    "Voy a comprarlo.",
+    "Lo voy a comprar."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-1-02-r",
+   "unit": "2-1",
+   "order": 6,
+   "cueEn": "I see her.",
+   "answerEs": "La veo.",
+   "accepted": [
+    "La veo."
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-2-1-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-1-05",
+   "unit": "2-1",
+   "order": 7,
+   "cueEn": "Do you know me?",
+   "answerEs": "¿Me conoces?",
+   "accepted": [
+    "¿Me conoces?"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-1-03-r",
+   "unit": "2-1",
+   "order": 8,
+   "cueEn": "I give it to you.",
+   "answerEs": "Te lo doy.",
+   "accepted": [
+    "Te lo doy."
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-2-1-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-1-06",
+   "unit": "2-1",
+   "order": 9,
+   "cueEn": "She calls me.",
+   "answerEs": "Ella me llama.",
+   "accepted": [
+    "Ella me llama.",
+    "Me llama."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-1-04-r",
+   "unit": "2-1",
+   "order": 10,
+   "cueEn": "I am going to buy it.",
+   "answerEs": "Voy a comprarlo.",
+   "accepted": [
+    "Voy a comprarlo.",
+    "Lo voy a comprar."
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-2-1-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-1-07",
+   "unit": "2-1",
+   "order": 11,
+   "cueEn": "This gift is for you.",
+   "answerEs": "Este regalo es para ti.",
+   "accepted": [
+    "Este regalo es para ti."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-1-08",
+   "unit": "2-1",
+   "order": 12,
+   "cueEn": "Do you want to come with me?",
+   "answerEs": "¿Quieres venir conmigo?",
+   "accepted": [
+    "¿Quieres venir conmigo?"
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-2-01",
+   "unit": "2-2",
+   "order": 1,
+   "cueEn": "I like coffee.",
+   "answerEs": "Me gusta el café.",
+   "accepted": [
+    "Me gusta el café."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-2-02",
+   "unit": "2-2",
+   "order": 2,
+   "cueEn": "I like tacos.",
+   "answerEs": "Me gustan los tacos.",
+   "accepted": [
+    "Me gustan los tacos."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-2-03",
+   "unit": "2-2",
+   "order": 3,
+   "cueEn": "Do you like to dance?",
+   "answerEs": "¿Te gusta bailar?",
+   "accepted": [
+    "¿Te gusta bailar?"
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-2-01-r",
+   "unit": "2-2",
+   "order": 4,
+   "cueEn": "I like coffee.",
+   "answerEs": "Me gusta el café.",
+   "accepted": [
+    "Me gusta el café."
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-2-2-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-2-04",
+   "unit": "2-2",
+   "order": 5,
+   "cueEn": "She likes music.",
+   "answerEs": "A ella le gusta la música.",
+   "accepted": [
+    "A ella le gusta la música.",
+    "Le gusta la música."
+   ],
+   "pauseSec": 7,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-2-02-r",
+   "unit": "2-2",
+   "order": 6,
+   "cueEn": "I like tacos.",
+   "answerEs": "Me gustan los tacos.",
+   "accepted": [
+    "Me gustan los tacos."
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-2-2-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-2-05",
+   "unit": "2-2",
+   "order": 7,
+   "cueEn": "We love this song.",
+   "answerEs": "Nos encanta esta canción.",
+   "accepted": [
+    "Nos encanta esta canción."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-2-03-r",
+   "unit": "2-2",
+   "order": 8,
+   "cueEn": "Do you like to dance?",
+   "answerEs": "¿Te gusta bailar?",
+   "accepted": [
+    "¿Te gusta bailar?"
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-2-2-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-2-06",
+   "unit": "2-2",
+   "order": 9,
+   "cueEn": "My head hurts.",
+   "answerEs": "Me duele la cabeza.",
+   "accepted": [
+    "Me duele la cabeza."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-2-04-r",
+   "unit": "2-2",
+   "order": 10,
+   "cueEn": "She likes music.",
+   "answerEs": "A ella le gusta la música.",
+   "accepted": [
+    "A ella le gusta la música.",
+    "Le gusta la música."
+   ],
+   "pauseSec": 7,
+   "reaskOf": "drill-2-2-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-2-07",
+   "unit": "2-2",
+   "order": 11,
+   "cueEn": "I do not like the cold.",
+   "answerEs": "No me gusta el frío.",
+   "accepted": [
+    "No me gusta el frío."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-2-08",
+   "unit": "2-2",
+   "order": 12,
+   "cueEn": "What do you like to do?",
+   "answerEs": "¿Qué te gusta hacer?",
+   "accepted": [
+    "¿Qué te gusta hacer?"
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-3-01",
+   "unit": "2-3",
+   "order": 1,
+   "cueEn": "I do my homework.",
+   "answerEs": "Hago la tarea.",
+   "accepted": [
+    "Hago la tarea.",
+    "Hago mi tarea."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-3-02",
+   "unit": "2-3",
+   "order": 2,
+   "cueEn": "I put the keys on the table.",
+   "answerEs": "Pongo las llaves en la mesa.",
+   "accepted": [
+    "Pongo las llaves en la mesa."
+   ],
+   "pauseSec": 7,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-3-03",
+   "unit": "2-3",
+   "order": 3,
+   "cueEn": "I leave at eight.",
+   "answerEs": "Salgo a las ocho.",
+   "accepted": [
+    "Salgo a las ocho."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-3-01-r",
+   "unit": "2-3",
+   "order": 4,
+   "cueEn": "I do my homework.",
+   "answerEs": "Hago la tarea.",
+   "accepted": [
+    "Hago la tarea.",
+    "Hago mi tarea."
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-2-3-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-3-04",
+   "unit": "2-3",
+   "order": 5,
+   "cueEn": "I want a coffee.",
+   "answerEs": "Quiero un café.",
+   "accepted": [
+    "Quiero un café."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-3-02-r",
+   "unit": "2-3",
+   "order": 6,
+   "cueEn": "I put the keys on the table.",
+   "answerEs": "Pongo las llaves en la mesa.",
+   "accepted": [
+    "Pongo las llaves en la mesa."
+   ],
+   "pauseSec": 7,
+   "reaskOf": "drill-2-3-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-3-05",
+   "unit": "2-3",
+   "order": 7,
+   "cueEn": "I can come.",
+   "answerEs": "Puedo venir.",
+   "accepted": [
+    "Puedo venir."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-3-03-r",
+   "unit": "2-3",
+   "order": 8,
+   "cueEn": "I leave at eight.",
+   "answerEs": "Salgo a las ocho.",
+   "accepted": [
+    "Salgo a las ocho."
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-2-3-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-3-06",
+   "unit": "2-3",
+   "order": 9,
+   "cueEn": "I prefer tea.",
+   "answerEs": "Prefiero el té.",
+   "accepted": [
+    "Prefiero el té.",
+    "Prefiero té."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-3-04-r",
+   "unit": "2-3",
+   "order": 10,
+   "cueEn": "I want a coffee.",
+   "answerEs": "Quiero un café.",
+   "accepted": [
+    "Quiero un café."
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-2-3-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-3-07",
+   "unit": "2-3",
+   "order": 11,
+   "cueEn": "I sleep eight hours.",
+   "answerEs": "Duermo ocho horas.",
+   "accepted": [
+    "Duermo ocho horas."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-3-08",
+   "unit": "2-3",
+   "order": 12,
+   "cueEn": "I think it is good.",
+   "answerEs": "Pienso que es bueno.",
+   "accepted": [
+    "Pienso que es bueno."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-4-01",
+   "unit": "2-4",
+   "order": 1,
+   "cueEn": "I know how to swim.",
+   "answerEs": "Sé nadar.",
+   "accepted": [
+    "Sé nadar."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-4-02",
+   "unit": "2-4",
+   "order": 2,
+   "cueEn": "Do you know Juan?",
+   "answerEs": "¿Conoces a Juan?",
+   "accepted": [
+    "¿Conoces a Juan?"
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-4-03",
+   "unit": "2-4",
+   "order": 3,
+   "cueEn": "I know Mexico City.",
+   "answerEs": "Conozco la Ciudad de México.",
+   "accepted": [
+    "Conozco la Ciudad de México."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-4-01-r",
+   "unit": "2-4",
+   "order": 4,
+   "cueEn": "I know how to swim.",
+   "answerEs": "Sé nadar.",
+   "accepted": [
+    "Sé nadar."
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-2-4-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-4-04",
+   "unit": "2-4",
+   "order": 5,
+   "cueEn": "Do you know what time it is?",
+   "answerEs": "¿Sabes qué hora es?",
+   "accepted": [
+    "¿Sabes qué hora es?"
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-4-02-r",
+   "unit": "2-4",
+   "order": 6,
+   "cueEn": "Do you know Juan?",
+   "answerEs": "¿Conoces a Juan?",
+   "accepted": [
+    "¿Conoces a Juan?"
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-2-4-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-4-05",
+   "unit": "2-4",
+   "order": 7,
+   "cueEn": "She knows how to cook.",
+   "answerEs": "Ella sabe cocinar.",
+   "accepted": [
+    "Ella sabe cocinar.",
+    "Sabe cocinar."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-4-03-r",
+   "unit": "2-4",
+   "order": 8,
+   "cueEn": "I know Mexico City.",
+   "answerEs": "Conozco la Ciudad de México.",
+   "accepted": [
+    "Conozco la Ciudad de México."
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-2-4-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-4-06",
+   "unit": "2-4",
+   "order": 9,
+   "cueEn": "We know the restaurant.",
+   "answerEs": "Conocemos el restaurante.",
+   "accepted": [
+    "Conocemos el restaurante."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-4-04-r",
+   "unit": "2-4",
+   "order": 10,
+   "cueEn": "Do you know what time it is?",
+   "answerEs": "¿Sabes qué hora es?",
+   "accepted": [
+    "¿Sabes qué hora es?"
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-2-4-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-4-07",
+   "unit": "2-4",
+   "order": 11,
+   "cueEn": "I do not know.",
+   "answerEs": "No sé.",
+   "accepted": [
+    "No sé."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-4-08",
+   "unit": "2-4",
+   "order": 12,
+   "cueEn": "I know your sister.",
+   "answerEs": "Conozco a tu hermana.",
+   "accepted": [
+    "Conozco a tu hermana."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-5-01",
+   "unit": "2-5",
+   "order": 1,
+   "cueEn": "Yesterday I ate tacos.",
+   "answerEs": "Ayer comí tacos.",
+   "accepted": [
+    "Ayer comí tacos."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-5-02",
+   "unit": "2-5",
+   "order": 2,
+   "cueEn": "I spoke with Ana.",
+   "answerEs": "Hablé con Ana.",
+   "accepted": [
+    "Hablé con Ana."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-5-03",
+   "unit": "2-5",
+   "order": 3,
+   "cueEn": "We went to the movies.",
+   "answerEs": "Fuimos al cine.",
+   "accepted": [
+    "Fuimos al cine."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-5-01-r",
+   "unit": "2-5",
+   "order": 4,
+   "cueEn": "Yesterday I ate tacos.",
+   "answerEs": "Ayer comí tacos.",
+   "accepted": [
+    "Ayer comí tacos."
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-2-5-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-5-04",
+   "unit": "2-5",
+   "order": 5,
+   "cueEn": "She was at home.",
+   "answerEs": "Ella estuvo en casa.",
+   "accepted": [
+    "Ella estuvo en casa.",
+    "Estuvo en casa."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-5-02-r",
+   "unit": "2-5",
+   "order": 6,
+   "cueEn": "I spoke with Ana.",
+   "answerEs": "Hablé con Ana.",
+   "accepted": [
+    "Hablé con Ana."
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-2-5-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-5-05",
+   "unit": "2-5",
+   "order": 7,
+   "cueEn": "I had a test.",
+   "answerEs": "Tuve un examen.",
+   "accepted": [
+    "Tuve un examen."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-5-03-r",
+   "unit": "2-5",
+   "order": 8,
+   "cueEn": "We went to the movies.",
+   "answerEs": "Fuimos al cine.",
+   "accepted": [
+    "Fuimos al cine."
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-2-5-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-5-06",
+   "unit": "2-5",
+   "order": 9,
+   "cueEn": "What did you do yesterday?",
+   "answerEs": "¿Qué hiciste ayer?",
+   "accepted": [
+    "¿Qué hiciste ayer?"
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-5-04-r",
+   "unit": "2-5",
+   "order": 10,
+   "cueEn": "She was at home.",
+   "answerEs": "Ella estuvo en casa.",
+   "accepted": [
+    "Ella estuvo en casa.",
+    "Estuvo en casa."
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-2-5-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-5-07",
+   "unit": "2-5",
+   "order": 11,
+   "cueEn": "I looked for my keys.",
+   "answerEs": "Busqué mis llaves.",
+   "accepted": [
+    "Busqué mis llaves."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-5-08",
+   "unit": "2-5",
+   "order": 12,
+   "cueEn": "They lived in Chicago.",
+   "answerEs": "Vivieron en Chicago.",
+   "accepted": [
+    "Vivieron en Chicago.",
+    "Ellos vivieron en Chicago."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-6-01",
+   "unit": "2-6",
+   "order": 1,
+   "cueEn": "I get up at six.",
+   "answerEs": "Me levanto a las seis.",
+   "accepted": [
+    "Me levanto a las seis."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-6-02",
+   "unit": "2-6",
+   "order": 2,
+   "cueEn": "I take a shower.",
+   "answerEs": "Me ducho.",
+   "accepted": [
+    "Me ducho.",
+    "Me baño."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-6-03",
+   "unit": "2-6",
+   "order": 3,
+   "cueEn": "She gets dressed.",
+   "answerEs": "Ella se viste.",
+   "accepted": [
+    "Ella se viste.",
+    "Se viste."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-6-01-r",
+   "unit": "2-6",
+   "order": 4,
+   "cueEn": "I get up at six.",
+   "answerEs": "Me levanto a las seis.",
+   "accepted": [
+    "Me levanto a las seis."
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-2-6-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-6-04",
+   "unit": "2-6",
+   "order": 5,
+   "cueEn": "We wake up early.",
+   "answerEs": "Nos despertamos temprano.",
+   "accepted": [
+    "Nos despertamos temprano."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-6-02-r",
+   "unit": "2-6",
+   "order": 6,
+   "cueEn": "I take a shower.",
+   "answerEs": "Me ducho.",
+   "accepted": [
+    "Me ducho.",
+    "Me baño."
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-2-6-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-6-05",
+   "unit": "2-6",
+   "order": 7,
+   "cueEn": "Do you go to bed late?",
+   "answerEs": "¿Te acuestas tarde?",
+   "accepted": [
+    "¿Te acuestas tarde?"
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-6-03-r",
+   "unit": "2-6",
+   "order": 8,
+   "cueEn": "She gets dressed.",
+   "answerEs": "Ella se viste.",
+   "accepted": [
+    "Ella se viste.",
+    "Se viste."
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-2-6-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-6-06",
+   "unit": "2-6",
+   "order": 9,
+   "cueEn": "I am going to get up.",
+   "answerEs": "Voy a levantarme.",
+   "accepted": [
+    "Voy a levantarme.",
+    "Me voy a levantar."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-6-04-r",
+   "unit": "2-6",
+   "order": 10,
+   "cueEn": "We wake up early.",
+   "answerEs": "Nos despertamos temprano.",
+   "accepted": [
+    "Nos despertamos temprano."
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-2-6-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-6-07",
+   "unit": "2-6",
+   "order": 11,
+   "cueEn": "They help each other.",
+   "answerEs": "Se ayudan.",
+   "accepted": [
+    "Se ayudan.",
+    "Ellos se ayudan."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-2-6-08",
+   "unit": "2-6",
+   "order": 12,
+   "cueEn": "What is your name?",
+   "answerEs": "¿Cómo te llamas?",
+   "accepted": [
+    "¿Cómo te llamas?"
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-1-01",
+   "unit": "3-1",
+   "order": 1,
+   "cueEn": "I used to live in Texas.",
+   "answerEs": "Vivía en Texas.",
+   "accepted": [
+    "Vivía en Texas."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-1-02",
+   "unit": "3-1",
+   "order": 2,
+   "cueEn": "When I was a kid,",
+   "answerEs": "Cuando era niño,",
+   "accepted": [
+    "Cuando era niño,",
+    "Cuando era niña,"
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-1-03",
+   "unit": "3-1",
+   "order": 3,
+   "cueEn": "We used to eat tacos on Sundays.",
+   "answerEs": "Comíamos tacos los domingos.",
+   "accepted": [
+    "Comíamos tacos los domingos."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-1-01-r",
+   "unit": "3-1",
+   "order": 4,
+   "cueEn": "I used to live in Texas.",
+   "answerEs": "Vivía en Texas.",
+   "accepted": [
+    "Vivía en Texas."
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-3-1-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-1-04",
+   "unit": "3-1",
+   "order": 5,
+   "cueEn": "It was raining.",
+   "answerEs": "Llovía.",
+   "accepted": [
+    "Llovía."
+   ],
+   "pauseSec": 3,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-1-02-r",
+   "unit": "3-1",
+   "order": 6,
+   "cueEn": "When I was a kid,",
+   "answerEs": "Cuando era niño,",
+   "accepted": [
+    "Cuando era niño,",
+    "Cuando era niña,"
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-3-1-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-1-05",
+   "unit": "3-1",
+   "order": 7,
+   "cueEn": "She was reading when you called.",
+   "answerEs": "Ella leía cuando llamaste.",
+   "accepted": [
+    "Ella leía cuando llamaste.",
+    "Leía cuando llamaste."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-1-03-r",
+   "unit": "3-1",
+   "order": 8,
+   "cueEn": "We used to eat tacos on Sundays.",
+   "answerEs": "Comíamos tacos los domingos.",
+   "accepted": [
+    "Comíamos tacos los domingos."
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-3-1-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-1-06",
+   "unit": "3-1",
+   "order": 9,
+   "cueEn": "I was tired.",
+   "answerEs": "Estaba cansado.",
+   "accepted": [
+    "Estaba cansado.",
+    "Estaba cansada."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-1-04-r",
+   "unit": "3-1",
+   "order": 10,
+   "cueEn": "It was raining.",
+   "answerEs": "Llovía.",
+   "accepted": [
+    "Llovía."
+   ],
+   "pauseSec": 3,
+   "reaskOf": "drill-3-1-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-1-07",
+   "unit": "3-1",
+   "order": 11,
+   "cueEn": "There were many people.",
+   "answerEs": "Había mucha gente.",
+   "accepted": [
+    "Había mucha gente."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-1-08",
+   "unit": "3-1",
+   "order": 12,
+   "cueEn": "It was eight o’clock.",
+   "answerEs": "Eran las ocho.",
+   "accepted": [
+    "Eran las ocho."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-2-01",
+   "unit": "3-2",
+   "order": 1,
+   "cueEn": "Thanks for your help.",
+   "answerEs": "Gracias por tu ayuda.",
+   "accepted": [
+    "Gracias por tu ayuda."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-2-02",
+   "unit": "3-2",
+   "order": 2,
+   "cueEn": "This gift is for you.",
+   "answerEs": "Este regalo es para ti.",
+   "accepted": [
+    "Este regalo es para ti."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-2-03",
+   "unit": "3-2",
+   "order": 3,
+   "cueEn": "I study in order to learn.",
+   "answerEs": "Estudio para aprender.",
+   "accepted": [
+    "Estudio para aprender."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-2-01-r",
+   "unit": "3-2",
+   "order": 4,
+   "cueEn": "Thanks for your help.",
+   "answerEs": "Gracias por tu ayuda.",
+   "accepted": [
+    "Gracias por tu ayuda."
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-3-2-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-2-04",
+   "unit": "3-2",
+   "order": 5,
+   "cueEn": "I walked for two hours.",
+   "answerEs": "Caminé por dos horas.",
+   "accepted": [
+    "Caminé por dos horas."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-2-02-r",
+   "unit": "3-2",
+   "order": 6,
+   "cueEn": "This gift is for you.",
+   "answerEs": "Este regalo es para ti.",
+   "accepted": [
+    "Este regalo es para ti."
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-3-2-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-2-05",
+   "unit": "3-2",
+   "order": 7,
+   "cueEn": "The homework is for Monday.",
+   "answerEs": "La tarea es para el lunes.",
+   "accepted": [
+    "La tarea es para el lunes."
+   ],
+   "pauseSec": 7,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-2-03-r",
+   "unit": "3-2",
+   "order": 8,
+   "cueEn": "I study in order to learn.",
+   "answerEs": "Estudio para aprender.",
+   "accepted": [
+    "Estudio para aprender."
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-3-2-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-2-06",
+   "unit": "3-2",
+   "order": 9,
+   "cueEn": "for example",
+   "answerEs": "por ejemplo",
+   "accepted": [
+    "por ejemplo"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-2-04-r",
+   "unit": "3-2",
+   "order": 10,
+   "cueEn": "I walked for two hours.",
+   "answerEs": "Caminé por dos horas.",
+   "accepted": [
+    "Caminé por dos horas."
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-3-2-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-2-07",
+   "unit": "3-2",
+   "order": 11,
+   "cueEn": "That is why.",
+   "answerEs": "Por eso.",
+   "accepted": [
+    "Por eso."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-2-08",
+   "unit": "3-2",
+   "order": 12,
+   "cueEn": "This book is mine.",
+   "answerEs": "Este libro es mío.",
+   "accepted": [
+    "Este libro es mío."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-3-01",
+   "unit": "3-3",
+   "order": 1,
+   "cueEn": "Mexico is bigger than Guatemala.",
+   "answerEs": "México es más grande que Guatemala.",
+   "accepted": [
+    "México es más grande que Guatemala."
+   ],
+   "pauseSec": 7,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-3-02",
+   "unit": "3-3",
+   "order": 2,
+   "cueEn": "This book is less expensive.",
+   "answerEs": "Este libro es menos caro.",
+   "accepted": [
+    "Este libro es menos caro."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-3-03",
+   "unit": "3-3",
+   "order": 3,
+   "cueEn": "I am as tall as my brother.",
+   "answerEs": "Soy tan alto como mi hermano.",
+   "accepted": [
+    "Soy tan alto como mi hermano."
+   ],
+   "pauseSec": 7,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-3-01-r",
+   "unit": "3-3",
+   "order": 4,
+   "cueEn": "Mexico is bigger than Guatemala.",
+   "answerEs": "México es más grande que Guatemala.",
+   "accepted": [
+    "México es más grande que Guatemala."
+   ],
+   "pauseSec": 7,
+   "reaskOf": "drill-3-3-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-3-04",
+   "unit": "3-3",
+   "order": 5,
+   "cueEn": "I have as many books as you.",
+   "answerEs": "Tengo tantos libros como tú.",
+   "accepted": [
+    "Tengo tantos libros como tú."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-3-02-r",
+   "unit": "3-3",
+   "order": 6,
+   "cueEn": "This book is less expensive.",
+   "answerEs": "Este libro es menos caro.",
+   "accepted": [
+    "Este libro es menos caro."
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-3-3-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-3-05",
+   "unit": "3-3",
+   "order": 7,
+   "cueEn": "This is better.",
+   "answerEs": "Esto es mejor.",
+   "accepted": [
+    "Esto es mejor.",
+    "Es mejor."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-3-03-r",
+   "unit": "3-3",
+   "order": 8,
+   "cueEn": "I am as tall as my brother.",
+   "answerEs": "Soy tan alto como mi hermano.",
+   "accepted": [
+    "Soy tan alto como mi hermano."
+   ],
+   "pauseSec": 7,
+   "reaskOf": "drill-3-3-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-3-06",
+   "unit": "3-3",
+   "order": 9,
+   "cueEn": "my older sister",
+   "answerEs": "mi hermana mayor",
+   "accepted": [
+    "mi hermana mayor"
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-3-04-r",
+   "unit": "3-3",
+   "order": 10,
+   "cueEn": "I have as many books as you.",
+   "answerEs": "Tengo tantos libros como tú.",
+   "accepted": [
+    "Tengo tantos libros como tú."
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-3-3-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-3-07",
+   "unit": "3-3",
+   "order": 11,
+   "cueEn": "He is the best student.",
+   "answerEs": "Él es el mejor estudiante.",
+   "accepted": [
+    "Él es el mejor estudiante.",
+    "Es el mejor estudiante."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-3-08",
+   "unit": "3-3",
+   "order": 12,
+   "cueEn": "It is worse than yesterday.",
+   "answerEs": "Es peor que ayer.",
+   "accepted": [
+    "Es peor que ayer."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-4-01",
+   "unit": "3-4",
+   "order": 1,
+   "cueEn": "I do not want anything.",
+   "answerEs": "No quiero nada.",
+   "accepted": [
+    "No quiero nada."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-4-02",
+   "unit": "3-4",
+   "order": 2,
+   "cueEn": "Nobody is here.",
+   "answerEs": "No hay nadie aquí.",
+   "accepted": [
+    "No hay nadie aquí.",
+    "Nadie está aquí."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-4-03",
+   "unit": "3-4",
+   "order": 3,
+   "cueEn": "I never eat meat.",
+   "answerEs": "Nunca como carne.",
+   "accepted": [
+    "Nunca como carne."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-4-01-r",
+   "unit": "3-4",
+   "order": 4,
+   "cueEn": "I do not want anything.",
+   "answerEs": "No quiero nada.",
+   "accepted": [
+    "No quiero nada."
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-3-4-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-4-04",
+   "unit": "3-4",
+   "order": 5,
+   "cueEn": "Do you want something?",
+   "answerEs": "¿Quieres algo?",
+   "accepted": [
+    "¿Quieres algo?"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-4-02-r",
+   "unit": "3-4",
+   "order": 6,
+   "cueEn": "Nobody is here.",
+   "answerEs": "No hay nadie aquí.",
+   "accepted": [
+    "No hay nadie aquí.",
+    "Nadie está aquí."
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-3-4-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-4-05",
+   "unit": "3-4",
+   "order": 7,
+   "cueEn": "I do not know anyone.",
+   "answerEs": "No conozco a nadie.",
+   "accepted": [
+    "No conozco a nadie."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-4-03-r",
+   "unit": "3-4",
+   "order": 8,
+   "cueEn": "I never eat meat.",
+   "answerEs": "Nunca como carne.",
+   "accepted": [
+    "Nunca como carne."
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-3-4-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-4-06",
+   "unit": "3-4",
+   "order": 9,
+   "cueEn": "No problem.",
+   "answerEs": "Ningún problema.",
+   "accepted": [
+    "Ningún problema.",
+    "No hay ningún problema."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-4-04-r",
+   "unit": "3-4",
+   "order": 10,
+   "cueEn": "Do you want something?",
+   "answerEs": "¿Quieres algo?",
+   "accepted": [
+    "¿Quieres algo?"
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-3-4-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-4-07",
+   "unit": "3-4",
+   "order": 11,
+   "cueEn": "Someone called.",
+   "answerEs": "Alguien llamó.",
+   "accepted": [
+    "Alguien llamó."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-4-08",
+   "unit": "3-4",
+   "order": 12,
+   "cueEn": "I always study.",
+   "answerEs": "Siempre estudio.",
+   "accepted": [
+    "Siempre estudio."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-5-01",
+   "unit": "3-5",
+   "order": 1,
+   "cueEn": "Come here!",
+   "answerEs": "¡Ven aquí!",
+   "accepted": [
+    "¡Ven aquí!"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-5-02",
+   "unit": "3-5",
+   "order": 2,
+   "cueEn": "Speak more slowly.",
+   "answerEs": "Habla más despacio.",
+   "accepted": [
+    "Habla más despacio."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-5-03",
+   "unit": "3-5",
+   "order": 3,
+   "cueEn": "Do not eat that.",
+   "answerEs": "No comas eso.",
+   "accepted": [
+    "No comas eso."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-5-01-r",
+   "unit": "3-5",
+   "order": 4,
+   "cueEn": "Come here!",
+   "answerEs": "¡Ven aquí!",
+   "accepted": [
+    "¡Ven aquí!"
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-3-5-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-5-04",
+   "unit": "3-5",
+   "order": 5,
+   "cueEn": "Sit down, please. (formal)",
+   "answerEs": "Siéntese, por favor.",
+   "accepted": [
+    "Siéntese, por favor.",
+    "Siéntese por favor."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-5-02-r",
+   "unit": "3-5",
+   "order": 6,
+   "cueEn": "Speak more slowly.",
+   "answerEs": "Habla más despacio.",
+   "accepted": [
+    "Habla más despacio."
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-3-5-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-5-05",
+   "unit": "3-5",
+   "order": 7,
+   "cueEn": "Let’s go!",
+   "answerEs": "¡Vámonos!",
+   "accepted": [
+    "¡Vámonos!",
+    "¡Vamos!"
+   ],
+   "pauseSec": 3,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-5-03-r",
+   "unit": "3-5",
+   "order": 8,
+   "cueEn": "Do not eat that.",
+   "answerEs": "No comas eso.",
+   "accepted": [
+    "No comas eso."
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-3-5-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-5-06",
+   "unit": "3-5",
+   "order": 9,
+   "cueEn": "Tell me.",
+   "answerEs": "Dime.",
+   "accepted": [
+    "Dime."
+   ],
+   "pauseSec": 3,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-5-04-r",
+   "unit": "3-5",
+   "order": 10,
+   "cueEn": "Sit down, please. (formal)",
+   "answerEs": "Siéntese, por favor.",
+   "accepted": [
+    "Siéntese, por favor.",
+    "Siéntese por favor."
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-3-5-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-5-07",
+   "unit": "3-5",
+   "order": 11,
+   "cueEn": "Wait a moment.",
+   "answerEs": "Espera un momento.",
+   "accepted": [
+    "Espera un momento."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-5-08",
+   "unit": "3-5",
+   "order": 12,
+   "cueEn": "Open the door, please. (informal)",
+   "answerEs": "Abre la puerta, por favor.",
+   "accepted": [
+    "Abre la puerta, por favor."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-6-01",
+   "unit": "3-6",
+   "order": 1,
+   "cueEn": "I have eaten.",
+   "answerEs": "He comido.",
+   "accepted": [
+    "He comido."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-6-02",
+   "unit": "3-6",
+   "order": 2,
+   "cueEn": "Have you been to Mexico?",
+   "answerEs": "¿Has estado en México?",
+   "accepted": [
+    "¿Has estado en México?"
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-6-03",
+   "unit": "3-6",
+   "order": 3,
+   "cueEn": "She has not arrived.",
+   "answerEs": "Ella no ha llegado.",
+   "accepted": [
+    "Ella no ha llegado.",
+    "No ha llegado."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-6-01-r",
+   "unit": "3-6",
+   "order": 4,
+   "cueEn": "I have eaten.",
+   "answerEs": "He comido.",
+   "accepted": [
+    "He comido."
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-3-6-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-6-04",
+   "unit": "3-6",
+   "order": 5,
+   "cueEn": "We have seen the movie.",
+   "answerEs": "Hemos visto la película.",
+   "accepted": [
+    "Hemos visto la película."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-6-02-r",
+   "unit": "3-6",
+   "order": 6,
+   "cueEn": "Have you been to Mexico?",
+   "answerEs": "¿Has estado en México?",
+   "accepted": [
+    "¿Has estado en México?"
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-3-6-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-6-05",
+   "unit": "3-6",
+   "order": 7,
+   "cueEn": "I had already eaten.",
+   "answerEs": "Ya había comido.",
+   "accepted": [
+    "Ya había comido."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-6-03-r",
+   "unit": "3-6",
+   "order": 8,
+   "cueEn": "She has not arrived.",
+   "answerEs": "Ella no ha llegado.",
+   "accepted": [
+    "Ella no ha llegado.",
+    "No ha llegado."
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-3-6-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-6-06",
+   "unit": "3-6",
+   "order": 9,
+   "cueEn": "I have never tried mole.",
+   "answerEs": "Nunca he probado el mole.",
+   "accepted": [
+    "Nunca he probado el mole."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-6-04-r",
+   "unit": "3-6",
+   "order": 10,
+   "cueEn": "We have seen the movie.",
+   "answerEs": "Hemos visto la película.",
+   "accepted": [
+    "Hemos visto la película."
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-3-6-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-6-07",
+   "unit": "3-6",
+   "order": 11,
+   "cueEn": "They had left.",
+   "answerEs": "Se habían ido.",
+   "accepted": [
+    "Se habían ido."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-3-6-08",
+   "unit": "3-6",
+   "order": 12,
+   "cueEn": "Have you written the email?",
+   "answerEs": "¿Has escrito el correo?",
+   "accepted": [
+    "¿Has escrito el correo?"
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-1-01",
+   "unit": "4-1",
+   "order": 1,
+   "cueEn": "I will travel to Mexico.",
+   "answerEs": "Viajaré a México.",
+   "accepted": [
+    "Viajaré a México."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-1-02",
+   "unit": "4-1",
+   "order": 2,
+   "cueEn": "We will see.",
+   "answerEs": "Veremos.",
+   "accepted": [
+    "Veremos."
+   ],
+   "pauseSec": 3,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-1-03",
+   "unit": "4-1",
+   "order": 3,
+   "cueEn": "I will do it tomorrow.",
+   "answerEs": "Lo haré mañana.",
+   "accepted": [
+    "Lo haré mañana.",
+    "Mañana lo haré."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-1-01-r",
+   "unit": "4-1",
+   "order": 4,
+   "cueEn": "I will travel to Mexico.",
+   "answerEs": "Viajaré a México.",
+   "accepted": [
+    "Viajaré a México."
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-4-1-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-1-04",
+   "unit": "4-1",
+   "order": 5,
+   "cueEn": "She will come at eight.",
+   "answerEs": "Vendrá a las ocho.",
+   "accepted": [
+    "Vendrá a las ocho.",
+    "Ella vendrá a las ocho."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-1-02-r",
+   "unit": "4-1",
+   "order": 6,
+   "cueEn": "We will see.",
+   "answerEs": "Veremos.",
+   "accepted": [
+    "Veremos."
+   ],
+   "pauseSec": 3,
+   "reaskOf": "drill-4-1-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-1-05",
+   "unit": "4-1",
+   "order": 7,
+   "cueEn": "I will be able to help you.",
+   "answerEs": "Podré ayudarte.",
+   "accepted": [
+    "Podré ayudarte.",
+    "Te podré ayudar."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-1-03-r",
+   "unit": "4-1",
+   "order": 8,
+   "cueEn": "I will do it tomorrow.",
+   "answerEs": "Lo haré mañana.",
+   "accepted": [
+    "Lo haré mañana.",
+    "Mañana lo haré."
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-4-1-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-1-06",
+   "unit": "4-1",
+   "order": 9,
+   "cueEn": "What will you do?",
+   "answerEs": "¿Qué harás?",
+   "accepted": [
+    "¿Qué harás?"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-1-04-r",
+   "unit": "4-1",
+   "order": 10,
+   "cueEn": "She will come at eight.",
+   "answerEs": "Vendrá a las ocho.",
+   "accepted": [
+    "Vendrá a las ocho.",
+    "Ella vendrá a las ocho."
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-4-1-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-1-07",
+   "unit": "4-1",
+   "order": 11,
+   "cueEn": "It will rain tomorrow.",
+   "answerEs": "Mañana lloverá.",
+   "accepted": [
+    "Mañana lloverá.",
+    "Lloverá mañana."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-1-08",
+   "unit": "4-1",
+   "order": 12,
+   "cueEn": "She is probably at home.",
+   "answerEs": "Estará en casa.",
+   "accepted": [
+    "Estará en casa.",
+    "Ella estará en casa."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-2-01",
+   "unit": "4-2",
+   "order": 1,
+   "cueEn": "I would travel to Mexico.",
+   "answerEs": "Viajaría a México.",
+   "accepted": [
+    "Viajaría a México."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-2-02",
+   "unit": "4-2",
+   "order": 2,
+   "cueEn": "Could you open the window?",
+   "answerEs": "¿Podrías abrir la ventana?",
+   "accepted": [
+    "¿Podrías abrir la ventana?"
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-2-03",
+   "unit": "4-2",
+   "order": 3,
+   "cueEn": "I would like a coffee.",
+   "answerEs": "Me gustaría un café.",
+   "accepted": [
+    "Me gustaría un café.",
+    "Quisiera un café."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-2-01-r",
+   "unit": "4-2",
+   "order": 4,
+   "cueEn": "I would travel to Mexico.",
+   "answerEs": "Viajaría a México.",
+   "accepted": [
+    "Viajaría a México."
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-4-2-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-2-04",
+   "unit": "4-2",
+   "order": 5,
+   "cueEn": "If I were you, I would study more.",
+   "answerEs": "Yo que tú, estudiaría más.",
+   "accepted": [
+    "Yo que tú, estudiaría más."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-2-02-r",
+   "unit": "4-2",
+   "order": 6,
+   "cueEn": "Could you open the window?",
+   "answerEs": "¿Podrías abrir la ventana?",
+   "accepted": [
+    "¿Podrías abrir la ventana?"
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-4-2-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-2-05",
+   "unit": "4-2",
+   "order": 7,
+   "cueEn": "What would you do?",
+   "answerEs": "¿Qué harías?",
+   "accepted": [
+    "¿Qué harías?"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-2-03-r",
+   "unit": "4-2",
+   "order": 8,
+   "cueEn": "I would like a coffee.",
+   "answerEs": "Me gustaría un café.",
+   "accepted": [
+    "Me gustaría un café.",
+    "Quisiera un café."
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-4-2-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-2-06",
+   "unit": "4-2",
+   "order": 9,
+   "cueEn": "We would eat here.",
+   "answerEs": "Comeríamos aquí.",
+   "accepted": [
+    "Comeríamos aquí."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-2-04-r",
+   "unit": "4-2",
+   "order": 10,
+   "cueEn": "If I were you, I would study more.",
+   "answerEs": "Yo que tú, estudiaría más.",
+   "accepted": [
+    "Yo que tú, estudiaría más."
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-4-2-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-2-07",
+   "unit": "4-2",
+   "order": 11,
+   "cueEn": "He said he would come.",
+   "answerEs": "Dijo que vendría.",
+   "accepted": [
+    "Dijo que vendría.",
+    "Él dijo que vendría."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-2-08",
+   "unit": "4-2",
+   "order": 12,
+   "cueEn": "I would have gone.",
+   "answerEs": "Habría ido.",
+   "accepted": [
+    "Habría ido.",
+    "Yo habría ido."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-3-01",
+   "unit": "4-3",
+   "order": 1,
+   "cueEn": "What do you want?",
+   "answerEs": "¿Qué quieres?",
+   "accepted": [
+    "¿Qué quieres?"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-3-02",
+   "unit": "4-3",
+   "order": 2,
+   "cueEn": "I think that it is good.",
+   "answerEs": "Creo que es bueno.",
+   "accepted": [
+    "Creo que es bueno."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-3-03",
+   "unit": "4-3",
+   "order": 3,
+   "cueEn": "What I want is to rest.",
+   "answerEs": "Lo que quiero es descansar.",
+   "accepted": [
+    "Lo que quiero es descansar."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-3-01-r",
+   "unit": "4-3",
+   "order": 4,
+   "cueEn": "What do you want?",
+   "answerEs": "¿Qué quieres?",
+   "accepted": [
+    "¿Qué quieres?"
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-4-3-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-3-04",
+   "unit": "4-3",
+   "order": 5,
+   "cueEn": "How pretty!",
+   "answerEs": "¡Qué bonito!",
+   "accepted": [
+    "¡Qué bonito!"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-3-02-r",
+   "unit": "4-3",
+   "order": 6,
+   "cueEn": "I think that it is good.",
+   "answerEs": "Creo que es bueno.",
+   "accepted": [
+    "Creo que es bueno."
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-4-3-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-3-05",
+   "unit": "4-3",
+   "order": 7,
+   "cueEn": "the book that I bought",
+   "answerEs": "el libro que compré",
+   "accepted": [
+    "el libro que compré"
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-3-03-r",
+   "unit": "4-3",
+   "order": 8,
+   "cueEn": "What I want is to rest.",
+   "answerEs": "Lo que quiero es descansar.",
+   "accepted": [
+    "Lo que quiero es descansar."
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-4-3-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-3-06",
+   "unit": "4-3",
+   "order": 9,
+   "cueEn": "I do not know what you want.",
+   "answerEs": "No sé qué quieres.",
+   "accepted": [
+    "No sé qué quieres."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-3-04-r",
+   "unit": "4-3",
+   "order": 10,
+   "cueEn": "How pretty!",
+   "answerEs": "¡Qué bonito!",
+   "accepted": [
+    "¡Qué bonito!"
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-4-3-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-3-07",
+   "unit": "4-3",
+   "order": 11,
+   "cueEn": "the person I talked with",
+   "answerEs": "la persona con quien hablé",
+   "accepted": [
+    "la persona con quien hablé"
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-3-08",
+   "unit": "4-3",
+   "order": 12,
+   "cueEn": "What did you say?",
+   "answerEs": "¿Qué dijiste?",
+   "accepted": [
+    "¿Qué dijiste?"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-4-01",
+   "unit": "4-4",
+   "order": 1,
+   "cueEn": "According to the news",
+   "answerEs": "Según las noticias",
+   "accepted": [
+    "Según las noticias"
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-4-02",
+   "unit": "4-4",
+   "order": 2,
+   "cueEn": "however",
+   "answerEs": "sin embargo",
+   "accepted": [
+    "sin embargo"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-4-03",
+   "unit": "4-4",
+   "order": 3,
+   "cueEn": "in addition",
+   "answerEs": "además",
+   "accepted": [
+    "además"
+   ],
+   "pauseSec": 3,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-4-01-r",
+   "unit": "4-4",
+   "order": 4,
+   "cueEn": "According to the news",
+   "answerEs": "Según las noticias",
+   "accepted": [
+    "Según las noticias"
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-4-4-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-4-04",
+   "unit": "4-4",
+   "order": 5,
+   "cueEn": "therefore",
+   "answerEs": "por lo tanto",
+   "accepted": [
+    "por lo tanto"
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-4-02-r",
+   "unit": "4-4",
+   "order": 6,
+   "cueEn": "however",
+   "answerEs": "sin embargo",
+   "accepted": [
+    "sin embargo"
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-4-4-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-4-05",
+   "unit": "4-4",
+   "order": 7,
+   "cueEn": "although it is late",
+   "answerEs": "aunque es tarde",
+   "accepted": [
+    "aunque es tarde"
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-4-03-r",
+   "unit": "4-4",
+   "order": 8,
+   "cueEn": "in addition",
+   "answerEs": "además",
+   "accepted": [
+    "además"
+   ],
+   "pauseSec": 3,
+   "reaskOf": "drill-4-4-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-4-06",
+   "unit": "4-4",
+   "order": 9,
+   "cueEn": "while I work",
+   "answerEs": "mientras trabajo",
+   "accepted": [
+    "mientras trabajo"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-4-04-r",
+   "unit": "4-4",
+   "order": 10,
+   "cueEn": "therefore",
+   "answerEs": "por lo tanto",
+   "accepted": [
+    "por lo tanto"
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-4-4-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-4-07",
+   "unit": "4-4",
+   "order": 11,
+   "cueEn": "despite the rain",
+   "answerEs": "a pesar de la lluvia",
+   "accepted": [
+    "a pesar de la lluvia"
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-4-4-08",
+   "unit": "4-4",
+   "order": 12,
+   "cueEn": "due to the traffic",
+   "answerEs": "debido al tráfico",
+   "accepted": [
+    "debido al tráfico"
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-1-01",
+   "unit": "5-1",
+   "order": 1,
+   "cueEn": "I want you to come.",
+   "answerEs": "Quiero que vengas.",
+   "accepted": [
+    "Quiero que vengas."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-1-02",
+   "unit": "5-1",
+   "order": 2,
+   "cueEn": "I am glad you are here.",
+   "answerEs": "Me alegra que estés aquí.",
+   "accepted": [
+    "Me alegra que estés aquí."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-1-03",
+   "unit": "5-1",
+   "order": 3,
+   "cueEn": "I recommend that you rest.",
+   "answerEs": "Te recomiendo que descanses.",
+   "accepted": [
+    "Te recomiendo que descanses."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-1-01-r",
+   "unit": "5-1",
+   "order": 4,
+   "cueEn": "I want you to come.",
+   "answerEs": "Quiero que vengas.",
+   "accepted": [
+    "Quiero que vengas."
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-5-1-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-1-04",
+   "unit": "5-1",
+   "order": 5,
+   "cueEn": "I doubt it is true.",
+   "answerEs": "Dudo que sea verdad.",
+   "accepted": [
+    "Dudo que sea verdad."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-1-02-r",
+   "unit": "5-1",
+   "order": 6,
+   "cueEn": "I am glad you are here.",
+   "answerEs": "Me alegra que estés aquí.",
+   "accepted": [
+    "Me alegra que estés aquí."
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-5-1-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-1-05",
+   "unit": "5-1",
+   "order": 7,
+   "cueEn": "It is important that you study.",
+   "answerEs": "Es importante que estudies.",
+   "accepted": [
+    "Es importante que estudies."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-1-03-r",
+   "unit": "5-1",
+   "order": 8,
+   "cueEn": "I recommend that you rest.",
+   "answerEs": "Te recomiendo que descanses.",
+   "accepted": [
+    "Te recomiendo que descanses."
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-5-1-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-1-06",
+   "unit": "5-1",
+   "order": 9,
+   "cueEn": "I think it is true.",
+   "answerEs": "Creo que es verdad.",
+   "accepted": [
+    "Creo que es verdad."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-1-04-r",
+   "unit": "5-1",
+   "order": 10,
+   "cueEn": "I doubt it is true.",
+   "answerEs": "Dudo que sea verdad.",
+   "accepted": [
+    "Dudo que sea verdad."
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-5-1-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-1-07",
+   "unit": "5-1",
+   "order": 11,
+   "cueEn": "I want to go.",
+   "answerEs": "Quiero ir.",
+   "accepted": [
+    "Quiero ir."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-1-08",
+   "unit": "5-1",
+   "order": 12,
+   "cueEn": "I tell you so that you know.",
+   "answerEs": "Te lo digo para que sepas.",
+   "accepted": [
+    "Te lo digo para que sepas."
+   ],
+   "pauseSec": 7,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-2-01",
+   "unit": "5-2",
+   "order": 1,
+   "cueEn": "I hope you pass.",
+   "answerEs": "Ojalá que apruebes.",
+   "accepted": [
+    "Ojalá que apruebes.",
+    "Ojalá apruebes."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-2-02",
+   "unit": "5-2",
+   "order": 2,
+   "cueEn": "I want you to be well.",
+   "answerEs": "Quiero que estés bien.",
+   "accepted": [
+    "Quiero que estés bien."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-2-03",
+   "unit": "5-2",
+   "order": 3,
+   "cueEn": "When you arrive, call me.",
+   "answerEs": "Cuando llegues, llámame.",
+   "accepted": [
+    "Cuando llegues, llámame."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-2-01-r",
+   "unit": "5-2",
+   "order": 4,
+   "cueEn": "I hope you pass.",
+   "answerEs": "Ojalá que apruebes.",
+   "accepted": [
+    "Ojalá que apruebes.",
+    "Ojalá apruebes."
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-5-2-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-2-04",
+   "unit": "5-2",
+   "order": 5,
+   "cueEn": "I am looking for an apartment that has two bedrooms.",
+   "answerEs": "Busco un apartamento que tenga dos cuartos.",
+   "accepted": [
+    "Busco un apartamento que tenga dos cuartos.",
+    "Busco un departamento que tenga dos cuartos."
+   ],
+   "pauseSec": 8,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-2-02-r",
+   "unit": "5-2",
+   "order": 6,
+   "cueEn": "I want you to be well.",
+   "answerEs": "Quiero que estés bien.",
+   "accepted": [
+    "Quiero que estés bien."
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-5-2-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-2-05",
+   "unit": "5-2",
+   "order": 7,
+   "cueEn": "I hope it does not rain.",
+   "answerEs": "Espero que no llueva.",
+   "accepted": [
+    "Espero que no llueva."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-2-03-r",
+   "unit": "5-2",
+   "order": 8,
+   "cueEn": "When you arrive, call me.",
+   "answerEs": "Cuando llegues, llámame.",
+   "accepted": [
+    "Cuando llegues, llámame."
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-5-2-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-2-06",
+   "unit": "5-2",
+   "order": 9,
+   "cueEn": "It is necessary that we go.",
+   "answerEs": "Es necesario que vayamos.",
+   "accepted": [
+    "Es necesario que vayamos."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-2-04-r",
+   "unit": "5-2",
+   "order": 10,
+   "cueEn": "I am looking for an apartment that has two bedrooms.",
+   "answerEs": "Busco un apartamento que tenga dos cuartos.",
+   "accepted": [
+    "Busco un apartamento que tenga dos cuartos.",
+    "Busco un departamento que tenga dos cuartos."
+   ],
+   "pauseSec": 8,
+   "reaskOf": "drill-5-2-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-2-07",
+   "unit": "5-2",
+   "order": 11,
+   "cueEn": "I want you to tell me.",
+   "answerEs": "Quiero que me digas.",
+   "accepted": [
+    "Quiero que me digas."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-2-08",
+   "unit": "5-2",
+   "order": 12,
+   "cueEn": "Have a good trip.",
+   "answerEs": "Que tengas buen viaje.",
+   "accepted": [
+    "Que tengas buen viaje.",
+    "Que tengas un buen viaje."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-3-01",
+   "unit": "5-3",
+   "order": 1,
+   "cueEn": "If I had money, I would travel.",
+   "answerEs": "Si tuviera dinero, viajaría.",
+   "accepted": [
+    "Si tuviera dinero, viajaría."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-3-02",
+   "unit": "5-3",
+   "order": 2,
+   "cueEn": "I wanted you to come.",
+   "answerEs": "Quería que vinieras.",
+   "accepted": [
+    "Quería que vinieras."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-3-03",
+   "unit": "5-3",
+   "order": 3,
+   "cueEn": "I would like a coffee. (polite)",
+   "answerEs": "Quisiera un café.",
+   "accepted": [
+    "Quisiera un café."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-3-01-r",
+   "unit": "5-3",
+   "order": 4,
+   "cueEn": "If I had money, I would travel.",
+   "answerEs": "Si tuviera dinero, viajaría.",
+   "accepted": [
+    "Si tuviera dinero, viajaría."
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-5-3-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-3-04",
+   "unit": "5-3",
+   "order": 5,
+   "cueEn": "If I were you, I would study.",
+   "answerEs": "Si yo fuera tú, estudiaría.",
+   "accepted": [
+    "Si yo fuera tú, estudiaría.",
+    "Si fuera tú, estudiaría."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-3-02-r",
+   "unit": "5-3",
+   "order": 6,
+   "cueEn": "I wanted you to come.",
+   "answerEs": "Quería que vinieras.",
+   "accepted": [
+    "Quería que vinieras."
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-5-3-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-3-05",
+   "unit": "5-3",
+   "order": 7,
+   "cueEn": "If it rained, we would stay.",
+   "answerEs": "Si lloviera, nos quedaríamos.",
+   "accepted": [
+    "Si lloviera, nos quedaríamos."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-3-03-r",
+   "unit": "5-3",
+   "order": 8,
+   "cueEn": "I would like a coffee. (polite)",
+   "answerEs": "Quisiera un café.",
+   "accepted": [
+    "Quisiera un café."
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-5-3-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-3-06",
+   "unit": "5-3",
+   "order": 9,
+   "cueEn": "She speaks as if she were an expert.",
+   "answerEs": "Habla como si fuera experta.",
+   "accepted": [
+    "Habla como si fuera experta.",
+    "Ella habla como si fuera experta."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-3-04-r",
+   "unit": "5-3",
+   "order": 10,
+   "cueEn": "If I were you, I would study.",
+   "answerEs": "Si yo fuera tú, estudiaría.",
+   "accepted": [
+    "Si yo fuera tú, estudiaría.",
+    "Si fuera tú, estudiaría."
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-5-3-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-3-07",
+   "unit": "5-3",
+   "order": 11,
+   "cueEn": "My mother wanted me to study medicine.",
+   "answerEs": "Mi madre quería que estudiara medicina.",
+   "accepted": [
+    "Mi madre quería que estudiara medicina."
+   ],
+   "pauseSec": 7,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-3-08",
+   "unit": "5-3",
+   "order": 12,
+   "cueEn": "If I have time, I will go.",
+   "answerEs": "Si tengo tiempo, iré.",
+   "accepted": [
+    "Si tengo tiempo, iré."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-4-01",
+   "unit": "5-4",
+   "order": 1,
+   "cueEn": "I hope you slept well.",
+   "answerEs": "Espero que hayas dormido bien.",
+   "accepted": [
+    "Espero que hayas dormido bien."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-4-02",
+   "unit": "5-4",
+   "order": 2,
+   "cueEn": "If I had known, I would have come.",
+   "answerEs": "Si hubiera sabido, habría venido.",
+   "accepted": [
+    "Si hubiera sabido, habría venido."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-4-03",
+   "unit": "5-4",
+   "order": 3,
+   "cueEn": "I doubt they have arrived.",
+   "answerEs": "Dudo que hayan llegado.",
+   "accepted": [
+    "Dudo que hayan llegado."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-4-01-r",
+   "unit": "5-4",
+   "order": 4,
+   "cueEn": "I hope you slept well.",
+   "answerEs": "Espero que hayas dormido bien.",
+   "accepted": [
+    "Espero que hayas dormido bien."
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-5-4-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-4-04",
+   "unit": "5-4",
+   "order": 5,
+   "cueEn": "I am glad you have come.",
+   "answerEs": "Me alegra que hayas venido.",
+   "accepted": [
+    "Me alegra que hayas venido."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-4-02-r",
+   "unit": "5-4",
+   "order": 6,
+   "cueEn": "If I had known, I would have come.",
+   "answerEs": "Si hubiera sabido, habría venido.",
+   "accepted": [
+    "Si hubiera sabido, habría venido."
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-5-4-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-4-05",
+   "unit": "5-4",
+   "order": 7,
+   "cueEn": "If I had studied, I would have passed.",
+   "answerEs": "Si hubiera estudiado, habría aprobado.",
+   "accepted": [
+    "Si hubiera estudiado, habría aprobado."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-4-03-r",
+   "unit": "5-4",
+   "order": 8,
+   "cueEn": "I doubt they have arrived.",
+   "answerEs": "Dudo que hayan llegado.",
+   "accepted": [
+    "Dudo que hayan llegado."
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-5-4-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-4-06",
+   "unit": "5-4",
+   "order": 9,
+   "cueEn": "I do not think he has finished.",
+   "answerEs": "No creo que haya terminado.",
+   "accepted": [
+    "No creo que haya terminado."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-4-04-r",
+   "unit": "5-4",
+   "order": 10,
+   "cueEn": "I am glad you have come.",
+   "answerEs": "Me alegra que hayas venido.",
+   "accepted": [
+    "Me alegra que hayas venido."
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-5-4-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-4-07",
+   "unit": "5-4",
+   "order": 11,
+   "cueEn": "I wish I had gone.",
+   "answerEs": "Ojalá hubiera ido.",
+   "accepted": [
+    "Ojalá hubiera ido."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-4-08",
+   "unit": "5-4",
+   "order": 12,
+   "cueEn": "It is possible that she has left.",
+   "answerEs": "Es posible que se haya ido.",
+   "accepted": [
+    "Es posible que se haya ido."
+   ],
+   "pauseSec": 7,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-5-01",
+   "unit": "5-5",
+   "order": 1,
+   "cueEn": "In my opinion...",
+   "answerEs": "En mi opinión…",
+   "accepted": [
+    "En mi opinión…"
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-5-02",
+   "unit": "5-5",
+   "order": 2,
+   "cueEn": "I agree.",
+   "answerEs": "Estoy de acuerdo.",
+   "accepted": [
+    "Estoy de acuerdo."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-5-03",
+   "unit": "5-5",
+   "order": 3,
+   "cueEn": "I disagree.",
+   "answerEs": "No estoy de acuerdo.",
+   "accepted": [
+    "No estoy de acuerdo."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-5-01-r",
+   "unit": "5-5",
+   "order": 4,
+   "cueEn": "In my opinion...",
+   "answerEs": "En mi opinión…",
+   "accepted": [
+    "En mi opinión…"
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-5-5-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-5-04",
+   "unit": "5-5",
+   "order": 5,
+   "cueEn": "You are right.",
+   "answerEs": "Tienes razón.",
+   "accepted": [
+    "Tienes razón."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-5-02-r",
+   "unit": "5-5",
+   "order": 6,
+   "cueEn": "I agree.",
+   "answerEs": "Estoy de acuerdo.",
+   "accepted": [
+    "Estoy de acuerdo."
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-5-5-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-5-05",
+   "unit": "5-5",
+   "order": 7,
+   "cueEn": "On the other hand...",
+   "answerEs": "Por otro lado…",
+   "accepted": [
+    "Por otro lado…"
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-5-03-r",
+   "unit": "5-5",
+   "order": 8,
+   "cueEn": "I disagree.",
+   "answerEs": "No estoy de acuerdo.",
+   "accepted": [
+    "No estoy de acuerdo."
+   ],
+   "pauseSec": 6,
+   "reaskOf": "drill-5-5-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-5-06",
+   "unit": "5-5",
+   "order": 9,
+   "cueEn": "In conclusion...",
+   "answerEs": "En conclusión…",
+   "accepted": [
+    "En conclusión…"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-5-04-r",
+   "unit": "5-5",
+   "order": 10,
+   "cueEn": "You are right.",
+   "answerEs": "Tienes razón.",
+   "accepted": [
+    "Tienes razón."
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-5-5-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-5-07",
+   "unit": "5-5",
+   "order": 11,
+   "cueEn": "Let me see...",
+   "answerEs": "A ver…",
+   "accepted": [
+    "A ver…"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-5-5-08",
+   "unit": "5-5",
+   "order": 12,
+   "cueEn": "From my point of view...",
+   "answerEs": "Desde mi punto de vista…",
+   "accepted": [
+    "Desde mi punto de vista…"
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-1-01",
+   "unit": "m-1",
+   "order": 1,
+   "cueEn": "five",
+   "answerEs": "cinco",
+   "accepted": [
+    "cinco"
+   ],
+   "pauseSec": 3,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-1-02",
+   "unit": "m-1",
+   "order": 2,
+   "cueEn": "shoe",
+   "answerEs": "zapato",
+   "accepted": [
+    "zapato"
+   ],
+   "pauseSec": 3,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-1-03",
+   "unit": "m-1",
+   "order": 3,
+   "cueEn": "nothing",
+   "answerEs": "nada",
+   "accepted": [
+    "nada"
+   ],
+   "pauseSec": 3,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-1-01-r",
+   "unit": "m-1",
+   "order": 4,
+   "cueEn": "five",
+   "answerEs": "cinco",
+   "accepted": [
+    "cinco"
+   ],
+   "pauseSec": 3,
+   "reaskOf": "drill-m-1-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-1-04",
+   "unit": "m-1",
+   "order": 5,
+   "cueEn": "the houses",
+   "answerEs": "las casas",
+   "accepted": [
+    "las casas"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-1-02-r",
+   "unit": "m-1",
+   "order": 6,
+   "cueEn": "shoe",
+   "answerEs": "zapato",
+   "accepted": [
+    "zapato"
+   ],
+   "pauseSec": 3,
+   "reaskOf": "drill-m-1-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-1-05",
+   "unit": "m-1",
+   "order": 7,
+   "cueEn": "How are you?",
+   "answerEs": "¿Cómo estás?",
+   "accepted": [
+    "¿Cómo estás?"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-1-03-r",
+   "unit": "m-1",
+   "order": 8,
+   "cueEn": "nothing",
+   "answerEs": "nada",
+   "accepted": [
+    "nada"
+   ],
+   "pauseSec": 3,
+   "reaskOf": "drill-m-1-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-1-06",
+   "unit": "m-1",
+   "order": 9,
+   "cueEn": "How pretty!",
+   "answerEs": "¡Qué bonito!",
+   "accepted": [
+    "¡Qué bonito!"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-1-04-r",
+   "unit": "m-1",
+   "order": 10,
+   "cueEn": "the houses",
+   "answerEs": "las casas",
+   "accepted": [
+    "las casas"
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-m-1-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-1-07",
+   "unit": "m-1",
+   "order": 11,
+   "cueEn": "Mexico",
+   "answerEs": "México",
+   "accepted": [
+    "México"
+   ],
+   "pauseSec": 3,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-1-08",
+   "unit": "m-1",
+   "order": 12,
+   "cueEn": "Nice to meet you.",
+   "answerEs": "Mucho gusto.",
+   "accepted": [
+    "Mucho gusto."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-2-01",
+   "unit": "m-2",
+   "order": 1,
+   "cueEn": "a little coffee",
+   "answerEs": "un cafecito",
+   "accepted": [
+    "un cafecito"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-2-02",
+   "unit": "m-2",
+   "order": 2,
+   "cueEn": "just a moment",
+   "answerEs": "un momentito",
+   "accepted": [
+    "un momentito"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-2-03",
+   "unit": "m-2",
+   "order": 3,
+   "cueEn": "a little bit",
+   "answerEs": "un poquito",
+   "accepted": [
+    "un poquito"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-2-01-r",
+   "unit": "m-2",
+   "order": 4,
+   "cueEn": "a little coffee",
+   "answerEs": "un cafecito",
+   "accepted": [
+    "un cafecito"
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-m-2-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-2-04",
+   "unit": "m-2",
+   "order": 5,
+   "cueEn": "right now (Mexican)",
+   "answerEs": "ahorita",
+   "accepted": [
+    "ahorita"
+   ],
+   "pauseSec": 3,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-2-02-r",
+   "unit": "m-2",
+   "order": 6,
+   "cueEn": "just a moment",
+   "answerEs": "un momentito",
+   "accepted": [
+    "un momentito"
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-m-2-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-2-05",
+   "unit": "m-2",
+   "order": 7,
+   "cueEn": "my grandma",
+   "answerEs": "mi abuelita",
+   "accepted": [
+    "mi abuelita"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-2-03-r",
+   "unit": "m-2",
+   "order": 8,
+   "cueEn": "a little bit",
+   "answerEs": "un poquito",
+   "accepted": [
+    "un poquito"
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-m-2-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-2-06",
+   "unit": "m-2",
+   "order": 9,
+   "cueEn": "the little house",
+   "answerEs": "la casita",
+   "accepted": [
+    "la casita"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-2-04-r",
+   "unit": "m-2",
+   "order": 10,
+   "cueEn": "right now (Mexican)",
+   "answerEs": "ahorita",
+   "accepted": [
+    "ahorita"
+   ],
+   "pauseSec": 3,
+   "reaskOf": "drill-m-2-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-2-07",
+   "unit": "m-2",
+   "order": 11,
+   "cueEn": "a beer (friendly)",
+   "answerEs": "una cervecita",
+   "accepted": [
+    "una cervecita"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-2-08",
+   "unit": "m-2",
+   "order": 12,
+   "cueEn": "bye-bye",
+   "answerEs": "adiosito",
+   "accepted": [
+    "adiosito"
+   ],
+   "pauseSec": 3,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-3-01",
+   "unit": "m-3",
+   "order": 1,
+   "cueEn": "What’s up?",
+   "answerEs": "¿Qué onda?",
+   "accepted": [
+    "¿Qué onda?"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-3-02",
+   "unit": "m-3",
+   "order": 2,
+   "cueEn": "Pardon?",
+   "answerEs": "¿Mande?",
+   "accepted": [
+    "¿Mande?"
+   ],
+   "pauseSec": 3,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-3-03",
+   "unit": "m-3",
+   "order": 3,
+   "cueEn": "How cool!",
+   "answerEs": "¡Qué padre!",
+   "accepted": [
+    "¡Qué padre!",
+    "¡Qué chido!"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-3-01-r",
+   "unit": "m-3",
+   "order": 4,
+   "cueEn": "What’s up?",
+   "answerEs": "¿Qué onda?",
+   "accepted": [
+    "¿Qué onda?"
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-m-3-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-3-04",
+   "unit": "m-3",
+   "order": 5,
+   "cueEn": "No way!",
+   "answerEs": "¡No manches!",
+   "accepted": [
+    "¡No manches!"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-3-02-r",
+   "unit": "m-3",
+   "order": 6,
+   "cueEn": "Pardon?",
+   "answerEs": "¿Mande?",
+   "accepted": [
+    "¿Mande?"
+   ],
+   "pauseSec": 3,
+   "reaskOf": "drill-m-3-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-3-05",
+   "unit": "m-3",
+   "order": 7,
+   "cueEn": "Sounds good.",
+   "answerEs": "Sale.",
+   "accepted": [
+    "Sale.",
+    "Sale, vale."
+   ],
+   "pauseSec": 3,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-3-03-r",
+   "unit": "m-3",
+   "order": 8,
+   "cueEn": "How cool!",
+   "answerEs": "¡Qué padre!",
+   "accepted": [
+    "¡Qué padre!",
+    "¡Qué chido!"
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-m-3-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-3-06",
+   "unit": "m-3",
+   "order": 9,
+   "cueEn": "Wow!",
+   "answerEs": "¡Órale!",
+   "accepted": [
+    "¡Órale!"
+   ],
+   "pauseSec": 3,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-3-04-r",
+   "unit": "m-3",
+   "order": 10,
+   "cueEn": "No way!",
+   "answerEs": "¡No manches!",
+   "accepted": [
+    "¡No manches!"
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-m-3-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-3-07",
+   "unit": "m-3",
+   "order": 11,
+   "cueEn": "Enjoy your meal.",
+   "answerEs": "Buen provecho.",
+   "accepted": [
+    "Buen provecho."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-3-08",
+   "unit": "m-3",
+   "order": 12,
+   "cueEn": "Hello? (answering the phone)",
+   "answerEs": "¿Bueno?",
+   "accepted": [
+    "¿Bueno?"
+   ],
+   "pauseSec": 3,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-4-01",
+   "unit": "m-4",
+   "order": 1,
+   "cueEn": "my car",
+   "answerEs": "mi carro",
+   "accepted": [
+    "mi carro",
+    "mi coche"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-4-02",
+   "unit": "m-4",
+   "order": 2,
+   "cueEn": "my cell phone",
+   "answerEs": "mi celular",
+   "accepted": [
+    "mi celular"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-4-03",
+   "unit": "m-4",
+   "order": 3,
+   "cueEn": "the computer",
+   "answerEs": "la computadora",
+   "accepted": [
+    "la computadora"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-4-01-r",
+   "unit": "m-4",
+   "order": 4,
+   "cueEn": "my car",
+   "answerEs": "mi carro",
+   "accepted": [
+    "mi carro",
+    "mi coche"
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-m-4-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-4-04",
+   "unit": "m-4",
+   "order": 5,
+   "cueEn": "the apartment",
+   "answerEs": "el departamento",
+   "accepted": [
+    "el departamento"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-4-02-r",
+   "unit": "m-4",
+   "order": 6,
+   "cueEn": "my cell phone",
+   "answerEs": "mi celular",
+   "accepted": [
+    "mi celular"
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-m-4-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-4-05",
+   "unit": "m-4",
+   "order": 7,
+   "cueEn": "I drive.",
+   "answerEs": "Manejo.",
+   "accepted": [
+    "Manejo."
+   ],
+   "pauseSec": 3,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-4-03-r",
+   "unit": "m-4",
+   "order": 8,
+   "cueEn": "the computer",
+   "answerEs": "la computadora",
+   "accepted": [
+    "la computadora"
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-m-4-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-4-06",
+   "unit": "m-4",
+   "order": 9,
+   "cueEn": "a juice",
+   "answerEs": "un jugo",
+   "accepted": [
+    "un jugo"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-4-04-r",
+   "unit": "m-4",
+   "order": 10,
+   "cueEn": "the apartment",
+   "answerEs": "el departamento",
+   "accepted": [
+    "el departamento"
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-m-4-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-4-07",
+   "unit": "m-4",
+   "order": 11,
+   "cueEn": "a ticket",
+   "answerEs": "un boleto",
+   "accepted": [
+    "un boleto"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-4-08",
+   "unit": "m-4",
+   "order": 12,
+   "cueEn": "Do your best!",
+   "answerEs": "¡Échale ganas!",
+   "accepted": [
+    "¡Échale ganas!"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-5-01",
+   "unit": "m-5",
+   "order": 1,
+   "cueEn": "the podcast",
+   "answerEs": "el podcast",
+   "accepted": [
+    "el podcast"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-5-02",
+   "unit": "m-5",
+   "order": 2,
+   "cueEn": "the soap opera",
+   "answerEs": "la telenovela",
+   "accepted": [
+    "la telenovela"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-5-03",
+   "unit": "m-5",
+   "order": 3,
+   "cueEn": "the news broadcast",
+   "answerEs": "el noticiero",
+   "accepted": [
+    "el noticiero"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-5-01-r",
+   "unit": "m-5",
+   "order": 4,
+   "cueEn": "the podcast",
+   "answerEs": "el podcast",
+   "accepted": [
+    "el podcast"
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-m-5-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-5-04",
+   "unit": "m-5",
+   "order": 5,
+   "cueEn": "the song",
+   "answerEs": "la canción",
+   "accepted": [
+    "la canción"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-5-02-r",
+   "unit": "m-5",
+   "order": 6,
+   "cueEn": "the soap opera",
+   "answerEs": "la telenovela",
+   "accepted": [
+    "la telenovela"
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-m-5-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-5-05",
+   "unit": "m-5",
+   "order": 7,
+   "cueEn": "the lyrics",
+   "answerEs": "la letra",
+   "accepted": [
+    "la letra"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-5-03-r",
+   "unit": "m-5",
+   "order": 8,
+   "cueEn": "the news broadcast",
+   "answerEs": "el noticiero",
+   "accepted": [
+    "el noticiero"
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-m-5-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-5-06",
+   "unit": "m-5",
+   "order": 9,
+   "cueEn": "the series",
+   "answerEs": "la serie",
+   "accepted": [
+    "la serie"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-5-04-r",
+   "unit": "m-5",
+   "order": 10,
+   "cueEn": "the song",
+   "answerEs": "la canción",
+   "accepted": [
+    "la canción"
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-m-5-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-5-07",
+   "unit": "m-5",
+   "order": 11,
+   "cueEn": "with subtitles",
+   "answerEs": "con subtítulos",
+   "accepted": [
+    "con subtítulos"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-5-08",
+   "unit": "m-5",
+   "order": 12,
+   "cueEn": "the interview",
+   "answerEs": "la entrevista",
+   "accepted": [
+    "la entrevista"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-6-01",
+   "unit": "m-6",
+   "order": 1,
+   "cueEn": "What’s up, friend?",
+   "answerEs": "¿Qué onda, amigo?",
+   "accepted": [
+    "¿Qué onda, amigo?"
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-6-02",
+   "unit": "m-6",
+   "order": 2,
+   "cueEn": "Pardon?",
+   "answerEs": "¿Mande?",
+   "accepted": [
+    "¿Mande?"
+   ],
+   "pauseSec": 3,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-6-03",
+   "unit": "m-6",
+   "order": 3,
+   "cueEn": "just a moment",
+   "answerEs": "un momentito",
+   "accepted": [
+    "un momentito"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-6-01-r",
+   "unit": "m-6",
+   "order": 4,
+   "cueEn": "What’s up, friend?",
+   "answerEs": "¿Qué onda, amigo?",
+   "accepted": [
+    "¿Qué onda, amigo?"
+   ],
+   "pauseSec": 5,
+   "reaskOf": "drill-m-6-01",
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-6-04",
+   "unit": "m-6",
+   "order": 5,
+   "cueEn": "How cool!",
+   "answerEs": "¡Qué chido!",
+   "accepted": [
+    "¡Qué chido!",
+    "¡Qué padre!"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-6-02-r",
+   "unit": "m-6",
+   "order": 6,
+   "cueEn": "Pardon?",
+   "answerEs": "¿Mande?",
+   "accepted": [
+    "¿Mande?"
+   ],
+   "pauseSec": 3,
+   "reaskOf": "drill-m-6-02",
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-6-05",
+   "unit": "m-6",
+   "order": 7,
+   "cueEn": "my car and my cell phone",
+   "answerEs": "mi carro y mi celular",
+   "accepted": [
+    "mi carro y mi celular"
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-6-03-r",
+   "unit": "m-6",
+   "order": 8,
+   "cueEn": "just a moment",
+   "answerEs": "un momentito",
+   "accepted": [
+    "un momentito"
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-m-6-03",
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-6-06",
+   "unit": "m-6",
+   "order": 9,
+   "cueEn": "Sounds good.",
+   "answerEs": "Sale.",
+   "accepted": [
+    "Sale."
+   ],
+   "pauseSec": 3,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-6-04-r",
+   "unit": "m-6",
+   "order": 10,
+   "cueEn": "How cool!",
+   "answerEs": "¡Qué chido!",
+   "accepted": [
+    "¡Qué chido!",
+    "¡Qué padre!"
+   ],
+   "pauseSec": 4,
+   "reaskOf": "drill-m-6-04",
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-6-07",
+   "unit": "m-6",
+   "order": 11,
+   "cueEn": "a little coffee",
+   "answerEs": "un cafecito",
+   "accepted": [
+    "un cafecito"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-m-6-08",
+   "unit": "m-6",
+   "order": 12,
+   "cueEn": "Do your best!",
+   "answerEs": "¡Échale ganas!",
+   "accepted": [
+    "¡Échale ganas!"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  }
+ ]
+}

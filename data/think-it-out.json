@@ -1,0 +1,2228 @@
+{
+ "version": 1,
+ "label": "Added",
+ "description": "Language Transfer-style chains: each step builds on earlier steps (buildsOn = step ids) toward a new sentence.",
+ "chains": [
+  {
+   "id": "think-0-1",
+   "unit": "0-1",
+   "steps": [
+    {
+     "id": "think-0-1-01",
+     "promptEn": "Many Spanish words end in -ción where English ends in -tion. How do you say “information”?",
+     "buildsOn": [],
+     "answerEs": "información",
+     "hint": "Replace -tion with -ción; stress the last syllable."
+    },
+    {
+     "id": "think-0-1-02",
+     "promptEn": "Now “nation”.",
+     "buildsOn": [
+      "think-0-1-01"
+     ],
+     "answerEs": "nación",
+     "hint": "-tion → -ción again."
+    },
+    {
+     "id": "think-0-1-03",
+     "promptEn": "“Station” — Spanish adds an e- before s + consonant.",
+     "buildsOn": [
+      "think-0-1-02"
+     ],
+     "answerEs": "estación",
+     "hint": "e + station → estación."
+    },
+    {
+     "id": "think-0-1-04",
+     "promptEn": "English -ant often becomes -ante. “Important”?",
+     "buildsOn": [],
+     "answerEs": "importante",
+     "hint": "Add -e at the end."
+    },
+    {
+     "id": "think-0-1-05",
+     "promptEn": "“Restaurant”, with the masculine article.",
+     "buildsOn": [
+      "think-0-1-04"
+     ],
+     "answerEs": "el restaurante",
+     "hint": "Same pattern as importante."
+    }
+   ],
+   "finalSentenceEs": "el restaurante",
+   "label": "Added"
+  },
+  {
+   "id": "think-0-2",
+   "unit": "0-2",
+   "steps": [
+    {
+     "id": "think-0-2-01",
+     "promptEn": "How do you say “Good morning”?",
+     "buildsOn": [],
+     "answerEs": "Buenos días.",
+     "hint": "días is masculine plural, so buenos."
+    },
+    {
+     "id": "think-0-2-02",
+     "promptEn": "“Good afternoon”. Tarde is feminine, so the first word changes.",
+     "buildsOn": [
+      "think-0-2-01"
+     ],
+     "answerEs": "Buenas tardes.",
+     "hint": "buenas + tardes."
+    },
+    {
+     "id": "think-0-2-03",
+     "promptEn": "“Good evening / good night”.",
+     "buildsOn": [
+      "think-0-2-02"
+     ],
+     "answerEs": "Buenas noches.",
+     "hint": "noches is also feminine."
+    },
+    {
+     "id": "think-0-2-04",
+     "promptEn": "Ask “How are you?” (informal): cómo + estás.",
+     "buildsOn": [
+      "think-0-2-03"
+     ],
+     "answerEs": "¿Cómo estás?",
+     "hint": "estás = you are (temporary state)."
+    },
+    {
+     "id": "think-0-2-05",
+     "promptEn": "Answer “I am fine, thanks.”",
+     "buildsOn": [
+      "think-0-2-04"
+     ],
+     "answerEs": "Estoy bien, gracias.",
+     "hint": "estoy = I am."
+    },
+    {
+     "id": "think-0-2-06",
+     "promptEn": "Put it together: “Good morning, how are you?”",
+     "buildsOn": [
+      "think-0-2-01",
+      "think-0-2-04"
+     ],
+     "answerEs": "Buenos días, ¿cómo estás?",
+     "hint": "Greeting first, then the question."
+    }
+   ],
+   "finalSentenceEs": "Buenos días, ¿cómo estás?",
+   "label": "Added"
+  },
+  {
+   "id": "think-0-3",
+   "unit": "0-3",
+   "steps": [
+    {
+     "id": "think-0-3-01",
+     "promptEn": "“It is one o’clock.” (es la una)",
+     "buildsOn": [],
+     "answerEs": "Es la una.",
+     "hint": "One is singular: es + la una."
+    },
+    {
+     "id": "think-0-3-02",
+     "promptEn": "From two o’clock on, the verb is plural: son las dos. “It is three o’clock.”",
+     "buildsOn": [
+      "think-0-3-01"
+     ],
+     "answerEs": "Son las tres.",
+     "hint": "son las + number."
+    },
+    {
+     "id": "think-0-3-03",
+     "promptEn": "Add y media for half past: “It is three thirty.”",
+     "buildsOn": [
+      "think-0-3-02"
+     ],
+     "answerEs": "Son las tres y media.",
+     "hint": "y media = and a half."
+    },
+    {
+     "id": "think-0-3-04",
+     "promptEn": "Back to singular: “It is one thirty.”",
+     "buildsOn": [
+      "think-0-3-01",
+      "think-0-3-03"
+     ],
+     "answerEs": "Es la una y media.",
+     "hint": "Es la una + y media."
+    },
+    {
+     "id": "think-0-3-05",
+     "promptEn": "Ask “What time is it?”",
+     "buildsOn": [
+      "think-0-3-04"
+     ],
+     "answerEs": "¿Qué hora es?",
+     "hint": "qué = what, hora = hour."
+    }
+   ],
+   "finalSentenceEs": "¿Qué hora es?",
+   "label": "Added"
+  },
+  {
+   "id": "think-0-4",
+   "unit": "0-4",
+   "steps": [
+    {
+     "id": "think-0-4-01",
+     "promptEn": "“I speak Spanish.”",
+     "buildsOn": [],
+     "answerEs": "Hablo español.",
+     "hint": "The -o ending already says “I”, so yo is optional."
+    },
+    {
+     "id": "think-0-4-02",
+     "promptEn": "Make it negative: “I do not speak Spanish.”",
+     "buildsOn": [
+      "think-0-4-01"
+     ],
+     "answerEs": "No hablo español.",
+     "hint": "no goes right before the verb."
+    },
+    {
+     "id": "think-0-4-03",
+     "promptEn": "Change who is speaking: “You speak Spanish.” (informal)",
+     "buildsOn": [
+      "think-0-4-01"
+     ],
+     "answerEs": "Hablas español.",
+     "hint": "-as for tú."
+    },
+    {
+     "id": "think-0-4-04",
+     "promptEn": "Turn it into a question: “Do you speak Spanish?”",
+     "buildsOn": [
+      "think-0-4-03"
+     ],
+     "answerEs": "¿Hablas español?",
+     "hint": "Same words, rising voice, ¿ … ?"
+    },
+    {
+     "id": "think-0-4-05",
+     "promptEn": "Change the language: “Do you speak English?”",
+     "buildsOn": [
+      "think-0-4-04"
+     ],
+     "answerEs": "¿Hablas inglés?",
+     "hint": "inglés = English."
+    },
+    {
+     "id": "think-0-4-06",
+     "promptEn": "“We speak English and Spanish.”",
+     "buildsOn": [
+      "think-0-4-01"
+     ],
+     "answerEs": "Hablamos inglés y español.",
+     "hint": "-amos for “we”."
+    }
+   ],
+   "finalSentenceEs": "Hablamos inglés y español.",
+   "label": "Added"
+  },
+  {
+   "id": "think-1-1",
+   "unit": "1-1",
+   "steps": [
+    {
+     "id": "think-1-1-01",
+     "promptEn": "“The book.” (-o ending, masculine)",
+     "buildsOn": [],
+     "answerEs": "el libro",
+     "hint": "el for masculine singular."
+    },
+    {
+     "id": "think-1-1-02",
+     "promptEn": "Plural: “the books.”",
+     "buildsOn": [
+      "think-1-1-01"
+     ],
+     "answerEs": "los libros",
+     "hint": "los + noun with -s."
+    },
+    {
+     "id": "think-1-1-03",
+     "promptEn": "“The house.” (-a ending, feminine)",
+     "buildsOn": [
+      "think-1-1-02"
+     ],
+     "answerEs": "la casa",
+     "hint": "la for feminine singular."
+    },
+    {
+     "id": "think-1-1-04",
+     "promptEn": "“A house.”",
+     "buildsOn": [
+      "think-1-1-03"
+     ],
+     "answerEs": "una casa",
+     "hint": "una for feminine."
+    },
+    {
+     "id": "think-1-1-05",
+     "promptEn": "“I have a house and a book.”",
+     "buildsOn": [
+      "think-1-1-01",
+      "think-1-1-04"
+     ],
+     "answerEs": "Tengo una casa y un libro.",
+     "hint": "tengo = I have; un for masculine."
+    },
+    {
+     "id": "think-1-1-06",
+     "promptEn": "“I am going to the bathroom.” a + el = al",
+     "buildsOn": [
+      "think-1-1-01"
+     ],
+     "answerEs": "Voy al baño.",
+     "hint": "baño is masculine."
+    }
+   ],
+   "finalSentenceEs": "Voy al baño.",
+   "label": "Added"
+  },
+  {
+   "id": "think-1-2",
+   "unit": "1-2",
+   "steps": [
+    {
+     "id": "think-1-2-01",
+     "promptEn": "“I am Simon.”",
+     "buildsOn": [],
+     "answerEs": "Soy Simon.",
+     "hint": "soy = I am (identity)."
+    },
+    {
+     "id": "think-1-2-02",
+     "promptEn": "“I am from Texas.” de = from",
+     "buildsOn": [
+      "think-1-2-01"
+     ],
+     "answerEs": "Soy de Texas.",
+     "hint": "ser + de for origin."
+    },
+    {
+     "id": "think-1-2-03",
+     "promptEn": "Ask a friend: “Where are you from?”",
+     "buildsOn": [
+      "think-1-2-02"
+     ],
+     "answerEs": "¿De dónde eres?",
+     "hint": "dónde = where; eres = you are."
+    },
+    {
+     "id": "think-1-2-04",
+     "promptEn": "“She is from Mexico.”",
+     "buildsOn": [
+      "think-1-2-02"
+     ],
+     "answerEs": "Ella es de México.",
+     "hint": "ella → es."
+    },
+    {
+     "id": "think-1-2-05",
+     "promptEn": "“She is a teacher.” (no una before a job)",
+     "buildsOn": [
+      "think-1-2-04"
+     ],
+     "answerEs": "Ella es profesora.",
+     "hint": "Jobs take no article."
+    },
+    {
+     "id": "think-1-2-06",
+     "promptEn": "“We are friends and we are from Texas.”",
+     "buildsOn": [
+      "think-1-2-02"
+     ],
+     "answerEs": "Somos amigos y somos de Texas.",
+     "hint": "somos = we are."
+    }
+   ],
+   "finalSentenceEs": "Somos amigos y somos de Texas.",
+   "label": "Added"
+  },
+  {
+   "id": "think-1-3",
+   "unit": "1-3",
+   "steps": [
+    {
+     "id": "think-1-3-01",
+     "promptEn": "“I speak.”",
+     "buildsOn": [],
+     "answerEs": "Hablo.",
+     "hint": "-ar verbs: -o for yo."
+    },
+    {
+     "id": "think-1-3-02",
+     "promptEn": "An -er verb: “I eat.”",
+     "buildsOn": [
+      "think-1-3-01"
+     ],
+     "answerEs": "Como.",
+     "hint": "-er verbs also end in -o for yo."
+    },
+    {
+     "id": "think-1-3-03",
+     "promptEn": "An -ir verb: “I live.”",
+     "buildsOn": [
+      "think-1-3-02"
+     ],
+     "answerEs": "Vivo.",
+     "hint": "-ir verbs too."
+    },
+    {
+     "id": "think-1-3-04",
+     "promptEn": "“You eat.” (informal; -er → -es)",
+     "buildsOn": [
+      "think-1-3-02"
+     ],
+     "answerEs": "Comes.",
+     "hint": "-es for tú."
+    },
+    {
+     "id": "think-1-3-05",
+     "promptEn": "“We eat tacos.” (-emos)",
+     "buildsOn": [
+      "think-1-3-02"
+     ],
+     "answerEs": "Comemos tacos.",
+     "hint": "-emos for -er verbs."
+    },
+    {
+     "id": "think-1-3-06",
+     "promptEn": "“She lives and works in Dallas.”",
+     "buildsOn": [
+      "think-1-3-03"
+     ],
+     "answerEs": "Vive y trabaja en Dallas.",
+     "hint": "él/ella: -e (-er/-ir) and -a (-ar)."
+    }
+   ],
+   "finalSentenceEs": "Vive y trabaja en Dallas.",
+   "label": "Added"
+  },
+  {
+   "id": "think-1-4",
+   "unit": "1-4",
+   "steps": [
+    {
+     "id": "think-1-4-01",
+     "promptEn": "“I am at home.” (location → estar)",
+     "buildsOn": [],
+     "answerEs": "Estoy en casa.",
+     "hint": "estoy = I am (location/state)."
+    },
+    {
+     "id": "think-1-4-02",
+     "promptEn": "“You are at home.” (informal)",
+     "buildsOn": [
+      "think-1-4-01"
+     ],
+     "answerEs": "Estás en casa.",
+     "hint": "estás for tú."
+    },
+    {
+     "id": "think-1-4-03",
+     "promptEn": "Ask “Where are you?”",
+     "buildsOn": [
+      "think-1-4-02"
+     ],
+     "answerEs": "¿Dónde estás?",
+     "hint": "dónde + estás."
+    },
+    {
+     "id": "think-1-4-04",
+     "promptEn": "“I am eating.” (estar + -iendo)",
+     "buildsOn": [
+      "think-1-4-01"
+     ],
+     "answerEs": "Estoy comiendo.",
+     "hint": "-er → -iendo."
+    },
+    {
+     "id": "think-1-4-05",
+     "promptEn": "“I am studying.” (-ar → -ando)",
+     "buildsOn": [
+      "think-1-4-04"
+     ],
+     "answerEs": "Estoy estudiando.",
+     "hint": "estudiar → estudiando."
+    },
+    {
+     "id": "think-1-4-06",
+     "promptEn": "“I am studying at home.”",
+     "buildsOn": [
+      "think-1-4-01",
+      "think-1-4-05"
+     ],
+     "answerEs": "Estoy estudiando en casa.",
+     "hint": "Add the place at the end."
+    }
+   ],
+   "finalSentenceEs": "Estoy estudiando en casa.",
+   "label": "Added"
+  },
+  {
+   "id": "think-1-5",
+   "unit": "1-5",
+   "steps": [
+    {
+     "id": "think-1-5-01",
+     "promptEn": "“A big house.” (adjective after the noun)",
+     "buildsOn": [],
+     "answerEs": "Una casa grande.",
+     "hint": "grande is the same for masculine and feminine."
+    },
+    {
+     "id": "think-1-5-02",
+     "promptEn": "“A white house.” (blanco must match casa)",
+     "buildsOn": [
+      "think-1-5-01"
+     ],
+     "answerEs": "Una casa blanca.",
+     "hint": "feminine → blanca."
+    },
+    {
+     "id": "think-1-5-03",
+     "promptEn": "Plural: “white houses.”",
+     "buildsOn": [
+      "think-1-5-02"
+     ],
+     "answerEs": "Casas blancas.",
+     "hint": "Both words get -s."
+    },
+    {
+     "id": "think-1-5-04",
+     "promptEn": "“My house is white.”",
+     "buildsOn": [
+      "think-1-5-02"
+     ],
+     "answerEs": "Mi casa es blanca.",
+     "hint": "mi = my; ser for description."
+    },
+    {
+     "id": "think-1-5-05",
+     "promptEn": "“This house.” (esta)",
+     "buildsOn": [
+      "think-1-5-04"
+     ],
+     "answerEs": "Esta casa",
+     "hint": "esta = this (feminine)."
+    },
+    {
+     "id": "think-1-5-06",
+     "promptEn": "“This house is big and white.”",
+     "buildsOn": [
+      "think-1-5-01",
+      "think-1-5-02",
+      "think-1-5-05"
+     ],
+     "answerEs": "Esta casa es grande y blanca.",
+     "hint": "Build it from the earlier parts."
+    }
+   ],
+   "finalSentenceEs": "Esta casa es grande y blanca.",
+   "label": "Added"
+  },
+  {
+   "id": "think-1-6",
+   "unit": "1-6",
+   "steps": [
+    {
+     "id": "think-1-6-01",
+     "promptEn": "“I have a brother.”",
+     "buildsOn": [],
+     "answerEs": "Tengo un hermano.",
+     "hint": "tengo = I have."
+    },
+    {
+     "id": "think-1-6-02",
+     "promptEn": "“I have to work.” (tener que + verb)",
+     "buildsOn": [
+      "think-1-6-01"
+     ],
+     "answerEs": "Tengo que trabajar.",
+     "hint": "que links tener to the verb."
+    },
+    {
+     "id": "think-1-6-03",
+     "promptEn": "“I am going to work.” (ir a + verb)",
+     "buildsOn": [
+      "think-1-6-02"
+     ],
+     "answerEs": "Voy a trabajar.",
+     "hint": "voy a = I am going to."
+    },
+    {
+     "id": "think-1-6-04",
+     "promptEn": "“I can work today.”",
+     "buildsOn": [
+      "think-1-6-03"
+     ],
+     "answerEs": "Puedo trabajar hoy.",
+     "hint": "poder + infinitive."
+    },
+    {
+     "id": "think-1-6-05",
+     "promptEn": "“We are going to eat tacos.”",
+     "buildsOn": [
+      "think-1-6-03"
+     ],
+     "answerEs": "Vamos a comer tacos.",
+     "hint": "vamos a = we are going to."
+    },
+    {
+     "id": "think-1-6-06",
+     "promptEn": "“I am hungry, I am going to eat.”",
+     "buildsOn": [
+      "think-1-6-01",
+      "think-1-6-03"
+     ],
+     "answerEs": "Tengo hambre, voy a comer.",
+     "hint": "tener hambre = to be hungry."
+    }
+   ],
+   "finalSentenceEs": "Tengo hambre, voy a comer.",
+   "label": "Added"
+  },
+  {
+   "id": "think-2-1",
+   "unit": "2-1",
+   "steps": [
+    {
+     "id": "think-2-1-01",
+     "promptEn": "“I buy the book.”",
+     "buildsOn": [],
+     "answerEs": "Compro el libro.",
+     "hint": "comprar → compro."
+    },
+    {
+     "id": "think-2-1-02",
+     "promptEn": "Replace “the book” with “it” (lo goes before the verb): “I buy it.”",
+     "buildsOn": [
+      "think-2-1-01"
+     ],
+     "answerEs": "Lo compro.",
+     "hint": "el libro → lo."
+    },
+    {
+     "id": "think-2-1-03",
+     "promptEn": "“I buy the house” → “I buy it.” (la casa is feminine)",
+     "buildsOn": [
+      "think-2-1-02"
+     ],
+     "answerEs": "La compro.",
+     "hint": "feminine → la."
+    },
+    {
+     "id": "think-2-1-04",
+     "promptEn": "“I see Ana” → “I see her.”",
+     "buildsOn": [
+      "think-2-1-03"
+     ],
+     "answerEs": "La veo.",
+     "hint": "a persona → la."
+    },
+    {
+     "id": "think-2-1-05",
+     "promptEn": "“I give you the book.”",
+     "buildsOn": [
+      "think-2-1-04"
+     ],
+     "answerEs": "Te doy el libro.",
+     "hint": "te = to you."
+    },
+    {
+     "id": "think-2-1-06",
+     "promptEn": "“I give it to you.” (te + lo)",
+     "buildsOn": [
+      "think-2-1-02",
+      "think-2-1-05"
+     ],
+     "answerEs": "Te lo doy.",
+     "hint": "Indirect (te) before direct (lo)."
+    }
+   ],
+   "finalSentenceEs": "Te lo doy.",
+   "label": "Added"
+  },
+  {
+   "id": "think-2-2",
+   "unit": "2-2",
+   "steps": [
+    {
+     "id": "think-2-2-01",
+     "promptEn": "“I like coffee.”",
+     "buildsOn": [],
+     "answerEs": "Me gusta el café.",
+     "hint": "gustar literally means “to please”: coffee pleases me."
+    },
+    {
+     "id": "think-2-2-02",
+     "promptEn": "“I like tacos.” (plural → gustan)",
+     "buildsOn": [
+      "think-2-2-01"
+     ],
+     "answerEs": "Me gustan los tacos.",
+     "hint": "gustan agrees with the thing liked."
+    },
+    {
+     "id": "think-2-2-03",
+     "promptEn": "“Do you like tacos?” (informal)",
+     "buildsOn": [
+      "think-2-2-02"
+     ],
+     "answerEs": "¿Te gustan los tacos?",
+     "hint": "te = to you."
+    },
+    {
+     "id": "think-2-2-04",
+     "promptEn": "“I like to cook.” (infinitive → gusta)",
+     "buildsOn": [
+      "think-2-2-01"
+     ],
+     "answerEs": "Me gusta cocinar.",
+     "hint": "An infinitive is singular."
+    },
+    {
+     "id": "think-2-2-05",
+     "promptEn": "“She likes to cook.”",
+     "buildsOn": [
+      "think-2-2-04"
+     ],
+     "answerEs": "A ella le gusta cocinar.",
+     "hint": "le = to her."
+    },
+    {
+     "id": "think-2-2-06",
+     "promptEn": "“My head hurts.” (same pattern)",
+     "buildsOn": [
+      "think-2-2-01"
+     ],
+     "answerEs": "Me duele la cabeza.",
+     "hint": "doler works like gustar."
+    }
+   ],
+   "finalSentenceEs": "Me duele la cabeza.",
+   "label": "Added"
+  },
+  {
+   "id": "think-2-3",
+   "unit": "2-3",
+   "steps": [
+    {
+     "id": "think-2-3-01",
+     "promptEn": "“I do.” (hacer has an irregular yo)",
+     "buildsOn": [],
+     "answerEs": "Hago.",
+     "hint": "hacer → hago."
+    },
+    {
+     "id": "think-2-3-02",
+     "promptEn": "“I do my homework.”",
+     "buildsOn": [
+      "think-2-3-01"
+     ],
+     "answerEs": "Hago mi tarea.",
+     "hint": "mi = my."
+    },
+    {
+     "id": "think-2-3-03",
+     "promptEn": "“I want a coffee.” (querer: e → ie)",
+     "buildsOn": [
+      "think-2-3-02"
+     ],
+     "answerEs": "Quiero un café.",
+     "hint": "quiero."
+    },
+    {
+     "id": "think-2-3-04",
+     "promptEn": "“You want a coffee.”",
+     "buildsOn": [
+      "think-2-3-03"
+     ],
+     "answerEs": "Quieres un café.",
+     "hint": "the boot: tú also changes."
+    },
+    {
+     "id": "think-2-3-05",
+     "promptEn": "“We want a coffee.” (nosotros keeps the e)",
+     "buildsOn": [
+      "think-2-3-03"
+     ],
+     "answerEs": "Queremos un café.",
+     "hint": "Not in the boot."
+    },
+    {
+     "id": "think-2-3-06",
+     "promptEn": "“I want to do my homework.”",
+     "buildsOn": [
+      "think-2-3-02",
+      "think-2-3-03"
+     ],
+     "answerEs": "Quiero hacer mi tarea.",
+     "hint": "querer + infinitive."
+    }
+   ],
+   "finalSentenceEs": "Quiero hacer mi tarea.",
+   "label": "Added"
+  },
+  {
+   "id": "think-2-4",
+   "unit": "2-4",
+   "steps": [
+    {
+     "id": "think-2-4-01",
+     "promptEn": "“I know how to swim.” (saber + infinitive)",
+     "buildsOn": [],
+     "answerEs": "Sé nadar.",
+     "hint": "sé = I know."
+    },
+    {
+     "id": "think-2-4-02",
+     "promptEn": "“Do you know how to swim?”",
+     "buildsOn": [
+      "think-2-4-01"
+     ],
+     "answerEs": "¿Sabes nadar?",
+     "hint": "sabes = you know."
+    },
+    {
+     "id": "think-2-4-03",
+     "promptEn": "“I know Ana.” (a person: conocer + a)",
+     "buildsOn": [
+      "think-2-4-02"
+     ],
+     "answerEs": "Conozco a Ana.",
+     "hint": "conozco = I know (am familiar with)."
+    },
+    {
+     "id": "think-2-4-04",
+     "promptEn": "“Do you know Ana?”",
+     "buildsOn": [
+      "think-2-4-03"
+     ],
+     "answerEs": "¿Conoces a Ana?",
+     "hint": "conoces for tú."
+    },
+    {
+     "id": "think-2-4-05",
+     "promptEn": "“I know Mexico City.”",
+     "buildsOn": [
+      "think-2-4-03"
+     ],
+     "answerEs": "Conozco la Ciudad de México.",
+     "hint": "Places use conocer."
+    },
+    {
+     "id": "think-2-4-06",
+     "promptEn": "“I know Ana and I know how to cook.”",
+     "buildsOn": [
+      "think-2-4-01",
+      "think-2-4-03"
+     ],
+     "answerEs": "Conozco a Ana y sé cocinar.",
+     "hint": "Both verbs together."
+    }
+   ],
+   "finalSentenceEs": "Conozco a Ana y sé cocinar.",
+   "label": "Added"
+  },
+  {
+   "id": "think-2-5",
+   "unit": "2-5",
+   "steps": [
+    {
+     "id": "think-2-5-01",
+     "promptEn": "“I ate.” (-er: -í)",
+     "buildsOn": [],
+     "answerEs": "Comí.",
+     "hint": "comer → comí."
+    },
+    {
+     "id": "think-2-5-02",
+     "promptEn": "“I ate tacos yesterday.”",
+     "buildsOn": [
+      "think-2-5-01"
+     ],
+     "answerEs": "Ayer comí tacos.",
+     "hint": "ayer = yesterday."
+    },
+    {
+     "id": "think-2-5-03",
+     "promptEn": "“You ate.” (-iste)",
+     "buildsOn": [
+      "think-2-5-01"
+     ],
+     "answerEs": "Comiste.",
+     "hint": "-iste for tú."
+    },
+    {
+     "id": "think-2-5-04",
+     "promptEn": "“She ate.” (-ió)",
+     "buildsOn": [
+      "think-2-5-01"
+     ],
+     "answerEs": "Comió.",
+     "hint": "ó with an accent."
+    },
+    {
+     "id": "think-2-5-05",
+     "promptEn": "“We went.” (ir: fuimos)",
+     "buildsOn": [
+      "think-2-5-04"
+     ],
+     "answerEs": "Fuimos.",
+     "hint": "ir is irregular."
+    },
+    {
+     "id": "think-2-5-06",
+     "promptEn": "“Yesterday we went to the movies and ate tacos.”",
+     "buildsOn": [
+      "think-2-5-02",
+      "think-2-5-05"
+     ],
+     "answerEs": "Ayer fuimos al cine y comimos tacos.",
+     "hint": "comimos = we ate."
+    }
+   ],
+   "finalSentenceEs": "Ayer fuimos al cine y comimos tacos.",
+   "label": "Added"
+  },
+  {
+   "id": "think-2-6",
+   "unit": "2-6",
+   "steps": [
+    {
+     "id": "think-2-6-01",
+     "promptEn": "“I get up.” (levantarse → me levanto)",
+     "buildsOn": [],
+     "answerEs": "Me levanto.",
+     "hint": "me goes before the verb."
+    },
+    {
+     "id": "think-2-6-02",
+     "promptEn": "“I get up at six.”",
+     "buildsOn": [
+      "think-2-6-01"
+     ],
+     "answerEs": "Me levanto a las seis.",
+     "hint": "a las seis."
+    },
+    {
+     "id": "think-2-6-03",
+     "promptEn": "“You get up.” (te)",
+     "buildsOn": [
+      "think-2-6-01"
+     ],
+     "answerEs": "Te levantas.",
+     "hint": "te for tú."
+    },
+    {
+     "id": "think-2-6-04",
+     "promptEn": "“She gets up.” (se)",
+     "buildsOn": [
+      "think-2-6-01"
+     ],
+     "answerEs": "Se levanta.",
+     "hint": "se for él/ella."
+    },
+    {
+     "id": "think-2-6-05",
+     "promptEn": "“We get up early.” (nos)",
+     "buildsOn": [
+      "think-2-6-01"
+     ],
+     "answerEs": "Nos levantamos temprano.",
+     "hint": "nos for nosotros."
+    },
+    {
+     "id": "think-2-6-06",
+     "promptEn": "“I am going to get up early.” (the pronoun attaches)",
+     "buildsOn": [
+      "think-2-6-01",
+      "think-2-6-05"
+     ],
+     "answerEs": "Voy a levantarme temprano.",
+     "hint": "infinitive + me."
+    }
+   ],
+   "finalSentenceEs": "Voy a levantarme temprano.",
+   "label": "Added"
+  },
+  {
+   "id": "think-3-1",
+   "unit": "3-1",
+   "steps": [
+    {
+     "id": "think-3-1-01",
+     "promptEn": "“I live in Texas.”",
+     "buildsOn": [],
+     "answerEs": "Vivo en Texas.",
+     "hint": "present tense."
+    },
+    {
+     "id": "think-3-1-02",
+     "promptEn": "“I used to live in Texas.” (-ir imperfect: -ía)",
+     "buildsOn": [
+      "think-3-1-01"
+     ],
+     "answerEs": "Vivía en Texas.",
+     "hint": "vivir → vivía."
+    },
+    {
+     "id": "think-3-1-03",
+     "promptEn": "“I used to speak Spanish.” (-ar: -aba)",
+     "buildsOn": [
+      "think-3-1-02"
+     ],
+     "answerEs": "Hablaba español.",
+     "hint": "hablar → hablaba."
+    },
+    {
+     "id": "think-3-1-04",
+     "promptEn": "“We used to eat tacos.” (-er: -íamos)",
+     "buildsOn": [
+      "think-3-1-03"
+     ],
+     "answerEs": "Comíamos tacos.",
+     "hint": "comer → comíamos."
+    },
+    {
+     "id": "think-3-1-05",
+     "promptEn": "“When I was a kid, I used to live in Texas.” (ser → era)",
+     "buildsOn": [
+      "think-3-1-02"
+     ],
+     "answerEs": "Cuando era niño, vivía en Texas.",
+     "hint": "era = I was."
+    },
+    {
+     "id": "think-3-1-06",
+     "promptEn": "“When I was a kid, we used to eat tacos on Sundays.”",
+     "buildsOn": [
+      "think-3-1-04",
+      "think-3-1-05"
+     ],
+     "answerEs": "Cuando era niño, comíamos tacos los domingos.",
+     "hint": "los domingos = on Sundays."
+    }
+   ],
+   "finalSentenceEs": "Cuando era niño, comíamos tacos los domingos.",
+   "label": "Added"
+  },
+  {
+   "id": "think-3-2",
+   "unit": "3-2",
+   "steps": [
+    {
+     "id": "think-3-2-01",
+     "promptEn": "“Thanks for your help.” (cause → por)",
+     "buildsOn": [],
+     "answerEs": "Gracias por tu ayuda.",
+     "hint": "por = because of."
+    },
+    {
+     "id": "think-3-2-02",
+     "promptEn": "“This gift is for you.” (recipient → para)",
+     "buildsOn": [
+      "think-3-2-01"
+     ],
+     "answerEs": "Este regalo es para ti.",
+     "hint": "para = for (recipient)."
+    },
+    {
+     "id": "think-3-2-03",
+     "promptEn": "“I study to learn.” (purpose → para)",
+     "buildsOn": [
+      "think-3-2-02"
+     ],
+     "answerEs": "Estudio para aprender.",
+     "hint": "para + infinitive."
+    },
+    {
+     "id": "think-3-2-04",
+     "promptEn": "“I study for two hours.” (duration → por)",
+     "buildsOn": [
+      "think-3-2-03"
+     ],
+     "answerEs": "Estudio por dos horas.",
+     "hint": "por = for (time)."
+    },
+    {
+     "id": "think-3-2-05",
+     "promptEn": "“The homework is for Monday.” (deadline → para)",
+     "buildsOn": [
+      "think-3-2-04"
+     ],
+     "answerEs": "La tarea es para el lunes.",
+     "hint": "para = by."
+    },
+    {
+     "id": "think-3-2-06",
+     "promptEn": "“I study Spanish to work in Mexico, and I study for two hours a day.”",
+     "buildsOn": [
+      "think-3-2-03",
+      "think-3-2-04"
+     ],
+     "answerEs": "Estudio español para trabajar en México y estudio por dos horas al día.",
+     "hint": "Purpose with para; time with por."
+    }
+   ],
+   "finalSentenceEs": "Estudio español para trabajar en México y estudio por dos horas al día.",
+   "label": "Added"
+  },
+  {
+   "id": "think-3-3",
+   "unit": "3-3",
+   "steps": [
+    {
+     "id": "think-3-3-01",
+     "promptEn": "“Mexico is bigger than Guatemala.” (más … que)",
+     "buildsOn": [],
+     "answerEs": "México es más grande que Guatemala.",
+     "hint": "más + adjective + que."
+    },
+    {
+     "id": "think-3-3-02",
+     "promptEn": "“This book is less expensive than that one.” (menos … que)",
+     "buildsOn": [
+      "think-3-3-01"
+     ],
+     "answerEs": "Este libro es menos caro que ese.",
+     "hint": "menos + adjective + que."
+    },
+    {
+     "id": "think-3-3-03",
+     "promptEn": "“I am as tall as my brother.” (tan … como)",
+     "buildsOn": [
+      "think-3-3-02"
+     ],
+     "answerEs": "Soy tan alto como mi hermano.",
+     "hint": "tan + adjective + como."
+    },
+    {
+     "id": "think-3-3-04",
+     "promptEn": "“This is better.” (bueno → mejor)",
+     "buildsOn": [
+      "think-3-3-03"
+     ],
+     "answerEs": "Esto es mejor.",
+     "hint": "mejor is irregular."
+    },
+    {
+     "id": "think-3-3-05",
+     "promptEn": "“He is the best student.”",
+     "buildsOn": [
+      "think-3-3-04"
+     ],
+     "answerEs": "Él es el mejor estudiante.",
+     "hint": "add el before mejor."
+    },
+    {
+     "id": "think-3-3-06",
+     "promptEn": "“I have as many books as you.”",
+     "buildsOn": [
+      "think-3-3-03"
+     ],
+     "answerEs": "Tengo tantos libros como tú.",
+     "hint": "tanto agrees with the noun."
+    }
+   ],
+   "finalSentenceEs": "Tengo tantos libros como tú.",
+   "label": "Added"
+  },
+  {
+   "id": "think-3-4",
+   "unit": "3-4",
+   "steps": [
+    {
+     "id": "think-3-4-01",
+     "promptEn": "“I want something.”",
+     "buildsOn": [],
+     "answerEs": "Quiero algo.",
+     "hint": "algo = something."
+    },
+    {
+     "id": "think-3-4-02",
+     "promptEn": "“I do not want anything.” (no before the verb)",
+     "buildsOn": [
+      "think-3-4-01"
+     ],
+     "answerEs": "No quiero nada.",
+     "hint": "no + verb + nada."
+    },
+    {
+     "id": "think-3-4-03",
+     "promptEn": "“Someone is here.”",
+     "buildsOn": [
+      "think-3-4-02"
+     ],
+     "answerEs": "Alguien está aquí.",
+     "hint": "alguien = someone."
+    },
+    {
+     "id": "think-3-4-04",
+     "promptEn": "“Nobody is here.”",
+     "buildsOn": [
+      "think-3-4-03"
+     ],
+     "answerEs": "No hay nadie aquí.",
+     "hint": "no hay + nadie."
+    },
+    {
+     "id": "think-3-4-05",
+     "promptEn": "“I never eat meat.” (negative before the verb: no extra no)",
+     "buildsOn": [
+      "think-3-4-04"
+     ],
+     "answerEs": "Nunca como carne.",
+     "hint": "nunca = never."
+    },
+    {
+     "id": "think-3-4-06",
+     "promptEn": "“I do not know anyone and I never go out.”",
+     "buildsOn": [
+      "think-3-4-04",
+      "think-3-4-05"
+     ],
+     "answerEs": "No conozco a nadie y nunca salgo.",
+     "hint": "Mix both patterns."
+    }
+   ],
+   "finalSentenceEs": "No conozco a nadie y nunca salgo.",
+   "label": "Added"
+  },
+  {
+   "id": "think-3-5",
+   "unit": "3-5",
+   "steps": [
+    {
+     "id": "think-3-5-01",
+     "promptEn": "“You speak.” (tú)",
+     "buildsOn": [],
+     "answerEs": "Hablas.",
+     "hint": "present tense tú."
+    },
+    {
+     "id": "think-3-5-02",
+     "promptEn": "A tú command uses the él/ella form. “Speak!”",
+     "buildsOn": [
+      "think-3-5-01"
+     ],
+     "answerEs": "¡Habla!",
+     "hint": "habla (no -s)."
+    },
+    {
+     "id": "think-3-5-03",
+     "promptEn": "“Speak slowly.”",
+     "buildsOn": [
+      "think-3-5-02"
+     ],
+     "answerEs": "Habla despacio.",
+     "hint": "despacio = slowly."
+    },
+    {
+     "id": "think-3-5-04",
+     "promptEn": "“Come here!” (venir has an irregular command)",
+     "buildsOn": [
+      "think-3-5-03"
+     ],
+     "answerEs": "¡Ven aquí!",
+     "hint": "ven."
+    },
+    {
+     "id": "think-3-5-05",
+     "promptEn": "Negative tú commands flip the vowel: “Do not speak!”",
+     "buildsOn": [
+      "think-3-5-02"
+     ],
+     "answerEs": "¡No hables!",
+     "hint": "-ar → -es."
+    },
+    {
+     "id": "think-3-5-06",
+     "promptEn": "“Do not eat that!” (-er → -as)",
+     "buildsOn": [
+      "think-3-5-05"
+     ],
+     "answerEs": "¡No comas eso!",
+     "hint": "comer → comas."
+    }
+   ],
+   "finalSentenceEs": "¡No comas eso!",
+   "label": "Added"
+  },
+  {
+   "id": "think-3-6",
+   "unit": "3-6",
+   "steps": [
+    {
+     "id": "think-3-6-01",
+     "promptEn": "“I have eaten.” (haber + participle)",
+     "buildsOn": [],
+     "answerEs": "He comido.",
+     "hint": "he + comido."
+    },
+    {
+     "id": "think-3-6-02",
+     "promptEn": "“You have eaten.”",
+     "buildsOn": [
+      "think-3-6-01"
+     ],
+     "answerEs": "Has comido.",
+     "hint": "has."
+    },
+    {
+     "id": "think-3-6-03",
+     "promptEn": "“She has eaten.”",
+     "buildsOn": [
+      "think-3-6-01"
+     ],
+     "answerEs": "Ha comido.",
+     "hint": "ha."
+    },
+    {
+     "id": "think-3-6-04",
+     "promptEn": "“I have seen.” (ver → visto)",
+     "buildsOn": [
+      "think-3-6-03"
+     ],
+     "answerEs": "He visto.",
+     "hint": "visto is irregular."
+    },
+    {
+     "id": "think-3-6-05",
+     "promptEn": "“I have seen the movie.”",
+     "buildsOn": [
+      "think-3-6-04"
+     ],
+     "answerEs": "He visto la película.",
+     "hint": "Add the object."
+    },
+    {
+     "id": "think-3-6-06",
+     "promptEn": "“I had already seen the movie.” (había)",
+     "buildsOn": [
+      "think-3-6-05"
+     ],
+     "answerEs": "Ya había visto la película.",
+     "hint": "había + participle."
+    }
+   ],
+   "finalSentenceEs": "Ya había visto la película.",
+   "label": "Added"
+  },
+  {
+   "id": "think-4-1",
+   "unit": "4-1",
+   "steps": [
+    {
+     "id": "think-4-1-01",
+     "promptEn": "“I will travel.” (infinitive + -é)",
+     "buildsOn": [],
+     "answerEs": "Viajaré.",
+     "hint": "viajar + é."
+    },
+    {
+     "id": "think-4-1-02",
+     "promptEn": "“You will travel.” (-ás)",
+     "buildsOn": [
+      "think-4-1-01"
+     ],
+     "answerEs": "Viajarás.",
+     "hint": "viajar + ás."
+    },
+    {
+     "id": "think-4-1-03",
+     "promptEn": "“We will travel.” (-emos)",
+     "buildsOn": [
+      "think-4-1-01"
+     ],
+     "answerEs": "Viajaremos.",
+     "hint": "viajar + emos."
+    },
+    {
+     "id": "think-4-1-04",
+     "promptEn": "“We will travel to Mexico next year.”",
+     "buildsOn": [
+      "think-4-1-03"
+     ],
+     "answerEs": "Viajaremos a México el año que viene.",
+     "hint": "el año que viene = next year."
+    },
+    {
+     "id": "think-4-1-05",
+     "promptEn": "“I will do.” (hacer → har-)",
+     "buildsOn": [
+      "think-4-1-04"
+     ],
+     "answerEs": "Haré.",
+     "hint": "irregular stem har-."
+    },
+    {
+     "id": "think-4-1-06",
+     "promptEn": "“I will do it tomorrow.”",
+     "buildsOn": [
+      "think-4-1-05"
+     ],
+     "answerEs": "Lo haré mañana.",
+     "hint": "lo before the verb."
+    }
+   ],
+   "finalSentenceEs": "Lo haré mañana.",
+   "label": "Added"
+  },
+  {
+   "id": "think-4-2",
+   "unit": "4-2",
+   "steps": [
+    {
+     "id": "think-4-2-01",
+     "promptEn": "“I would travel.” (infinitive + -ía)",
+     "buildsOn": [],
+     "answerEs": "Viajaría.",
+     "hint": "viajar + ía."
+    },
+    {
+     "id": "think-4-2-02",
+     "promptEn": "“I would travel to Mexico.”",
+     "buildsOn": [
+      "think-4-2-01"
+     ],
+     "answerEs": "Viajaría a México.",
+     "hint": "Add the place."
+    },
+    {
+     "id": "think-4-2-03",
+     "promptEn": "“We would travel.” (-íamos)",
+     "buildsOn": [
+      "think-4-2-01"
+     ],
+     "answerEs": "Viajaríamos.",
+     "hint": "viajar + íamos."
+    },
+    {
+     "id": "think-4-2-04",
+     "promptEn": "“I would like a coffee.” (gustar → gustaría)",
+     "buildsOn": [
+      "think-4-2-03"
+     ],
+     "answerEs": "Me gustaría un café.",
+     "hint": "polite request."
+    },
+    {
+     "id": "think-4-2-05",
+     "promptEn": "“What would you do?” (hacer → har-)",
+     "buildsOn": [
+      "think-4-2-04"
+     ],
+     "answerEs": "¿Qué harías?",
+     "hint": "same irregular stem as the future."
+    },
+    {
+     "id": "think-4-2-06",
+     "promptEn": "“I would have gone.” (habría + participle)",
+     "buildsOn": [
+      "think-4-2-05"
+     ],
+     "answerEs": "Habría ido.",
+     "hint": "ido = gone."
+    }
+   ],
+   "finalSentenceEs": "Habría ido.",
+   "label": "Added"
+  },
+  {
+   "id": "think-4-3",
+   "unit": "4-3",
+   "steps": [
+    {
+     "id": "think-4-3-01",
+     "promptEn": "“What do you want?” (question → qué with accent)",
+     "buildsOn": [],
+     "answerEs": "¿Qué quieres?",
+     "hint": "qué asks."
+    },
+    {
+     "id": "think-4-3-02",
+     "promptEn": "“I think that it is good.” (que connects, no accent)",
+     "buildsOn": [
+      "think-4-3-01"
+     ],
+     "answerEs": "Creo que es bueno.",
+     "hint": "que = that."
+    },
+    {
+     "id": "think-4-3-03",
+     "promptEn": "“How nice!” (exclamation → qué)",
+     "buildsOn": [
+      "think-4-3-01"
+     ],
+     "answerEs": "¡Qué bonito!",
+     "hint": "qué + adjective."
+    },
+    {
+     "id": "think-4-3-04",
+     "promptEn": "“What I want is to rest.” (lo que)",
+     "buildsOn": [
+      "think-4-3-01"
+     ],
+     "answerEs": "Lo que quiero es descansar.",
+     "hint": "lo que = the thing that."
+    },
+    {
+     "id": "think-4-3-05",
+     "promptEn": "“The book that I bought.”",
+     "buildsOn": [
+      "think-4-3-02"
+     ],
+     "answerEs": "El libro que compré.",
+     "hint": "que = that/which."
+    },
+    {
+     "id": "think-4-3-06",
+     "promptEn": "“I do not know what you want.”",
+     "buildsOn": [
+      "think-4-3-01"
+     ],
+     "answerEs": "No sé qué quieres.",
+     "hint": "indirect question → qué."
+    }
+   ],
+   "finalSentenceEs": "No sé qué quieres.",
+   "label": "Added"
+  },
+  {
+   "id": "think-4-4",
+   "unit": "4-4",
+   "steps": [
+    {
+     "id": "think-4-4-01",
+     "promptEn": "“According to the news”",
+     "buildsOn": [],
+     "answerEs": "Según las noticias",
+     "hint": "según = according to."
+    },
+    {
+     "id": "think-4-4-02",
+     "promptEn": "“According to the news, it will rain.”",
+     "buildsOn": [
+      "think-4-4-01"
+     ],
+     "answerEs": "Según las noticias, lloverá.",
+     "hint": "llover → lloverá."
+    },
+    {
+     "id": "think-4-4-03",
+     "promptEn": "“It will rain; however, we will go out.”",
+     "buildsOn": [
+      "think-4-4-02"
+     ],
+     "answerEs": "Lloverá; sin embargo, saldremos.",
+     "hint": "sin embargo = however."
+    },
+    {
+     "id": "think-4-4-04",
+     "promptEn": "“Despite the rain, we will go out.”",
+     "buildsOn": [
+      "think-4-4-03"
+     ],
+     "answerEs": "A pesar de la lluvia, saldremos.",
+     "hint": "a pesar de + noun."
+    },
+    {
+     "id": "think-4-4-05",
+     "promptEn": "“Due to the rain, we will not go out.”",
+     "buildsOn": [
+      "think-4-4-04"
+     ],
+     "answerEs": "Debido a la lluvia, no saldremos.",
+     "hint": "debido a = due to."
+    },
+    {
+     "id": "think-4-4-06",
+     "promptEn": "“It will rain; therefore, we will stay home.”",
+     "buildsOn": [
+      "think-4-4-03"
+     ],
+     "answerEs": "Lloverá; por lo tanto, nos quedaremos en casa.",
+     "hint": "por lo tanto = therefore."
+    }
+   ],
+   "finalSentenceEs": "Lloverá; por lo tanto, nos quedaremos en casa.",
+   "label": "Added"
+  },
+  {
+   "id": "think-5-1",
+   "unit": "5-1",
+   "steps": [
+    {
+     "id": "think-5-1-01",
+     "promptEn": "“I want to come.” (same subject → infinitive)",
+     "buildsOn": [],
+     "answerEs": "Quiero venir.",
+     "hint": "querer + infinitive."
+    },
+    {
+     "id": "think-5-1-02",
+     "promptEn": "“I want you to come.” (different subject → que + subjunctive)",
+     "buildsOn": [
+      "think-5-1-01"
+     ],
+     "answerEs": "Quiero que vengas.",
+     "hint": "vengas = subjunctive of venir."
+    },
+    {
+     "id": "think-5-1-03",
+     "promptEn": "“I hope you come.”",
+     "buildsOn": [
+      "think-5-1-02"
+     ],
+     "answerEs": "Espero que vengas.",
+     "hint": "esperar que + subjunctive."
+    },
+    {
+     "id": "think-5-1-04",
+     "promptEn": "“I am glad you are coming.”",
+     "buildsOn": [
+      "think-5-1-02"
+     ],
+     "answerEs": "Me alegra que vengas.",
+     "hint": "emotion → subjunctive."
+    },
+    {
+     "id": "think-5-1-05",
+     "promptEn": "“I think you are coming.” (certainty → indicative)",
+     "buildsOn": [
+      "think-5-1-04"
+     ],
+     "answerEs": "Creo que vienes.",
+     "hint": "creo que + indicative."
+    },
+    {
+     "id": "think-5-1-06",
+     "promptEn": "“I do not think you are coming.” (doubt → subjunctive)",
+     "buildsOn": [
+      "think-5-1-02",
+      "think-5-1-05"
+     ],
+     "answerEs": "No creo que vengas.",
+     "hint": "negated belief → subjunctive."
+    }
+   ],
+   "finalSentenceEs": "No creo que vengas.",
+   "label": "Added"
+  },
+  {
+   "id": "think-5-2",
+   "unit": "5-2",
+   "steps": [
+    {
+     "id": "think-5-2-01",
+     "promptEn": "“That you speak.” (subjunctive flips the vowel: -ar → -es)",
+     "buildsOn": [],
+     "answerEs": "que hables",
+     "hint": "hablas → hables."
+    },
+    {
+     "id": "think-5-2-02",
+     "promptEn": "“I want you to speak.”",
+     "buildsOn": [
+      "think-5-2-01"
+     ],
+     "answerEs": "Quiero que hables.",
+     "hint": "querer que + subjunctive."
+    },
+    {
+     "id": "think-5-2-03",
+     "promptEn": "“I want you to eat.” (-er → -as)",
+     "buildsOn": [
+      "think-5-2-02"
+     ],
+     "answerEs": "Quiero que comas.",
+     "hint": "comes → comas."
+    },
+    {
+     "id": "think-5-2-04",
+     "promptEn": "“I hope you eat well.”",
+     "buildsOn": [
+      "think-5-2-03"
+     ],
+     "answerEs": "Espero que comas bien.",
+     "hint": "esperar que."
+    },
+    {
+     "id": "think-5-2-05",
+     "promptEn": "“When you arrive, call me.” (future time → subjunctive)",
+     "buildsOn": [
+      "think-5-2-04"
+     ],
+     "answerEs": "Cuando llegues, llámame.",
+     "hint": "llegar → llegues."
+    },
+    {
+     "id": "think-5-2-06",
+     "promptEn": "“I hope it does not rain when you arrive.”",
+     "buildsOn": [
+      "think-5-2-04",
+      "think-5-2-05"
+     ],
+     "answerEs": "Espero que no llueva cuando llegues.",
+     "hint": "Two subjunctives."
+    }
+   ],
+   "finalSentenceEs": "Espero que no llueva cuando llegues.",
+   "label": "Added"
+  },
+  {
+   "id": "think-5-3",
+   "unit": "5-3",
+   "steps": [
+    {
+     "id": "think-5-3-01",
+     "promptEn": "“I have money.”",
+     "buildsOn": [],
+     "answerEs": "Tengo dinero.",
+     "hint": "present."
+    },
+    {
+     "id": "think-5-3-02",
+     "promptEn": "“If I have money, I will travel.” (real: si + present, future)",
+     "buildsOn": [
+      "think-5-3-01"
+     ],
+     "answerEs": "Si tengo dinero, viajaré.",
+     "hint": "real possibility."
+    },
+    {
+     "id": "think-5-3-03",
+     "promptEn": "“If I had money, I would travel.” (hypothetical: imperfect subjunctive + conditional)",
+     "buildsOn": [
+      "think-5-3-02"
+     ],
+     "answerEs": "Si tuviera dinero, viajaría.",
+     "hint": "tuviera + viajaría."
+    },
+    {
+     "id": "think-5-3-04",
+     "promptEn": "“If I were you, I would study.” (ser → fuera)",
+     "buildsOn": [
+      "think-5-3-03"
+     ],
+     "answerEs": "Si fuera tú, estudiaría.",
+     "hint": "fuera."
+    },
+    {
+     "id": "think-5-3-05",
+     "promptEn": "“I wanted you to come.” (querer in the past + que + vinieras)",
+     "buildsOn": [
+      "think-5-3-04"
+     ],
+     "answerEs": "Quería que vinieras.",
+     "hint": "vinieras = imperfect subjunctive of venir."
+    },
+    {
+     "id": "think-5-3-06",
+     "promptEn": "“If I had time, I would want you to come.”",
+     "buildsOn": [
+      "think-5-3-03",
+      "think-5-3-05"
+     ],
+     "answerEs": "Si tuviera tiempo, querría que vinieras.",
+     "hint": "Combine the patterns."
+    }
+   ],
+   "finalSentenceEs": "Si tuviera tiempo, querría que vinieras.",
+   "label": "Added"
+  },
+  {
+   "id": "think-5-4",
+   "unit": "5-4",
+   "steps": [
+    {
+     "id": "think-5-4-01",
+     "promptEn": "“I hope you have slept well.” (haya + participle)",
+     "buildsOn": [],
+     "answerEs": "Espero que hayas dormido bien.",
+     "hint": "hayas dormido."
+    },
+    {
+     "id": "think-5-4-02",
+     "promptEn": "“I am glad you have come.”",
+     "buildsOn": [
+      "think-5-4-01"
+     ],
+     "answerEs": "Me alegra que hayas venido.",
+     "hint": "hayas venido."
+    },
+    {
+     "id": "think-5-4-03",
+     "promptEn": "“I doubt they have arrived.”",
+     "buildsOn": [
+      "think-5-4-01"
+     ],
+     "answerEs": "Dudo que hayan llegado.",
+     "hint": "hayan llegado."
+    },
+    {
+     "id": "think-5-4-04",
+     "promptEn": "“If I had known.” (hubiera + participle)",
+     "buildsOn": [
+      "think-5-4-03"
+     ],
+     "answerEs": "Si hubiera sabido",
+     "hint": "hubiera sabido."
+    },
+    {
+     "id": "think-5-4-05",
+     "promptEn": "“If I had known, I would have come.”",
+     "buildsOn": [
+      "think-5-4-04"
+     ],
+     "answerEs": "Si hubiera sabido, habría venido.",
+     "hint": "habría venido."
+    },
+    {
+     "id": "think-5-4-06",
+     "promptEn": "“If I had studied, I would have passed.”",
+     "buildsOn": [
+      "think-5-4-05"
+     ],
+     "answerEs": "Si hubiera estudiado, habría aprobado.",
+     "hint": "same pattern."
+    }
+   ],
+   "finalSentenceEs": "Si hubiera estudiado, habría aprobado.",
+   "label": "Added"
+  },
+  {
+   "id": "think-5-5",
+   "unit": "5-5",
+   "steps": [
+    {
+     "id": "think-5-5-01",
+     "promptEn": "“I think the idea is good.”",
+     "buildsOn": [],
+     "answerEs": "Creo que la idea es buena.",
+     "hint": "creo que + indicative."
+    },
+    {
+     "id": "think-5-5-02",
+     "promptEn": "“In my opinion, the idea is good.”",
+     "buildsOn": [
+      "think-5-5-01"
+     ],
+     "answerEs": "En mi opinión, la idea es buena.",
+     "hint": "en mi opinión."
+    },
+    {
+     "id": "think-5-5-03",
+     "promptEn": "“I agree.”",
+     "buildsOn": [
+      "think-5-5-02"
+     ],
+     "answerEs": "Estoy de acuerdo.",
+     "hint": "de acuerdo."
+    },
+    {
+     "id": "think-5-5-04",
+     "promptEn": "“I do not agree.”",
+     "buildsOn": [
+      "think-5-5-03"
+     ],
+     "answerEs": "No estoy de acuerdo.",
+     "hint": "no + estoy de acuerdo."
+    },
+    {
+     "id": "think-5-5-05",
+     "promptEn": "“I understand your point, but I do not see it that way.”",
+     "buildsOn": [
+      "think-5-5-04"
+     ],
+     "answerEs": "Entiendo tu punto, pero no lo veo así.",
+     "hint": "lo = it."
+    },
+    {
+     "id": "think-5-5-06",
+     "promptEn": "“On the other hand, it is expensive. In conclusion, I disagree.”",
+     "buildsOn": [
+      "think-5-5-04"
+     ],
+     "answerEs": "Por otro lado, es caro. En conclusión, no estoy de acuerdo.",
+     "hint": "connectors."
+    }
+   ],
+   "finalSentenceEs": "Por otro lado, es caro. En conclusión, no estoy de acuerdo.",
+   "label": "Added"
+  },
+  {
+   "id": "think-m-1",
+   "unit": "m-1",
+   "steps": [
+    {
+     "id": "think-m-1-01",
+     "promptEn": "Write the number you say “SEEN-koh” (5).",
+     "buildsOn": [],
+     "answerEs": "cinco",
+     "hint": "c before i sounds like s."
+    },
+    {
+     "id": "think-m-1-02",
+     "promptEn": "Write the word you say “sah-PAH-toh” (shoe).",
+     "buildsOn": [
+      "think-m-1-01"
+     ],
+     "answerEs": "zapato",
+     "hint": "z sounds like s."
+    },
+    {
+     "id": "think-m-1-03",
+     "promptEn": "“Thank you.” (GRAH-syahs)",
+     "buildsOn": [
+      "think-m-1-02"
+     ],
+     "answerEs": "gracias",
+     "hint": "c sounds like s."
+    },
+    {
+     "id": "think-m-1-04",
+     "promptEn": "“Nice to meet you.” (friendly melody)",
+     "buildsOn": [
+      "think-m-1-03"
+     ],
+     "answerEs": "Mucho gusto.",
+     "hint": "Keep the final o and the melody."
+    },
+    {
+     "id": "think-m-1-05",
+     "promptEn": "“Nice to meet you, thank you.”",
+     "buildsOn": [
+      "think-m-1-03",
+      "think-m-1-04"
+     ],
+     "answerEs": "Mucho gusto, gracias.",
+     "hint": "Say the final s clearly."
+    },
+    {
+     "id": "think-m-1-06",
+     "promptEn": "“How are you?” (melodic question)",
+     "buildsOn": [
+      "think-m-1-05"
+     ],
+     "answerEs": "¿Cómo estás?",
+     "hint": "Rising-falling contour."
+    }
+   ],
+   "finalSentenceEs": "¿Cómo estás?",
+   "label": "Added"
+  },
+  {
+   "id": "think-m-2",
+   "unit": "m-2",
+   "steps": [
+    {
+     "id": "think-m-2-01",
+     "promptEn": "“A coffee.”",
+     "buildsOn": [],
+     "answerEs": "Un café.",
+     "hint": "basic noun."
+    },
+    {
+     "id": "think-m-2-02",
+     "promptEn": "Add -ito for a friendly, small feel: “a little coffee.”",
+     "buildsOn": [
+      "think-m-2-01"
+     ],
+     "answerEs": "Un cafecito.",
+     "hint": "café + c + ito."
+    },
+    {
+     "id": "think-m-2-03",
+     "promptEn": "“A little bit.” (poco → poquito)",
+     "buildsOn": [
+      "think-m-2-02"
+     ],
+     "answerEs": "Un poquito.",
+     "hint": "-co → -quito."
+    },
+    {
+     "id": "think-m-2-04",
+     "promptEn": "“Just a moment.” (momento → momentito)",
+     "buildsOn": [
+      "think-m-2-03"
+     ],
+     "answerEs": "Un momentito.",
+     "hint": "momento + ito."
+    },
+    {
+     "id": "think-m-2-05",
+     "promptEn": "“Can you give me a moment?”",
+     "buildsOn": [
+      "think-m-2-04"
+     ],
+     "answerEs": "¿Me das un momentito?",
+     "hint": "softens the request."
+    },
+    {
+     "id": "think-m-2-06",
+     "promptEn": "“A coffee and just a moment, please.”",
+     "buildsOn": [
+      "think-m-2-02",
+      "think-m-2-04"
+     ],
+     "answerEs": "Un cafecito y un momentito, por favor.",
+     "hint": "Both diminutives."
+    }
+   ],
+   "finalSentenceEs": "Un cafecito y un momentito, por favor.",
+   "label": "Added"
+  },
+  {
+   "id": "think-m-3",
+   "unit": "m-3",
+   "steps": [
+    {
+     "id": "think-m-3-01",
+     "promptEn": "Greet a friend casually: “What’s up?”",
+     "buildsOn": [],
+     "answerEs": "¿Qué onda?",
+     "hint": "onda = wave/vibe."
+    },
+    {
+     "id": "think-m-3-02",
+     "promptEn": "“How cool!”",
+     "buildsOn": [
+      "think-m-3-01"
+     ],
+     "answerEs": "¡Qué padre!",
+     "hint": "padre = cool."
+    },
+    {
+     "id": "think-m-3-03",
+     "promptEn": "“Pardon?” (you did not hear)",
+     "buildsOn": [
+      "think-m-3-02"
+     ],
+     "answerEs": "¿Mande?",
+     "hint": "polite “what?”."
+    },
+    {
+     "id": "think-m-3-04",
+     "promptEn": "“OK / sounds good.”",
+     "buildsOn": [
+      "think-m-3-03"
+     ],
+     "answerEs": "Sale.",
+     "hint": "agreeing to a plan."
+    },
+    {
+     "id": "think-m-3-05",
+     "promptEn": "“Enjoy your meal.”",
+     "buildsOn": [
+      "think-m-3-04"
+     ],
+     "answerEs": "Buen provecho.",
+     "hint": "said at the table."
+    },
+    {
+     "id": "think-m-3-06",
+     "promptEn": "“What’s up? Sounds good, see you later.”",
+     "buildsOn": [
+      "think-m-3-01",
+      "think-m-3-04"
+     ],
+     "answerEs": "¿Qué onda? Sale, hasta luego.",
+     "hint": "Combine casual phrases."
+    }
+   ],
+   "finalSentenceEs": "¿Qué onda? Sale, hasta luego.",
+   "label": "Added"
+  },
+  {
+   "id": "think-m-4",
+   "unit": "m-4",
+   "steps": [
+    {
+     "id": "think-m-4-01",
+     "promptEn": "“The car.” (Mexican word)",
+     "buildsOn": [],
+     "answerEs": "el carro",
+     "hint": "carro (also coche)."
+    },
+    {
+     "id": "think-m-4-02",
+     "promptEn": "“I drive the car.” (manejar)",
+     "buildsOn": [
+      "think-m-4-01"
+     ],
+     "answerEs": "Manejo el carro.",
+     "hint": "manejar = to drive."
+    },
+    {
+     "id": "think-m-4-03",
+     "promptEn": "“My cell phone.”",
+     "buildsOn": [
+      "think-m-4-02"
+     ],
+     "answerEs": "Mi celular.",
+     "hint": "celular."
+    },
+    {
+     "id": "think-m-4-04",
+     "promptEn": "“I need a jacket.” (chamarra)",
+     "buildsOn": [
+      "think-m-4-03"
+     ],
+     "answerEs": "Necesito una chamarra.",
+     "hint": "chamarra is feminine."
+    },
+    {
+     "id": "think-m-4-05",
+     "promptEn": "“I live in an apartment.”",
+     "buildsOn": [
+      "think-m-4-04"
+     ],
+     "answerEs": "Vivo en un departamento.",
+     "hint": "departamento."
+    },
+    {
+     "id": "think-m-4-06",
+     "promptEn": "“Do your best!”",
+     "buildsOn": [
+      "think-m-4-05"
+     ],
+     "answerEs": "¡Échale ganas!",
+     "hint": "Mexican encouragement."
+    }
+   ],
+   "finalSentenceEs": "¡Échale ganas!",
+   "label": "Added"
+  },
+  {
+   "id": "think-m-5",
+   "unit": "m-5",
+   "steps": [
+    {
+     "id": "think-m-5-01",
+     "promptEn": "“A podcast.”",
+     "buildsOn": [],
+     "answerEs": "Un podcast.",
+     "hint": "masculine."
+    },
+    {
+     "id": "think-m-5-02",
+     "promptEn": "“I listen to a podcast.”",
+     "buildsOn": [
+      "think-m-5-01"
+     ],
+     "answerEs": "Escucho un podcast.",
+     "hint": "escuchar."
+    },
+    {
+     "id": "think-m-5-03",
+     "promptEn": "“I listen to a podcast every day.”",
+     "buildsOn": [
+      "think-m-5-02"
+     ],
+     "answerEs": "Escucho un podcast todos los días.",
+     "hint": "todos los días."
+    },
+    {
+     "id": "think-m-5-04",
+     "promptEn": "“I watch a series with subtitles.”",
+     "buildsOn": [
+      "think-m-5-03"
+     ],
+     "answerEs": "Veo una serie con subtítulos.",
+     "hint": "ver → veo."
+    },
+    {
+     "id": "think-m-5-05",
+     "promptEn": "“I like this song, and I read the lyrics.”",
+     "buildsOn": [
+      "think-m-5-04"
+     ],
+     "answerEs": "Me gusta esta canción y leo la letra.",
+     "hint": "gustar + leer."
+    },
+    {
+     "id": "think-m-5-06",
+     "promptEn": "“I watch the news broadcast in the morning.”",
+     "buildsOn": [
+      "think-m-5-04"
+     ],
+     "answerEs": "Veo el noticiero por la mañana.",
+     "hint": "noticiero."
+    }
+   ],
+   "finalSentenceEs": "Veo el noticiero por la mañana.",
+   "label": "Added"
+  },
+  {
+   "id": "think-m-6",
+   "unit": "m-6",
+   "steps": [
+    {
+     "id": "think-m-6-01",
+     "promptEn": "Greet a friend casually.",
+     "buildsOn": [],
+     "answerEs": "¿Qué onda?",
+     "hint": "casual greeting."
+    },
+    {
+     "id": "think-m-6-02",
+     "promptEn": "“What’s up, friend?”",
+     "buildsOn": [
+      "think-m-6-01"
+     ],
+     "answerEs": "¿Qué onda, amigo?",
+     "hint": "add amigo."
+    },
+    {
+     "id": "think-m-6-03",
+     "promptEn": "Ask for a moment, friendly.",
+     "buildsOn": [
+      "think-m-6-02"
+     ],
+     "answerEs": "Un momentito.",
+     "hint": "diminutive."
+    },
+    {
+     "id": "think-m-6-04",
+     "promptEn": "“Just a moment, I am on the phone.” (celular)",
+     "buildsOn": [
+      "think-m-6-03"
+     ],
+     "answerEs": "Un momentito, estoy en el celular.",
+     "hint": "estoy en el celular."
+    },
+    {
+     "id": "think-m-6-05",
+     "promptEn": "“Sounds good. See you later.”",
+     "buildsOn": [
+      "think-m-6-04"
+     ],
+     "answerEs": "Sale. Nos vemos luego.",
+     "hint": "Close the chat."
+    },
+    {
+     "id": "think-m-6-06",
+     "promptEn": "“Do your best!”",
+     "buildsOn": [
+      "think-m-6-05"
+     ],
+     "answerEs": "¡Échale ganas!",
+     "hint": "Mexican encouragement."
+    }
+   ],
+   "finalSentenceEs": "¡Échale ganas!",
+   "label": "Added"
+  }
+ ]
+}

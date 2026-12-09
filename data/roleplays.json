@@ -1,0 +1,357 @@
+{
+ "version": 1,
+ "label": "Added",
+ "description": "Scenario definitions for the AI tutor to run as role-plays.",
+ "roleplays": [
+  {
+   "id": "rp-01-meeting-a-new-friend",
+   "stage": 0,
+   "title": "Meeting a new friend",
+   "setting": "A language meetup in a café in Guadalajara.",
+   "tutorRole": "Ana, a friendly local who speaks slowly and keeps sentences short.",
+   "goalForLearner": "Greet Ana, say your name, ask hers, and say where you are from.",
+   "openingLineEs": "Hola, buenos días. ¿Cómo te llamas?",
+   "openingLineEn": "Hello, good morning. What is your name?",
+   "targetPhrases": [
+    {
+     "es": "Me llamo Simon.",
+     "en": "My name is Simon."
+    },
+    {
+     "es": "Mucho gusto.",
+     "en": "Nice to meet you."
+    },
+    {
+     "es": "¿Y tú?",
+     "en": "And you?"
+    },
+    {
+     "es": "Soy de Estados Unidos.",
+     "en": "I am from the United States."
+    }
+   ],
+   "successCriteria": [
+    "Greets appropriately for the time of day",
+    "Gives their name and asks the tutor’s name",
+    "Says where they are from",
+    "Ends with a goodbye"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "rp-02-ordering-tacos",
+   "stage": 1,
+   "title": "Ordering tacos",
+   "setting": "A small taquería at lunchtime.",
+   "tutorRole": "A busy but kind waiter who uses usted.",
+   "goalForLearner": "Order two tacos and a drink, ask the price, and pay.",
+   "openingLineEs": "Buenas tardes. ¿Qué desea?",
+   "openingLineEn": "Good afternoon. What would you like?",
+   "targetPhrases": [
+    {
+     "es": "Quisiera dos tacos, por favor.",
+     "en": "I would like two tacos, please."
+    },
+    {
+     "es": "Un agua, por favor.",
+     "en": "A water, please."
+    },
+    {
+     "es": "¿Cuánto cuesta?",
+     "en": "How much is it?"
+    },
+    {
+     "es": "La cuenta, por favor.",
+     "en": "The check, please."
+    }
+   ],
+   "successCriteria": [
+    "Orders food politely with por favor",
+    "Asks for a drink",
+    "Asks for the price or the check",
+    "Thanks the waiter"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "rp-03-asking-for-directions",
+   "stage": 2,
+   "title": "Asking for directions",
+   "setting": "A street near the main square of a Mexican city.",
+   "tutorRole": "A passerby who gives directions with simple commands.",
+   "goalForLearner": "Ask where a place is, understand the answer, and confirm it.",
+   "openingLineEs": "Hola. ¿Necesita ayuda?",
+   "openingLineEn": "Hello. Do you need help?",
+   "targetPhrases": [
+    {
+     "es": "Disculpe, ¿dónde está la farmacia?",
+     "en": "Excuse me, where is the pharmacy?"
+    },
+    {
+     "es": "¿Está lejos?",
+     "en": "Is it far?"
+    },
+    {
+     "es": "¿Puede repetir, por favor?",
+     "en": "Can you repeat that, please?"
+    },
+    {
+     "es": "Muchas gracias.",
+     "en": "Thank you very much."
+    }
+   ],
+   "successCriteria": [
+    "Asks where a place is",
+    "Asks for repetition when needed",
+    "Repeats the directions back in their own words",
+    "Thanks the person"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "rp-04-shopping-at-the-market",
+   "stage": 2,
+   "title": "Shopping at the market",
+   "setting": "A market stall selling handmade bags and shirts.",
+   "tutorRole": "A friendly vendor who likes to bargain gently.",
+   "goalForLearner": "Ask about an item, its price and size or color, and decide whether to buy.",
+   "openingLineEs": "Buenos días. ¿Qué busca hoy?",
+   "openingLineEn": "Good morning. What are you looking for today?",
+   "targetPhrases": [
+    {
+     "es": "¿Cuánto cuesta esta bolsa?",
+     "en": "How much does this bag cost?"
+    },
+    {
+     "es": "Es muy cara.",
+     "en": "It is very expensive."
+    },
+    {
+     "es": "¿Tiene otro color?",
+     "en": "Do you have another color?"
+    },
+    {
+     "es": "Me la llevo.",
+     "en": "I will take it."
+    }
+   ],
+   "successCriteria": [
+    "Asks a price",
+    "Uses an object pronoun or a demonstrative (esta, me la llevo)",
+    "Reacts to the price (caro, barato, descuento)",
+    "Decides and pays or declines politely"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "rp-05-what-did-you-do-this-weekend",
+   "stage": 2,
+   "title": "What did you do this weekend?",
+   "setting": "Two friends chatting on Monday morning at work.",
+   "tutorRole": "Ana, a coworker who asks follow-up questions.",
+   "goalForLearner": "Tell three things you did at the weekend using the preterite.",
+   "openingLineEs": "¡Hola, Simon! ¿Qué hiciste el fin de semana?",
+   "openingLineEn": "Hi, Simon! What did you do over the weekend?",
+   "targetPhrases": [
+    {
+     "es": "El sábado fui a…",
+     "en": "On Saturday I went to…"
+    },
+    {
+     "es": "Comí con mis amigos.",
+     "en": "I ate with my friends."
+    },
+    {
+     "es": "Me levanté tarde.",
+     "en": "I got up late."
+    },
+    {
+     "es": "Me gustó mucho.",
+     "en": "I liked it a lot."
+    }
+   ],
+   "successCriteria": [
+    "Uses at least three preterite verbs",
+    "Uses a time word (el sábado, ayer, anoche)",
+    "Answers a follow-up question",
+    "Asks the tutor about their weekend"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "rp-06-checking-in-at-a-hotel",
+   "stage": 3,
+   "title": "Checking in at a hotel",
+   "setting": "The front desk of a hotel in Oaxaca.",
+   "tutorRole": "A receptionist who is polite and uses usted.",
+   "goalForLearner": "Check in, ask about breakfast and wifi, and report a small problem.",
+   "openingLineEs": "Buenas noches. Bienvenido al hotel. ¿Tiene una reservación?",
+   "openingLineEn": "Good evening. Welcome to the hotel. Do you have a reservation?",
+   "targetPhrases": [
+    {
+     "es": "Tengo una reservación a nombre de Simon.",
+     "en": "I have a reservation under the name Simon."
+    },
+    {
+     "es": "¿A qué hora es el desayuno?",
+     "en": "What time is breakfast?"
+    },
+    {
+     "es": "¿Cuál es la contraseña del wifi?",
+     "en": "What is the wifi password?"
+    },
+    {
+     "es": "El aire acondicionado no funciona.",
+     "en": "The air conditioning does not work."
+    }
+   ],
+   "successCriteria": [
+    "Gives the reservation name",
+    "Asks at least two practical questions",
+    "Describes a problem clearly",
+    "Understands the receptionist’s answers or asks for repetition"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "rp-07-at-the-doctor",
+   "stage": 3,
+   "title": "At the doctor",
+   "setting": "A small clinic. Simon has felt sick since yesterday.",
+   "tutorRole": "A calm doctor who asks short questions and uses usted.",
+   "goalForLearner": "Describe your symptoms and when they started, and understand the advice.",
+   "openingLineEs": "Buenas tardes. ¿Qué le pasa?",
+   "openingLineEn": "Good afternoon. What is wrong?",
+   "targetPhrases": [
+    {
+     "es": "Me duele la cabeza.",
+     "en": "My head hurts."
+    },
+    {
+     "es": "Tengo fiebre desde ayer.",
+     "en": "I have had a fever since yesterday."
+    },
+    {
+     "es": "Soy alérgico a la penicilina.",
+     "en": "I am allergic to penicillin."
+    },
+    {
+     "es": "¿Cuántas veces al día debo tomarlo?",
+     "en": "How many times a day should I take it?"
+    }
+   ],
+   "successCriteria": [
+    "Names at least two symptoms",
+    "Says when they started (ayer, hace dos días)",
+    "Mentions an allergy or medication",
+    "Asks how to take the medicine"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "rp-08-a-job-interview",
+   "stage": 4,
+   "title": "A job interview",
+   "setting": "A short, friendly interview at a travel agency.",
+   "tutorRole": "An interviewer who asks about plans and what the candidate would do.",
+   "goalForLearner": "Talk about your experience, your plans, and what you would do in the job.",
+   "openingLineEs": "Buenos días. Cuénteme un poco sobre usted.",
+   "openingLineEn": "Good morning. Tell me a little about yourself.",
+   "targetPhrases": [
+    {
+     "es": "Trabajé en una oficina por dos años.",
+     "en": "I worked in an office for two years."
+    },
+    {
+     "es": "En el futuro, me gustaría viajar más.",
+     "en": "In the future, I would like to travel more."
+    },
+    {
+     "es": "Si trabajara aquí, ayudaría a los clientes.",
+     "en": "If I worked here, I would help the customers."
+    },
+    {
+     "es": "El año que viene estudiaré más español.",
+     "en": "Next year I will study more Spanish."
+    }
+   ],
+   "successCriteria": [
+    "Uses the future for plans",
+    "Uses the conditional politely (me gustaría)",
+    "Describes past experience",
+    "Keeps a formal tone with usted"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "rp-09-a-friendly-debate",
+   "stage": 5,
+   "title": "A friendly debate",
+   "setting": "Two friends discussing whether to work from home.",
+   "tutorRole": "Ana, who disagrees politely and asks Simon to give reasons.",
+   "goalForLearner": "Give an opinion, disagree politely, and conclude using connectors and the subjunctive.",
+   "openingLineEs": "¿Tú qué opinas? ¿Es mejor trabajar desde casa o en la oficina?",
+   "openingLineEn": "What do you think? Is it better to work from home or in the office?",
+   "targetPhrases": [
+    {
+     "es": "En mi opinión, …",
+     "en": "In my opinion, …"
+    },
+    {
+     "es": "Entiendo tu punto, pero no estoy de acuerdo.",
+     "en": "I understand your point, but I do not agree."
+    },
+    {
+     "es": "Es importante que…",
+     "en": "It is important that…"
+    },
+    {
+     "es": "En conclusión, …",
+     "en": "In conclusion, …"
+    }
+   ],
+   "successCriteria": [
+    "Gives a clear opinion with a reason",
+    "Disagrees politely",
+    "Uses at least one subjunctive trigger",
+    "Uses a concluding connector"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "rp-10-chatting-with-a-friend-in-mexico-city",
+   "stage": "m",
+   "title": "Chatting with a friend in Mexico City",
+   "setting": "A taco stand in Mexico City, casual and relaxed.",
+   "tutorRole": "Mateo, a Mexican friend who uses casual slang and diminutives.",
+   "goalForLearner": "Greet casually, make plans with a Mexican expression, and ask for a moment politely.",
+   "openingLineEs": "¿Qué onda? ¿Cómo andas?",
+   "openingLineEn": "What’s up? How are you doing?",
+   "targetPhrases": [
+    {
+     "es": "¿Qué onda, Mateo?",
+     "en": "What’s up, Mateo?"
+    },
+    {
+     "es": "Sale, vamos.",
+     "en": "Sounds good, let’s go."
+    },
+    {
+     "es": "Dame un momentito.",
+     "en": "Give me a moment."
+    },
+    {
+     "es": "¡Qué padre!",
+     "en": "How cool!"
+    }
+   ],
+   "successCriteria": [
+    "Uses at least two Mexican expressions correctly",
+    "Uses one diminutive",
+    "Keeps a casual register without crude slang",
+    "Asks ¿Mande? or repeats if something is unclear"
+   ],
+   "label": "Added"
+  }
+ ]
+}

@@ -1,0 +1,583 @@
+{
+ "version": 1,
+ "label": "Added",
+ "description": "Graded bilingual stories (A0-B1) with paragraph pairs and 5 comprehension questions.",
+ "stories": [
+  {
+   "id": "story-01",
+   "titleEs": "Mi familia",
+   "titleEn": "My family",
+   "level": "A0",
+   "stage": 0,
+   "label": "Added",
+   "paragraphs": [
+    {
+     "id": "story-01-p1",
+     "es": "Me llamo Ana. Tengo veinte años. Vivo en Guadalajara, en México.",
+     "en": "My name is Ana. I am twenty years old. I live in Guadalajara, in Mexico."
+    },
+    {
+     "id": "story-01-p2",
+     "es": "Mi familia es pequeña. Tengo un hermano y una hermana. Mi hermano se llama Luis y mi hermana se llama Rosa.",
+     "en": "My family is small. I have a brother and a sister. My brother is called Luis and my sister is called Rosa."
+    },
+    {
+     "id": "story-01-p3",
+     "es": "Mi madre es profesora. Mi padre es médico. Son muy simpáticos.",
+     "en": "My mother is a teacher. My father is a doctor. They are very friendly."
+    },
+    {
+     "id": "story-01-p4",
+     "es": "Mi casa es grande y bonita. Hay una mesa en la cocina. Comemos juntos todos los días.",
+     "en": "My house is big and pretty. There is a table in the kitchen. We eat together every day."
+    },
+    {
+     "id": "story-01-p5",
+     "es": "Me gusta mi familia. Y tú, ¿tienes hermanos?",
+     "en": "I like my family. And you, do you have siblings?"
+    }
+   ],
+   "questions": [
+    {
+     "id": "story-01-q1",
+     "questionEs": "¿Cómo se llama la chica?",
+     "questionEn": "What is the girl called?",
+     "answerEs": "Se llama Ana.",
+     "answerEn": "She is called Ana."
+    },
+    {
+     "id": "story-01-q2",
+     "questionEs": "¿Dónde vive Ana?",
+     "questionEn": "Where does Ana live?",
+     "answerEs": "Vive en Guadalajara, en México.",
+     "answerEn": "She lives in Guadalajara, in Mexico."
+    },
+    {
+     "id": "story-01-q3",
+     "questionEs": "¿Cuántos hermanos tiene Ana?",
+     "questionEn": "How many siblings does Ana have?",
+     "answerEs": "Tiene dos hermanos: Luis y Rosa.",
+     "answerEn": "She has two siblings: Luis and Rosa."
+    },
+    {
+     "id": "story-01-q4",
+     "questionEs": "¿Qué es su madre?",
+     "questionEn": "What is her mother?",
+     "answerEs": "Su madre es profesora.",
+     "answerEn": "Her mother is a teacher."
+    },
+    {
+     "id": "story-01-q5",
+     "questionEs": "¿Cuándo comen juntos?",
+     "questionEn": "When do they eat together?",
+     "answerEs": "Comen juntos todos los días.",
+     "answerEn": "They eat together every day."
+    }
+   ]
+  },
+  {
+   "id": "story-02",
+   "titleEs": "Un día con Pedro",
+   "titleEn": "A day with Pedro",
+   "level": "A1",
+   "stage": 1,
+   "label": "Added",
+   "paragraphs": [
+    {
+     "id": "story-02-p1",
+     "es": "Pedro vive en Monterrey. Trabaja en una oficina del centro. Todos los días desayuna a las siete: café con leche y pan.",
+     "en": "Pedro lives in Monterrey. He works in an office downtown. Every day he has breakfast at seven: coffee with milk and bread."
+    },
+    {
+     "id": "story-02-p2",
+     "es": "Pedro va al trabajo en autobús. El autobús está siempre lleno, pero Pedro no está cansado. Está contento.",
+     "en": "Pedro goes to work by bus. The bus is always full, but Pedro is not tired. He is happy."
+    },
+    {
+     "id": "story-02-p3",
+     "es": "A la una, Pedro come con su amigo Carlos. Comen tacos y beben agua fresca. Carlos habla mucho y Pedro escucha.",
+     "en": "At one, Pedro eats with his friend Carlos. They eat tacos and drink agua fresca. Carlos talks a lot and Pedro listens."
+    },
+    {
+     "id": "story-02-p4",
+     "es": "Por la tarde, Pedro estudia inglés en la computadora. Quiere viajar a Canadá algún día.",
+     "en": "In the afternoon, Pedro studies English on the computer. He wants to travel to Canada someday."
+    },
+    {
+     "id": "story-02-p5",
+     "es": "A las nueve, Pedro está en casa. Mira la televisión y habla por teléfono con su madre. ¡Qué día tan largo!",
+     "en": "At nine, Pedro is at home. He watches television and talks on the phone with his mother. What a long day!"
+    }
+   ],
+   "questions": [
+    {
+     "id": "story-02-q1",
+     "questionEs": "¿Dónde trabaja Pedro?",
+     "questionEn": "Where does Pedro work?",
+     "answerEs": "Trabaja en una oficina del centro.",
+     "answerEn": "He works in an office downtown."
+    },
+    {
+     "id": "story-02-q2",
+     "questionEs": "¿Cómo va Pedro al trabajo?",
+     "questionEn": "How does Pedro go to work?",
+     "answerEs": "Va en autobús.",
+     "answerEn": "He goes by bus."
+    },
+    {
+     "id": "story-02-q3",
+     "questionEs": "¿Con quién come Pedro?",
+     "questionEn": "Who does Pedro eat with?",
+     "answerEs": "Come con su amigo Carlos.",
+     "answerEn": "He eats with his friend Carlos."
+    },
+    {
+     "id": "story-02-q4",
+     "questionEs": "¿Qué estudia Pedro por la tarde?",
+     "questionEn": "What does Pedro study in the afternoon?",
+     "answerEs": "Estudia inglés.",
+     "answerEn": "He studies English."
+    },
+    {
+     "id": "story-02-q5",
+     "questionEs": "¿Con quién habla por teléfono?",
+     "questionEn": "Who does he talk to on the phone?",
+     "answerEs": "Habla con su madre.",
+     "answerEn": "He talks with his mother."
+    }
+   ]
+  },
+  {
+   "id": "story-03",
+   "titleEs": "En el restaurante",
+   "titleEn": "At the restaurant",
+   "level": "A1",
+   "stage": 1,
+   "label": "Added",
+   "paragraphs": [
+    {
+     "id": "story-03-p1",
+     "es": "Hoy es sábado. Tomás y su novia Elena van a un restaurante pequeño. Tienen mucha hambre.",
+     "en": "Today is Saturday. Tomás and his girlfriend Elena go to a small restaurant. They are very hungry."
+    },
+    {
+     "id": "story-03-p2",
+     "es": "El camarero trae el menú. Elena quiere una sopa y pollo con arroz. Tomás quiere tacos de carne.",
+     "en": "The waiter brings the menu. Elena wants a soup and chicken with rice. Tomás wants beef tacos."
+    },
+    {
+     "id": "story-03-p3",
+     "es": "El camarero pregunta: ¿Qué desean beber? Elena pide un jugo de naranja. Tomás pide una cerveza.",
+     "en": "The waiter asks: What would you like to drink? Elena orders an orange juice. Tomás orders a beer."
+    },
+    {
+     "id": "story-03-p4",
+     "es": "La comida está muy rica. Elena dice: ¡Me encanta esta sopa! Tomás está feliz.",
+     "en": "The food is very tasty. Elena says: I love this soup! Tomás is happy."
+    },
+    {
+     "id": "story-03-p5",
+     "es": "Al final, Tomás pide la cuenta. Cuesta trescientos pesos. Tomás paga y deja una propina. Los dos salen contentos.",
+     "en": "At the end, Tomás asks for the check. It costs three hundred pesos. Tomás pays and leaves a tip. They both leave happy."
+    }
+   ],
+   "questions": [
+    {
+     "id": "story-03-q1",
+     "questionEs": "¿Qué día es hoy?",
+     "questionEn": "What day is it today?",
+     "answerEs": "Hoy es sábado.",
+     "answerEn": "Today is Saturday."
+    },
+    {
+     "id": "story-03-q2",
+     "questionEs": "¿Qué quiere comer Elena?",
+     "questionEn": "What does Elena want to eat?",
+     "answerEs": "Quiere una sopa y pollo con arroz.",
+     "answerEn": "She wants a soup and chicken with rice."
+    },
+    {
+     "id": "story-03-q3",
+     "questionEs": "¿Qué pide Tomás para beber?",
+     "questionEn": "What does Tomás order to drink?",
+     "answerEs": "Pide una cerveza.",
+     "answerEn": "He orders a beer."
+    },
+    {
+     "id": "story-03-q4",
+     "questionEs": "¿Cómo está la comida?",
+     "questionEn": "How is the food?",
+     "answerEs": "La comida está muy rica.",
+     "answerEn": "The food is very tasty."
+    },
+    {
+     "id": "story-03-q5",
+     "questionEs": "¿Cuánto cuesta la cuenta?",
+     "questionEn": "How much is the check?",
+     "answerEs": "Cuesta trescientos pesos.",
+     "answerEn": "It costs three hundred pesos."
+    }
+   ]
+  },
+  {
+   "id": "story-04",
+   "titleEs": "El cumpleaños de Sofía",
+   "titleEn": "Sofía’s birthday",
+   "level": "A2",
+   "stage": 2,
+   "label": "Added",
+   "paragraphs": [
+    {
+     "id": "story-04-p1",
+     "es": "El sábado pasado fue el cumpleaños de Sofía. Ella cumplió treinta años y sus amigos organizaron una fiesta sorpresa.",
+     "en": "Last Saturday was Sofía’s birthday. She turned thirty and her friends organized a surprise party."
+    },
+    {
+     "id": "story-04-p2",
+     "es": "Yo compré un pastel de chocolate y mi hermano trajo la música. Todos llegamos temprano y nos escondimos en la sala.",
+     "en": "I bought a chocolate cake and my brother brought the music. We all arrived early and hid in the living room."
+    },
+    {
+     "id": "story-04-p3",
+     "es": "Cuando Sofía abrió la puerta, gritamos: ¡Sorpresa! Ella se rio mucho y nos abrazó.",
+     "en": "When Sofía opened the door, we shouted: Surprise! She laughed a lot and hugged us."
+    },
+    {
+     "id": "story-04-p4",
+     "es": "Bailamos, comimos tacos y cantamos Las mañanitas. A las doce, Sofía sopló las velas.",
+     "en": "We danced, ate tacos and sang Las mañanitas. At twelve, Sofía blew out the candles."
+    },
+    {
+     "id": "story-04-p5",
+     "es": "Me acosté muy tarde, pero me divertí muchísimo. ¡Fue una noche inolvidable!",
+     "en": "I went to bed very late, but I had a great time. It was an unforgettable night!"
+    }
+   ],
+   "questions": [
+    {
+     "id": "story-04-q1",
+     "questionEs": "¿Cuántos años cumplió Sofía?",
+     "questionEn": "How old did Sofía turn?",
+     "answerEs": "Cumplió treinta años.",
+     "answerEn": "She turned thirty."
+    },
+    {
+     "id": "story-04-q2",
+     "questionEs": "¿Qué compró el narrador?",
+     "questionEn": "What did the narrator buy?",
+     "answerEs": "Compró un pastel de chocolate.",
+     "answerEn": "He or she bought a chocolate cake."
+    },
+    {
+     "id": "story-04-q3",
+     "questionEs": "¿Quién trajo la música?",
+     "questionEn": "Who brought the music?",
+     "answerEs": "El hermano del narrador trajo la música.",
+     "answerEn": "The narrator’s brother brought the music."
+    },
+    {
+     "id": "story-04-q4",
+     "questionEs": "¿Qué cantaron?",
+     "questionEn": "What did they sing?",
+     "answerEs": "Cantaron Las mañanitas.",
+     "answerEn": "They sang Las mañanitas."
+    },
+    {
+     "id": "story-04-q5",
+     "questionEs": "¿A qué hora sopló Sofía las velas?",
+     "questionEn": "At what time did Sofía blow out the candles?",
+     "answerEs": "Sopló las velas a las doce.",
+     "answerEn": "She blew out the candles at twelve."
+    }
+   ]
+  },
+  {
+   "id": "story-05",
+   "titleEs": "El pueblo de mi abuela",
+   "titleEn": "My grandmother’s town",
+   "level": "A2",
+   "stage": 3,
+   "label": "Added",
+   "paragraphs": [
+    {
+     "id": "story-05-p1",
+     "es": "Cuando yo era niña, pasaba todos los veranos en el pueblo de mi abuela. Era un pueblo pequeño, con calles de piedra y una iglesia blanca.",
+     "en": "When I was a girl, I spent every summer in my grandmother’s town. It was a small town, with stone streets and a white church."
+    },
+    {
+     "id": "story-05-p2",
+     "es": "Por la mañana, mi abuela hacía tortillas a mano y yo la ayudaba. La cocina siempre olía a maíz y a canela.",
+     "en": "In the morning, my grandmother made tortillas by hand and I helped her. The kitchen always smelled of corn and cinnamon."
+    },
+    {
+     "id": "story-05-p3",
+     "es": "Por la tarde, jugaba con mis primos en el río. A veces pescábamos, pero casi nunca pescábamos nada.",
+     "en": "In the afternoon, I played with my cousins at the river. Sometimes we fished, but we almost never caught anything."
+    },
+    {
+     "id": "story-05-p4",
+     "es": "Una tarde, mientras jugábamos, empezó a llover y corrimos a casa. Mi abuela nos esperaba con chocolate caliente.",
+     "en": "One afternoon, while we were playing, it started to rain and we ran home. My grandmother was waiting for us with hot chocolate."
+    },
+    {
+     "id": "story-05-p5",
+     "es": "Hoy mi abuela ya no vive allí, pero yo todavía recuerdo ese olor a canela. Siempre digo que fueron los mejores veranos de mi vida.",
+     "en": "Today my grandmother no longer lives there, but I still remember that smell of cinnamon. I always say they were the best summers of my life."
+    }
+   ],
+   "questions": [
+    {
+     "id": "story-05-q1",
+     "questionEs": "¿Dónde pasaba los veranos la narradora?",
+     "questionEn": "Where did the narrator spend the summers?",
+     "answerEs": "Pasaba los veranos en el pueblo de su abuela.",
+     "answerEn": "She spent the summers in her grandmother’s town."
+    },
+    {
+     "id": "story-05-q2",
+     "questionEs": "¿Qué hacía la abuela por la mañana?",
+     "questionEn": "What did the grandmother do in the morning?",
+     "answerEs": "Hacía tortillas a mano.",
+     "answerEn": "She made tortillas by hand."
+    },
+    {
+     "id": "story-05-q3",
+     "questionEs": "¿Con quién jugaba en el río?",
+     "questionEn": "Who did she play with at the river?",
+     "answerEs": "Jugaba con sus primos.",
+     "answerEn": "She played with her cousins."
+    },
+    {
+     "id": "story-05-q4",
+     "questionEs": "¿Qué pasó una tarde?",
+     "questionEn": "What happened one afternoon?",
+     "answerEs": "Empezó a llover.",
+     "answerEn": "It started to rain."
+    },
+    {
+     "id": "story-05-q5",
+     "questionEs": "¿Qué recuerda todavía la narradora?",
+     "questionEn": "What does the narrator still remember?",
+     "answerEs": "Recuerda el olor a canela.",
+     "answerEn": "She remembers the smell of cinnamon."
+    }
+   ]
+  },
+  {
+   "id": "story-06",
+   "titleEs": "Un viaje a Oaxaca",
+   "titleEn": "A trip to Oaxaca",
+   "level": "B1",
+   "stage": 3,
+   "label": "Added",
+   "paragraphs": [
+    {
+     "id": "story-06-p1",
+     "es": "El año pasado viajé a Oaxaca con mi mejor amigo, Daniel. Habíamos planeado el viaje durante meses y estábamos muy emocionados.",
+     "en": "Last year I traveled to Oaxaca with my best friend, Daniel. We had planned the trip for months and we were very excited."
+    },
+    {
+     "id": "story-06-p2",
+     "es": "Llegamos un jueves por la noche. El hotel estaba en el centro, cerca del zócalo, y desde la ventana se veía una plaza llena de gente.",
+     "en": "We arrived on a Thursday night. The hotel was downtown, near the zócalo, and from the window you could see a plaza full of people."
+    },
+    {
+     "id": "story-06-p3",
+     "es": "El viernes visitamos el mercado, donde probé por primera vez el mole negro. Nunca había comido algo tan complejo y delicioso.",
+     "en": "On Friday we visited the market, where I tried black mole for the first time. I had never eaten anything so complex and delicious."
+    },
+    {
+     "id": "story-06-p4",
+     "es": "El sábado subimos a Monte Albán. Según el guía, los zapotecas construyeron esa ciudad hace más de dos mil años. Aunque hacía mucho calor, valió la pena.",
+     "en": "On Saturday we went up to Monte Albán. According to the guide, the Zapotecs built that city more than two thousand years ago. Although it was very hot, it was worth it."
+    },
+    {
+     "id": "story-06-p5",
+     "es": "Volvimos a casa cansados pero felices. Si tengo la oportunidad, regresaré el próximo año y me quedaré una semana más.",
+     "en": "We returned home tired but happy. If I have the chance, I will go back next year and stay one more week."
+    }
+   ],
+   "questions": [
+    {
+     "id": "story-06-q1",
+     "questionEs": "¿Con quién viajó el narrador?",
+     "questionEn": "Who did the narrator travel with?",
+     "answerEs": "Viajó con su mejor amigo, Daniel.",
+     "answerEn": "He traveled with his best friend, Daniel."
+    },
+    {
+     "id": "story-06-q2",
+     "questionEs": "¿Dónde estaba el hotel?",
+     "questionEn": "Where was the hotel?",
+     "answerEs": "Estaba en el centro, cerca del zócalo.",
+     "answerEn": "It was downtown, near the zócalo."
+    },
+    {
+     "id": "story-06-q3",
+     "questionEs": "¿Qué probó en el mercado?",
+     "questionEn": "What did he try at the market?",
+     "answerEs": "Probó el mole negro.",
+     "answerEn": "He tried black mole."
+    },
+    {
+     "id": "story-06-q4",
+     "questionEs": "¿Qué lugar visitaron el sábado?",
+     "questionEn": "Which place did they visit on Saturday?",
+     "answerEs": "Visitaron Monte Albán.",
+     "answerEn": "They visited Monte Albán."
+    },
+    {
+     "id": "story-06-q5",
+     "questionEs": "¿Qué piensa hacer el próximo año?",
+     "questionEn": "What does he plan to do next year?",
+     "answerEs": "Piensa regresar y quedarse una semana más.",
+     "answerEn": "He plans to go back and stay one more week."
+    }
+   ]
+  },
+  {
+   "id": "story-07",
+   "titleEs": "El teléfono perdido",
+   "titleEn": "The lost phone",
+   "level": "B1",
+   "stage": 5,
+   "label": "Added",
+   "paragraphs": [
+    {
+     "id": "story-07-p1",
+     "es": "Eran las ocho de la noche cuando Marta se dio cuenta de que no tenía su teléfono. Lo había dejado en el taxi, estaba segura.",
+     "en": "It was eight at night when Marta realized she did not have her phone. She had left it in the taxi, she was sure."
+    },
+    {
+     "id": "story-07-p2",
+     "es": "Entró en pánico. Allí tenía fotos, contactos y los boletos del concierto. Corrió a la calle, pero el taxi ya se había ido.",
+     "en": "She panicked. She had photos, contacts and the concert tickets in it. She ran to the street, but the taxi had already left."
+    },
+    {
+     "id": "story-07-p3",
+     "es": "Su hermano le dijo que se calmara y que llamara a su número desde su teléfono. Marta llamó y, después de tres tonos, alguien contestó.",
+     "en": "Her brother told her to calm down and to call her number from his phone. Marta called and, after three rings, someone answered."
+    },
+    {
+     "id": "story-07-p4",
+     "es": "Un hombre dijo: Bueno, soy el taxista. Encontré su teléfono en el asiento. Si quiere, se lo llevo ahora mismo.",
+     "en": "A man said: Hello, I am the taxi driver. I found your phone on the seat. If you want, I will bring it to you right now."
+    },
+    {
+     "id": "story-07-p5",
+     "es": "Media hora después, el taxista llegó a la puerta. Marta le dio las gracias y una buena propina. Desde ese día, siempre revisa el asiento antes de bajar.",
+     "en": "Half an hour later, the taxi driver arrived at the door. Marta thanked him and gave him a good tip. Since that day, she always checks the seat before getting out."
+    }
+   ],
+   "questions": [
+    {
+     "id": "story-07-q1",
+     "questionEs": "¿Qué perdió Marta?",
+     "questionEn": "What did Marta lose?",
+     "answerEs": "Perdió su teléfono.",
+     "answerEn": "She lost her phone."
+    },
+    {
+     "id": "story-07-q2",
+     "questionEs": "¿Dónde lo había dejado?",
+     "questionEn": "Where had she left it?",
+     "answerEs": "Lo había dejado en el taxi.",
+     "answerEn": "She had left it in the taxi."
+    },
+    {
+     "id": "story-07-q3",
+     "questionEs": "¿Qué le dijo su hermano?",
+     "questionEn": "What did her brother tell her?",
+     "answerEs": "Le dijo que se calmara y que llamara a su número.",
+     "answerEn": "He told her to calm down and call her number."
+    },
+    {
+     "id": "story-07-q4",
+     "questionEs": "¿Quién contestó la llamada?",
+     "questionEn": "Who answered the call?",
+     "answerEs": "El taxista contestó.",
+     "answerEn": "The taxi driver answered."
+    },
+    {
+     "id": "story-07-q5",
+     "questionEs": "¿Qué hace Marta desde ese día?",
+     "questionEn": "What does Marta do since that day?",
+     "answerEs": "Siempre revisa el asiento antes de bajar.",
+     "answerEn": "She always checks the seat before getting out."
+    }
+   ]
+  },
+  {
+   "id": "story-08",
+   "titleEs": "Si yo ganara la lotería",
+   "titleEn": "If I won the lottery",
+   "level": "B1",
+   "stage": 5,
+   "label": "Added",
+   "paragraphs": [
+    {
+     "id": "story-08-p1",
+     "es": "Todos los viernes, mis amigos y yo jugamos a la lotería. Siempre hablamos de lo que haríamos si ganáramos el premio gordo.",
+     "en": "Every Friday, my friends and I play the lottery. We always talk about what we would do if we won the jackpot."
+    },
+    {
+     "id": "story-08-p2",
+     "es": "Si yo ganara un millón de pesos, compraría una casa pequeña cerca del mar. También viajaría por toda América Latina.",
+     "en": "If I won a million pesos, I would buy a small house near the sea. I would also travel all over Latin America."
+    },
+    {
+     "id": "story-08-p3",
+     "es": "Mi amigo Javier dice que dejaría su trabajo y abriría un restaurante. Su sueño es que la gente pruebe la comida de su abuela.",
+     "en": "My friend Javier says he would quit his job and open a restaurant. His dream is for people to try his grandmother’s food."
+    },
+    {
+     "id": "story-08-p4",
+     "es": "Lucía, en cambio, quiere que todos sus familiares estén bien. Ella pagaría las deudas de sus padres y ayudaría a una escuela.",
+     "en": "Lucía, on the other hand, wants all her relatives to be well. She would pay her parents’ debts and help a school."
+    },
+    {
+     "id": "story-08-p5",
+     "es": "Quizá nunca ganemos, pero soñar es gratis. Lo importante es que seguimos juntos y que nos reímos mucho.",
+     "en": "Maybe we will never win, but dreaming is free. The important thing is that we stay together and laugh a lot."
+    }
+   ],
+   "questions": [
+    {
+     "id": "story-08-q1",
+     "questionEs": "¿Cuándo juegan a la lotería?",
+     "questionEn": "When do they play the lottery?",
+     "answerEs": "Juegan todos los viernes.",
+     "answerEn": "They play every Friday."
+    },
+    {
+     "id": "story-08-q2",
+     "questionEs": "¿Qué haría el narrador con el dinero?",
+     "questionEn": "What would the narrator do with the money?",
+     "answerEs": "Compraría una casa cerca del mar y viajaría por América Latina.",
+     "answerEn": "He or she would buy a house near the sea and travel around Latin America."
+    },
+    {
+     "id": "story-08-q3",
+     "questionEs": "¿Qué abriría Javier?",
+     "questionEn": "What would Javier open?",
+     "answerEs": "Abriría un restaurante.",
+     "answerEn": "He would open a restaurant."
+    },
+    {
+     "id": "story-08-q4",
+     "questionEs": "¿Qué haría Lucía?",
+     "questionEn": "What would Lucía do?",
+     "answerEs": "Pagaría las deudas de sus padres y ayudaría a una escuela.",
+     "answerEn": "She would pay her parents’ debts and help a school."
+    },
+    {
+     "id": "story-08-q5",
+     "questionEs": "¿Qué es lo importante para ellos?",
+     "questionEn": "What is important to them?",
+     "answerEs": "Lo importante es seguir juntos y reírse mucho.",
+     "answerEn": "The important thing is to stay together and laugh a lot."
+    }
+   ]
+  }
+ ]
+}
