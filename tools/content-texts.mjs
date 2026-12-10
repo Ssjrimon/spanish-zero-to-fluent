@@ -17,5 +17,13 @@ export function contentTexts() {
     for (const p of s.paragraphs) t.push([p.es, 'story']);
     for (const q of s.questions) { t.push([q.questionEs, 'story']); t.push([q.answerEs, 'story']); }
   }
+  // batch 2
+  for (const p of read('listening.json')?.passages || []) for (const s of p.sentences) t.push([s.es, 'listening']);
+  for (const s of read('shadowing.json')?.items || []) t.push([s.es, 'shadowing']);
+  for (const d of read('dictation.json')?.items || []) t.push([d.es, 'dictation']);
+  for (const d of read('dictionary.json')?.entries || []) { t.push([d.word, 'dictionary']); t.push([d.example.es, 'dictionary']); }
+  for (const g of read('grammar.json')?.topics || []) for (const x of g.examples) t.push([x.es, 'grammar']);
+  for (const p of read('placement.json')?.items || []) t.push([p.sentenceFullEs, 'placement']);
+  for (const s of read('mexican.json')?.slang || []) { t.push([s.es, 'mexican']); t.push([s.example.es, 'mexican']); }
   return t;
 }

@@ -1,0 +1,785 @@
+{
+ "version": 1,
+ "label": "Added",
+ "description": "Dictation: listen and type. About 10 per stage, ordered easy to hard (order). Compare after normalizing: lowercase, strip accents and punctuation, collapse spaces; any accepted[] variant counts.",
+ "matching": {
+  "caseInsensitive": true,
+  "ignoreAccents": true,
+  "ignorePunctuation": true,
+  "collapseWhitespace": true
+ },
+ "items": [
+  {
+   "id": "dic-0-01",
+   "stage": 0,
+   "order": 1,
+   "es": "Hola.",
+   "en": "Hello.",
+   "accepted": [
+    "Hola."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-0-02",
+   "stage": 0,
+   "order": 2,
+   "es": "Gracias.",
+   "en": "Thank you.",
+   "accepted": [
+    "Gracias."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-0-03",
+   "stage": 0,
+   "order": 3,
+   "es": "Buenos días.",
+   "en": "Good morning.",
+   "accepted": [
+    "Buenos días."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-0-04",
+   "stage": 0,
+   "order": 4,
+   "es": "Me llamo Ana.",
+   "en": "My name is Ana.",
+   "accepted": [
+    "Me llamo Ana."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-0-05",
+   "stage": 0,
+   "order": 5,
+   "es": "¿Cómo estás?",
+   "en": "How are you?",
+   "accepted": [
+    "¿Cómo estás?"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-0-06",
+   "stage": 0,
+   "order": 6,
+   "es": "Mucho gusto.",
+   "en": "Nice to meet you.",
+   "accepted": [
+    "Mucho gusto."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-0-07",
+   "stage": 0,
+   "order": 7,
+   "es": "Hoy es lunes.",
+   "en": "Today is Monday.",
+   "accepted": [
+    "Hoy es lunes."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-0-08",
+   "stage": 0,
+   "order": 8,
+   "es": "Son las tres.",
+   "en": "It is three o’clock.",
+   "accepted": [
+    "Son las tres."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-0-09",
+   "stage": 0,
+   "order": 9,
+   "es": "No entiendo.",
+   "en": "I do not understand.",
+   "accepted": [
+    "No entiendo."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-0-10",
+   "stage": 0,
+   "order": 10,
+   "es": "¿Dónde está el baño?",
+   "en": "Where is the bathroom?",
+   "accepted": [
+    "¿Dónde está el baño?"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-1-01",
+   "stage": 1,
+   "order": 1,
+   "es": "Soy de México.",
+   "en": "I am from Mexico.",
+   "accepted": [
+    "Soy de México."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-1-02",
+   "stage": 1,
+   "order": 2,
+   "es": "Tengo un perro.",
+   "en": "I have a dog.",
+   "accepted": [
+    "Tengo un perro."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-1-03",
+   "stage": 1,
+   "order": 3,
+   "es": "La casa es grande.",
+   "en": "The house is big.",
+   "accepted": [
+    "La casa es grande."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-1-04",
+   "stage": 1,
+   "order": 4,
+   "es": "Estoy en casa.",
+   "en": "I am at home.",
+   "accepted": [
+    "Estoy en casa."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-1-05",
+   "stage": 1,
+   "order": 5,
+   "es": "Ella es profesora.",
+   "en": "She is a teacher.",
+   "accepted": [
+    "Ella es profesora.",
+    "Es profesora."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-1-06",
+   "stage": 1,
+   "order": 6,
+   "es": "Vivimos en Texas.",
+   "en": "We live in Texas.",
+   "accepted": [
+    "Vivimos en Texas.",
+    "Nosotros vivimos en Texas."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-1-07",
+   "stage": 1,
+   "order": 7,
+   "es": "Mi hermana está cansada.",
+   "en": "My sister is tired.",
+   "accepted": [
+    "Mi hermana está cansada."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-1-08",
+   "stage": 1,
+   "order": 8,
+   "es": "¿Cuánto cuesta el libro?",
+   "en": "How much does the book cost?",
+   "accepted": [
+    "¿Cuánto cuesta el libro?"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-1-09",
+   "stage": 1,
+   "order": 9,
+   "es": "Estoy estudiando español.",
+   "en": "I am studying Spanish.",
+   "accepted": [
+    "Estoy estudiando español."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-1-10",
+   "stage": 1,
+   "order": 10,
+   "es": "Voy a comer con mis amigos.",
+   "en": "I am going to eat with my friends.",
+   "accepted": [
+    "Voy a comer con mis amigos."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-2-01",
+   "stage": 2,
+   "order": 1,
+   "es": "Me gusta el café.",
+   "en": "I like coffee.",
+   "accepted": [
+    "Me gusta el café."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-2-02",
+   "stage": 2,
+   "order": 2,
+   "es": "Te llamo mañana.",
+   "en": "I will call you tomorrow.",
+   "accepted": [
+    "Te llamo mañana."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-2-03",
+   "stage": 2,
+   "order": 3,
+   "es": "Ayer fui al mercado.",
+   "en": "Yesterday I went to the market.",
+   "accepted": [
+    "Ayer fui al mercado."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-2-04",
+   "stage": 2,
+   "order": 4,
+   "es": "No lo conozco.",
+   "en": "I do not know him.",
+   "accepted": [
+    "No lo conozco."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-2-05",
+   "stage": 2,
+   "order": 5,
+   "es": "Me levanto a las siete.",
+   "en": "I get up at seven.",
+   "accepted": [
+    "Me levanto a las siete."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-2-06",
+   "stage": 2,
+   "order": 6,
+   "es": "Quiero pedir la cuenta.",
+   "en": "I want to ask for the check.",
+   "accepted": [
+    "Quiero pedir la cuenta."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-2-07",
+   "stage": 2,
+   "order": 7,
+   "es": "¿Se lo diste a tu mamá?",
+   "en": "Did you give it to your mom?",
+   "accepted": [
+    "¿Se lo diste a tu mamá?"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-2-08",
+   "stage": 2,
+   "order": 8,
+   "es": "El sábado jugamos fútbol.",
+   "en": "On Saturday we played soccer.",
+   "accepted": [
+    "El sábado jugamos fútbol."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-2-09",
+   "stage": 2,
+   "order": 9,
+   "es": "Sé hablar un poco de español.",
+   "en": "I know how to speak a little Spanish.",
+   "accepted": [
+    "Sé hablar un poco de español."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-2-10",
+   "stage": 2,
+   "order": 10,
+   "es": "Anoche me acosté muy tarde.",
+   "en": "Last night I went to bed very late.",
+   "accepted": [
+    "Anoche me acosté muy tarde."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-3-01",
+   "stage": 3,
+   "order": 1,
+   "es": "Cuando era niño, vivía en Puebla.",
+   "en": "When I was a child, I lived in Puebla.",
+   "accepted": [
+    "Cuando era niño, vivía en Puebla."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-3-02",
+   "stage": 3,
+   "order": 2,
+   "es": "Este regalo es para ti.",
+   "en": "This gift is for you.",
+   "accepted": [
+    "Este regalo es para ti."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-3-03",
+   "stage": 3,
+   "order": 3,
+   "es": "Ella es más alta que yo.",
+   "en": "She is taller than I am.",
+   "accepted": [
+    "Ella es más alta que yo."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-3-04",
+   "stage": 3,
+   "order": 4,
+   "es": "No hay nadie aquí.",
+   "en": "There is nobody here.",
+   "accepted": [
+    "No hay nadie aquí."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-3-05",
+   "stage": 3,
+   "order": 5,
+   "es": "Cierra la ventana, por favor.",
+   "en": "Close the window, please.",
+   "accepted": [
+    "Cierra la ventana, por favor."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-3-06",
+   "stage": 3,
+   "order": 6,
+   "es": "He comido demasiado.",
+   "en": "I have eaten too much.",
+   "accepted": [
+    "He comido demasiado."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-3-07",
+   "stage": 3,
+   "order": 7,
+   "es": "Gracias por tu ayuda.",
+   "en": "Thanks for your help.",
+   "accepted": [
+    "Gracias por tu ayuda."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-3-08",
+   "stage": 3,
+   "order": 8,
+   "es": "Llovía cuando salimos del cine.",
+   "en": "It was raining when we left the cinema.",
+   "accepted": [
+    "Llovía cuando salimos del cine."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-3-09",
+   "stage": 3,
+   "order": 9,
+   "es": "Nunca había visto algo así.",
+   "en": "I had never seen anything like that.",
+   "accepted": [
+    "Nunca había visto algo así."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-3-10",
+   "stage": 3,
+   "order": 10,
+   "es": "No se lo digas a nadie.",
+   "en": "Do not tell anyone.",
+   "accepted": [
+    "No se lo digas a nadie."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-4-01",
+   "stage": 4,
+   "order": 1,
+   "es": "Mañana iré al médico.",
+   "en": "Tomorrow I will go to the doctor.",
+   "accepted": [
+    "Mañana iré al médico."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-4-02",
+   "stage": 4,
+   "order": 2,
+   "es": "¿Podrías ayudarme?",
+   "en": "Could you help me?",
+   "accepted": [
+    "¿Podrías ayudarme?"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-4-03",
+   "stage": 4,
+   "order": 3,
+   "es": "Lo que quiero es dormir.",
+   "en": "What I want is to sleep.",
+   "accepted": [
+    "Lo que quiero es dormir."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-4-04",
+   "stage": 4,
+   "order": 4,
+   "es": "Me gustaría viajar más.",
+   "en": "I would like to travel more.",
+   "accepted": [
+    "Me gustaría viajar más."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-4-05",
+   "stage": 4,
+   "order": 5,
+   "es": "Para el lunes habré terminado.",
+   "en": "By Monday I will have finished.",
+   "accepted": [
+    "Para el lunes habré terminado."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-4-06",
+   "stage": 4,
+   "order": 6,
+   "es": "¿Qué harías con un millón de pesos?",
+   "en": "What would you do with a million pesos?",
+   "accepted": [
+    "¿Qué harías con un millón de pesos?"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-4-07",
+   "stage": 4,
+   "order": 7,
+   "es": "Según el pronóstico, hará calor.",
+   "en": "According to the forecast, it will be hot.",
+   "accepted": [
+    "Según el pronóstico, hará calor."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-4-08",
+   "stage": 4,
+   "order": 8,
+   "es": "Aunque es caro, vale la pena.",
+   "en": "Although it is expensive, it is worth it.",
+   "accepted": [
+    "Aunque es caro, vale la pena."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-4-09",
+   "stage": 4,
+   "order": 9,
+   "es": "Dijo que vendría a las ocho.",
+   "en": "He said he would come at eight.",
+   "accepted": [
+    "Dijo que vendría a las ocho."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-4-10",
+   "stage": 4,
+   "order": 10,
+   "es": "No sé lo que pasó anoche.",
+   "en": "I do not know what happened last night.",
+   "accepted": [
+    "No sé lo que pasó anoche."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-5-01",
+   "stage": 5,
+   "order": 1,
+   "es": "Espero que estés bien.",
+   "en": "I hope you are well.",
+   "accepted": [
+    "Espero que estés bien."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-5-02",
+   "stage": 5,
+   "order": 2,
+   "es": "Quiero que vengas conmigo.",
+   "en": "I want you to come with me.",
+   "accepted": [
+    "Quiero que vengas conmigo."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-5-03",
+   "stage": 5,
+   "order": 3,
+   "es": "Ojalá que haga buen tiempo.",
+   "en": "I hope the weather is nice.",
+   "accepted": [
+    "Ojalá que haga buen tiempo."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-5-04",
+   "stage": 5,
+   "order": 4,
+   "es": "Es posible que llegue tarde.",
+   "en": "It is possible that I will arrive late.",
+   "accepted": [
+    "Es posible que llegue tarde."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-5-05",
+   "stage": 5,
+   "order": 5,
+   "es": "Dudo que sea verdad.",
+   "en": "I doubt it is true.",
+   "accepted": [
+    "Dudo que sea verdad."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-5-06",
+   "stage": 5,
+   "order": 6,
+   "es": "Si tuviera dinero, viajaría.",
+   "en": "If I had money, I would travel.",
+   "accepted": [
+    "Si tuviera dinero, viajaría."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-5-07",
+   "stage": 5,
+   "order": 7,
+   "es": "Me alegro de que hayas venido.",
+   "en": "I am glad you came.",
+   "accepted": [
+    "Me alegro de que hayas venido."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-5-08",
+   "stage": 5,
+   "order": 8,
+   "es": "Te lo explico para que lo entiendas.",
+   "en": "I will explain it so that you understand.",
+   "accepted": [
+    "Te lo explico para que lo entiendas."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-5-09",
+   "stage": 5,
+   "order": 9,
+   "es": "Si hubiera sabido, te habría llamado.",
+   "en": "If I had known, I would have called you.",
+   "accepted": [
+    "Si hubiera sabido, te habría llamado."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-5-10",
+   "stage": 5,
+   "order": 10,
+   "es": "Busco a alguien que hable japonés.",
+   "en": "I am looking for someone who speaks Japanese.",
+   "accepted": [
+    "Busco a alguien que hable japonés."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-m-01",
+   "stage": "m",
+   "order": 1,
+   "es": "¿Mande?",
+   "en": "Pardon?",
+   "accepted": [
+    "¿Mande?"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-m-02",
+   "stage": "m",
+   "order": 2,
+   "es": "¿Bueno?",
+   "en": "Hello? (phone)",
+   "accepted": [
+    "¿Bueno?"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-m-03",
+   "stage": "m",
+   "order": 3,
+   "es": "Ahorita vengo.",
+   "en": "I will be right back.",
+   "accepted": [
+    "Ahorita vengo."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-m-04",
+   "stage": "m",
+   "order": 4,
+   "es": "¡Qué padre!",
+   "en": "How cool!",
+   "accepted": [
+    "¡Qué padre!"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-m-05",
+   "stage": "m",
+   "order": 5,
+   "es": "Sale, nos vemos.",
+   "en": "OK, see you.",
+   "accepted": [
+    "Sale, nos vemos."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-m-06",
+   "stage": "m",
+   "order": 6,
+   "es": "¿Me regala una servilleta?",
+   "en": "Could I have a napkin?",
+   "accepted": [
+    "¿Me regala una servilleta?"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-m-07",
+   "stage": "m",
+   "order": 7,
+   "es": "La neta, no sé.",
+   "en": "Honestly, I do not know.",
+   "accepted": [
+    "La neta, no sé."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-m-08",
+   "stage": "m",
+   "order": 8,
+   "es": "Voy a tomar el camión.",
+   "en": "I am going to take the bus.",
+   "accepted": [
+    "Voy a tomar el camión."
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-m-09",
+   "stage": "m",
+   "order": 9,
+   "es": "¿Qué onda? ¿Cómo andas?",
+   "en": "What is up? How are you doing?",
+   "accepted": [
+    "¿Qué onda? ¿Cómo andas?"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "dic-m-10",
+   "stage": "m",
+   "order": 10,
+   "es": "Ya mero termino la chamba.",
+   "en": "I am almost done with work.",
+   "accepted": [
+    "Ya mero termino la chamba."
+   ],
+   "label": "Added"
+  }
+ ]
+}

@@ -1,0 +1,1597 @@
+{
+ "version": 1,
+ "label": "Added",
+ "description": "Searchable grammar reference: plain-English summary, rules, examples, common mistakes, linked to course unit ids.",
+ "topics": [
+  {
+   "id": "gr-pronunciation-and-the-alphabet",
+   "title": "Pronunciation and the alphabet",
+   "level": "A1",
+   "summaryEn": "Spanish is spelled almost exactly as it sounds. Five pure vowels, a silent h, and a few letters that differ from English.",
+   "rules": [
+    "Vowels a, e, i, o, u are short and never change sound.",
+    "h is always silent: hola sounds like ola.",
+    "j and g before e/i sound like a breathy h: jugo, gente.",
+    "ll and y sound like English y in Latin America.",
+    "rr (and r at the start of a word) is trilled; single r between vowels is one quick tap."
+   ],
+   "examples": [
+    {
+     "es": "hola",
+     "en": "hello"
+    },
+    {
+     "es": "perro, pero",
+     "en": "dog, but"
+    },
+    {
+     "es": "la gente",
+     "en": "the people"
+    }
+   ],
+   "commonMistakes": [
+    "Pronouncing the h in hola.",
+    "Turning vowels into English diphthongs (no as now)."
+   ],
+   "relatedUnits": [
+    "0-1",
+    "m-1"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-stress-and-written-accents",
+   "title": "Stress and written accents",
+   "level": "A1",
+   "summaryEn": "Every word has one stressed syllable. Rules tell you where it is; a written accent marks exceptions.",
+   "rules": [
+    "Words ending in a vowel, n or s: stress the second-to-last syllable (casa, hablan).",
+    "Other endings: stress the last syllable (hablar, ciudad).",
+    "A written accent overrides the rule: café, árbol, teléfono.",
+    "Accents also separate meanings: sí (yes) vs si (if), tú (you) vs tu (your)."
+   ],
+   "examples": [
+    {
+     "es": "el café",
+     "en": "the coffee"
+    },
+    {
+     "es": "¿Tú tienes tu libro?",
+     "en": "Do you have your book?"
+    },
+    {
+     "es": "el teléfono",
+     "en": "the telephone"
+    }
+   ],
+   "commonMistakes": [
+    "Dropping accents that change meaning (si vs sí).",
+    "Stressing the wrong syllable in hablo vs habló."
+   ],
+   "relatedUnits": [
+    "0-1"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-greetings-and-courtesy",
+   "title": "Greetings and courtesy",
+   "level": "A1",
+   "summaryEn": "Fixed phrases for hello, goodbye, please and thanks, chosen by time of day and formality.",
+   "rules": [
+    "Buenos días until about noon, buenas tardes until dark, buenas noches after dark.",
+    "Use ¿Cómo está? with usted and ¿Cómo estás? with tú.",
+    "Mucho gusto when you meet someone; igualmente in reply."
+   ],
+   "examples": [
+    {
+     "es": "Buenos días, señora.",
+     "en": "Good morning, ma’am."
+    },
+    {
+     "es": "Mucho gusto. Igualmente.",
+     "en": "Nice to meet you. Likewise."
+    },
+    {
+     "es": "Con permiso.",
+     "en": "Excuse me (to pass)."
+    }
+   ],
+   "commonMistakes": [
+    "Saying buenas noches as a greeting at 5 PM (use buenas tardes).",
+    "Using tú with older strangers."
+   ],
+   "relatedUnits": [
+    "0-2"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-numbers-dates-and-time",
+   "title": "Numbers, dates and time",
+   "level": "A1",
+   "summaryEn": "How to count, give dates, and tell time.",
+   "rules": [
+    "Uno becomes un before a masculine noun: un libro, veintiún años.",
+    "Dates use cardinal numbers: el cinco de mayo (but el primero de enero is common).",
+    "Time uses ser: es la una, son las tres y media.",
+    "Days and months are lowercase."
+   ],
+   "examples": [
+    {
+     "es": "Son las dos y cuarto.",
+     "en": "It is a quarter past two."
+    },
+    {
+     "es": "Hoy es el diez de junio.",
+     "en": "Today is June tenth."
+    },
+    {
+     "es": "Tengo veintiún años.",
+     "en": "I am twenty-one."
+    }
+   ],
+   "commonMistakes": [
+    "Capitalizing lunes or enero.",
+    "Saying es las tres instead of son las tres."
+   ],
+   "relatedUnits": [
+    "0-3"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-subject-pronouns-and-word-order",
+   "title": "Subject pronouns and word order",
+   "level": "A1",
+   "summaryEn": "Spanish usually drops the subject pronoun because the verb ending already shows who.",
+   "rules": [
+    "Basic order is subject, verb, object: Ana come tacos.",
+    "Drop yo, tú, etc. unless you need emphasis or contrast.",
+    "Usted and ustedes take third-person verb forms.",
+    "Ustedes is the only plural you in Latin America."
+   ],
+   "examples": [
+    {
+     "es": "Hablo español.",
+     "en": "I speak Spanish."
+    },
+    {
+     "es": "Yo trabajo; tú descansas.",
+     "en": "I work; you rest."
+    },
+    {
+     "es": "¿Usted habla inglés?",
+     "en": "Do you speak English?"
+    }
+   ],
+   "commonMistakes": [
+    "Overusing yo in every sentence.",
+    "Using a second-person verb with usted."
+   ],
+   "relatedUnits": [
+    "0-4"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-asking-questions",
+   "title": "Asking questions",
+   "level": "A1",
+   "summaryEn": "Questions use rising intonation or a question word, with opening ¿ and closing ?.",
+   "rules": [
+    "Yes or no questions can keep statement order: ¿Hablas inglés?",
+    "Question words carry accents: qué, quién, dónde, cuándo, cómo, cuánto, cuál, por qué.",
+    "Porque (one word, no accent) means because."
+   ],
+   "examples": [
+    {
+     "es": "¿Dónde vives?",
+     "en": "Where do you live?"
+    },
+    {
+     "es": "¿Por qué estudias español? Porque me gusta.",
+     "en": "Why do you study Spanish? Because I like it."
+    },
+    {
+     "es": "¿Cuántos años tienes?",
+     "en": "How old are you?"
+    }
+   ],
+   "commonMistakes": [
+    "Writing porque for why.",
+    "Forgetting the opening ¿."
+   ],
+   "relatedUnits": [
+    "0-4"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-negation",
+   "title": "Negation",
+   "level": "A1",
+   "summaryEn": "Put no before the verb. Spanish uses double negatives.",
+   "rules": [
+    "No goes directly before the verb (and before object pronouns): No lo sé.",
+    "Double negatives are correct: No veo a nadie.",
+    "If the negative word comes first, drop no: Nadie vino."
+   ],
+   "examples": [
+    {
+     "es": "No hablo francés.",
+     "en": "I do not speak French."
+    },
+    {
+     "es": "No tengo nada.",
+     "en": "I have nothing."
+    },
+    {
+     "es": "Nunca como carne.",
+     "en": "I never eat meat."
+    }
+   ],
+   "commonMistakes": [
+    "Saying No tengo algo (use nada).",
+    "Putting no after the verb."
+   ],
+   "relatedUnits": [
+    "0-4",
+    "3-4"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-noun-gender",
+   "title": "Noun gender",
+   "level": "A1",
+   "summaryEn": "Every noun is masculine or feminine, and articles and adjectives agree with it.",
+   "rules": [
+    "Most nouns in -o are masculine and in -a feminine.",
+    "Learn exceptions: el día, el mapa, el problema, la mano, la foto.",
+    "Nouns in -ción, -dad, -tad are feminine; nouns in -ma from Greek are often masculine.",
+    "Feminine nouns starting with stressed a take el: el agua fría."
+   ],
+   "examples": [
+    {
+     "es": "el libro, la casa",
+     "en": "the book, the house"
+    },
+    {
+     "es": "el problema",
+     "en": "the problem"
+    },
+    {
+     "es": "la canción",
+     "en": "the song"
+    }
+   ],
+   "commonMistakes": [
+    "La problema (it is el problema).",
+    "La agua (it is el agua, but still feminine: el agua fría)."
+   ],
+   "relatedUnits": [
+    "1-1"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-articles-and-contractions",
+   "title": "Articles and contractions",
+   "level": "A1",
+   "summaryEn": "Definite articles el, la, los, las; indefinite un, una, unos, unas; a + el and de + el contract.",
+   "rules": [
+    "a + el = al; de + el = del.",
+    "Use the definite article with general statements and likes: Me gusta el café.",
+    "Use the article with titles when talking about someone: el señor López."
+   ],
+   "examples": [
+    {
+     "es": "Voy al banco.",
+     "en": "I am going to the bank."
+    },
+    {
+     "es": "Es el carro del profesor.",
+     "en": "It is the teacher’s car."
+    },
+    {
+     "es": "Me gustan los perros.",
+     "en": "I like dogs."
+    }
+   ],
+   "commonMistakes": [
+    "Writing a el or de el.",
+    "Me gusta café (needs el)."
+   ],
+   "relatedUnits": [
+    "1-1"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-plurals",
+   "title": "Plurals",
+   "level": "A1",
+   "summaryEn": "Add -s after a vowel and -es after a consonant.",
+   "rules": [
+    "casa, casas; ciudad, ciudades.",
+    "-z changes to -ces: lápiz, lápices.",
+    "Words ending in unstressed -s do not change: el lunes, los lunes.",
+    "Accents may move or drop: canción, canciones."
+   ],
+   "examples": [
+    {
+     "es": "dos ciudades",
+     "en": "two cities"
+    },
+    {
+     "es": "las canciones",
+     "en": "the songs"
+    },
+    {
+     "es": "los lunes",
+     "en": "on Mondays"
+    }
+   ],
+   "commonMistakes": [
+    "Writing lápizes.",
+    "Keeping the accent in canciónes."
+   ],
+   "relatedUnits": [
+    "1-1"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-ser",
+   "title": "Ser",
+   "level": "A1",
+   "summaryEn": "Ser is to be for identity: who or what something is, origin, profession, time, and characteristics.",
+   "rules": [
+    "Present: soy, eres, es, somos, son.",
+    "Use for name, origin, nationality, profession, time and dates, and what something is made of.",
+    "Professions take no article: Soy ingeniero."
+   ],
+   "examples": [
+    {
+     "es": "Soy de Chicago.",
+     "en": "I am from Chicago."
+    },
+    {
+     "es": "Es médica.",
+     "en": "She is a doctor."
+    },
+    {
+     "es": "Son las cinco.",
+     "en": "It is five o’clock."
+    }
+   ],
+   "commonMistakes": [
+    "Soy un ingeniero (drop un).",
+    "Using estar for origin."
+   ],
+   "relatedUnits": [
+    "1-2"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-present-tense-regular-verbs",
+   "title": "Present tense: regular verbs",
+   "level": "A1",
+   "summaryEn": "Drop -ar, -er, -ir and add endings for each person.",
+   "rules": [
+    "-ar: o, as, a, amos, an (hablo, hablas).",
+    "-er: o, es, e, emos, en (como, comes).",
+    "-ir: o, es, e, imos, en (vivo, vives).",
+    "The present also covers the near future: Mañana trabajo."
+   ],
+   "examples": [
+    {
+     "es": "Trabajo en una oficina.",
+     "en": "I work in an office."
+    },
+    {
+     "es": "¿Comes carne?",
+     "en": "Do you eat meat?"
+    },
+    {
+     "es": "Vivimos aquí.",
+     "en": "We live here."
+    }
+   ],
+   "commonMistakes": [
+    "Adding do: Yo hago hablar (just hablo).",
+    "Mixing endings: comamos for comemos."
+   ],
+   "relatedUnits": [
+    "1-3"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-estar-and-the-present-progressive",
+   "title": "Estar and the present progressive",
+   "level": "A1",
+   "summaryEn": "Estar is to be for location and temporary states. Estar + gerund means is doing right now.",
+   "rules": [
+    "Present: estoy, estás, está, estamos, están.",
+    "Use for location, feelings, conditions: Estoy cansado.",
+    "Progressive: estoy hablando, estás comiendo, está viviendo.",
+    "Do not use the progressive for future plans (use ir a)."
+   ],
+   "examples": [
+    {
+     "es": "El banco está cerca.",
+     "en": "The bank is nearby."
+    },
+    {
+     "es": "Estoy comiendo.",
+     "en": "I am eating."
+    },
+    {
+     "es": "¿Estás bien?",
+     "en": "Are you OK?"
+    }
+   ],
+   "commonMistakes": [
+    "Soy cansado (use estoy).",
+    "Estoy yendo mañana (use voy a ir mañana)."
+   ],
+   "relatedUnits": [
+    "1-4"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-ser-vs-estar",
+   "title": "Ser vs. estar",
+   "level": "A1",
+   "summaryEn": "Ser defines what something is; estar describes its state or location.",
+   "rules": [
+    "Ser: identity, origin, profession, time, characteristics.",
+    "Estar: location, emotions, temporary conditions, results.",
+    "Events take ser for location: La fiesta es en mi casa.",
+    "Some adjectives change meaning: ser listo (clever) vs estar listo (ready); ser aburrido (boring) vs estar aburrido (bored)."
+   ],
+   "examples": [
+    {
+     "es": "Es alto, pero está cansado.",
+     "en": "He is tall, but he is tired."
+    },
+    {
+     "es": "La sopa está rica.",
+     "en": "The soup is tasty."
+    },
+    {
+     "es": "La fiesta es en mi casa.",
+     "en": "The party is at my house."
+    }
+   ],
+   "commonMistakes": [
+    "Soy aburrido when you mean bored.",
+    "Está de México (use es de México)."
+   ],
+   "relatedUnits": [
+    "1-2",
+    "1-4"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-adjective-agreement-and-position",
+   "title": "Adjective agreement and position",
+   "level": "A1",
+   "summaryEn": "Adjectives match the noun in gender and number and usually come after it.",
+   "rules": [
+    "-o adjectives have four forms: alto, alta, altos, altas.",
+    "Adjectives in -e or a consonant change only for number: grande, grandes.",
+    "Most go after the noun: una casa blanca.",
+    "bueno and malo shorten before masculine singular nouns: un buen día."
+   ],
+   "examples": [
+    {
+     "es": "Una casa grande.",
+     "en": "A big house."
+    },
+    {
+     "es": "Mis hermanas son altas.",
+     "en": "My sisters are tall."
+    },
+    {
+     "es": "Es un buen libro.",
+     "en": "It is a good book."
+    }
+   ],
+   "commonMistakes": [
+    "Las casas blanco (use blancas).",
+    "Putting color adjectives first: la roja casa."
+   ],
+   "relatedUnits": [
+    "1-5"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-possessives",
+   "title": "Possessives",
+   "level": "A1",
+   "summaryEn": "Short forms go before the noun; long forms go after it or stand alone.",
+   "rules": [
+    "Short: mi, tu, su, nuestro/a, su (+ s for plural).",
+    "Su can mean his, her, your (usted), their: clarify with de él, de ella.",
+    "Long: mío, tuyo, suyo, nuestro: Es mío. Un amigo mío."
+   ],
+   "examples": [
+    {
+     "es": "Mis padres viven aquí.",
+     "en": "My parents live here."
+    },
+    {
+     "es": "¿Es tuyo?",
+     "en": "Is it yours?"
+    },
+    {
+     "es": "Un amigo mío.",
+     "en": "A friend of mine."
+    }
+   ],
+   "commonMistakes": [
+    "Mi libros (use mis libros).",
+    "Nuestro casa (use nuestra casa)."
+   ],
+   "relatedUnits": [
+    "1-5",
+    "3-2"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-demonstratives",
+   "title": "Demonstratives",
+   "level": "A1",
+   "summaryEn": "This, that, and that over there, matching gender and number.",
+   "rules": [
+    "este, esta, estos, estas = this, these.",
+    "ese, esa, esos, esas = that, those (near you).",
+    "aquel, aquella = that over there.",
+    "Neuter esto, eso, aquello refer to ideas or unknown things."
+   ],
+   "examples": [
+    {
+     "es": "Este libro es bueno.",
+     "en": "This book is good."
+    },
+    {
+     "es": "¿Qué es eso?",
+     "en": "What is that?"
+    },
+    {
+     "es": "Aquella montaña es alta.",
+     "en": "That mountain over there is tall."
+    }
+   ],
+   "commonMistakes": [
+    "Esto libro (use este libro)."
+   ],
+   "relatedUnits": [
+    "1-5"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-tener-ir-poder-and-everyday-verbs",
+   "title": "Tener, ir, poder and everyday verbs",
+   "level": "A1",
+   "summaryEn": "Very common irregular verbs used in many fixed expressions.",
+   "rules": [
+    "tener: tengo, tienes, tiene, tenemos, tienen; tener hambre, sed, frío, años.",
+    "ir: voy, vas, va, vamos, van; ir a + infinitive = going to.",
+    "poder: puedo, puedes, puede, podemos, pueden + infinitive.",
+    "tener que + infinitive = have to."
+   ],
+   "examples": [
+    {
+     "es": "Tengo treinta años.",
+     "en": "I am thirty years old."
+    },
+    {
+     "es": "Voy a estudiar.",
+     "en": "I am going to study."
+    },
+    {
+     "es": "Tengo que trabajar.",
+     "en": "I have to work."
+    }
+   ],
+   "commonMistakes": [
+    "Soy treinta años (use tengo).",
+    "Estoy hambre (use tengo hambre)."
+   ],
+   "relatedUnits": [
+    "1-6"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-hay",
+   "title": "Hay",
+   "level": "A1",
+   "summaryEn": "Hay means there is or there are, for both singular and plural.",
+   "rules": [
+    "Hay + noun: Hay un banco. Hay dos bancos.",
+    "Use hay to introduce something; use estar to locate something known: El banco está aquí.",
+    "Past: había (description) or hubo (event); future: habrá."
+   ],
+   "examples": [
+    {
+     "es": "Hay mucha gente.",
+     "en": "There are a lot of people."
+    },
+    {
+     "es": "¿Hay wifi?",
+     "en": "Is there wifi?"
+    },
+    {
+     "es": "No hay problema.",
+     "en": "No problem."
+    }
+   ],
+   "commonMistakes": [
+    "Hay el banco (use Está el banco or Hay un banco).",
+    "Hayan muchas personas (always hay)."
+   ],
+   "relatedUnits": [
+    "1-1",
+    "1-6"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-direct-object-pronouns",
+   "title": "Direct object pronouns",
+   "level": "A2",
+   "summaryEn": "lo, la, los, las replace the thing or person receiving the action.",
+   "rules": [
+    "me, te, lo/la, nos, los/las.",
+    "Place before a conjugated verb: Lo veo.",
+    "Or attach to an infinitive or gerund: Voy a verlo. Estoy leyéndolo.",
+    "Personal a before people as direct objects: Veo a Ana."
+   ],
+   "examples": [
+    {
+     "es": "¿El libro? Lo tengo.",
+     "en": "The book? I have it."
+    },
+    {
+     "es": "La llamo mañana.",
+     "en": "I will call her tomorrow."
+    },
+    {
+     "es": "Voy a comprarlo.",
+     "en": "I am going to buy it."
+    }
+   ],
+   "commonMistakes": [
+    "Using le for it with things.",
+    "Forgetting the personal a: Veo Ana."
+   ],
+   "relatedUnits": [
+    "2-1"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-indirect-object-pronouns",
+   "title": "Indirect object pronouns",
+   "level": "A2",
+   "summaryEn": "me, te, le, nos, les show to or for whom.",
+   "rules": [
+    "le/les often appear even with the noun: Le doy el libro a Ana.",
+    "With two pronouns, le/les becomes se: Se lo doy.",
+    "Order: indirect before direct (me lo, te la, se los)."
+   ],
+   "examples": [
+    {
+     "es": "Le escribo a mi madre.",
+     "en": "I write to my mother."
+    },
+    {
+     "es": "¿Me lo das?",
+     "en": "Will you give it to me?"
+    },
+    {
+     "es": "Se lo dije.",
+     "en": "I told him."
+    }
+   ],
+   "commonMistakes": [
+    "Le lo doy (use se lo doy)."
+   ],
+   "relatedUnits": [
+    "2-1"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-pronouns-after-prepositions",
+   "title": "Pronouns after prepositions",
+   "level": "A2",
+   "summaryEn": "After para, de, con, sin and others use mí, ti, él, ella, usted, nosotros, ellos.",
+   "rules": [
+    "mí has an accent; ti does not.",
+    "con + mí = conmigo; con + ti = contigo.",
+    "Exceptions: entre tú y yo, según tú."
+   ],
+   "examples": [
+    {
+     "es": "Es para ti.",
+     "en": "It is for you."
+    },
+    {
+     "es": "¿Vienes conmigo?",
+     "en": "Are you coming with me?"
+    },
+    {
+     "es": "Hablan de ella.",
+     "en": "They talk about her."
+    }
+   ],
+   "commonMistakes": [
+    "Con mí (use conmigo).",
+    "Para yo (use para mí)."
+   ],
+   "relatedUnits": [
+    "2-1"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-gustar-and-similar-verbs",
+   "title": "Gustar and similar verbs",
+   "level": "A2",
+   "summaryEn": "With gustar the thing liked is the subject; the person is an indirect object.",
+   "rules": [
+    "Me gusta + singular noun or infinitive; me gustan + plural noun.",
+    "A mí, a ti, a él add emphasis or clarity.",
+    "Same pattern: encantar, interesar, doler, molestar, importar, faltar."
+   ],
+   "examples": [
+    {
+     "es": "Me gusta el café.",
+     "en": "I like coffee."
+    },
+    {
+     "es": "Me gustan los perros.",
+     "en": "I like dogs."
+    },
+    {
+     "es": "Me duele la cabeza.",
+     "en": "My head hurts."
+    }
+   ],
+   "commonMistakes": [
+    "Yo gusto el café.",
+    "Me gusta los tacos (use gustan)."
+   ],
+   "relatedUnits": [
+    "2-2"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-stem-changing-verbs",
+   "title": "Stem-changing verbs",
+   "level": "A2",
+   "summaryEn": "Some verbs change the stem vowel in stressed syllables: e to ie, o to ue, e to i.",
+   "rules": [
+    "e>ie: querer, pensar, empezar (quiero).",
+    "o>ue: poder, dormir, volver (puedo); jugar u>ue (juego).",
+    "e>i: pedir, repetir, servir (pido).",
+    "nosotros keeps the original vowel: queremos, podemos, pedimos."
+   ],
+   "examples": [
+    {
+     "es": "Quiero un café.",
+     "en": "I want a coffee."
+    },
+    {
+     "es": "¿Puedes ayudarme?",
+     "en": "Can you help me?"
+    },
+    {
+     "es": "Pido la cuenta.",
+     "en": "I ask for the check."
+    }
+   ],
+   "commonMistakes": [
+    "Podo for puedo.",
+    "Pueremos for podemos."
+   ],
+   "relatedUnits": [
+    "2-3"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-irregular-yo-forms",
+   "title": "Irregular yo forms",
+   "level": "A2",
+   "summaryEn": "Some verbs are irregular only in the yo form of the present.",
+   "rules": [
+    "-go verbs: hago, pongo, salgo, traigo, digo, tengo, vengo.",
+    "-zco verbs: conozco, conduzco, ofrezco.",
+    "Others: sé, doy, veo, voy, estoy, soy."
+   ],
+   "examples": [
+    {
+     "es": "Hago la tarea.",
+     "en": "I do the homework."
+    },
+    {
+     "es": "Salgo a las ocho.",
+     "en": "I leave at eight."
+    },
+    {
+     "es": "Conozco a su hermano.",
+     "en": "I know her brother."
+    }
+   ],
+   "commonMistakes": [
+    "Hazo for hago.",
+    "Conoco for conozco."
+   ],
+   "relatedUnits": [
+    "2-3"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-saber-vs-conocer",
+   "title": "Saber vs. conocer",
+   "level": "A2",
+   "summaryEn": "Saber is knowing facts or how to do something; conocer is being familiar with people, places, things.",
+   "rules": [
+    "Saber + fact, question word, or infinitive: Sé nadar.",
+    "Conocer + person (with a), place, or work: Conozco Oaxaca.",
+    "In the preterite, conocer often means met: Conocí a Ana en 2020."
+   ],
+   "examples": [
+    {
+     "es": "No sé dónde está.",
+     "en": "I do not know where it is."
+    },
+    {
+     "es": "¿Conoces a mi hermana?",
+     "en": "Do you know my sister?"
+    },
+    {
+     "es": "Sé cocinar.",
+     "en": "I know how to cook."
+    }
+   ],
+   "commonMistakes": [
+    "Conozco nadar (use sé nadar).",
+    "Sé a Ana (use conozco a Ana)."
+   ],
+   "relatedUnits": [
+    "2-4"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-the-preterite",
+   "title": "The preterite",
+   "level": "A2",
+   "summaryEn": "The simple past for completed actions at a specific time.",
+   "rules": [
+    "-ar: é, aste, ó, amos, aron; -er/-ir: í, iste, ió, imos, ieron.",
+    "Spelling changes in yo: busqué, llegué, empecé.",
+    "Common irregulars: fui (ser and ir), hice, tuve, estuve, pude, puse, dije, vine, quise.",
+    "Time words: ayer, anoche, el año pasado."
+   ],
+   "examples": [
+    {
+     "es": "Ayer comí tacos.",
+     "en": "Yesterday I ate tacos."
+    },
+    {
+     "es": "Fuimos a la playa.",
+     "en": "We went to the beach."
+    },
+    {
+     "es": "¿Qué hiciste?",
+     "en": "What did you do?"
+    }
+   ],
+   "commonMistakes": [
+    "Hablo for hablé (missing accent changes the tense).",
+    "Hací for hice."
+   ],
+   "relatedUnits": [
+    "2-5"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-reflexive-verbs",
+   "title": "Reflexive verbs",
+   "level": "A2",
+   "summaryEn": "The subject does the action to itself; the pronoun matches the subject.",
+   "rules": [
+    "me, te, se, nos, se + verb: me levanto.",
+    "Used for routines: despertarse, ducharse, vestirse, acostarse.",
+    "Some change meaning: ir (go) vs irse (leave); dormir vs dormirse (fall asleep).",
+    "With body parts use the article: Me lavo las manos."
+   ],
+   "examples": [
+    {
+     "es": "Me levanto a las siete.",
+     "en": "I get up at seven."
+    },
+    {
+     "es": "¿A qué hora te acuestas?",
+     "en": "What time do you go to bed?"
+    },
+    {
+     "es": "Nos vamos.",
+     "en": "We are leaving."
+    }
+   ],
+   "commonMistakes": [
+    "Me lavo mis manos (use las manos).",
+    "Forgetting the pronoun: Levanto a las siete."
+   ],
+   "relatedUnits": [
+    "2-6"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-the-imperfect",
+   "title": "The imperfect",
+   "level": "A2",
+   "summaryEn": "The past for background, habits, descriptions and ongoing actions.",
+   "rules": [
+    "-ar: aba, abas, aba, ábamos, aban; -er/-ir: ía, ías, ía, íamos, ían.",
+    "Only three irregulars: ser (era), ir (iba), ver (veía).",
+    "Use for used to, was doing, age and time in the past."
+   ],
+   "examples": [
+    {
+     "es": "De niño, jugaba en la calle.",
+     "en": "As a child, I used to play in the street."
+    },
+    {
+     "es": "Eran las diez.",
+     "en": "It was ten o’clock."
+    },
+    {
+     "es": "Llovía mucho.",
+     "en": "It was raining a lot."
+    }
+   ],
+   "commonMistakes": [
+    "Using the preterite for habits: De niño jugué."
+   ],
+   "relatedUnits": [
+    "3-1"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-preterite-vs-imperfect",
+   "title": "Preterite vs. imperfect",
+   "level": "B1",
+   "summaryEn": "Preterite moves the story forward; imperfect sets the scene.",
+   "rules": [
+    "Completed events with a clear end: preterite.",
+    "Background, descriptions, habits, ongoing actions: imperfect.",
+    "Interrupted action: imperfect for the ongoing action, preterite for the interruption.",
+    "Some verbs shift meaning: supe (found out), conocí (met), quise (tried), no quise (refused)."
+   ],
+   "examples": [
+    {
+     "es": "Dormía cuando sonó el teléfono.",
+     "en": "I was sleeping when the phone rang."
+    },
+    {
+     "es": "Era tarde y hacía frío.",
+     "en": "It was late and it was cold."
+    },
+    {
+     "es": "Ayer supe la verdad.",
+     "en": "Yesterday I found out the truth."
+    }
+   ],
+   "commonMistakes": [
+    "Estaba en México tres años (use estuve for a closed period)."
+   ],
+   "relatedUnits": [
+    "3-1"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-por-vs-para",
+   "title": "Por vs. para",
+   "level": "B1",
+   "summaryEn": "Para points to a goal or destination; por to a cause, route, exchange or duration.",
+   "rules": [
+    "Para: purpose, recipient, destination, deadline, opinion (para mí).",
+    "Por: cause, through or along, exchange, duration, means, per.",
+    "Fixed phrases: por favor, por eso, por fin, por ejemplo, para siempre."
+   ],
+   "examples": [
+    {
+     "es": "Estudio para aprender.",
+     "en": "I study in order to learn."
+    },
+    {
+     "es": "Gracias por todo.",
+     "en": "Thanks for everything."
+    },
+    {
+     "es": "Caminamos por el parque.",
+     "en": "We walked through the park."
+    }
+   ],
+   "commonMistakes": [
+    "Gracias para todo.",
+    "Estudio por aprender (use para)."
+   ],
+   "relatedUnits": [
+    "3-2"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-comparatives-and-superlatives",
+   "title": "Comparatives and superlatives",
+   "level": "A2",
+   "summaryEn": "Compare with más/menos ... que and tan ... como; the most is el/la más.",
+   "rules": [
+    "más + adjective + que; menos + adjective + que.",
+    "tan + adjective + como (as ... as); tanto/a/os/as + noun + como.",
+    "Irregular: mejor, peor, mayor, menor.",
+    "Superlative: el más alto de la clase (de, not en)."
+   ],
+   "examples": [
+    {
+     "es": "Ana es más alta que yo.",
+     "en": "Ana is taller than I am."
+    },
+    {
+     "es": "Es tan caro como el otro.",
+     "en": "It is as expensive as the other one."
+    },
+    {
+     "es": "Es el mejor restaurante de la ciudad.",
+     "en": "It is the best restaurant in the city."
+    }
+   ],
+   "commonMistakes": [
+    "Más bueno (use mejor).",
+    "El más alto en la clase (use de)."
+   ],
+   "relatedUnits": [
+    "3-3"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-indefinite-and-negative-words",
+   "title": "Indefinite and negative words",
+   "level": "A2",
+   "summaryEn": "algo/nada, alguien/nadie, siempre/nunca, alguno/ninguno, también/tampoco.",
+   "rules": [
+    "Negatives after the verb need no before the verb: No veo nada.",
+    "alguno and ninguno shorten before masculine nouns: algún día, ningún problema.",
+    "ninguno is almost always singular."
+   ],
+   "examples": [
+    {
+     "es": "¿Hay alguien? No hay nadie.",
+     "en": "Is anybody there? There is nobody."
+    },
+    {
+     "es": "Yo tampoco.",
+     "en": "Me neither."
+    },
+    {
+     "es": "Algún día.",
+     "en": "Someday."
+    }
+   ],
+   "commonMistakes": [
+    "No hay ningunos problemas (use ningún problema)."
+   ],
+   "relatedUnits": [
+    "3-4"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-commands-imperative",
+   "title": "Commands (imperative)",
+   "level": "A2",
+   "summaryEn": "Telling people what to do with tú, usted, ustedes and nosotros forms.",
+   "rules": [
+    "Affirmative tú = él form of the present: habla, come.",
+    "Irregular tú: di, haz, ve, pon, sal, sé, ten, ven.",
+    "Usted, ustedes, nosotros and all negative commands use the subjunctive: hable, no hables.",
+    "Pronouns attach to affirmative commands and go before negative ones: dímelo, no me lo digas."
+   ],
+   "examples": [
+    {
+     "es": "Cierra la puerta.",
+     "en": "Close the door."
+    },
+    {
+     "es": "No te preocupes.",
+     "en": "Do not worry."
+    },
+    {
+     "es": "Siga derecho.",
+     "en": "Go straight ahead."
+    }
+   ],
+   "commonMistakes": [
+    "No habla (use no hables).",
+    "Decir as a command (use di)."
+   ],
+   "relatedUnits": [
+    "3-5"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-present-perfect-and-past-participles",
+   "title": "Present perfect and past participles",
+   "level": "A2",
+   "summaryEn": "haber + past participle for experiences and recent actions.",
+   "rules": [
+    "he, has, ha, hemos, han + participle (-ado, -ido).",
+    "Irregular participles: hecho, dicho, visto, escrito, puesto, vuelto, abierto, roto, muerto.",
+    "Nothing goes between haber and the participle.",
+    "Mexico often prefers the preterite for actions today."
+   ],
+   "examples": [
+    {
+     "es": "¿Has estado en México?",
+     "en": "Have you been to Mexico?"
+    },
+    {
+     "es": "Nunca he visto la nieve.",
+     "en": "I have never seen snow."
+    },
+    {
+     "es": "Ya lo he hecho.",
+     "en": "I have already done it."
+    }
+   ],
+   "commonMistakes": [
+    "He escribido (use escrito).",
+    "Has tú comido (use has comido tú)."
+   ],
+   "relatedUnits": [
+    "3-6"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-pluperfect",
+   "title": "Pluperfect",
+   "level": "B1",
+   "summaryEn": "había + participle: had done, before another past action.",
+   "rules": [
+    "había, habías, había, habíamos, habían + participle.",
+    "Often with ya: Ya había salido."
+   ],
+   "examples": [
+    {
+     "es": "Cuando llegué, ya habían comido.",
+     "en": "When I arrived, they had already eaten."
+    },
+    {
+     "es": "Nunca había viajado solo.",
+     "en": "I had never traveled alone."
+    }
+   ],
+   "commonMistakes": [
+    "Using the preterite for the earlier action in a sequence."
+   ],
+   "relatedUnits": [
+    "3-6"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-the-future-tense",
+   "title": "The future tense",
+   "level": "B1",
+   "summaryEn": "Infinitive + é, ás, á, emos, án. Also used to guess about the present.",
+   "rules": [
+    "Same endings for all verbs: hablaré, comeré, viviré.",
+    "Irregular stems: tendr, saldr, vendr, pondr, podr, sabr, querr, habr, har, dir.",
+    "Conjecture: ¿Dónde estará? = I wonder where he is.",
+    "In speech ir a + infinitive is more common for plans."
+   ],
+   "examples": [
+    {
+     "es": "Mañana lloverá.",
+     "en": "Tomorrow it will rain."
+    },
+    {
+     "es": "¿Qué harás el sábado?",
+     "en": "What will you do on Saturday?"
+    },
+    {
+     "es": "Serán las cinco.",
+     "en": "It is probably five o’clock."
+    }
+   ],
+   "commonMistakes": [
+    "Teneré (use tendré)."
+   ],
+   "relatedUnits": [
+    "4-1"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-the-conditional",
+   "title": "The conditional",
+   "level": "B1",
+   "summaryEn": "Infinitive + ía, ías, ía, íamos, ían: would. Same irregular stems as the future.",
+   "rules": [
+    "Polite requests: ¿Podría ayudarme? Me gustaría un café.",
+    "Hypothetical: Yo no lo haría.",
+    "Future in the past: Dijo que vendría.",
+    "Conditional perfect: habría + participle."
+   ],
+   "examples": [
+    {
+     "es": "Me gustaría viajar.",
+     "en": "I would like to travel."
+    },
+    {
+     "es": "¿Podrías repetir?",
+     "en": "Could you repeat?"
+    },
+    {
+     "es": "Yo en tu lugar, iría.",
+     "en": "If I were you, I would go."
+    }
+   ],
+   "commonMistakes": [
+    "Using quería for would like is fine, but avoid me gustara (it is me gustaría)."
+   ],
+   "relatedUnits": [
+    "4-2"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-que-que-and-lo-que",
+   "title": "Qué, que and lo que",
+   "level": "B1",
+   "summaryEn": "qué asks; que connects; lo que means what or the thing that.",
+   "rules": [
+    "qué (accent) in questions and exclamations: ¿Qué quieres? ¡Qué bonito!",
+    "que (no accent) joins clauses: Creo que sí.",
+    "lo que = what in statements: Lo que necesito es dormir."
+   ],
+   "examples": [
+    {
+     "es": "No sé qué hacer.",
+     "en": "I do not know what to do."
+    },
+    {
+     "es": "El libro que leo es bueno.",
+     "en": "The book I am reading is good."
+    },
+    {
+     "es": "Lo que dices es verdad.",
+     "en": "What you say is true."
+    }
+   ],
+   "commonMistakes": [
+    "Que quieres? without the accent.",
+    "Dropping que: Creo es verdad."
+   ],
+   "relatedUnits": [
+    "4-3"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-connectors-for-listening-and-speaking",
+   "title": "Connectors for listening and speaking",
+   "level": "B1",
+   "summaryEn": "Small words that organize ideas in real speech.",
+   "rules": [
+    "Adding: además, también, incluso.",
+    "Contrast: pero, sin embargo, aunque, en cambio.",
+    "Cause and result: porque, ya que, por eso, así que.",
+    "Fillers: bueno, pues, este (Mexico), o sea."
+   ],
+   "examples": [
+    {
+     "es": "Es caro; sin embargo, vale la pena.",
+     "en": "It is expensive; however, it is worth it."
+    },
+    {
+     "es": "Llovía, así que no salimos.",
+     "en": "It was raining, so we did not go out."
+    },
+    {
+     "es": "Bueno, este, no sé.",
+     "en": "Well, um, I do not know."
+    }
+   ],
+   "commonMistakes": [
+    "Overusing pero when sino is needed: No es rojo sino azul."
+   ],
+   "relatedUnits": [
+    "4-4",
+    "5-5"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-introduction-to-the-subjunctive",
+   "title": "Introduction to the subjunctive",
+   "level": "B1",
+   "summaryEn": "A mood for wishes, doubts, emotions, and unreal or not-yet-happened situations.",
+   "rules": [
+    "Two subjects joined by que, with a trigger in the main clause: Quiero que vengas.",
+    "Triggers (WEIRDO): wishes, emotions, impersonal expressions, recommendations, doubt, ojalá.",
+    "Same subject: use the infinitive: Quiero venir."
+   ],
+   "examples": [
+    {
+     "es": "Quiero que estudies.",
+     "en": "I want you to study."
+    },
+    {
+     "es": "Ojalá que llueva.",
+     "en": "I hope it rains."
+    },
+    {
+     "es": "Dudo que sea verdad.",
+     "en": "I doubt it is true."
+    }
+   ],
+   "commonMistakes": [
+    "Quiero que tú vienes (use vengas).",
+    "Quiero que yo vaya (use Quiero ir)."
+   ],
+   "relatedUnits": [
+    "5-1"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-present-subjunctive-forms",
+   "title": "Present subjunctive forms",
+   "level": "B1",
+   "summaryEn": "Take the yo present, drop -o, and switch to the opposite vowel.",
+   "rules": [
+    "-ar verbs take e endings: hable; -er/-ir take a endings: coma, viva.",
+    "yo irregulars carry over: tenga, haga, diga, conozca.",
+    "Irregular: sea, esté, vaya, haya, sepa, dé.",
+    "After cuando, para que, antes de que for future or purpose."
+   ],
+   "examples": [
+    {
+     "es": "Cuando llegues, llámame.",
+     "en": "When you arrive, call me."
+    },
+    {
+     "es": "Es importante que duermas.",
+     "en": "It is important that you sleep."
+    },
+    {
+     "es": "Te lo doy para que lo leas.",
+     "en": "I give it to you so you read it."
+    }
+   ],
+   "commonMistakes": [
+    "Cuando llegarás, llámame (use llegues)."
+   ],
+   "relatedUnits": [
+    "5-2"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-imperfect-subjunctive-and-si-clauses",
+   "title": "Imperfect subjunctive and si clauses",
+   "level": "B2",
+   "summaryEn": "Past subjunctive from the ellos preterite: hablaron to hablara. Used in past triggers and hypotheticals.",
+   "rules": [
+    "Drop -ron, add ra, ras, ra, ramos, ran: tuviera, fuera, hiciera.",
+    "Past triggers: Quería que vinieras.",
+    "Unreal si clauses: si + imperfect subjunctive, conditional: Si tuviera dinero, viajaría.",
+    "Polite: Quisiera un café."
+   ],
+   "examples": [
+    {
+     "es": "Si fuera rico, viajaría.",
+     "en": "If I were rich, I would travel."
+    },
+    {
+     "es": "Me pidió que lo ayudara.",
+     "en": "He asked me to help him."
+    },
+    {
+     "es": "Quisiera una mesa para dos.",
+     "en": "I would like a table for two."
+    }
+   ],
+   "commonMistakes": [
+    "Si tendría dinero (use tuviera)."
+   ],
+   "relatedUnits": [
+    "5-3"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-perfect-subjunctives",
+   "title": "Perfect subjunctives",
+   "level": "B2",
+   "summaryEn": "haya + participle and hubiera + participle.",
+   "rules": [
+    "Present perfect subjunctive: Espero que hayas comido.",
+    "Pluperfect subjunctive: Si hubiera sabido, habría venido.",
+    "Same triggers as the simple subjunctive."
+   ],
+   "examples": [
+    {
+     "es": "Me alegro de que hayas venido.",
+     "en": "I am glad you came."
+    },
+    {
+     "es": "Si hubiera estudiado, habría aprobado.",
+     "en": "If I had studied, I would have passed."
+    }
+   ],
+   "commonMistakes": [
+    "Si habría sabido (use hubiera sabido)."
+   ],
+   "relatedUnits": [
+    "5-4"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-opinions-agreeing-and-disagreeing",
+   "title": "Opinions, agreeing and disagreeing",
+   "level": "B2",
+   "summaryEn": "Phrases to give and react to opinions, and the mood they take.",
+   "rules": [
+    "Creo que, pienso que, me parece que + indicative.",
+    "No creo que, no pienso que + subjunctive.",
+    "Agree: Estoy de acuerdo, tienes razón. Disagree: No estoy de acuerdo, no lo veo así."
+   ],
+   "examples": [
+    {
+     "es": "Creo que tienes razón.",
+     "en": "I think you are right."
+    },
+    {
+     "es": "No creo que sea buena idea.",
+     "en": "I do not think it is a good idea."
+    },
+    {
+     "es": "Estoy de acuerdo contigo.",
+     "en": "I agree with you."
+    }
+   ],
+   "commonMistakes": [
+    "Estoy acuerdo (use estoy de acuerdo).",
+    "No creo que es (use sea)."
+   ],
+   "relatedUnits": [
+    "5-5"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-register-tu-usted-and-formality",
+   "title": "Register: tú, usted and formality",
+   "level": "A2",
+   "summaryEn": "Choosing how formal to sound.",
+   "rules": [
+    "Usted with elders, officials, service settings until invited to tú.",
+    "Mexico uses usted more than many regions and adds softeners: ¿Me regala...?, por favor, disculpe.",
+    "Slang belongs with friends; many common slang words are vulgar."
+   ],
+   "examples": [
+    {
+     "es": "¿Me podría ayudar, por favor?",
+     "en": "Could you help me, please?"
+    },
+    {
+     "es": "¿Me regala un vaso de agua?",
+     "en": "Could I have a glass of water?"
+    }
+   ],
+   "commonMistakes": [
+    "Using güey with strangers."
+   ],
+   "relatedUnits": [
+    "5-5",
+    "m-3"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-diminutives",
+   "title": "Diminutives",
+   "level": "A2",
+   "summaryEn": "Add -ito/-ita (or -cito/-cita) to make something small, cute, or polite.",
+   "rules": [
+    "casa, casita; café, cafecito; ahora, ahorita.",
+    "Words ending in -co/-go change spelling: poco, poquito; amigo, amiguito.",
+    "In Mexico diminutives soften requests and sound friendly."
+   ],
+   "examples": [
+    {
+     "es": "Un momentito, por favor.",
+     "en": "Just a moment, please."
+    },
+    {
+     "es": "¿Un cafecito?",
+     "en": "A little coffee?"
+    },
+    {
+     "es": "Ahorita vengo.",
+     "en": "I will be right back."
+    }
+   ],
+   "commonMistakes": [
+    "Pocito for poquito."
+   ],
+   "relatedUnits": [
+    "m-2"
+   ],
+   "label": "Added"
+  },
+  {
+   "id": "gr-mexican-vocabulary-and-expressions",
+   "title": "Mexican vocabulary and expressions",
+   "level": "A2",
+   "summaryEn": "Everyday Mexican words that differ from Spain and other regions.",
+   "rules": [
+    "carro, celular, computadora, departamento, camión (bus), jugo, boleto, chamarra, lentes, popote.",
+    "Use tomar (not coger) for taking a bus: coger is vulgar in Mexico.",
+    "Mexico uses ustedes, never vosotros."
+   ],
+   "examples": [
+    {
+     "es": "Tomo el camión.",
+     "en": "I take the bus."
+    },
+    {
+     "es": "¿Me pasas mi celular?",
+     "en": "Can you pass me my cell phone?"
+    },
+    {
+     "es": "¿Qué onda?",
+     "en": "What is up?"
+    }
+   ],
+   "commonMistakes": [
+    "Coger el autobús in Mexico."
+   ],
+   "relatedUnits": [
+    "m-3",
+    "m-4"
+   ],
+   "label": "Added"
+  }
+ ]
+}

@@ -1,0 +1,454 @@
+{
+ "version": 1,
+ "label": "Added",
+ "description": "CEFR A1-C1 \"I can\" checklists (10 per level) mapped to course units. Users tick items; a level counts as reached when 8 of 10 are ticked.",
+ "levels": [
+  {
+   "level": "A1",
+   "items": [
+    {
+     "id": "cando-a1-01",
+     "en": "I can greet people and say goodbye at any time of day.",
+     "units": [
+      "0-2"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-a1-02",
+     "en": "I can introduce myself: name, origin, and job.",
+     "units": [
+      "0-2",
+      "1-2"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-a1-03",
+     "en": "I can count to 100 and say prices and phone numbers.",
+     "units": [
+      "0-3"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-a1-04",
+     "en": "I can tell the time and say the day and date.",
+     "units": [
+      "0-3"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-a1-05",
+     "en": "I can ask simple questions with qué, dónde, cuándo and cómo.",
+     "units": [
+      "0-4"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-a1-06",
+     "en": "I can talk about my family and describe people.",
+     "units": [
+      "1-2",
+      "1-5"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-a1-07",
+     "en": "I can describe where things are and how I feel.",
+     "units": [
+      "1-4"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-a1-08",
+     "en": "I can talk about my daily activities in the present.",
+     "units": [
+      "1-3"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-a1-09",
+     "en": "I can order food and drinks and ask for the check.",
+     "units": [
+      "1-6"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-a1-10",
+     "en": "I can say what I have, what I can do, and where I am going.",
+     "units": [
+      "1-6"
+     ],
+     "label": "Added"
+    }
+   ]
+  },
+  {
+   "level": "A2",
+   "items": [
+    {
+     "id": "cando-a2-01",
+     "en": "I can say what I like and dislike, and ask others.",
+     "units": [
+      "2-2"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-a2-02",
+     "en": "I can describe my daily routine with reflexive verbs.",
+     "units": [
+      "2-6"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-a2-03",
+     "en": "I can tell what I did yesterday or last weekend.",
+     "units": [
+      "2-5"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-a2-04",
+     "en": "I can use object pronouns instead of repeating nouns.",
+     "units": [
+      "2-1"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-a2-05",
+     "en": "I can say what I know and who I know.",
+     "units": [
+      "2-4"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-a2-06",
+     "en": "I can ask for and follow simple directions.",
+     "units": [
+      "3-5"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-a2-07",
+     "en": "I can compare places, prices and people.",
+     "units": [
+      "3-3"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-a2-08",
+     "en": "I can shop in a market: ask prices, sizes and colors.",
+     "units": [
+      "1-5",
+      "2-1"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-a2-09",
+     "en": "I can describe a health problem to a doctor or pharmacist.",
+     "units": [
+      "2-2"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-a2-10",
+     "en": "I can understand slow, clear speech about familiar topics.",
+     "units": [
+      "0-4",
+      "4-4"
+     ],
+     "label": "Added"
+    }
+   ]
+  },
+  {
+   "level": "B1",
+   "items": [
+    {
+     "id": "cando-b1-01",
+     "en": "I can tell a story in the past, describing the scene and the events.",
+     "units": [
+      "3-1"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-b1-02",
+     "en": "I can describe what life was like when I was a child.",
+     "units": [
+      "3-1"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-b1-03",
+     "en": "I can say what I have done and what I had done before.",
+     "units": [
+      "3-6"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-b1-04",
+     "en": "I can talk about plans and predictions for the future.",
+     "units": [
+      "4-1"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-b1-05",
+     "en": "I can make polite requests and say what I would do.",
+     "units": [
+      "4-2"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-b1-06",
+     "en": "I can handle most travel situations: hotel, transport, problems.",
+     "units": [
+      "3-2",
+      "3-5"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-b1-07",
+     "en": "I can follow the main points of a podcast for learners.",
+     "units": [
+      "4-4"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-b1-08",
+     "en": "I can give simple reasons and explanations for my opinions.",
+     "units": [
+      "4-3",
+      "5-5"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-b1-09",
+     "en": "I can express wishes and give advice with the subjunctive.",
+     "units": [
+      "5-1",
+      "5-2"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-b1-10",
+     "en": "I can understand common Mexican expressions like mande, ahorita and qué padre.",
+     "units": [
+      "m-2",
+      "m-3"
+     ],
+     "label": "Added"
+    }
+   ]
+  },
+  {
+   "level": "B2",
+   "items": [
+    {
+     "id": "cando-b2-01",
+     "en": "I can talk about hypothetical situations with si clauses.",
+     "units": [
+      "5-3"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-b2-02",
+     "en": "I can express doubt, emotion and necessity correctly.",
+     "units": [
+      "5-2",
+      "5-4"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-b2-03",
+     "en": "I can take part in a debate: agree, disagree and conclude.",
+     "units": [
+      "5-5"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-b2-04",
+     "en": "I can follow a TV series or film with Spanish subtitles.",
+     "units": [
+      "4-4",
+      "m-5"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-b2-05",
+     "en": "I can understand the main ideas of news reports.",
+     "units": [
+      "4-4"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-b2-06",
+     "en": "I can switch between tú and usted and choose the right register.",
+     "units": [
+      "5-5",
+      "m-3"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-b2-07",
+     "en": "I can write a clear email about a problem or request.",
+     "units": [
+      "4-2",
+      "5-2"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-b2-08",
+     "en": "I can understand Mexican speakers at natural speed in everyday topics.",
+     "units": [
+      "m-1",
+      "m-6"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-b2-09",
+     "en": "I can use connectors to build longer, organized answers.",
+     "units": [
+      "4-4",
+      "5-5"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-b2-10",
+     "en": "I can talk about regrets and past possibilities.",
+     "units": [
+      "5-4"
+     ],
+     "label": "Added"
+    }
+   ]
+  },
+  {
+   "level": "C1",
+   "items": [
+    {
+     "id": "cando-c1-01",
+     "en": "I can follow long podcasts like Radio Ambulante without a transcript.",
+     "units": [
+      "4-4",
+      "m-5"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-c1-02",
+     "en": "I can understand fast, colloquial speech with slang, and know when it is vulgar.",
+     "units": [
+      "m-3",
+      "m-6"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-c1-03",
+     "en": "I can express nuanced opinions and hedge politely.",
+     "units": [
+      "5-5"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-c1-04",
+     "en": "I can use all subjunctive tenses naturally in speech.",
+     "units": [
+      "5-1",
+      "5-2",
+      "5-3",
+      "5-4"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-c1-05",
+     "en": "I can read novels by Mexican authors with occasional dictionary help.",
+     "units": [
+      "m-5"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-c1-06",
+     "en": "I can give a short presentation and answer questions.",
+     "units": [
+      "5-5"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-c1-07",
+     "en": "I can tell jokes and understand wordplay in Mexican media.",
+     "units": [
+      "m-3",
+      "m-5"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-c1-08",
+     "en": "I can adapt my Spanish to formal, neutral and casual situations.",
+     "units": [
+      "5-5",
+      "m-3"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-c1-09",
+     "en": "I can summarize a news article or video in my own words.",
+     "units": [
+      "4-4"
+     ],
+     "label": "Added"
+    },
+    {
+     "id": "cando-c1-10",
+     "en": "I can recognize other accents (Spain, Caribbean, Argentina) and understand them.",
+     "units": [
+      "m-1",
+      "m-4"
+     ],
+     "label": "Added"
+    }
+   ]
+  }
+ ]
+}

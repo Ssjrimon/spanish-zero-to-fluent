@@ -1,0 +1,359 @@
+{
+ "checkedAt": "2026-12-10T01:36:28.449Z",
+ "results": {
+  "https://www.youtube.com/@DreamingSpanish": {
+   "ok": true,
+   "status": 200
+  },
+  "https://www.youtube.com/watch?v=8ADe6F-HaDE": {
+   "ok": true,
+   "status": 200,
+   "title": "How to ask for the time",
+   "channel": "Dreaming Spanish"
+  },
+  "https://www.dreamingspanish.com/": {
+   "ok": true,
+   "status": 200
+  },
+  "https://www.youtube.com/@Rockalingua": {
+   "ok": true,
+   "status": 200
+  },
+  "https://www.youtube.com/watch?v=es9L2df7mK8": {
+   "ok": true,
+   "status": 200,
+   "title": "Los días de la semana en español. Learn the Days of the week in Spanish",
+   "channel": "Rockalingua"
+  },
+  "https://www.youtube.com/@SpanishPlayground": {
+   "ok": true,
+   "status": 200
+  },
+  "https://www.youtube.com/watch?v=ylKWkYVNzuk": {
+   "ok": true,
+   "status": 200,
+   "title": "Learn ALL the Basics in Spanish: Spanish Level 1",
+   "channel": "Butterfly Spanish"
+  },
+  "https://www.youtube.com/watch?v=GoeCgKsKA1k": {
+   "ok": true,
+   "status": 200,
+   "title": "Asking and answering “How are you?” in Spanish | Coffee Break Spanish Podcast S1E01",
+   "channel": "Coffee Break Spanish"
+  },
+  "https://podcasts.apple.com/us/podcast/coffee-break-spanish/id201598403": {
+   "ok": true,
+   "status": 200
+  },
+  "https://www.youtube.com/@ButterflySpanish": {
+   "ok": true,
+   "status": 200
+  },
+  "https://www.youtube.com/watch?v=5fJm-0XI1FQ": {
+   "ok": true,
+   "status": 200,
+   "title": "Learn Spanish: 12 sentences to introduce yourself in Spanish",
+   "channel": "Butterfly Spanish"
+  },
+  "https://www.youtube.com/watch?v=bN6udn4saqk": {
+   "ok": true,
+   "status": 200,
+   "title": "Things you see in Mexico City streets | Super Easy Spanish 8",
+   "channel": "Easy Languages"
+  },
+  "https://www.youtube.com/watch?v=BJr-6o-eYLc": {
+   "ok": true,
+   "status": 200,
+   "title": "50+ Simple Phrases for Your First Spanish Conversation | Super Easy Spanish 90",
+   "channel": "Easy Spanish"
+  },
+  "https://www.youtube.com/@SpanishWithPaul": {
+   "ok": true,
+   "status": 200
+  },
+  "https://podcasts.apple.com/us/podcast/dreaming-spanish-podcast-chats-in-beginner-spanish/id1776743104": {
+   "ok": true,
+   "status": 200
+  },
+  "https://podcasts.apple.com/us/podcast/simple-stories-in-spanish/id1497441201": {
+   "ok": true,
+   "status": 200
+  },
+  "https://podcasts.apple.com/us/podcast/learn-spanish-notes-in-spanish-inspired-beginners/id257441540": {
+   "ok": true,
+   "status": 200
+  },
+  "https://www.youtube.com/@EasySpanish": {
+   "ok": true,
+   "status": 200
+  },
+  "https://www.youtube.com/watch?v=LyjV6FSRcgQ": {
+   "ok": true,
+   "status": 200,
+   "title": "What Do Mexicans Have for Breakfast? | Easy Spanish 383",
+   "channel": "Easy Spanish"
+  },
+  "https://www.youtube.com/@espanolconjuan": {
+   "ok": true,
+   "status": 200
+  },
+  "https://www.youtube.com/watch?v=XIdhKE0zKW4": {
+   "ok": true,
+   "status": 200,
+   "title": "Una situación muy incómoda | Learn Spanish with Stories.",
+   "channel": "Español con Juan"
+  },
+  "https://www.youtube.com/@holaspanish": {
+   "ok": true,
+   "status": 200
+  },
+  "https://www.youtube.com/@Springspanish": {
+   "ok": true,
+   "status": 200
+  },
+  "https://podcasts.apple.com/us/podcast/learn-spanish-and-go/id1510277822": {
+   "ok": true,
+   "status": 200
+  },
+  "https://podcasts.apple.com/us/podcast/how-to-spanish-podcast/id1458420685": {
+   "ok": true,
+   "status": 200
+  },
+  "https://podcasts.apple.com/us/podcast/unlimited-spanish-podcast-with-oscar/id1060671460": {
+   "ok": true,
+   "status": 200
+  },
+  "https://www.youtube.com/@WhyNotSpanish": {
+   "ok": true,
+   "status": 200
+  },
+  "https://www.youtube.com/watch?v=P2hM9CLAMu4": {
+   "ok": true,
+   "status": 200,
+   "title": "JESSE & JOY – ¡Corre! (Video Oficial)",
+   "channel": "jesseyjoyoficial"
+  },
+  "https://www.youtube.com/watch?v=98Akpf1ph2o": {
+   "ok": true,
+   "status": 200,
+   "title": "Café Tacvba - Eres (Video Oficial)",
+   "channel": "CafeTacubaVEVO"
+  },
+  "https://www.youtube.com/watch?v=JsUt2jsLM1k": {
+   "ok": true,
+   "status": 200,
+   "title": "Selena Y Los Dinos - Como La Flor",
+   "channel": "SelenaVEVO"
+  },
+  "https://www.youtube.com/watch?v=rSWj__OmHis": {
+   "ok": true,
+   "status": 200,
+   "title": "Gael García Bernal, Lucy Hernández - Recuérdame (Arrullo) (De “Coco”/Con letra)",
+   "channel": "DisneyMusicLAVEVO"
+  },
+  "https://lyricstraining.com/": {
+   "ok": true,
+   "status": 200
+  },
+  "https://podcasts.apple.com/us/podcast/duolingo-spanish-podcast/id1317493077": {
+   "ok": true,
+   "status": 200
+  },
+  "https://podcasts.apple.com/us/podcast/news-in-slow-spanish-latino-intermediate/id663939885": {
+   "ok": true,
+   "status": 200
+  },
+  "https://podcasts.apple.com/us/podcast/intermediate-spanish-podcast-espa%C3%B1ol-intermedio/id1479285354": {
+   "ok": true,
+   "status": 200
+  },
+  "https://podcasts.apple.com/us/podcast/notes-in-spanish-intermediate/id189219027": {
+   "ok": true,
+   "status": 200
+  },
+  "https://www.youtube.com/watch?v=zyLoe3k_LaI": {
+   "ok": true,
+   "status": 200,
+   "title": "WHAT MEXICANS LIKE & DISLIKE ABOUT MEXICO CITY | Easy Spanish 145",
+   "channel": "Easy Spanish"
+  },
+  "https://www.youtube.com/@Mextalki": {
+   "ok": true,
+   "status": 200
+  },
+  "https://podcasts.apple.com/us/podcast/cheleando-con-mextalki/id1537726215": {
+   "ok": true,
+   "status": 200
+  },
+  "https://podcasts.apple.com/us/podcast/doorway-to-mexico-learn-spanish-with-intermediate/id1183404610": {
+   "ok": true,
+   "status": 200
+  },
+  "https://www.youtube.com/watch?v=IKmPci5VXz0": {
+   "ok": true,
+   "status": 200,
+   "title": "Natalia Lafourcade - Hasta la Raíz",
+   "channel": "NLaFourcadeVEVO"
+  },
+  "https://www.youtube.com/watch?v=y8rBC6GCUjg": {
+   "ok": true,
+   "status": 200,
+   "title": "Julieta Venegas - Me Voy (Video Stereo)",
+   "channel": "julietavenegasVEVO"
+  },
+  "https://www.youtube.com/watch?v=nxXvOEPsE0s": {
+   "ok": true,
+   "status": 200,
+   "title": "Los Ángeles Azules - Cómo Te Voy A Olvidar (Video Oficial)",
+   "channel": "LosAngelesAzulesVEVO"
+  },
+  "https://www.youtube.com/watch?v=8lbsQyMhMT8": {
+   "ok": true,
+   "status": 200,
+   "title": "Maná - Rayando El Sol (Video Oficial)",
+   "channel": "OficialMana"
+  },
+  "https://www.youtube.com/watch?v=gZVKe_0n7tg": {
+   "ok": true,
+   "status": 200,
+   "title": "Vicente Fernández - Volver, Volver (En Vivo)[Un Azteca en el Azteca]",
+   "channel": "vicentefernandezVEVO"
+  },
+  "https://www.youtube.com/watch?v=kRt2sRyup6A": {
+   "ok": true,
+   "status": 200,
+   "title": "Juanes - La Camisa Negra",
+   "channel": "JuanesVEVO"
+  },
+  "https://www.youtube.com/watch?v=6LL6NsBvhlI": {
+   "ok": true,
+   "status": 200,
+   "title": "Gracias A La Vida",
+   "channel": "Mercedes Sosa - Topic"
+  },
+  "https://en.wikipedia.org/wiki/El_Chavo_del_Ocho": {
+   "ok": true,
+   "status": 200
+  },
+  "https://en.wikipedia.org/wiki/Coco_(2017_film)": {
+   "ok": true,
+   "status": 200
+  },
+  "https://en.wikipedia.org/wiki/Instructions_Not_Included": {
+   "ok": true,
+   "status": 200
+  },
+  "https://www.youtube.com/luisitocomunica": {
+   "ok": true,
+   "status": 200
+  },
+  "https://www.youtube.com/@CuriosaMente": {
+   "ok": true,
+   "status": 200
+  },
+  "https://www.youtube.com/@Superholly": {
+   "ok": true,
+   "status": 200
+  },
+  "https://www.youtube.com/@TheLanguageBro": {
+   "ok": true,
+   "status": 200
+  },
+  "https://podcasts.apple.com/us/podcast/no-hay-tos-real-mexican-spanish/id1360162037": {
+   "ok": true,
+   "status": 200
+  },
+  "https://podcasts.apple.com/us/podcast/notes-in-spanish-advanced/id112983123": {
+   "ok": true,
+   "status": 200
+  },
+  "https://www.youtube.com/watch?v=RgKqxLAhRKE": {
+   "ok": true,
+   "status": 200,
+   "title": "Juan Gabriel - Amor Eterno (En el Palacio de Bellas Artes)",
+   "channel": "JuanGabrielVEVO"
+  },
+  "https://en.wikipedia.org/wiki/Club_de_Cuervos": {
+   "ok": true,
+   "status": 200
+  },
+  "https://en.wikipedia.org/wiki/La_casa_de_las_flores": {
+   "ok": true,
+   "status": 200
+  },
+  "https://en.wikipedia.org/wiki/Nosotros_los_Nobles": {
+   "ok": true,
+   "status": 200
+  },
+  "https://podcasts.apple.com/us/podcast/radio-ambulante/id527614348": {
+   "ok": true,
+   "status": 200
+  },
+  "https://radioambulante.org/": {
+   "ok": true,
+   "status": 200
+  },
+  "https://podcasts.apple.com/us/podcast/el-hilo/id1504713161": {
+   "ok": true,
+   "status": 200
+  },
+  "https://podcasts.apple.com/us/podcast/leyendas-legendarias/id1454073357": {
+   "ok": true,
+   "status": 200
+  },
+  "https://podcasts.apple.com/us/podcast/se-regalan-dudas/id1416903369": {
+   "ok": true,
+   "status": 200
+  },
+  "https://www.youtube.com/watch?v=5yxYh1DbaPA": {
+   "ok": true,
+   "status": 200,
+   "title": "La Llorona",
+   "channel": "Chavela Vargas - Topic"
+  },
+  "https://en.wikipedia.org/wiki/Roma_(2018_film)": {
+   "ok": true,
+   "status": 200
+  },
+  "https://www.youtube.com/@Milenio": {
+   "ok": true,
+   "status": 200
+  },
+  "https://www.bbc.com/mundo": {
+   "ok": true,
+   "status": 200
+  },
+  "https://coffeebreaklanguages.com/coffeebreakspanish/": {
+   "ok": true,
+   "status": 200
+  },
+  "https://www.notesinspanish.com/": {
+   "ok": true,
+   "status": 200
+  },
+  "https://podcast.duolingo.com/spanish": {
+   "ok": true,
+   "status": 200
+  },
+  "https://en.wikipedia.org/wiki/La_Rosa_de_Guadalupe": {
+   "ok": true,
+   "status": 200
+  },
+  "https://en.wikipedia.org/wiki/Rebelde_(Mexican_TV_series)": {
+   "ok": true,
+   "status": 200
+  },
+  "https://en.wikipedia.org/wiki/Luis_Miguel:_The_Series": {
+   "ok": true,
+   "status": 200
+  },
+  "https://en.wikipedia.org/wiki/Amores_perros": {
+   "ok": true,
+   "status": 200
+  },
+  "https://en.wikipedia.org/wiki/Natalia_Lafourcade": {
+   "ok": true,
+   "status": 200
+  }
+ }
+}

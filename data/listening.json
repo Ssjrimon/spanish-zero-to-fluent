@@ -1,0 +1,1443 @@
+{
+ "version": 1,
+ "label": "Added",
+ "description": "Graded listening library (A0-C1). external[] = real YouTube/podcast/song/show links, each verified with curl at build time (dead links dropped); passages[] = our own graded passages with sentence-by-sentence transcripts and Dalia/Jorge audio.",
+ "checkedAt": "2026-12-10T01:36:28.449Z",
+ "external": [
+  {
+   "id": "lis-dreaming-spanish-dreaming-spanish",
+   "level": "A0",
+   "type": "youtube-channel",
+   "title": "Dreaming Spanish",
+   "creator": "Dreaming Spanish",
+   "url": "https://www.youtube.com/@DreamingSpanish",
+   "why": "Comprehensible input from zero: Superbeginner videos use drawings and gestures, no English.",
+   "mexican": false,
+   "resourceId": "r67",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-dreaming-spanish-how-to-ask-for-the-time",
+   "level": "A0",
+   "type": "youtube-video",
+   "title": "How to ask for the time",
+   "creator": "Dreaming Spanish",
+   "url": "https://www.youtube.com/watch?v=8ADe6F-HaDE",
+   "why": "Short beginner video on telling time; pairs with unit 0-3.",
+   "mexican": false,
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200,
+    "title": "How to ask for the time",
+    "channel": "Dreaming Spanish"
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-dreaming-spanish-dreaming-spanish-graded-video-library",
+   "level": "A0",
+   "type": "website",
+   "title": "Dreaming Spanish (graded video library)",
+   "creator": "Dreaming Spanish",
+   "url": "https://www.dreamingspanish.com/",
+   "why": "Filter videos by level and track hours of listening.",
+   "mexican": false,
+   "resourceId": "r67",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-rockalingua-rockalingua",
+   "level": "A0",
+   "type": "youtube-channel",
+   "title": "Rockalingua",
+   "creator": "Rockalingua",
+   "url": "https://www.youtube.com/@Rockalingua",
+   "why": "Children’s songs for the alphabet, numbers, colors and days.",
+   "mexican": false,
+   "resourceId": "r1",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-rockalingua-los-dias-de-la-semana",
+   "level": "A0",
+   "type": "song",
+   "title": "Los días de la semana",
+   "creator": "Rockalingua",
+   "url": "https://www.youtube.com/watch?v=es9L2df7mK8",
+   "why": "Days of the week song; sing along after unit 0-3.",
+   "mexican": false,
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200,
+    "title": "Los días de la semana en español. Learn the Days of the week in Spanish",
+    "channel": "Rockalingua"
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-spanish-playground-spanish-playground",
+   "level": "A0",
+   "type": "youtube-channel",
+   "title": "Spanish Playground",
+   "creator": "Spanish Playground",
+   "url": "https://www.youtube.com/@SpanishPlayground",
+   "why": "Slow songs for kids: greetings, numbers, days of the week.",
+   "mexican": false,
+   "resourceId": "r2",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-butterfly-spanish-learn-all-the-basics-in-spanish-spanish",
+   "level": "A0",
+   "type": "youtube-video",
+   "title": "Learn ALL the Basics in Spanish: Spanish Level 1",
+   "creator": "Butterfly Spanish",
+   "url": "https://www.youtube.com/watch?v=ylKWkYVNzuk",
+   "why": "A Mexican teacher explains first words and sounds slowly.",
+   "mexican": true,
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200,
+    "title": "Learn ALL the Basics in Spanish: Spanish Level 1",
+    "channel": "Butterfly Spanish"
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-coffee-break-spanish-asking-and-answering-how-are-you-coffee",
+   "level": "A0",
+   "type": "youtube-video",
+   "title": "Asking and answering How are you? (Coffee Break Spanish S1E01)",
+   "creator": "Coffee Break Spanish",
+   "url": "https://www.youtube.com/watch?v=GoeCgKsKA1k",
+   "why": "Episode 1 of the classic beginner course; greetings in slow, explained Spanish.",
+   "mexican": false,
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200,
+    "title": "Asking and answering “How are you?” in Spanish | Coffee Break Spanish Podcast S1E01",
+    "channel": "Coffee Break Spanish"
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-coffee-break-languag-coffee-break-spanish",
+   "level": "A1",
+   "type": "podcast",
+   "title": "Coffee Break Spanish",
+   "creator": "Coffee Break Languages",
+   "url": "https://podcasts.apple.com/us/podcast/coffee-break-spanish/id201598403",
+   "why": "Structured beginner lessons with a teacher and a learner.",
+   "mexican": false,
+   "resourceId": "r21",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-ana-butterfly-spanis-butterfly-spanish",
+   "level": "A1",
+   "type": "youtube-channel",
+   "title": "Butterfly Spanish",
+   "creator": "Ana (Butterfly Spanish)",
+   "url": "https://www.youtube.com/@ButterflySpanish",
+   "why": "Clear lessons from a Mexican teacher; good pronunciation model.",
+   "mexican": true,
+   "resourceId": "r68",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-butterfly-spanish-12-sentences-to-introduce-yourself-in-sp",
+   "level": "A1",
+   "type": "youtube-video",
+   "title": "12 sentences to introduce yourself in Spanish",
+   "creator": "Butterfly Spanish",
+   "url": "https://www.youtube.com/watch?v=5fJm-0XI1FQ",
+   "why": "Matches unit 0-2 and 1-2: name, origin, job.",
+   "mexican": true,
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200,
+    "title": "Learn Spanish: 12 sentences to introduce yourself in Spanish",
+    "channel": "Butterfly Spanish"
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-easy-languages-things-you-see-in-mexico-city-streets-su",
+   "level": "A1",
+   "type": "youtube-video",
+   "title": "Things you see in Mexico City streets (Super Easy Spanish 8)",
+   "creator": "Easy Languages",
+   "url": "https://www.youtube.com/watch?v=bN6udn4saqk",
+   "why": "Very slow street vocabulary filmed in Mexico City, with subtitles.",
+   "mexican": true,
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200,
+    "title": "Things you see in Mexico City streets | Super Easy Spanish 8",
+    "channel": "Easy Languages"
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-easy-spanish-50-simple-phrases-for-your-first-spanish",
+   "level": "A1",
+   "type": "youtube-video",
+   "title": "50+ Simple Phrases for Your First Spanish Conversation (Super Easy Spanish 90)",
+   "creator": "Easy Spanish",
+   "url": "https://www.youtube.com/watch?v=BJr-6o-eYLc",
+   "why": "Real Mexican speakers say first-conversation phrases slowly.",
+   "mexican": true,
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200,
+    "title": "50+ Simple Phrases for Your First Spanish Conversation | Super Easy Spanish 90",
+    "channel": "Easy Spanish"
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-paul-spanish-with-paul",
+   "level": "A1",
+   "type": "youtube-channel",
+   "title": "Spanish With Paul",
+   "creator": "Paul",
+   "url": "https://www.youtube.com/@SpanishWithPaul",
+   "why": "Patient grammar explanations in English for absolute beginners.",
+   "mexican": false,
+   "resourceId": "r69",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-dreaming-spanish-dreaming-spanish-podcast-chats-in-beginn",
+   "level": "A1",
+   "type": "podcast",
+   "title": "Dreaming Spanish Podcast: Chats in Beginner Spanish",
+   "creator": "Dreaming Spanish",
+   "url": "https://podcasts.apple.com/us/podcast/dreaming-spanish-podcast-chats-in-beginner-spanish/id1776743104",
+   "why": "Slow conversations for learners; audio only.",
+   "mexican": false,
+   "resourceId": "r25",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-small-town-spanish-t-simple-stories-in-spanish",
+   "level": "A1",
+   "type": "podcast",
+   "title": "Simple Stories in Spanish",
+   "creator": "Small Town Spanish Teacher",
+   "url": "https://podcasts.apple.com/us/podcast/simple-stories-in-spanish/id1497441201",
+   "why": "Short stories told slowly with repetition.",
+   "mexican": false,
+   "resourceId": "r26",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-ben-curtis-marina-di-notes-in-spanish-inspired-beginners",
+   "level": "A1",
+   "type": "podcast",
+   "title": "Notes in Spanish Inspired Beginners",
+   "creator": "Ben Curtis & Marina Díez",
+   "url": "https://podcasts.apple.com/us/podcast/learn-spanish-notes-in-spanish-inspired-beginners/id257441540",
+   "why": "Natural beginner dialogues (Spain accent; good contrast listening).",
+   "mexican": false,
+   "resourceId": "r22",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-easy-spanish-easy-spanish",
+   "level": "A2",
+   "type": "youtube-channel",
+   "title": "Easy Spanish",
+   "creator": "Easy Spanish",
+   "url": "https://www.youtube.com/@EasySpanish",
+   "why": "Street interviews, mostly in Mexico, with Spanish and English subtitles.",
+   "mexican": true,
+   "resourceId": "r72",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-easy-spanish-what-do-mexicans-have-for-breakfast-easy",
+   "level": "A2",
+   "type": "youtube-video",
+   "title": "What Do Mexicans Have for Breakfast? (Easy Spanish 383)",
+   "creator": "Easy Spanish",
+   "url": "https://www.youtube.com/watch?v=LyjV6FSRcgQ",
+   "why": "Food vocabulary from real people in Mexico.",
+   "mexican": true,
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200,
+    "title": "What Do Mexicans Have for Breakfast? | Easy Spanish 383",
+    "channel": "Easy Spanish"
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-juan-espanol-con-juan",
+   "level": "A2",
+   "type": "youtube-channel",
+   "title": "Español con Juan",
+   "creator": "Juan",
+   "url": "https://www.youtube.com/@espanolconjuan",
+   "why": "Funny stories and explanations entirely in clear Spanish (Spain).",
+   "mexican": false,
+   "resourceId": "r70",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-espanol-con-juan-una-situacion-muy-incomoda-learn-spanish",
+   "level": "A2",
+   "type": "youtube-video",
+   "title": "Una situación muy incómoda (Learn Spanish with Stories)",
+   "creator": "Español con Juan",
+   "url": "https://www.youtube.com/watch?v=XIdhKE0zKW4",
+   "why": "A story told slowly with lots of repetition and gestures.",
+   "mexican": false,
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200,
+    "title": "Una situación muy incómoda | Learn Spanish with Stories.",
+    "channel": "Español con Juan"
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-brenda-romaniello-hola-spanish",
+   "level": "A2",
+   "type": "youtube-channel",
+   "title": "Hola Spanish",
+   "creator": "Brenda Romaniello",
+   "url": "https://www.youtube.com/@holaspanish",
+   "why": "Short lessons on everyday Latin American Spanish.",
+   "mexican": false,
+   "resourceId": "r71",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-spring-spanish-spring-spanish",
+   "level": "A2",
+   "type": "youtube-channel",
+   "title": "Spring Spanish",
+   "creator": "Spring Spanish",
+   "url": "https://www.youtube.com/@Springspanish",
+   "why": "Mexican hosts, conversation and grammar for beginners.",
+   "mexican": true,
+   "resourceId": "r79",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-spanish-and-go-learn-spanish-and-go",
+   "level": "A2",
+   "type": "podcast",
+   "title": "Learn Spanish and Go",
+   "creator": "Spanish and Go",
+   "url": "https://podcasts.apple.com/us/podcast/learn-spanish-and-go/id1510277822",
+   "why": "A couple living in Mexico; slow conversations on culture and travel.",
+   "mexican": true,
+   "resourceId": "r31",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-how-to-spanish-how-to-spanish-podcast",
+   "level": "A2",
+   "type": "podcast",
+   "title": "How to Spanish Podcast",
+   "creator": "How to Spanish",
+   "url": "https://podcasts.apple.com/us/podcast/how-to-spanish-podcast/id1458420685",
+   "why": "Two Mexican hosts speak slowly about everyday topics.",
+   "mexican": true,
+   "resourceId": "r32",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-oscar-pellus-unlimited-spanish",
+   "level": "A2",
+   "type": "podcast",
+   "title": "Unlimited Spanish",
+   "creator": "Òscar Pellus",
+   "url": "https://podcasts.apple.com/us/podcast/unlimited-spanish-podcast-with-oscar/id1060671460",
+   "why": "Stories and question-answer listening practice (Spain).",
+   "mexican": false,
+   "resourceId": "r30",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-why-not-spanish-why-not-spanish",
+   "level": "A2",
+   "type": "youtube-channel",
+   "title": "Why Not Spanish?",
+   "creator": "Why Not Spanish",
+   "url": "https://www.youtube.com/@WhyNotSpanish",
+   "why": "Mexican-American couple; Mexican slang and culture explained.",
+   "mexican": true,
+   "resourceId": "r77",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-jesse-joy-corre-video-oficial",
+   "level": "A2",
+   "type": "song",
+   "title": "¡Corre! (Video Oficial)",
+   "creator": "Jesse & Joy",
+   "url": "https://www.youtube.com/watch?v=P2hM9CLAMu4",
+   "why": "Tú commands; clear Mexican pop vocals.",
+   "mexican": true,
+   "resourceId": "r4",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200,
+    "title": "JESSE & JOY – ¡Corre! (Video Oficial)",
+    "channel": "jesseyjoyoficial"
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-cafe-tacvba-eres-video-oficial",
+   "level": "A2",
+   "type": "song",
+   "title": "Eres (Video Oficial)",
+   "creator": "Café Tacvba",
+   "url": "https://www.youtube.com/watch?v=98Akpf1ph2o",
+   "why": "Repetitive lyrics built on eres (you are).",
+   "mexican": true,
+   "resourceId": "r6",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200,
+    "title": "Café Tacvba - Eres (Video Oficial)",
+    "channel": "CafeTacubaVEVO"
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-selena-y-los-dinos-como-la-flor",
+   "level": "A2",
+   "type": "song",
+   "title": "Como La Flor",
+   "creator": "Selena y Los Dinos",
+   "url": "https://www.youtube.com/watch?v=JsUt2jsLM1k",
+   "why": "Clear vocals; Tejano classic; comparisons with como.",
+   "mexican": true,
+   "resourceId": "r5",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200,
+    "title": "Selena Y Los Dinos - Como La Flor",
+    "channel": "SelenaVEVO"
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-gael-garcia-bernal-l-recuerdame-arrullo-from-coco",
+   "level": "A2",
+   "type": "song",
+   "title": "Recuérdame (Arrullo), from Coco",
+   "creator": "Gael García Bernal, Lucy Hernández",
+   "url": "https://www.youtube.com/watch?v=rSWj__OmHis",
+   "why": "Slow lullaby with lyrics on screen; commands and the future.",
+   "mexican": true,
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200,
+    "title": "Gael García Bernal, Lucy Hernández - Recuérdame (Arrullo) (De “Coco”/Con letra)",
+    "channel": "DisneyMusicLAVEVO"
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-lyricstraining-lyricstraining",
+   "level": "A2",
+   "type": "website",
+   "title": "LyricsTraining",
+   "creator": "LyricsTraining",
+   "url": "https://lyricstraining.com/",
+   "why": "Fill-in-the-blank lyric games while the song plays.",
+   "mexican": false,
+   "resourceId": "r3",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-duolingo-duolingo-spanish-podcast",
+   "level": "B1",
+   "type": "podcast",
+   "title": "Duolingo Spanish Podcast",
+   "creator": "Duolingo",
+   "url": "https://podcasts.apple.com/us/podcast/duolingo-spanish-podcast/id1317493077",
+   "why": "True stories in slow Spanish with English narration.",
+   "mexican": false,
+   "resourceId": "r29",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-linguistica-360-news-in-slow-spanish-latino",
+   "level": "B1",
+   "type": "podcast",
+   "title": "News in Slow Spanish Latino",
+   "creator": "Linguistica 360",
+   "url": "https://podcasts.apple.com/us/podcast/news-in-slow-spanish-latino-intermediate/id663939885",
+   "why": "Weekly news read slowly in Latin American Spanish.",
+   "mexican": false,
+   "resourceId": "r36",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-spanish-language-coa-intermediate-spanish-podcast-espanol-int",
+   "level": "B1",
+   "type": "podcast",
+   "title": "Intermediate Spanish Podcast (Español Intermedio)",
+   "creator": "Spanish Language Coach",
+   "url": "https://podcasts.apple.com/us/podcast/intermediate-spanish-podcast-espa%C3%B1ol-intermedio/id1479285354",
+   "why": "Clear monologues on everyday topics.",
+   "mexican": false,
+   "resourceId": "r37",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-notes-in-spanish-notes-in-spanish-intermediate",
+   "level": "B1",
+   "type": "podcast",
+   "title": "Notes in Spanish Intermediate",
+   "creator": "Notes in Spanish",
+   "url": "https://podcasts.apple.com/us/podcast/notes-in-spanish-intermediate/id189219027",
+   "why": "Real conversations at natural pace (Spain).",
+   "mexican": false,
+   "resourceId": "r23",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-easy-spanish-what-mexicans-like-and-dislike-about-mex",
+   "level": "B1",
+   "type": "youtube-video",
+   "title": "What Mexicans Like and Dislike About Mexico City (Easy Spanish 145)",
+   "creator": "Easy Spanish",
+   "url": "https://www.youtube.com/watch?v=zyLoe3k_LaI",
+   "why": "Opinions at natural speed with subtitles.",
+   "mexican": true,
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200,
+    "title": "WHAT MEXICANS LIKE & DISLIKE ABOUT MEXICO CITY | Easy Spanish 145",
+    "channel": "Easy Spanish"
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-mextalki-mextalki-learn-mexican-spanish",
+   "level": "B1",
+   "type": "youtube-channel",
+   "title": "Mextalki: Learn Mexican Spanish",
+   "creator": "Mextalki",
+   "url": "https://www.youtube.com/@Mextalki",
+   "why": "Mexican expressions and slang explained by native speakers.",
+   "mexican": true,
+   "resourceId": "r76",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-diego-m-efra-p-cheleando-con-mextalki",
+   "level": "B1",
+   "type": "podcast",
+   "title": "Cheleando con Mextalki",
+   "creator": "Diego M. & Efra P.",
+   "url": "https://podcasts.apple.com/us/podcast/cheleando-con-mextalki/id1537726215",
+   "why": "Casual Mexican conversation over a beer.",
+   "mexican": true,
+   "resourceId": "r33",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-doorway-to-mexico-doorway-to-mexico",
+   "level": "B1",
+   "type": "podcast",
+   "title": "Doorway to Mexico",
+   "creator": "Doorway to Mexico",
+   "url": "https://podcasts.apple.com/us/podcast/doorway-to-mexico-learn-spanish-with-intermediate/id1183404610",
+   "why": "Intermediate Mexican Spanish stories and culture.",
+   "mexican": true,
+   "resourceId": "r34",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-natalia-lafourcade-hasta-la-raiz",
+   "level": "B1",
+   "type": "song",
+   "title": "Hasta la Raíz",
+   "creator": "Natalia Lafourcade",
+   "url": "https://www.youtube.com/watch?v=IKmPci5VXz0",
+   "why": "Poetic but clear Mexican pop; preterite and present.",
+   "mexican": true,
+   "resourceId": "r13",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200,
+    "title": "Natalia Lafourcade - Hasta la Raíz",
+    "channel": "NLaFourcadeVEVO"
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-julieta-venegas-me-voy",
+   "level": "B1",
+   "type": "song",
+   "title": "Me Voy",
+   "creator": "Julieta Venegas",
+   "url": "https://www.youtube.com/watch?v=y8rBC6GCUjg",
+   "why": "Simple sentences about leaving; ir and reflexives.",
+   "mexican": true,
+   "resourceId": "r9",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200,
+    "title": "Julieta Venegas - Me Voy (Video Stereo)",
+    "channel": "julietavenegasVEVO"
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-los-angeles-azules-como-te-voy-a-olvidar-video-oficial",
+   "level": "B1",
+   "type": "song",
+   "title": "Cómo Te Voy a Olvidar (Video Oficial)",
+   "creator": "Los Ángeles Azules",
+   "url": "https://www.youtube.com/watch?v=nxXvOEPsE0s",
+   "why": "Mexican cumbia; ir a + infinitive.",
+   "mexican": true,
+   "resourceId": "r15",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200,
+    "title": "Los Ángeles Azules - Cómo Te Voy A Olvidar (Video Oficial)",
+    "channel": "LosAngelesAzulesVEVO"
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-mana-rayando-el-sol-video-oficial",
+   "level": "B1",
+   "type": "song",
+   "title": "Rayando el Sol (Video Oficial)",
+   "creator": "Maná",
+   "url": "https://www.youtube.com/watch?v=8lbsQyMhMT8",
+   "why": "Classic Mexican rock ballad with clear diction.",
+   "mexican": true,
+   "resourceId": "r8",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200,
+    "title": "Maná - Rayando El Sol (Video Oficial)",
+    "channel": "OficialMana"
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-vicente-fernandez-volver-volver-en-vivo",
+   "level": "B1",
+   "type": "song",
+   "title": "Volver, Volver (En Vivo)",
+   "creator": "Vicente Fernández",
+   "url": "https://www.youtube.com/watch?v=gZVKe_0n7tg",
+   "why": "Ranchera everyone in Mexico knows; sing along.",
+   "mexican": true,
+   "resourceId": "r12",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200,
+    "title": "Vicente Fernández - Volver, Volver (En Vivo)[Un Azteca en el Azteca]",
+    "channel": "vicentefernandezVEVO"
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-juanes-la-camisa-negra",
+   "level": "B1",
+   "type": "song",
+   "title": "La Camisa Negra",
+   "creator": "Juanes",
+   "url": "https://www.youtube.com/watch?v=kRt2sRyup6A",
+   "why": "Catchy Colombian pop; clear vowels.",
+   "mexican": false,
+   "resourceId": "r7",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200,
+    "title": "Juanes - La Camisa Negra",
+    "channel": "JuanesVEVO"
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-mercedes-sosa-gracias-a-la-vida",
+   "level": "B1",
+   "type": "song",
+   "title": "Gracias a la Vida",
+   "creator": "Mercedes Sosa",
+   "url": "https://www.youtube.com/watch?v=6LL6NsBvhlI",
+   "why": "Slow, clear folk song (Argentina); vocabulary of senses.",
+   "mexican": false,
+   "resourceId": "r20",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200,
+    "title": "Gracias A La Vida",
+    "channel": "Mercedes Sosa - Topic"
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-roberto-gomez-bolano-el-chavo-del-ocho",
+   "level": "B1",
+   "type": "show",
+   "title": "El Chavo del Ocho",
+   "creator": "Roberto Gómez Bolaños",
+   "url": "https://en.wikipedia.org/wiki/El_Chavo_del_Ocho",
+   "why": "Classic Mexican sitcom with simple, repetitive dialogue.",
+   "mexican": true,
+   "resourceId": "r83",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-pixar-coco-2017",
+   "level": "B1",
+   "type": "film",
+   "title": "Coco (2017)",
+   "creator": "Pixar",
+   "url": "https://en.wikipedia.org/wiki/Coco_(2017_film)",
+   "why": "Watch the Latin American Spanish dub; family vocabulary.",
+   "mexican": true,
+   "resourceId": "r82",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-eugenio-derbez-no-se-aceptan-devoluciones-instructions",
+   "level": "B1",
+   "type": "film",
+   "title": "No se aceptan devoluciones (Instructions Not Included)",
+   "creator": "Eugenio Derbez",
+   "url": "https://en.wikipedia.org/wiki/Instructions_Not_Included",
+   "why": "Mexican comedy with clear everyday dialogue.",
+   "mexican": true,
+   "resourceId": "r84",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-luisito-comunica-luisito-comunica",
+   "level": "B2",
+   "type": "youtube-channel",
+   "title": "Luisito Comunica",
+   "creator": "Luisito Comunica",
+   "url": "https://www.youtube.com/luisitocomunica",
+   "why": "Hugely popular Mexican travel vlogger; fast, natural speech.",
+   "mexican": true,
+   "resourceId": "r80",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-curiosamente-curiosamente",
+   "level": "B2",
+   "type": "youtube-channel",
+   "title": "CuriosaMente",
+   "creator": "CuriosaMente",
+   "url": "https://www.youtube.com/@CuriosaMente",
+   "why": "Mexican science explainers with clear narration.",
+   "mexican": true,
+   "resourceId": "r81",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-superholly-superholly",
+   "level": "B2",
+   "type": "youtube-channel",
+   "title": "superholly",
+   "creator": "superholly",
+   "url": "https://www.youtube.com/@Superholly",
+   "why": "Mexican-American creator; Mexican slang and culture.",
+   "mexican": true,
+   "resourceId": "r78",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-thelanguagebro-thelanguagebro",
+   "level": "B2",
+   "type": "youtube-channel",
+   "title": "TheLanguageBro",
+   "creator": "TheLanguageBro",
+   "url": "https://www.youtube.com/@TheLanguageBro",
+   "why": "Comprehensible input across levels.",
+   "mexican": false,
+   "resourceId": "r75",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-roberto-andrade-hect-no-hay-tos-real-mexican-spanish",
+   "level": "B2",
+   "type": "podcast",
+   "title": "No Hay Tos (Real Mexican Spanish)",
+   "creator": "Roberto Andrade & Héctor Libreros",
+   "url": "https://podcasts.apple.com/us/podcast/no-hay-tos-real-mexican-spanish/id1360162037",
+   "why": "Two Mexicans chatting at natural speed.",
+   "mexican": true,
+   "resourceId": "r35",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-notes-in-spanish-notes-in-spanish-advanced",
+   "level": "B2",
+   "type": "podcast",
+   "title": "Notes in Spanish Advanced",
+   "creator": "Notes in Spanish",
+   "url": "https://podcasts.apple.com/us/podcast/notes-in-spanish-advanced/id112983123",
+   "why": "Unscripted conversations (Spain).",
+   "mexican": false,
+   "resourceId": "r24",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-juan-gabriel-amor-eterno-en-el-palacio-de-bellas-arte",
+   "level": "B2",
+   "type": "song",
+   "title": "Amor Eterno (En el Palacio de Bellas Artes)",
+   "creator": "Juan Gabriel",
+   "url": "https://www.youtube.com/watch?v=RgKqxLAhRKE",
+   "why": "Iconic Mexican ballad; emotional vocabulary.",
+   "mexican": true,
+   "resourceId": "r17",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200,
+    "title": "Juan Gabriel - Amor Eterno (En el Palacio de Bellas Artes)",
+    "channel": "JuanGabrielVEVO"
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-gaz-alazraki-club-de-cuervos",
+   "level": "B2",
+   "type": "show",
+   "title": "Club de Cuervos",
+   "creator": "Gaz Alazraki",
+   "url": "https://en.wikipedia.org/wiki/Club_de_Cuervos",
+   "why": "Mexican comedy series about a soccer club; lots of slang.",
+   "mexican": true,
+   "resourceId": "r85",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-manolo-caro-la-casa-de-las-flores",
+   "level": "B2",
+   "type": "show",
+   "title": "La casa de las flores",
+   "creator": "Manolo Caro",
+   "url": "https://en.wikipedia.org/wiki/La_casa_de_las_flores",
+   "why": "Mexican dark-comedy series; upper-class Mexico City speech.",
+   "mexican": true,
+   "resourceId": "r86",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-gary-alazraki-nosotros-los-nobles",
+   "level": "B2",
+   "type": "film",
+   "title": "Nosotros los Nobles",
+   "creator": "Gary Alazraki",
+   "url": "https://en.wikipedia.org/wiki/Nosotros_los_Nobles",
+   "why": "Mexican comedy; contrasts social registers.",
+   "mexican": true,
+   "resourceId": "r88",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-npr-radio-ambulante--radio-ambulante",
+   "level": "C1",
+   "type": "podcast",
+   "title": "Radio Ambulante",
+   "creator": "NPR / Radio Ambulante Studios",
+   "url": "https://podcasts.apple.com/us/podcast/radio-ambulante/id527614348",
+   "why": "Long-form Latin American stories, many accents.",
+   "mexican": false,
+   "resourceId": "r38",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-radio-ambulante-stud-radio-ambulante-transcripts-and-lupa-app",
+   "level": "C1",
+   "type": "website",
+   "title": "Radio Ambulante (transcripts and Lupa app)",
+   "creator": "Radio Ambulante Studios",
+   "url": "https://radioambulante.org/",
+   "why": "Episode pages with full Spanish transcripts.",
+   "mexican": false,
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-radio-ambulante-stud-el-hilo",
+   "level": "C1",
+   "type": "podcast",
+   "title": "El hilo",
+   "creator": "Radio Ambulante Studios",
+   "url": "https://podcasts.apple.com/us/podcast/el-hilo/id1504713161",
+   "why": "Weekly Latin American news analysis.",
+   "mexican": false,
+   "resourceId": "r39",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-sonoro-leyendas-legendarias",
+   "level": "C1",
+   "type": "podcast",
+   "title": "Leyendas Legendarias",
+   "creator": "Sonoro",
+   "url": "https://podcasts.apple.com/us/podcast/leyendas-legendarias/id1454073357",
+   "why": "Mexican true-crime comedy; fast and very colloquial (contains crude language).",
+   "mexican": true,
+   "resourceId": "r40",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-dudas-media-se-regalan-dudas",
+   "level": "C1",
+   "type": "podcast",
+   "title": "Se Regalan Dudas",
+   "creator": "Dudas Media",
+   "url": "https://podcasts.apple.com/us/podcast/se-regalan-dudas/id1416903369",
+   "why": "Mexican hosts on life and relationships; natural speed.",
+   "mexican": true,
+   "resourceId": "r41",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-chavela-vargas-la-llorona",
+   "level": "C1",
+   "type": "song",
+   "title": "La Llorona",
+   "creator": "Chavela Vargas",
+   "url": "https://www.youtube.com/watch?v=5yxYh1DbaPA",
+   "why": "Traditional Mexican song; poetic, older language.",
+   "mexican": true,
+   "resourceId": "r19",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200,
+    "title": "La Llorona",
+    "channel": "Chavela Vargas - Topic"
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-alfonso-cuaron-roma-2018",
+   "level": "C1",
+   "type": "film",
+   "title": "Roma (2018)",
+   "creator": "Alfonso Cuarón",
+   "url": "https://en.wikipedia.org/wiki/Roma_(2018_film)",
+   "why": "Mexico City in the 1970s; natural dialogue with some Mixtec.",
+   "mexican": true,
+   "resourceId": "r87",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-milenio-milenio",
+   "level": "C1",
+   "type": "youtube-channel",
+   "title": "MILENIO",
+   "creator": "Milenio",
+   "url": "https://www.youtube.com/@Milenio",
+   "why": "Mexican TV news.",
+   "mexican": true,
+   "resourceId": "r62",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-bbc-bbc-news-mundo",
+   "level": "C1",
+   "type": "website",
+   "title": "BBC News Mundo",
+   "creator": "BBC",
+   "url": "https://www.bbc.com/mundo",
+   "why": "Neutral Latin American news writing and video.",
+   "mexican": false,
+   "resourceId": "r52",
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-coffee-break-languag-coffee-break-spanish-course-site",
+   "level": "C1",
+   "type": "website",
+   "title": "Coffee Break Spanish (course site)",
+   "creator": "Coffee Break Languages",
+   "url": "https://coffeebreaklanguages.com/coffeebreakspanish/",
+   "why": "Course home with lesson notes.",
+   "mexican": false,
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-ben-curtis-marina-di-notes-in-spanish-site",
+   "level": "A2",
+   "type": "website",
+   "title": "Notes in Spanish (site)",
+   "creator": "Ben Curtis & Marina Díez",
+   "url": "https://www.notesinspanish.com/",
+   "why": "Worksheets and transcripts for the podcast.",
+   "mexican": false,
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  },
+  {
+   "id": "lis-duolingo-duolingo-spanish-podcast-site",
+   "level": "B1",
+   "type": "website",
+   "title": "Duolingo Spanish Podcast (site)",
+   "creator": "Duolingo",
+   "url": "https://podcast.duolingo.com/spanish",
+   "why": "Episode pages with full transcripts.",
+   "mexican": false,
+   "verified": {
+    "checkedAt": "2026-12-10T01:36:28.449Z",
+    "status": 200
+   },
+   "label": "Added"
+  }
+ ],
+ "passages": [
+  {
+   "id": "lis-own-01",
+   "level": "A0",
+   "stage": 0,
+   "titleEs": "Hola, soy Simon",
+   "titleEn": "Hi, I am Simon",
+   "label": "Added",
+   "sentences": [
+    {
+     "id": "lis-own-01-s01",
+     "es": "Hola.",
+     "en": "Hello."
+    },
+    {
+     "id": "lis-own-01-s02",
+     "es": "Me llamo Simon.",
+     "en": "My name is Simon."
+    },
+    {
+     "id": "lis-own-01-s03",
+     "es": "Soy de Estados Unidos.",
+     "en": "I am from the United States."
+    },
+    {
+     "id": "lis-own-01-s04",
+     "es": "Hablo inglés.",
+     "en": "I speak English."
+    },
+    {
+     "id": "lis-own-01-s05",
+     "es": "Hablo un poco de español.",
+     "en": "I speak a little Spanish."
+    },
+    {
+     "id": "lis-own-01-s06",
+     "es": "Mucho gusto.",
+     "en": "Nice to meet you."
+    }
+   ]
+  },
+  {
+   "id": "lis-own-02",
+   "level": "A1",
+   "stage": 1,
+   "titleEs": "Mi casa",
+   "titleEn": "My house",
+   "label": "Added",
+   "sentences": [
+    {
+     "id": "lis-own-02-s01",
+     "es": "Vivo en una casa pequeña.",
+     "en": "I live in a small house."
+    },
+    {
+     "id": "lis-own-02-s02",
+     "es": "La casa tiene dos cuartos.",
+     "en": "The house has two rooms."
+    },
+    {
+     "id": "lis-own-02-s03",
+     "es": "La cocina es grande y bonita.",
+     "en": "The kitchen is big and pretty."
+    },
+    {
+     "id": "lis-own-02-s04",
+     "es": "Mi perro se llama Rocky.",
+     "en": "My dog is called Rocky."
+    },
+    {
+     "id": "lis-own-02-s05",
+     "es": "Él está en el jardín.",
+     "en": "He is in the garden."
+    },
+    {
+     "id": "lis-own-02-s06",
+     "es": "Me gusta mucho mi casa.",
+     "en": "I like my house a lot."
+    }
+   ]
+  },
+  {
+   "id": "lis-own-03",
+   "level": "A1",
+   "stage": 1,
+   "titleEs": "En el mercado",
+   "titleEn": "At the market",
+   "label": "Added",
+   "sentences": [
+    {
+     "id": "lis-own-03-s01",
+     "es": "Hoy es sábado.",
+     "en": "Today is Saturday."
+    },
+    {
+     "id": "lis-own-03-s02",
+     "es": "Voy al mercado con mi amiga.",
+     "en": "I go to the market with my friend."
+    },
+    {
+     "id": "lis-own-03-s03",
+     "es": "Compramos fruta y verduras.",
+     "en": "We buy fruit and vegetables."
+    },
+    {
+     "id": "lis-own-03-s04",
+     "es": "Las manzanas cuestan treinta pesos.",
+     "en": "The apples cost thirty pesos."
+    },
+    {
+     "id": "lis-own-03-s05",
+     "es": "La señora es muy amable.",
+     "en": "The lady is very kind."
+    },
+    {
+     "id": "lis-own-03-s06",
+     "es": "Después tomamos un café.",
+     "en": "Afterwards we have a coffee."
+    },
+    {
+     "id": "lis-own-03-s07",
+     "es": "Es un buen día.",
+     "en": "It is a good day."
+    }
+   ]
+  },
+  {
+   "id": "lis-own-04",
+   "level": "A2",
+   "stage": 2,
+   "titleEs": "Mi fin de semana",
+   "titleEn": "My weekend",
+   "label": "Added",
+   "sentences": [
+    {
+     "id": "lis-own-04-s01",
+     "es": "El sábado me levanté tarde.",
+     "en": "On Saturday I got up late."
+    },
+    {
+     "id": "lis-own-04-s02",
+     "es": "Desayuné huevos con frijoles.",
+     "en": "I had eggs with beans for breakfast."
+    },
+    {
+     "id": "lis-own-04-s03",
+     "es": "Por la tarde fui al parque con mi hermano.",
+     "en": "In the afternoon I went to the park with my brother."
+    },
+    {
+     "id": "lis-own-04-s04",
+     "es": "Jugamos fútbol dos horas.",
+     "en": "We played soccer for two hours."
+    },
+    {
+     "id": "lis-own-04-s05",
+     "es": "El domingo visité a mis abuelos.",
+     "en": "On Sunday I visited my grandparents."
+    },
+    {
+     "id": "lis-own-04-s06",
+     "es": "Mi abuela cocinó mole.",
+     "en": "My grandmother cooked mole."
+    },
+    {
+     "id": "lis-own-04-s07",
+     "es": "Me gustó mucho el fin de semana.",
+     "en": "I really liked the weekend."
+    }
+   ]
+  },
+  {
+   "id": "lis-own-05",
+   "level": "B1",
+   "stage": 3,
+   "titleEs": "Cuando era niño",
+   "titleEn": "When I was a child",
+   "label": "Added",
+   "sentences": [
+    {
+     "id": "lis-own-05-s01",
+     "es": "Cuando era niño, vivía en un pueblo cerca del mar.",
+     "en": "When I was a child, I lived in a town near the sea."
+    },
+    {
+     "id": "lis-own-05-s02",
+     "es": "Todos los días caminaba a la escuela con mis primos.",
+     "en": "Every day I walked to school with my cousins."
+    },
+    {
+     "id": "lis-own-05-s03",
+     "es": "Los fines de semana mi papá nos llevaba a la playa.",
+     "en": "On weekends my dad took us to the beach."
+    },
+    {
+     "id": "lis-own-05-s04",
+     "es": "Un día, mientras nadábamos, vimos un delfín.",
+     "en": "One day, while we were swimming, we saw a dolphin."
+    },
+    {
+     "id": "lis-own-05-s05",
+     "es": "Nunca había visto uno tan cerca.",
+     "en": "I had never seen one so close."
+    },
+    {
+     "id": "lis-own-05-s06",
+     "es": "Todavía recuerdo ese día con mucho cariño.",
+     "en": "I still remember that day very fondly."
+    }
+   ]
+  },
+  {
+   "id": "lis-own-06",
+   "level": "B1",
+   "stage": 4,
+   "titleEs": "Mis planes",
+   "titleEn": "My plans",
+   "label": "Added",
+   "sentences": [
+    {
+     "id": "lis-own-06-s01",
+     "es": "El próximo año viajaré a México.",
+     "en": "Next year I will travel to Mexico."
+    },
+    {
+     "id": "lis-own-06-s02",
+     "es": "Primero pasaré una semana en la Ciudad de México.",
+     "en": "First I will spend a week in Mexico City."
+    },
+    {
+     "id": "lis-own-06-s03",
+     "es": "Después iré a Oaxaca para probar la comida.",
+     "en": "Then I will go to Oaxaca to try the food."
+    },
+    {
+     "id": "lis-own-06-s04",
+     "es": "Me gustaría tomar clases de cocina.",
+     "en": "I would like to take cooking classes."
+    },
+    {
+     "id": "lis-own-06-s05",
+     "es": "Si tengo tiempo, visitaré las playas de Yucatán.",
+     "en": "If I have time, I will visit the beaches of Yucatán."
+    },
+    {
+     "id": "lis-own-06-s06",
+     "es": "Para entonces, espero hablar español con confianza.",
+     "en": "By then, I hope to speak Spanish with confidence."
+    }
+   ]
+  }
+ ]
+}

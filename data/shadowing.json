@@ -1,0 +1,469 @@
+{
+ "version": 1,
+ "label": "Added",
+ "description": "Repeat-after-me sets: about 8 short sentences per stage (0-5 and m). focus = the pronunciation point to imitate.",
+ "focusTypes": [
+  "vowels",
+  "r",
+  "rr",
+  "linking",
+  "stress",
+  "intonation",
+  "jota",
+  "ll-y",
+  "d",
+  "b-v",
+  "rhythm",
+  "ñ"
+ ],
+ "items": [
+  {
+   "id": "shd-0-01",
+   "stage": 0,
+   "es": "Hola, ¿cómo estás?",
+   "en": "Hi, how are you?",
+   "focus": "intonation",
+   "label": "Added"
+  },
+  {
+   "id": "shd-0-02",
+   "stage": 0,
+   "es": "Me llamo Simon.",
+   "en": "My name is Simon.",
+   "focus": "vowels",
+   "label": "Added"
+  },
+  {
+   "id": "shd-0-03",
+   "stage": 0,
+   "es": "Mucho gusto.",
+   "en": "Nice to meet you.",
+   "focus": "vowels",
+   "label": "Added"
+  },
+  {
+   "id": "shd-0-04",
+   "stage": 0,
+   "es": "Buenos días, señora.",
+   "en": "Good morning, ma’am.",
+   "focus": "ñ",
+   "label": "Added"
+  },
+  {
+   "id": "shd-0-05",
+   "stage": 0,
+   "es": "Perro, carro, arroz.",
+   "en": "Dog, car, rice.",
+   "focus": "rr",
+   "label": "Added"
+  },
+  {
+   "id": "shd-0-06",
+   "stage": 0,
+   "es": "Pero, caro, para.",
+   "en": "But, expensive, for.",
+   "focus": "r",
+   "label": "Added"
+  },
+  {
+   "id": "shd-0-07",
+   "stage": 0,
+   "es": "Hasta mañana.",
+   "en": "See you tomorrow.",
+   "focus": "linking",
+   "label": "Added"
+  },
+  {
+   "id": "shd-0-08",
+   "stage": 0,
+   "es": "¿De dónde eres?",
+   "en": "Where are you from?",
+   "focus": "intonation",
+   "label": "Added"
+  },
+  {
+   "id": "shd-1-01",
+   "stage": 1,
+   "es": "Mi casa es tu casa.",
+   "en": "My house is your house.",
+   "focus": "linking",
+   "label": "Added"
+  },
+  {
+   "id": "shd-1-02",
+   "stage": 1,
+   "es": "La mesa está en la cocina.",
+   "en": "The table is in the kitchen.",
+   "focus": "vowels",
+   "label": "Added"
+  },
+  {
+   "id": "shd-1-03",
+   "stage": 1,
+   "es": "Estoy muy cansado.",
+   "en": "I am very tired.",
+   "focus": "stress",
+   "label": "Added"
+  },
+  {
+   "id": "shd-1-04",
+   "stage": 1,
+   "es": "Tengo una hermana y un hermano.",
+   "en": "I have a sister and a brother.",
+   "focus": "linking",
+   "label": "Added"
+  },
+  {
+   "id": "shd-1-05",
+   "stage": 1,
+   "es": "El agua está fría.",
+   "en": "The water is cold.",
+   "focus": "stress",
+   "label": "Added"
+  },
+  {
+   "id": "shd-1-06",
+   "stage": 1,
+   "es": "Vivo en la ciudad.",
+   "en": "I live in the city.",
+   "focus": "d",
+   "label": "Added"
+  },
+  {
+   "id": "shd-1-07",
+   "stage": 1,
+   "es": "Bebo vino, no cerveza.",
+   "en": "I drink wine, not beer.",
+   "focus": "b-v",
+   "label": "Added"
+  },
+  {
+   "id": "shd-1-08",
+   "stage": 1,
+   "es": "¿Puedes ayudarme?",
+   "en": "Can you help me?",
+   "focus": "intonation",
+   "label": "Added"
+  },
+  {
+   "id": "shd-2-01",
+   "stage": 2,
+   "es": "Me gusta mucho la música.",
+   "en": "I really like music.",
+   "focus": "stress",
+   "label": "Added"
+  },
+  {
+   "id": "shd-2-02",
+   "stage": 2,
+   "es": "Ayer comí con mis amigos.",
+   "en": "Yesterday I ate with my friends.",
+   "focus": "stress",
+   "label": "Added"
+  },
+  {
+   "id": "shd-2-03",
+   "stage": 2,
+   "es": "Hablé, hablo, hablaré.",
+   "en": "I spoke, I speak, I will speak.",
+   "focus": "stress",
+   "label": "Added"
+  },
+  {
+   "id": "shd-2-04",
+   "stage": 2,
+   "es": "Me levanto a las siete.",
+   "en": "I get up at seven.",
+   "focus": "linking",
+   "label": "Added"
+  },
+  {
+   "id": "shd-2-05",
+   "stage": 2,
+   "es": "Lo conozco desde hace años.",
+   "en": "I have known him for years.",
+   "focus": "rhythm",
+   "label": "Added"
+  },
+  {
+   "id": "shd-2-06",
+   "stage": 2,
+   "es": "Juan juega en el jardín.",
+   "en": "Juan plays in the garden.",
+   "focus": "jota",
+   "label": "Added"
+  },
+  {
+   "id": "shd-2-07",
+   "stage": 2,
+   "es": "Yo llamo a mi hermana.",
+   "en": "I call my sister.",
+   "focus": "ll-y",
+   "label": "Added"
+  },
+  {
+   "id": "shd-2-08",
+   "stage": 2,
+   "es": "¿Se lo diste a ella?",
+   "en": "Did you give it to her?",
+   "focus": "intonation",
+   "label": "Added"
+  },
+  {
+   "id": "shd-3-01",
+   "stage": 3,
+   "es": "Cuando era niño, jugaba en la calle.",
+   "en": "When I was a child, I played in the street.",
+   "focus": "rhythm",
+   "label": "Added"
+  },
+  {
+   "id": "shd-3-02",
+   "stage": 3,
+   "es": "El ferrocarril corre rápido.",
+   "en": "The railroad runs fast.",
+   "focus": "rr",
+   "label": "Added"
+  },
+  {
+   "id": "shd-3-03",
+   "stage": 3,
+   "es": "Lo hice por ti, para ti.",
+   "en": "I did it because of you, for you.",
+   "focus": "linking",
+   "label": "Added"
+  },
+  {
+   "id": "shd-3-04",
+   "stage": 3,
+   "es": "Es la mejor ciudad del mundo.",
+   "en": "It is the best city in the world.",
+   "focus": "d",
+   "label": "Added"
+  },
+  {
+   "id": "shd-3-05",
+   "stage": 3,
+   "es": "No hay nadie en la oficina.",
+   "en": "There is no one in the office.",
+   "focus": "linking",
+   "label": "Added"
+  },
+  {
+   "id": "shd-3-06",
+   "stage": 3,
+   "es": "¡Cierra la puerta, por favor!",
+   "en": "Close the door, please!",
+   "focus": "intonation",
+   "label": "Added"
+  },
+  {
+   "id": "shd-3-07",
+   "stage": 3,
+   "es": "He vivido aquí tres años.",
+   "en": "I have lived here three years.",
+   "focus": "b-v",
+   "label": "Added"
+  },
+  {
+   "id": "shd-3-08",
+   "stage": 3,
+   "es": "Ya había salido cuando llegaste.",
+   "en": "I had already left when you arrived.",
+   "focus": "rhythm",
+   "label": "Added"
+  },
+  {
+   "id": "shd-4-01",
+   "stage": 4,
+   "es": "Mañana iremos a la playa.",
+   "en": "Tomorrow we will go to the beach.",
+   "focus": "stress",
+   "label": "Added"
+  },
+  {
+   "id": "shd-4-02",
+   "stage": 4,
+   "es": "Me encantaría ir contigo.",
+   "en": "I would love to go with you.",
+   "focus": "rr",
+   "label": "Added"
+  },
+  {
+   "id": "shd-4-03",
+   "stage": 4,
+   "es": "¿Qué harías en mi lugar?",
+   "en": "What would you do in my place?",
+   "focus": "intonation",
+   "label": "Added"
+  },
+  {
+   "id": "shd-4-04",
+   "stage": 4,
+   "es": "Lo que necesito es descansar.",
+   "en": "What I need is to rest.",
+   "focus": "linking",
+   "label": "Added"
+  },
+  {
+   "id": "shd-4-05",
+   "stage": 4,
+   "es": "Para entonces habré terminado.",
+   "en": "By then I will have finished.",
+   "focus": "stress",
+   "label": "Added"
+  },
+  {
+   "id": "shd-4-06",
+   "stage": 4,
+   "es": "Según las noticias, va a llover.",
+   "en": "According to the news, it is going to rain.",
+   "focus": "rhythm",
+   "label": "Added"
+  },
+  {
+   "id": "shd-4-07",
+   "stage": 4,
+   "es": "Podríamos vernos el sábado.",
+   "en": "We could see each other on Saturday.",
+   "focus": "b-v",
+   "label": "Added"
+  },
+  {
+   "id": "shd-4-08",
+   "stage": 4,
+   "es": "Aunque estaba cansado, siguió trabajando.",
+   "en": "Although he was tired, he kept working.",
+   "focus": "linking",
+   "label": "Added"
+  },
+  {
+   "id": "shd-5-01",
+   "stage": 5,
+   "es": "Espero que tengas un buen viaje.",
+   "en": "I hope you have a good trip.",
+   "focus": "linking",
+   "label": "Added"
+  },
+  {
+   "id": "shd-5-02",
+   "stage": 5,
+   "es": "Si tuviera tiempo, aprendería a bailar.",
+   "en": "If I had time, I would learn to dance.",
+   "focus": "rhythm",
+   "label": "Added"
+  },
+  {
+   "id": "shd-5-03",
+   "stage": 5,
+   "es": "Es importante que lleguemos temprano.",
+   "en": "It is important that we arrive early.",
+   "focus": "stress",
+   "label": "Added"
+  },
+  {
+   "id": "shd-5-04",
+   "stage": 5,
+   "es": "Ojalá que no llueva mañana.",
+   "en": "I hope it does not rain tomorrow.",
+   "focus": "ll-y",
+   "label": "Added"
+  },
+  {
+   "id": "shd-5-05",
+   "stage": 5,
+   "es": "No creo que sea tan difícil.",
+   "en": "I do not think it is that difficult.",
+   "focus": "intonation",
+   "label": "Added"
+  },
+  {
+   "id": "shd-5-06",
+   "stage": 5,
+   "es": "Me alegro de que hayas venido.",
+   "en": "I am glad you came.",
+   "focus": "linking",
+   "label": "Added"
+  },
+  {
+   "id": "shd-5-07",
+   "stage": 5,
+   "es": "En mi opinión, deberíamos esperar.",
+   "en": "In my opinion, we should wait.",
+   "focus": "rhythm",
+   "label": "Added"
+  },
+  {
+   "id": "shd-5-08",
+   "stage": 5,
+   "es": "Erre con erre, cigarro; erre con erre, barril.",
+   "en": "R with R, cigar; R with R, barrel (tongue twister).",
+   "focus": "rr",
+   "label": "Added"
+  },
+  {
+   "id": "shd-m-01",
+   "stage": "m",
+   "es": "¿Mande? No le escuché.",
+   "en": "Pardon? I did not hear you.",
+   "focus": "intonation",
+   "label": "Added"
+  },
+  {
+   "id": "shd-m-02",
+   "stage": "m",
+   "es": "Ahorita vengo, un momentito.",
+   "en": "I will be right back, just a moment.",
+   "focus": "rhythm",
+   "label": "Added"
+  },
+  {
+   "id": "shd-m-03",
+   "stage": "m",
+   "es": "¡Órale, qué padre!",
+   "en": "Wow, how cool!",
+   "focus": "intonation",
+   "label": "Added"
+  },
+  {
+   "id": "shd-m-04",
+   "stage": "m",
+   "es": "¿Qué onda? ¿Cómo andas?",
+   "en": "What is up? How are you doing?",
+   "focus": "intonation",
+   "label": "Added"
+  },
+  {
+   "id": "shd-m-05",
+   "stage": "m",
+   "es": "Está bien rico el elote.",
+   "en": "The corn is really tasty.",
+   "focus": "rr",
+   "label": "Added"
+  },
+  {
+   "id": "shd-m-06",
+   "stage": "m",
+   "es": "Voy a tomar el camión.",
+   "en": "I am going to take the bus.",
+   "focus": "linking",
+   "label": "Added"
+  },
+  {
+   "id": "shd-m-07",
+   "stage": "m",
+   "es": "Me regala un cafecito, por favor.",
+   "en": "Could I have a little coffee, please.",
+   "focus": "stress",
+   "label": "Added"
+  },
+  {
+   "id": "shd-m-08",
+   "stage": "m",
+   "es": "Ya mero llegamos a Xochimilco.",
+   "en": "We are almost at Xochimilco.",
+   "focus": "jota",
+   "label": "Added"
+  }
+ ]
+}

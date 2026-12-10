@@ -33,3 +33,33 @@ All files are `label: "Added"` (top level and per item), keyed to unit ids in `d
 | `data/stories.json` | `stories[]` | `{id, titleEs, titleEn, level (A0-B1), stage, paragraphs[{id, es, en}], questions[{id, questionEs, questionEn, answerEs, answerEn}]}` with 5 questions each. |
 
 Audio: `tools/content-texts.mjs` lists every spoken string (drill `answerEs`, cloze `sentenceFullEs`, phrasebook `es`, dialogue `es`, roleplay opening and target phrases, think-it-out `answerEs`, story paragraphs, questions and answers). `tools/audio-manifest.mjs` includes them. Choice-only words and `accepted` variants are not separately recorded. Rebuild with `node tools/build-content.mjs && node tools/audio-manifest.mjs && node tools/gen-audio.mjs && node tools/build-audio-json.mjs`.
+
+## Batch 2: 10 more features (approved by Simon 2026-12-09)
+
+These are data and spec docs only. The UI bot builds the screens in the Convex app.
+
+How the files are built and checked:
+- `node tools/build-content.mjs` generates every file below from `tools/content/*.mjs` and validates unit ids, ids, English for every Spanish line, and characters that are safe for `speakable()`.
+- External links are re-checked with `node tools/verify-links.mjs` (writes `tools/content/link-check.json`). The build drops any dead link.
+- Everything is labelled `"Added"` and has `version: 1`.
+- Spoken strings are registered in `tools/content-texts.mjs` and have Dalia and Jorge clips in `data/audio.json` (look up with `speakable(text)`).
+
+| # | Feature | File(s) | Schema (top-level key → item) | UI notes |
+|---|---|---|---|---|
+| 1 | Listening library | `data/listening.json` | `external[] {id, level A0-C1, type (youtube-channel, youtube-video, podcast, song, show, film, website), title, creator, url, why, mexican, resourceId?, verified {checkedAt, status, title?, channel?}}`; `passages[] {id, level, stage, titleEs, titleEn, sentences[{id, es, en}]}` | Filter by level, type and Mexican. `resourceId` links to the overlapping `data/resources.json` entry. YouTube items can be embedded by video id. Passages play sentence by sentence, with a transcript toggle. |
+| 2 | Shadowing | `data/shadowing.json` | `items[] {id, stage (0-5 or "m"), es, en, focus}` plus `focusTypes[]` | Play, then pause for repeat (about 1.5× clip length), then optional record-and-compare. Show the focus tip (rr, linking, stress…). |
+| 3 | Dictation | `data/dictation.json` | `items[] {id, stage, order, es, en, accepted[]}` plus `matching {caseInsensitive, ignoreAccents, ignorePunctuation, collapseWhitespace}` | Play with replay and slow-replay, then type. Grade after normalizing. Accents are optional for grading, but show the missed accent as a hint. Wrong answers are logged to the mistake notebook. |
+| 4a | Dictionary | `data/dictionary.json` | `entries[] {id, word, pos, en, gender?, example {es, en}, freqRank, stage, src?}`, `posLegend` | About 900 high-frequency words. `src` links to the course vocab id. Audio exists for `word` and `example.es`. This is the backbone of tap-to-translate (feature 9). |
+| 4b | Conjugations | `data/conjugations.json` | `persons[5]`, `verbs[] {id, infinitive, en, rank, regular, dictId?, indicative {present, preterite, imperfect, future, conditional}[5], subjunctive {present}[5], imperative {tú, usted, nosotros, ustedes, "no tú"} or null, gerund, participle}` | Latin American persons only (yo, tú, él/ella/usted, nosotros, ellos/ellas/ustedes; no vosotros). No audio for the tables. |
+| 5 | Grammar reference | `data/grammar.json` | `topics[] {id, title, level, summaryEn, rules[], examples[{es, en}], commonMistakes[], relatedUnits[]}` | Search over title, summary and rules. Link both ways with course units. Examples have audio. |
+| 6a | Placement test | `data/placement.json` | `items[] {id, level, skill, difficulty 1-5, promptEs (one ___), hint?, answer, choices[4], answerIndex, sentenceFullEs, translationEn, unit}`, `adaptive {start, rule, passThreshold, maxItems}`, `bands[] {passed, label, cefr, startStage, startUnit, note}` | Offer it at onboarding and later from Settings. For `skill: "listening"` items, play `sentenceFullEs` with the blank masked in the text. The result sets the suggested start unit, and Simon can override it. |
+| 6b | Can-do checklists | `data/can-do.json` | `levels[] {level A1-C1, items[] {id, en, units[]}}` | Simon ticks items. A level is reached at 8 of 10. Units link to the lessons. |
+| 7 | Mistake notebook | `docs/mistake-notebook.md` | `Mistake {itemId, source, expected, given, errorType, errorTypes[], timestamp, …}` | Taxonomy: gender, agreement, ser/estar, por/para, accent, conjugation, word order, vocab. Includes detector heuristics and a priority formula. |
+| 8 | Habits | `docs/habits.md` | Convex `settings`, `days`, `streak` | Time-based goals of 5, 10, 15 or 20 minutes. Freeze and repair rules. No hearts, paywalls or leaderboards. |
+| 9 | Bring your own | `docs/bring-your-own.md` and `tools/byo-parse.mjs` (+ `.test.mjs`) | `parse(text) → {format, sentences[{id, es, start?, end?, tokens[]}], cards[], cloze[]}` | Paste lyrics, .srt, .vtt or plain text. Sentence split, tap-to-translate through dictionary and conjugations, auto cards and cloze. |
+| 10 | Mexican module | `data/mexican.json` | `slang[] {id, es, en, register (neutral, casual, very casual, vulgar), vulgar, example {es, en}, note?}`, `differences[] {id, topic, mexico, other, en, note?}`, `culture[] {id, titleEn, textEn}`, `media[] {id, level, type, title, creator, url, why, listeningId?}` | Hide `vulgar: true` entries behind a "Show crude slang" toggle, off by default, with a warning badge. Media links are all verified, and most point back to listening items. |
+
+Notes for the UI bot:
+- Levels are CEFR strings (`A0`…`C1`). Course stages stay `0`–`5` plus `"m"` (Mexican track).
+- Do not edit the JSON by hand. Change `tools/content/*` and rebuild.
+- `data/resources.json` is unchanged. `listening.json` reuses it through `resourceId`.

@@ -1,0 +1,825 @@
+{
+ "version": 1,
+ "label": "Added",
+ "description": "Placement test: 40 multiple-choice items tagged by CEFR level and difficulty, plus scoring bands mapping to a start unit.",
+ "adaptive": {
+  "start": "A1",
+  "rule": "Serve items of the current level in difficulty order. After 2 correct in a row move up one level; after 2 wrong in a row move down. Stop after 20 items or when the same level is visited 3 times. A level is passed when at least 6 of its 8 items (or 75% of those served) are correct and every lower level is passed.",
+  "passThreshold": 0.75,
+  "maxItems": 20
+ },
+ "linearFallback": "Without adaptivity, serve all 40 in level order and apply the same pass rule per level.",
+ "bands": [
+  {
+   "passed": null,
+   "label": "True beginner",
+   "cefr": "A0",
+   "startStage": 0,
+   "startUnit": "0-1",
+   "note": "Start at the beginning; Stage 0 goes quickly if some words are familiar."
+  },
+  {
+   "passed": "A1",
+   "label": "Beginner",
+   "cefr": "A1",
+   "startStage": 2,
+   "startUnit": "2-1",
+   "note": "Skim Stage 1 review cards first."
+  },
+  {
+   "passed": "A2",
+   "label": "Elementary",
+   "cefr": "A2",
+   "startStage": 3,
+   "startUnit": "3-1",
+   "note": "Review the preterite (2-5) if any A2 past-tense item was wrong."
+  },
+  {
+   "passed": "B1",
+   "label": "Intermediate",
+   "cefr": "B1",
+   "startStage": 4,
+   "startUnit": "4-1",
+   "note": "Add Mexican track units m-1 to m-3 alongside."
+  },
+  {
+   "passed": "B2",
+   "label": "Upper intermediate",
+   "cefr": "B2",
+   "startStage": 5,
+   "startUnit": "5-3",
+   "note": "Focus on si clauses and perfect subjunctives, plus real media."
+  },
+  {
+   "passed": "C1",
+   "label": "Advanced",
+   "cefr": "C1",
+   "startStage": 5,
+   "startUnit": "5-5",
+   "note": "Fluency work and the Mexican track; use the listening library at B2 to C1."
+  }
+ ],
+ "items": [
+  {
+   "id": "pl-01",
+   "level": "A1",
+   "skill": "vocab",
+   "difficulty": 1,
+   "promptEs": "Buenos ___.",
+   "hint": "morning greeting",
+   "answer": "días",
+   "choices": [
+    "noches",
+    "tardes",
+    "días",
+    "gracias"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Buenos días.",
+   "translationEn": "Good morning.",
+   "unit": "0-2",
+   "label": "Added"
+  },
+  {
+   "id": "pl-02",
+   "level": "A1",
+   "skill": "grammar",
+   "difficulty": 1,
+   "promptEs": "Yo ___ de Estados Unidos.",
+   "answer": "soy",
+   "choices": [
+    "soy",
+    "eres",
+    "es",
+    "estoy"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Yo soy de Estados Unidos.",
+   "translationEn": "I am from the United States.",
+   "unit": "1-2",
+   "label": "Added"
+  },
+  {
+   "id": "pl-03",
+   "level": "A1",
+   "skill": "grammar",
+   "difficulty": 1,
+   "promptEs": "___ casa es grande.",
+   "answer": "La",
+   "choices": [
+    "Un",
+    "La",
+    "Los",
+    "El"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "La casa es grande.",
+   "translationEn": "The house is big.",
+   "unit": "1-1",
+   "label": "Added"
+  },
+  {
+   "id": "pl-04",
+   "level": "A1",
+   "skill": "grammar",
+   "difficulty": 2,
+   "promptEs": "Nosotros ___ en Texas.",
+   "answer": "vivimos",
+   "choices": [
+    "vives",
+    "vivo",
+    "vivimos",
+    "viven"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Nosotros vivimos en Texas.",
+   "translationEn": "We live in Texas.",
+   "unit": "1-3",
+   "label": "Added"
+  },
+  {
+   "id": "pl-05",
+   "level": "A1",
+   "skill": "grammar",
+   "difficulty": 2,
+   "promptEs": "El banco ___ cerca.",
+   "answer": "está",
+   "choices": [
+    "hay",
+    "es",
+    "está",
+    "son"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "El banco está cerca.",
+   "translationEn": "The bank is nearby.",
+   "unit": "1-4",
+   "label": "Added"
+  },
+  {
+   "id": "pl-06",
+   "level": "A1",
+   "skill": "vocab",
+   "difficulty": 2,
+   "promptEs": "Tengo ___: quiero comer.",
+   "answer": "hambre",
+   "choices": [
+    "sueño",
+    "frío",
+    "hambre",
+    "sed"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Tengo hambre: quiero comer.",
+   "translationEn": "I am hungry: I want to eat.",
+   "unit": "1-6",
+   "label": "Added"
+  },
+  {
+   "id": "pl-07",
+   "level": "A1",
+   "skill": "grammar",
+   "difficulty": 2,
+   "promptEs": "Mis hermanas son ___.",
+   "answer": "altas",
+   "choices": [
+    "alto",
+    "altos",
+    "alta",
+    "altas"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Mis hermanas son altas.",
+   "translationEn": "My sisters are tall.",
+   "unit": "1-5",
+   "label": "Added"
+  },
+  {
+   "id": "pl-08",
+   "level": "A1",
+   "skill": "listening",
+   "difficulty": 2,
+   "promptEs": "¿Cuánto ___ el café?",
+   "answer": "cuesta",
+   "choices": [
+    "cuesto",
+    "cuesta",
+    "costar",
+    "cuestan"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "¿Cuánto cuesta el café?",
+   "translationEn": "How much does the coffee cost?",
+   "unit": "1-6",
+   "label": "Added"
+  },
+  {
+   "id": "pl-09",
+   "level": "A2",
+   "skill": "grammar",
+   "difficulty": 2,
+   "promptEs": "Me ___ los tacos.",
+   "answer": "gustan",
+   "choices": [
+    "gusto",
+    "gusta",
+    "gustan",
+    "gustas"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Me gustan los tacos.",
+   "translationEn": "I like tacos.",
+   "unit": "2-2",
+   "label": "Added"
+  },
+  {
+   "id": "pl-10",
+   "level": "A2",
+   "skill": "grammar",
+   "difficulty": 2,
+   "promptEs": "Ayer ___ al cine con Ana.",
+   "answer": "fui",
+   "choices": [
+    "voy",
+    "vamos",
+    "iré",
+    "fui"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Ayer fui al cine con Ana.",
+   "translationEn": "Yesterday I went to the movies with Ana.",
+   "unit": "2-5",
+   "label": "Added"
+  },
+  {
+   "id": "pl-11",
+   "level": "A2",
+   "skill": "grammar",
+   "difficulty": 3,
+   "promptEs": "¿El libro? Ya ___ tengo.",
+   "answer": "lo",
+   "choices": [
+    "me",
+    "lo",
+    "la",
+    "le"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "¿El libro? Ya lo tengo.",
+   "translationEn": "The book? I already have it.",
+   "unit": "2-1",
+   "label": "Added"
+  },
+  {
+   "id": "pl-12",
+   "level": "A2",
+   "skill": "grammar",
+   "difficulty": 3,
+   "promptEs": "No ___ dónde está el hotel.",
+   "answer": "sé",
+   "choices": [
+    "sé",
+    "conoce",
+    "conozco",
+    "sabe"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "No sé dónde está el hotel.",
+   "translationEn": "I do not know where the hotel is.",
+   "unit": "2-4",
+   "label": "Added"
+  },
+  {
+   "id": "pl-13",
+   "level": "A2",
+   "skill": "grammar",
+   "difficulty": 2,
+   "promptEs": "Todos los días me ___ a las siete.",
+   "answer": "levanto",
+   "choices": [
+    "levanta",
+    "levantar",
+    "levantas",
+    "levanto"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Todos los días me levanto a las siete.",
+   "translationEn": "Every day I get up at seven.",
+   "unit": "2-6",
+   "label": "Added"
+  },
+  {
+   "id": "pl-14",
+   "level": "A2",
+   "skill": "grammar",
+   "difficulty": 2,
+   "promptEs": "¿Puedes ___ la ventana?",
+   "answer": "cerrar",
+   "choices": [
+    "cierra",
+    "cerrando",
+    "cierras",
+    "cerrar"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "¿Puedes cerrar la ventana?",
+   "translationEn": "Can you close the window?",
+   "unit": "2-3",
+   "label": "Added"
+  },
+  {
+   "id": "pl-15",
+   "level": "A2",
+   "skill": "vocab",
+   "difficulty": 3,
+   "promptEs": "Yo ___ la cuenta al mesero.",
+   "answer": "pido",
+   "choices": [
+    "pido",
+    "pregunto",
+    "pida",
+    "pide"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "Yo pido la cuenta al mesero.",
+   "translationEn": "I ask the waiter for the check.",
+   "unit": "2-3",
+   "label": "Added"
+  },
+  {
+   "id": "pl-16",
+   "level": "A2",
+   "skill": "reading",
+   "difficulty": 3,
+   "promptEs": "Anoche ___ muy tarde y hoy estoy cansado.",
+   "answer": "me acosté",
+   "choices": [
+    "acostarme",
+    "me acuesto",
+    "me acosté",
+    "me acostaré"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Anoche me acosté muy tarde y hoy estoy cansado.",
+   "translationEn": "Last night I went to bed very late and today I am tired.",
+   "unit": "2-6",
+   "label": "Added"
+  },
+  {
+   "id": "pl-17",
+   "level": "B1",
+   "skill": "grammar",
+   "difficulty": 3,
+   "promptEs": "Cuando era niño, ___ al parque todos los días.",
+   "answer": "iba",
+   "choices": [
+    "vaya",
+    "voy",
+    "iba",
+    "iré"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Cuando era niño, iba al parque todos los días.",
+   "translationEn": "When I was a child, I went to the park every day.",
+   "unit": "3-1",
+   "label": "Added"
+  },
+  {
+   "id": "pl-18",
+   "level": "B1",
+   "skill": "grammar",
+   "difficulty": 3,
+   "promptEs": "Dormía cuando ___ el teléfono.",
+   "answer": "sonó",
+   "choices": [
+    "sonaba",
+    "sonó",
+    "suena",
+    "sonará"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Dormía cuando sonó el teléfono.",
+   "translationEn": "I was sleeping when the phone rang.",
+   "unit": "3-1",
+   "label": "Added"
+  },
+  {
+   "id": "pl-19",
+   "level": "B1",
+   "skill": "grammar",
+   "difficulty": 3,
+   "promptEs": "Este regalo es ___ ti.",
+   "answer": "para",
+   "choices": [
+    "por",
+    "a",
+    "para",
+    "de"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Este regalo es para ti.",
+   "translationEn": "This gift is for you.",
+   "unit": "3-2",
+   "label": "Added"
+  },
+  {
+   "id": "pl-20",
+   "level": "B1",
+   "skill": "grammar",
+   "difficulty": 3,
+   "promptEs": "Gracias ___ tu ayuda.",
+   "answer": "por",
+   "choices": [
+    "con",
+    "por",
+    "para",
+    "de"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Gracias por tu ayuda.",
+   "translationEn": "Thanks for your help.",
+   "unit": "3-2",
+   "label": "Added"
+  },
+  {
+   "id": "pl-21",
+   "level": "B1",
+   "skill": "grammar",
+   "difficulty": 3,
+   "promptEs": "No hay ___ en la oficina.",
+   "answer": "nadie",
+   "choices": [
+    "nadie",
+    "alguien",
+    "ninguno",
+    "alguno"
+   ],
+   "answerIndex": 0,
+   "sentenceFullEs": "No hay nadie en la oficina.",
+   "translationEn": "There is nobody in the office.",
+   "unit": "3-4",
+   "label": "Added"
+  },
+  {
+   "id": "pl-22",
+   "level": "B1",
+   "skill": "grammar",
+   "difficulty": 3,
+   "promptEs": "Nunca he ___ la nieve.",
+   "answer": "visto",
+   "choices": [
+    "ver",
+    "vista",
+    "visto",
+    "veído"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Nunca he visto la nieve.",
+   "translationEn": "I have never seen snow.",
+   "unit": "3-6",
+   "label": "Added"
+  },
+  {
+   "id": "pl-23",
+   "level": "B1",
+   "skill": "grammar",
+   "difficulty": 4,
+   "promptEs": "Por favor, no ___ tan rápido.",
+   "answer": "hables",
+   "choices": [
+    "hablar",
+    "hablas",
+    "habla",
+    "hables"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Por favor, no hables tan rápido.",
+   "translationEn": "Please do not speak so fast.",
+   "unit": "3-5",
+   "label": "Added"
+  },
+  {
+   "id": "pl-24",
+   "level": "B1",
+   "skill": "reading",
+   "difficulty": 3,
+   "promptEs": "Es el ___ restaurante de la ciudad.",
+   "answer": "mejor",
+   "choices": [
+    "buen",
+    "mejor",
+    "más bueno",
+    "bueno"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Es el mejor restaurante de la ciudad.",
+   "translationEn": "It is the best restaurant in the city.",
+   "unit": "3-3",
+   "label": "Added"
+  },
+  {
+   "id": "pl-25",
+   "level": "B2",
+   "skill": "grammar",
+   "difficulty": 3,
+   "promptEs": "El año que viene ___ a México.",
+   "answer": "viajaré",
+   "choices": [
+    "viajé",
+    "viajaba",
+    "viaje",
+    "viajaré"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "El año que viene viajaré a México.",
+   "translationEn": "Next year I will travel to Mexico.",
+   "unit": "4-1",
+   "label": "Added"
+  },
+  {
+   "id": "pl-26",
+   "level": "B2",
+   "skill": "grammar",
+   "difficulty": 3,
+   "promptEs": "¿___ ayudarme, por favor?",
+   "answer": "Podría",
+   "choices": [
+    "Puedo a",
+    "Poder",
+    "Pude",
+    "Podría"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "¿Podría ayudarme, por favor?",
+   "translationEn": "Could you help me, please?",
+   "unit": "4-2",
+   "label": "Added"
+  },
+  {
+   "id": "pl-27",
+   "level": "B2",
+   "skill": "grammar",
+   "difficulty": 4,
+   "promptEs": "___ necesito es descansar.",
+   "answer": "Lo que",
+   "choices": [
+    "El que",
+    "Que",
+    "Lo que",
+    "Qué"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Lo que necesito es descansar.",
+   "translationEn": "What I need is to rest.",
+   "unit": "4-3",
+   "label": "Added"
+  },
+  {
+   "id": "pl-28",
+   "level": "B2",
+   "skill": "grammar",
+   "difficulty": 4,
+   "promptEs": "Quiero que tú ___ conmigo.",
+   "answer": "vengas",
+   "choices": [
+    "vendrás",
+    "vengas",
+    "vienes",
+    "venir"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Quiero que tú vengas conmigo.",
+   "translationEn": "I want you to come with me.",
+   "unit": "5-1",
+   "label": "Added"
+  },
+  {
+   "id": "pl-29",
+   "level": "B2",
+   "skill": "grammar",
+   "difficulty": 4,
+   "promptEs": "Ojalá que mañana no ___.",
+   "answer": "llueva",
+   "choices": [
+    "llover",
+    "llueve",
+    "llueva",
+    "lloverá"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Ojalá que mañana no llueva.",
+   "translationEn": "I hope it does not rain tomorrow.",
+   "unit": "5-2",
+   "label": "Added"
+  },
+  {
+   "id": "pl-30",
+   "level": "B2",
+   "skill": "grammar",
+   "difficulty": 4,
+   "promptEs": "Cuando ___ a casa, llámame.",
+   "answer": "llegues",
+   "choices": [
+    "llegarás",
+    "llegas",
+    "llegues",
+    "llegar"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Cuando llegues a casa, llámame.",
+   "translationEn": "When you get home, call me.",
+   "unit": "5-2",
+   "label": "Added"
+  },
+  {
+   "id": "pl-31",
+   "level": "B2",
+   "skill": "grammar",
+   "difficulty": 4,
+   "promptEs": "Ayer Ana dijo que ___ hoy, pero no vino.",
+   "answer": "vendría",
+   "choices": [
+    "viniendo",
+    "venga",
+    "vendrá",
+    "vendría"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Ayer Ana dijo que vendría hoy, pero no vino.",
+   "translationEn": "Yesterday Ana said she would come today, but she did not come.",
+   "unit": "4-2",
+   "label": "Added"
+  },
+  {
+   "id": "pl-32",
+   "level": "B2",
+   "skill": "listening",
+   "difficulty": 3,
+   "promptEs": "Aunque es caro, vale la ___.",
+   "answer": "pena",
+   "choices": [
+    "pana",
+    "peña",
+    "pena",
+    "pera"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Aunque es caro, vale la pena.",
+   "translationEn": "Although it is expensive, it is worth it.",
+   "unit": "4-4",
+   "label": "Added"
+  },
+  {
+   "id": "pl-33",
+   "level": "C1",
+   "skill": "grammar",
+   "difficulty": 4,
+   "promptEs": "Si ___ dinero, viajaría por el mundo.",
+   "answer": "tuviera",
+   "choices": [
+    "tengo",
+    "tenga",
+    "tendría",
+    "tuviera"
+   ],
+   "answerIndex": 3,
+   "sentenceFullEs": "Si tuviera dinero, viajaría por el mundo.",
+   "translationEn": "If I had money, I would travel the world.",
+   "unit": "5-3",
+   "label": "Added"
+  },
+  {
+   "id": "pl-34",
+   "level": "C1",
+   "skill": "grammar",
+   "difficulty": 5,
+   "promptEs": "Me alegro de que ___ venido.",
+   "answer": "hayas",
+   "choices": [
+    "has",
+    "habías",
+    "hayas",
+    "habrás"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Me alegro de que hayas venido.",
+   "translationEn": "I am glad you came.",
+   "unit": "5-4",
+   "label": "Added"
+  },
+  {
+   "id": "pl-35",
+   "level": "C1",
+   "skill": "grammar",
+   "difficulty": 5,
+   "promptEs": "Si hubiera sabido, te ___ llamado.",
+   "answer": "habría",
+   "choices": [
+    "hubiera de",
+    "habría",
+    "había",
+    "habré"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Si hubiera sabido, te habría llamado.",
+   "translationEn": "If I had known, I would have called you.",
+   "unit": "5-4",
+   "label": "Added"
+  },
+  {
+   "id": "pl-36",
+   "level": "C1",
+   "skill": "grammar",
+   "difficulty": 5,
+   "promptEs": "Busco a alguien que ___ japonés.",
+   "answer": "hable",
+   "choices": [
+    "habla",
+    "hable",
+    "hablará",
+    "hablar"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Busco a alguien que hable japonés.",
+   "translationEn": "I am looking for someone who speaks Japanese.",
+   "unit": "5-2",
+   "label": "Added"
+  },
+  {
+   "id": "pl-37",
+   "level": "C1",
+   "skill": "grammar",
+   "difficulty": 4,
+   "promptEs": "No creo que ___ buena idea.",
+   "answer": "sea",
+   "choices": [
+    "es",
+    "ser",
+    "sea",
+    "será"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "No creo que sea buena idea.",
+   "translationEn": "I do not think it is a good idea.",
+   "unit": "5-5",
+   "label": "Added"
+  },
+  {
+   "id": "pl-38",
+   "level": "C1",
+   "skill": "grammar",
+   "difficulty": 5,
+   "promptEs": "Me pidió que lo ___.",
+   "answer": "ayudara",
+   "choices": [
+    "ayudaría",
+    "ayudara",
+    "ayudo",
+    "ayudaré"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Me pidió que lo ayudara.",
+   "translationEn": "He asked me to help him.",
+   "unit": "5-3",
+   "label": "Added"
+  },
+  {
+   "id": "pl-39",
+   "level": "C1",
+   "skill": "vocab",
+   "difficulty": 5,
+   "promptEs": "Está ___ encontrar departamento en esta ciudad.",
+   "answer": "cañón",
+   "choices": [
+    "chido",
+    "cañón",
+    "padre",
+    "mande"
+   ],
+   "answerIndex": 1,
+   "sentenceFullEs": "Está cañón encontrar departamento en esta ciudad.",
+   "translationEn": "It is tough to find an apartment in this city (Mexico).",
+   "unit": "m-3",
+   "label": "Added"
+  },
+  {
+   "id": "pl-40",
+   "level": "C1",
+   "skill": "reading",
+   "difficulty": 4,
+   "promptEs": "Es ___ que lleguemos temprano.",
+   "answer": "importante",
+   "choices": [
+    "cierto",
+    "seguro",
+    "importante",
+    "verdad"
+   ],
+   "answerIndex": 2,
+   "sentenceFullEs": "Es importante que lleguemos temprano.",
+   "translationEn": "It is important that we arrive early.",
+   "unit": "5-2",
+   "label": "Added"
+  }
+ ]
+}
