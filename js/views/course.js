@@ -25,7 +25,7 @@ function mexCheckRow(mt) {
 
 export function render() {
   const el = h('div', { class: 'view course' }, h('h1', {}, 'Course map'),
-    h('p', { class: 'muted' }, 'Units unlock one after another. Pass each stage check to open the next stage.'));
+    h('p', { class: 'muted' }, 'Every unit is open. Stage checks are there to test yourself whenever you like.'));
   for (const st of course.stages) {
     const p = stageProgress(st);
     const sec = h('section', { class: 'card stage' },

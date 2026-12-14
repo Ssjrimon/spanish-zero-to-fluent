@@ -6,7 +6,7 @@ export const VERSION = 1;
 
 const defaults = () => ({
   v: VERSION,
-  settings: { theme: 'auto', speed: 'normal', unlockAll: false, direction: 'es-en', newPerDay: 10, exStyle: 'type', voice: 'dalia' }, // voice: dalia | jorge | alt
+  settings: { theme: 'auto', speed: 'normal', unlockAll: true, unlockDefault2: true, direction: 'es-en', newPerDay: 10, exStyle: 'type', voice: 'dalia' }, // voice: dalia | jorge | alt
   completed: {}, // unitId -> ISO timestamp
   scores: {}, // unitId -> {best, last, at}
   checks: {}, // stageId -> {passed, best, last, at}
@@ -23,7 +23,11 @@ function normalize(raw) {
   if (!raw || typeof raw !== 'object') return d;
   for (const k of Object.keys(d)) {
     if (k === 'v') continue;
-    if (k === 'settings') d.settings = { ...d.settings, ...(raw.settings || {}) };
+    if (k === 'settings') {
+      d.settings = { ...d.settings, ...(raw.settings || {}) };
+      // Simon asked for everything unlocked (Dec 13, 2026): switch it on once for existing saves.
+      if (!(raw.settings || {}).unlockDefault2) { d.settings.unlockAll = true; d.settings.unlockDefault2 = true; }
+    }
     else if (raw[k] && typeof raw[k] === 'object') d[k] = raw[k];
   }
   return d;

@@ -4,7 +4,7 @@ import * as S from './store.js';
 
 export const isDone = (id) => !!S.get().completed[id];
 export const checkPassed = (n) => !!S.get().checks[n]?.passed;
-const unlockAll = () => S.settings().unlockAll;
+const unlockAll = () => true; // Simon 2026-12-13: everything open, no sequential locks
 
 /** Returns null if unlocked, else a human reason. */
 export function lockReason(unit) {
