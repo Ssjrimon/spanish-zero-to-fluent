@@ -29,6 +29,7 @@ export function render() {
       row('Flashcard direction', seg('direction', [['es-en', 'Spanish → English'], ['en-es', 'English → Spanish']])),
       row('New cards per day', numSeg(), 'Limits how many new cards enter reviews daily'),
       row('Exercise style', seg('exStyle', [['type', 'Type answers'], ['choice', 'Tap choices']]), 'Choices are always available per question'),
+      row('Unlock all units', h('label', { class: 'switch' }, h('input', { type: 'checkbox', checked: set.unlockAll, onchange: (e) => { S.update((s) => (s.settings.unlockAll = e.target.checked)); toast(e.target.checked ? 'Everything unlocked' : 'Sequential unlocking restored'); } }), h('span', { class: 'slider' })), 'Skip the sequential locks')),
     h('section', { class: 'card' }, h('h2', {}, 'Your progress data'),
       h('p', { class: 'muted small' }, 'Everything is stored only on this device. Export a backup before clearing browser data or switching phones.'),
       h('div', { class: 'row-actions' },
