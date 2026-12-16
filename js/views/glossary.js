@@ -1,7 +1,7 @@
 // Searchable glossary over data/dictionary.json. #/glossary
 import { h, clear, icon, ICONS } from '../util.js';
 import { speak } from '../speech.js';
-import { loadDictionary } from '../sets.js';
+import { loadDictionary, loadSets } from '../sets.js';
 
 const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 const state = { q: '' };
@@ -11,8 +11,16 @@ export async function render() {
   const el = h('div', { class: 'view glossary' }, h('h1', {}, 'Glossary'));
   let dict;
   try { dict = await loadDictionary(); } catch (e) { el.append(h('p', {}, 'Could not load the glossary. ' + e.message)); return el; }
-  const entries = dict.entries;
-  el.append(h('p', { class: 'muted' }, `${entries.length} words in frequency order, with example sentences and audio.`));
+  let entries = dict.entries;
+  // also include the Mexican slang list, so every expression can be found here
+  try {
+    const sets = await loadSets();
+    const mx = sets.find((x) => x.id === 'mx-slang');
+    const have = new Set(entries.map((e) => e.word.toLowerCase().replace(/[¿?¡!]/g, '')));
+    const extra = (mx ? mx.cards : []).filter((c) => !have.has(c.es.toLowerCase().replace(/[¿?¡!]/g, ''))).map((c) => ({ word: c.es, en: c.en, note: c.notes }));
+    entries = [...entries, ...extra];
+  } catch { /* dictionary alone is fine */ }
+  el.append(h('p', { class: 'muted' }, `The dictionary in frequency order, plus Mexican slang, with example sentences and audio.`));
   const search = h('input', { class: 'search', type: 'search', placeholder: 'Search Spanish or English…', value: state.q, 'aria-label': 'Search the glossary', oninput: (e) => { state.q = e.target.value; shown = PAGE; paint(); } });
   const count = h('p', { class: 'muted small' });
   const list = h('div', { class: 'gloss-list' });
@@ -31,7 +39,7 @@ export async function render() {
       }
       rows = [...starts, ...rest];
     }
-    count.textContent = `${rows.length} of ${entries.length} words`;
+    count.textContent = `${rows.length} of ${entries.length} entries`;
     clear(list);
     if (!rows.length) list.append(h('p', { class: 'muted center' }, 'Nothing matches.'));
     rows.slice(0, shown).forEach((e) => list.append(h('div', { class: 'card gloss-row' },
