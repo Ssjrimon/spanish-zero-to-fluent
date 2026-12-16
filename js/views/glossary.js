@@ -28,11 +28,11 @@ async function loadCategories() {
     const map = new Map();
     if (lists.length) {
       for (const list of lists) for (const c of list) {
-        if (typeof c === 'string') { if (!map.has(c)) map.set(c, c); }
-        else if (c && (c.id ?? c.key) != null && !map.has(String(c.id ?? c.key))) map.set(String(c.id ?? c.key), String(c.en ?? c.label ?? c.labelEn ?? c.name ?? c.title ?? c.id ?? c.key));
+        if (typeof c === 'string') { if (!map.has(c)) map.set(c, { label: c }); }
+        else if (c && (c.id ?? c.key) != null && !map.has(String(c.id ?? c.key))) map.set(String(c.id ?? c.key), { label: String(c.en ?? c.label ?? c.labelEn ?? c.name ?? c.title ?? c.id ?? c.key), count: typeof c.count === 'number' ? c.count : undefined });
       }
     } else if (raw && typeof raw === 'object') {
-      for (const [k, v] of Object.entries(raw)) map.set(k, typeof v === 'string' ? v : String(v?.label ?? v?.name ?? k));
+      for (const [k, v] of Object.entries(raw)) map.set(k, { label: typeof v === 'string' ? v : String(v?.en ?? v?.label ?? v?.name ?? k), count: typeof v?.count === 'number' ? v.count : undefined });
     }
     return map;
   } catch { return null; }
@@ -90,7 +90,7 @@ export async function render() {
   const categories = await loadCategories();
   const usedTopics = new Set(entries.flatMap((e) => topicIds(e)));
   const topicItems = usedTopics.size
-    ? [['all', 'All'], ...[...usedTopics].map((id) => [id, categories?.get(id) ?? id.replace(/[-_]/g, ' ')]).sort((a, b) => a[1].localeCompare(b[1]))]
+    ? [['all', 'All'], ...[...usedTopics].map((id) => { const c = categories?.get(id); const label = c?.label ?? id.replace(/[-_]/g, ' '); return [id, c?.count != null ? `${label} (${c.count})` : label]; }).sort((a, b) => a[1].localeCompare(b[1]))]
     : [];
   if (state.topic !== 'all' && !usedTopics.has(state.topic)) state.topic = 'all';
 
