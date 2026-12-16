@@ -1,0 +1,279 @@
+{
+ "version": 1,
+ "label": "Added",
+ "description": "Topic categories for filtering the dictionary, top words, Mexican slang and phrasebook. topics[] are the dictionary/top-words topics (topic ids used in the topic[] arrays of data/dictionary.json entries and data/top-words.json items; Mexican slang uses \"slang\"). phrasebookSituations[] lists the phrasebook situation ids, which phrasebook phrases carry in their topic[] array.",
+ "topics": [
+  {
+   "id": "food",
+   "en": "Food & drink",
+   "es": "Comida y bebida",
+   "count": 80
+  },
+  {
+   "id": "travel",
+   "en": "Travel & directions",
+   "es": "Viajes y direcciones",
+   "count": 89
+  },
+  {
+   "id": "home",
+   "en": "Home",
+   "es": "Casa",
+   "count": 30
+  },
+  {
+   "id": "people",
+   "en": "Family & people",
+   "es": "Familia y personas",
+   "count": 148
+  },
+  {
+   "id": "health",
+   "en": "Body & health",
+   "es": "Cuerpo y salud",
+   "count": 87
+  },
+  {
+   "id": "work",
+   "en": "Work & money",
+   "es": "Trabajo y dinero",
+   "count": 69
+  },
+  {
+   "id": "time",
+   "en": "Time & dates",
+   "es": "Tiempo y fechas",
+   "count": 104
+  },
+  {
+   "id": "numbers",
+   "en": "Numbers",
+   "es": "Números",
+   "count": 43
+  },
+  {
+   "id": "nature",
+   "en": "Weather & nature",
+   "es": "Clima y naturaleza",
+   "count": 41
+  },
+  {
+   "id": "feelings",
+   "en": "Feelings & emotions",
+   "es": "Sentimientos y emociones",
+   "count": 106
+  },
+  {
+   "id": "shopping",
+   "en": "Shopping",
+   "es": "Compras",
+   "count": 28
+  },
+  {
+   "id": "school",
+   "en": "School & learning",
+   "es": "Escuela y aprendizaje",
+   "count": 46
+  },
+  {
+   "id": "technology",
+   "en": "Technology & media",
+   "es": "Tecnología y medios",
+   "count": 38
+  },
+  {
+   "id": "clothing",
+   "en": "Clothing",
+   "es": "Ropa",
+   "count": 14
+  },
+  {
+   "id": "animals",
+   "en": "Animals",
+   "es": "Animales",
+   "count": 10
+  },
+  {
+   "id": "places",
+   "en": "Places",
+   "es": "Lugares",
+   "count": 45
+  },
+  {
+   "id": "motion",
+   "en": "Movement & motion",
+   "es": "Movimiento",
+   "count": 110
+  },
+  {
+   "id": "actions",
+   "en": "Everyday actions",
+   "es": "Acciones cotidianas",
+   "count": 335
+  },
+  {
+   "id": "social",
+   "en": "Social & greetings",
+   "es": "Social y saludos",
+   "count": 80
+  },
+  {
+   "id": "slang",
+   "en": "Slang & swearing",
+   "es": "Jerga y groserías",
+   "count": 25
+  },
+  {
+   "id": "grammar",
+   "en": "Grammar words",
+   "es": "Palabras gramaticales",
+   "count": 360
+  },
+  {
+   "id": "describing",
+   "en": "Describing words",
+   "es": "Palabras descriptivas",
+   "count": 224
+  },
+  {
+   "id": "mind",
+   "en": "Mind, ideas & communication",
+   "es": "Mente, ideas y comunicación",
+   "count": 151
+  },
+  {
+   "id": "society",
+   "en": "Society, law & conflict",
+   "es": "Sociedad, ley y conflicto",
+   "count": 59
+  },
+  {
+   "id": "arts",
+   "en": "Arts, sports & leisure",
+   "es": "Arte, deportes y ocio",
+   "count": 30
+  },
+  {
+   "id": "other",
+   "en": "Other",
+   "es": "Otros",
+   "count": 132
+  }
+ ],
+ "phrasebookSituations": [
+  {
+   "id": "greetings",
+   "en": "Greetings and introductions",
+   "es": "Saludos y presentaciones",
+   "count": 41
+  },
+  {
+   "id": "cafe-restaurant",
+   "en": "Café and restaurant",
+   "es": "Café y restaurante",
+   "count": 55
+  },
+  {
+   "id": "directions",
+   "en": "Directions",
+   "es": "Direcciones",
+   "count": 15
+  },
+  {
+   "id": "shopping",
+   "en": "Shopping",
+   "es": "De compras",
+   "count": 33
+  },
+  {
+   "id": "airport-travel",
+   "en": "Airport and travel",
+   "es": "Aeropuerto y viajes",
+   "count": 14
+  },
+  {
+   "id": "doctor-pharmacy",
+   "en": "Doctor and pharmacy",
+   "es": "Médico y farmacia",
+   "count": 14
+  },
+  {
+   "id": "hotel",
+   "en": "Hotel",
+   "es": "Hotel",
+   "count": 15
+  },
+  {
+   "id": "emergencies",
+   "en": "Emergencies",
+   "es": "Emergencias",
+   "count": 15
+  },
+  {
+   "id": "small-talk",
+   "en": "Small talk",
+   "es": "Conversación casual",
+   "count": 15
+  },
+  {
+   "id": "phone",
+   "en": "On the phone",
+   "es": "Por teléfono",
+   "count": 14
+  },
+  {
+   "id": "stuck",
+   "en": "When you are stuck or need clarification",
+   "es": "Cuando no sabes qué decir",
+   "count": 18
+  },
+  {
+   "id": "correcting",
+   "en": "Correcting yourself",
+   "es": "Corregirte",
+   "count": 9
+  },
+  {
+   "id": "opinions",
+   "en": "Opinions and agreeing",
+   "es": "Opiniones y acuerdos",
+   "count": 20
+  },
+  {
+   "id": "feelings",
+   "en": "Feelings and reactions",
+   "es": "Sentimientos y reacciones",
+   "count": 32
+  },
+  {
+   "id": "plans",
+   "en": "Plans and invitations",
+   "es": "Planes e invitaciones",
+   "count": 22
+  },
+  {
+   "id": "weather",
+   "en": "Weather",
+   "es": "El clima",
+   "count": 9
+  },
+  {
+   "id": "work",
+   "en": "Work and studies",
+   "es": "Trabajo y estudios",
+   "count": 9
+  },
+  {
+   "id": "family",
+   "en": "Family and relationships",
+   "es": "Familia y relaciones",
+   "count": 21
+  },
+  {
+   "id": "fillers",
+   "en": "Fillers and connectors",
+   "es": "Muletillas y conectores",
+   "count": 23
+  }
+ ]
+}

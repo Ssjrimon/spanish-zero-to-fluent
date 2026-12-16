@@ -12,7 +12,10 @@
     "en": "Pardon? I did not hear you."
    },
    "note": "Very polite; the standard Mexican way to ask someone to repeat.",
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-02-bueno",
@@ -22,7 +25,10 @@
     "es": "¿Bueno? ¿Quién habla?",
     "en": "Hello? Who is speaking?"
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-03-ahorita",
@@ -33,7 +39,10 @@
     "en": "I will do it in a bit."
    },
    "note": "Depends on tone: ahorita mismo = right now.",
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-04-andale",
@@ -43,7 +52,10 @@
     "es": "¡Ándale, vámonos!",
     "en": "Come on, let us go!"
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-05-orale",
@@ -53,7 +65,10 @@
     "es": "¿Vamos al cine? Órale.",
     "en": "Shall we go to the movies? OK."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-06-hijole",
@@ -63,7 +78,10 @@
     "es": "¡Híjole! Se me olvidó la cartera.",
     "en": "Oh no! I forgot my wallet."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-07-que-onda",
@@ -73,7 +91,10 @@
     "es": "¿Qué onda? ¿Cómo estás?",
     "en": "What is up? How are you?"
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-08-sale",
@@ -83,7 +104,10 @@
     "es": "Nos vemos a las ocho. Sale.",
     "en": "See you at eight. Deal."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-09-va",
@@ -93,7 +117,10 @@
     "es": "¿Comemos tacos? Va.",
     "en": "Shall we eat tacos? OK."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-10-chido",
@@ -103,7 +130,10 @@
     "es": "Tu casa está muy chida.",
     "en": "Your house is really cool."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-11-padre",
@@ -113,7 +143,10 @@
     "es": "¡Qué padre!",
     "en": "How cool!"
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-12-padrisimo",
@@ -123,7 +156,10 @@
     "es": "El concierto estuvo padrísimo.",
     "en": "The concert was awesome."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-13-la-neta",
@@ -133,7 +169,10 @@
     "es": "La neta, no sé.",
     "en": "Honestly, I do not know."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-14-neta",
@@ -143,7 +182,10 @@
     "es": "¿Neta? No te creo.",
     "en": "Really? I do not believe you."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-15-que-padre",
@@ -153,7 +195,10 @@
     "es": "Qué padre que viniste.",
     "en": "How cool that you came."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-16-platicar",
@@ -163,7 +208,10 @@
     "es": "Vamos a platicar un rato.",
     "en": "Let us chat for a while."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-17-la-platica",
@@ -173,7 +221,10 @@
     "es": "Fue una plática muy buena.",
     "en": "It was a very good talk."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-18-chamba",
@@ -183,7 +234,10 @@
     "es": "Tengo mucha chamba.",
     "en": "I have a lot of work."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-19-chambear",
@@ -193,7 +247,10 @@
     "es": "Mañana chambeo temprano.",
     "en": "Tomorrow I work early."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-20-lana",
@@ -203,7 +260,10 @@
     "es": "No tengo lana.",
     "en": "I do not have money."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-21-varo",
@@ -213,7 +273,10 @@
     "es": "Me debes cien varos.",
     "en": "You owe me a hundred pesos."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-22-chela",
@@ -223,7 +286,10 @@
     "es": "¿Unas chelas?",
     "en": "Some beers?"
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-23-cuate",
@@ -233,7 +299,10 @@
     "es": "Es mi cuate de la escuela.",
     "en": "He is my buddy from school."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-24-carnal",
@@ -243,7 +312,10 @@
     "es": "¿Qué pasó, carnal?",
     "en": "What is up, bro?"
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-25-compa",
@@ -253,7 +325,10 @@
     "es": "Mi compa me ayudó.",
     "en": "My buddy helped me."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-26-morro",
@@ -263,7 +338,10 @@
     "es": "Ese morro juega muy bien.",
     "en": "That kid plays very well."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-27-chavo",
@@ -273,7 +351,10 @@
     "es": "Es un chavo muy amable.",
     "en": "He is a very kind guy."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-28-fresa",
@@ -283,7 +364,10 @@
     "es": "Esa colonia es muy fresa.",
     "en": "That neighborhood is very posh."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-29-naco",
@@ -294,7 +378,10 @@
     "en": "Do not say naco, it is offensive."
    },
    "note": "Classist insult, used about people or things seen as low-class.",
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-30-chafa",
@@ -304,7 +391,10 @@
     "es": "Este celular es muy chafa.",
     "en": "This phone is really cheap."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-31-gacho",
@@ -314,7 +404,10 @@
     "es": "Qué gacho lo que te hizo.",
     "en": "What he did to you was so mean."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-32-codo",
@@ -324,7 +417,10 @@
     "es": "No seas codo, invita.",
     "en": "Do not be stingy, treat us."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-33-aguas",
@@ -334,7 +430,10 @@
     "es": "¡Aguas con el carro!",
     "en": "Watch out for the car!"
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-34-echar-la-hueva",
@@ -344,7 +443,10 @@
     "es": "Hoy voy a echar la hueva.",
     "en": "Today I am going to laze around."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-35-que-hueva",
@@ -354,7 +456,10 @@
     "es": "Qué hueva ir a trabajar.",
     "en": "What a drag to go to work."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-36-crudo",
@@ -364,7 +469,10 @@
     "es": "Ando bien crudo.",
     "en": "I am really hungover."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-37-la-cruda",
@@ -374,7 +482,10 @@
     "es": "Tengo una cruda horrible.",
     "en": "I have a horrible hangover."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-38-pedo",
@@ -385,7 +496,10 @@
     "en": "No problem."
    },
    "note": "Very common among friends in Mexico.",
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-39-que-pedo",
@@ -396,7 +510,10 @@
     "en": "What is up, dude?"
    },
    "note": "Common among friends in Mexico.",
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-40-guey",
@@ -407,7 +524,10 @@
     "en": "Dude, where are you?"
    },
    "note": "Extremely common among young people; rude with strangers or elders. Also spelled wey.",
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-41-no-manches",
@@ -418,7 +538,10 @@
     "en": "No way! Seriously?"
    },
    "note": "Safe substitute for no mames.",
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-42-no-mames",
@@ -429,7 +552,10 @@
     "en": "No way, you won?"
    },
    "note": "Common among friends; no manches is the milder version.",
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-43-chingon",
@@ -440,7 +566,10 @@
     "en": "He is an awesome musician."
    },
    "note": "From chingar; common among friends.",
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-44-chingar",
@@ -451,7 +580,10 @@
     "en": "Do not mess with me."
    },
    "note": "One of the most common Mexican swear roots, with many derived expressions.",
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-45-pinche",
@@ -462,7 +594,10 @@
     "en": "This damn traffic."
    },
    "note": "Intensifier, common in casual speech.",
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-46-a-toda-madre",
@@ -473,7 +608,10 @@
     "en": "The party was awesome."
    },
    "note": "Positive, used among friends.",
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-47-que-poca-madre",
@@ -484,7 +622,10 @@
     "en": "How shameless, he did not pay me."
    },
    "note": "Common among friends.",
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-48-esta-canon",
@@ -494,7 +635,10 @@
     "es": "Está cañón encontrar departamento.",
     "en": "It is tough to find an apartment."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-49-de-volada",
@@ -504,7 +648,10 @@
     "es": "Voy de volada a la tienda.",
     "en": "I am going to the store real quick."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-50-al-chile",
@@ -514,7 +661,10 @@
     "es": "Al chile, no me gustó.",
     "en": "Honestly, I did not like it."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-51-ni-modo",
@@ -524,7 +674,10 @@
     "es": "Ya cerraron. Ni modo.",
     "en": "They already closed. Oh well."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-52-a-poco",
@@ -534,7 +687,10 @@
     "es": "¿A poco ya terminaste?",
     "en": "Really, you already finished?"
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-53-ay-wey",
@@ -544,7 +700,10 @@
     "es": "¡Ay, wey! Se me cayó.",
     "en": "Oh man! I dropped it."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-54-esta-padre",
@@ -554,7 +713,10 @@
     "es": "Está padre tu playera.",
     "en": "Your T-shirt is cool."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-55-la-playera",
@@ -564,7 +726,10 @@
     "es": "Me compré una playera.",
     "en": "I bought a T-shirt."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-56-la-chamarra",
@@ -574,7 +739,10 @@
     "es": "Lleva chamarra, hace frío.",
     "en": "Bring a jacket, it is cold."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-57-el-camion",
@@ -584,7 +752,10 @@
     "es": "Tomo el camión a las siete.",
     "en": "I take the bus at seven."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-58-la-pesera",
@@ -594,7 +765,10 @@
     "es": "La pesera pasa cada diez minutos.",
     "en": "The minibus comes every ten minutes."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-59-el-antro",
@@ -604,7 +778,10 @@
     "es": "Vamos al antro el viernes.",
     "en": "Let us go to the club on Friday."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-60-el-reventon",
@@ -614,7 +791,10 @@
     "es": "El reventón empieza a las diez.",
     "en": "The party starts at ten."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-61-la-tiendita",
@@ -624,7 +804,10 @@
     "es": "Voy a la tiendita por refrescos.",
     "en": "I am going to the corner shop for sodas."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-62-el-refresco",
@@ -634,7 +817,10 @@
     "es": "Un refresco de naranja, por favor.",
     "en": "An orange soda, please."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-63-el-popote",
@@ -644,7 +830,10 @@
     "es": "Sin popote, por favor.",
     "en": "No straw, please."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-64-el-elote",
@@ -654,7 +843,10 @@
     "es": "Un elote con chile y limón.",
     "en": "A corn on the cob with chili and lime."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-65-el-antojito",
@@ -664,7 +856,10 @@
     "es": "Los antojitos mexicanos son deliciosos.",
     "en": "Mexican street snacks are delicious."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-66-botanear",
@@ -674,7 +869,10 @@
     "es": "Vamos a botanear algo.",
     "en": "Let us snack on something."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-67-la-botana",
@@ -684,7 +882,10 @@
     "es": "Trae botana para la fiesta.",
     "en": "Bring snacks for the party."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-68-el-guero",
@@ -695,7 +896,10 @@
     "en": "Come in, blondie."
    },
    "note": "Street vendors use it for any foreigner; usually friendly.",
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-69-pasale",
@@ -705,7 +909,10 @@
     "es": "Pásale, estás en tu casa.",
     "en": "Come in, make yourself at home."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-70-que-tal",
@@ -715,7 +922,10 @@
     "es": "¿Qué tal tu día?",
     "en": "How is your day going?"
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-71-como-andas",
@@ -725,7 +935,10 @@
     "es": "Hola, ¿cómo andas?",
     "en": "Hi, how are you doing?"
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-72-un-buen",
@@ -735,7 +948,10 @@
     "es": "Había un buen de gente.",
     "en": "There were a lot of people."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-73-bien",
@@ -745,7 +961,10 @@
     "es": "Está bien rico.",
     "en": "It is really tasty."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-74-mero",
@@ -755,7 +974,10 @@
     "es": "Ya mero llegamos.",
     "en": "We are almost there."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-75-ya-mero",
@@ -765,7 +987,10 @@
     "es": "Ya mero termino.",
     "en": "I am almost done."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-76-aguas",
@@ -775,7 +1000,10 @@
     "es": "¡Aguas, el piso está mojado!",
     "en": "Careful, the floor is wet!"
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-77-echar-aguas",
@@ -785,7 +1013,10 @@
     "es": "Échame aguas, ahorita vengo.",
     "en": "Keep an eye out for me, I will be right back."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-78-provecho",
@@ -796,7 +1027,10 @@
     "en": "Enjoy your meal!"
    },
    "note": "Said to people eating, even strangers in a restaurant.",
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-79-con-permiso",
@@ -806,7 +1040,10 @@
     "es": "Con permiso, voy a pasar.",
     "en": "Excuse me, I am going to pass."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-80-me-regala",
@@ -817,7 +1054,10 @@
     "en": "Could I have a glass of water?"
    },
    "note": "Regalar here does not mean free.",
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-81-esta-de-pelos",
@@ -827,7 +1067,10 @@
     "es": "Tu idea está de pelos.",
     "en": "Your idea is great."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   },
   {
    "id": "mx-82-nieve",
@@ -837,7 +1080,10 @@
     "es": "Una nieve de limón.",
     "en": "A lime sorbet."
    },
-   "label": "Added"
+   "label": "Added",
+   "topic": [
+    "slang"
+   ]
   }
  ],
  "differences": [
