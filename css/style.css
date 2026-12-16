@@ -195,3 +195,9 @@ mark { background: #fde68a; color: #422006; padding: 0 3px; border-radius: 4px; 
 .set-row .link-row { flex: 1; }
 .vocab-row { display: flex; gap: 10px; justify-content: space-between; padding: 6px 0; border-bottom: 1px solid var(--line); }
 .vocab-row span { text-align: right; color: var(--muted); }
+
+/* glossary filters */
+.gloss-filters { display: flex; flex-direction: column; gap: 2px; margin: 4px 0; }
+.filter-row .chip-label { margin-top: 6px; }
+.gloss-count { margin: 8px 0 4px; }
+.gloss-actions { margin: 0 0 10px; flex-wrap: wrap; }
