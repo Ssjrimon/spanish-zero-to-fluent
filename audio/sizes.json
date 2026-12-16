@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-10T02:01:05.139Z",
+ "generatedAt": "2026-12-16T17:51:11.384Z",
  "voices": {
   "dalia": {
-   "files": 3465,
-   "bytes": 48588624
+   "files": 6413,
+   "bytes": 84606912
   },
   "jorge": {
-   "files": 3465,
-   "bytes": 47721888
+   "files": 6413,
+   "bytes": 83246112
   }
  },
  "accents": {

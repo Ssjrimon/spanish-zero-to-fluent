@@ -1,0 +1,484 @@
+es|ser|is; you are|present él/ella/usted
+está|estar|is; you are|present él/ella/usted
+vamos|ir|we go|present nosotros
+ha|haber|has; you have|present él/ella/usted
+estoy|estar|I am|present yo
+tengo|tener|I have|present yo
+sé|ser|be!|imp tú
+estás|estar|you are|present tú
+quiero|querer|I want|present yo
+tiene|tener|has; you have|present él/ella/usted
+he|haber|I have|present yo
+puedo|poder|I can|present yo
+soy|ser|I am|present yo
+era|ser|I was|imperfect yo
+son|ser|they are|present ellos/ellas/ustedes
+fue|ser|was; went; you were|preterite él/ella/usted
+eres|ser|you are|present tú
+tienes|tener|you have|present tú
+puede|poder|he can|present él/ella/usted
+voy|ir|I go|present yo
+creo|creer|I believe|present yo
+sabes|saber|you know|present tú
+quieres|querer|you want|present tú
+estaba|estar|I was|imperfect yo
+hace|hacer|does; you do|present él/ella/usted
+va|ir|goes; you go|present él/ella/usted
+has|haber|you have|present tú
+están|estar|they are|present ellos/ellas/ustedes
+siento|sentir|I feel|present yo
+puedes|poder|you can|present tú
+tenemos|tener|we have|present nosotros
+quiere|querer|wants; you want|present él/ella/usted
+parece|parecer|seems; you seem|present él/ella/usted
+hecho|hacer|done|participle
+sea|ser|I be (subjunctive)|subj yo
+estamos|estar|we are|present nosotros
+mira|mirar|looks at; you look at|present él/ella/usted
+pasa|pasar|passes; you pass|present él/ella/usted
+dijo|decir|said; you said|preterite él/ella/usted
+vas|ir|you go|present tú
+han|haber|they have|present ellos/ellas/ustedes
+había|haber|I had|imperfect yo
+sabe|saber|knows; you know|present él/ella/usted
+podría|poder|I could, would be able to|conditional yo
+dice|decir|says; you say|present él/ella/usted
+gusta|gustar|pleases; you please|present él/ella/usted
+será|ser|will be; you will be|future él/ella/usted
+tenía|tener|I used to have, was having|imperfect yo
+espera|esperar|waits; you wait|present él/ella/usted
+ven|ver|they see|present ellos/ellas/ustedes
+estado|estar|been|participle
+podemos|poder|we can|present nosotros
+dije|decir|I said|preterite yo
+sido|ser|been|participle
+debe|deber|must, should, ought to|present él/ella/usted
+haciendo|hacer|doing|gerund
+crees|creer|you believe|present tú
+visto|ver|seen|participle
+quería|querer|I used to want|imperfect yo
+tienen|tener|they have|present ellos/ellas/ustedes
+necesito|necesitar|I need|present yo
+ve|ir|go!|imp tú
+dicho|decir|said|participle
+oye|oír|hears; you hear|present él/ella/usted
+haces|hacer|you do|present tú
+vaya|ir|I go (subjunctive)|subj yo
+hemos|haber|we have|present nosotros
+debo|deber|must, should, ought to|present yo
+veo|ver|I see|present yo
+hizo|hacer|did; you did|preterite él/ella/usted
+digo|decir|I say|present yo
+van|ir|they go|present ellos/ellas/ustedes
+somos|ser|we are|present nosotros
+pueden|poder|they can|present ellos/ellas/ustedes
+muerto|morir|dead, died|participle
+debería|deber|I should, ought to|conditional yo
+ves|ver|you see|present tú
+sabía|saber|I used to know|imperfect yo
+sería|ser|I would be|conditional yo
+da|dar|gives; you give|present él/ella/usted
+espero|esperar|I wait|present yo
+venga|venir|I come (subjunctive)|subj yo
+camino|caminar|I walk|present yo
+pensé|pensar|I thought|preterite yo
+pasó|pasar|passed; you passed|preterite él/ella/usted
+debes|deber|must, should, ought to|present tú
+viene|venir|comes; you come|present él/ella/usted
+deja|dejar|leaves; you leave|present él/ella/usted
+hice|hacer|I did|preterite yo
+vi|ver|I saw|preterite yo
+gustaría|gustar|would please; me gustaría = I would like|conditional yo
+toma|tomar|takes; you take|present él/ella/usted
+haré|hacer|I will do|future yo
+entiendo|entender|I understand|present yo
+iba|ir|I used to go, was going|imperfect yo
+hablando|hablar|speaking|gerund
+llama|llamar|calls; you call|present él/ella/usted
+habla|hablar|speaks; you speak|present él/ella/usted
+dices|decir|you say|present tú
+escucha|escuchar|listens; you listen|present él/ella/usted
+dijiste|decir|you said|preterite tú
+quieren|querer|they want|present ellos/ellas/ustedes
+debemos|deber|must, should, ought to|present nosotros
+cree|creer|believes; you believe|present él/ella/usted
+sigue|seguir|follows; you follow|present él/ella/usted
+hago|hacer|I do|present yo
+haya|haber|I have (subjunctive)|subj yo
+necesita|necesitar|needs; you need|present él/ella/usted
+conozco|conocer|I know|present yo
+fui|ser|I was; I went|preterite yo
+dicen|decir|they say|present ellos/ellas/ustedes
+pueda|poder|I can (subjunctive)|subj yo
+podía|poder|I could|imperfect yo
+haga|hacer|I do (subjunctive)|subj yo
+eran|ser|they were|imperfect ellos/ellas/ustedes
+queda|quedar|stays; you stay|present él/ella/usted
+hiciste|hacer|you did|preterite tú
+tenido|tener|had|participle
+hacen|hacer|they do|present ellos/ellas/ustedes
+ido|ir|gone|participle
+iré|ir|I will go|future yo
+saben|saber|they know|present ellos/ellas/ustedes
+deberías|deber|you should, ought to|conditional tú
+diga|decir|I say (subjunctive)|subj yo
+trata|tratar|tries; you try|present él/ella/usted
+esté|estar|I be (subjunctive)|subj yo
+tuve|tener|I had|preterite yo
+querido|querer|wanted|participle
+hagas|hacer|you do (subjunctive)|subj tú
+esperando|esperar|waiting|gerund
+necesitamos|necesitar|we need|present nosotros
+estará|estar|will be; you will be|future él/ella/usted
+venido|venir|come|participle
+estabas|estar|you were|imperfect tú
+fueron|ser|they were; they went|preterite ellos/ellas/ustedes
+tenga|tener|I have (subjunctive)|subj yo
+vivo|vivir|I live|present yo
+recuerdo|recordar|I remember|present yo
+oído|oír|heard|participle
+pienso|pensar|I think|present yo
+necesitas|necesitar|you need|present tú
+habrá|haber|will have; you will have|future él/ella/usted
+pensando|pensar|thinking|gerund
+di|decir|say!, tell!|imp tú
+habría|haber|I would have|conditional yo
+paso|pasar|I pass|present yo
+sentido|sentir|felt|participle
+diré|decir|I will say|future yo
+podrías|poder|you could, would be able to|conditional tú
+digas|decir|you say (subjunctive)|subj tú
+murió|morir|died; you died|preterite él/ella/usted
+dio|dar|gave; you gave|preterite él/ella/usted
+entiendes|entender|you understand|present tú
+piensa|pensar|thinks; you think|present él/ella/usted
+lleva|llevar|carries; you carry|present él/ella/usted
+estuvo|estar|was; went; you were|preterite él/ella/usted
+diciendo|decir|saying|gerund
+buscando|buscar|looking for|gerund
+vuelve|volver|returns; you return|present él/ella/usted
+perdido|perder|lost|participle
+vemos|ver|we see|present nosotros
+dado|dar|given|participle
+sabemos|saber|we know|present nosotros
+estaban|estar|they were|imperfect ellos/ellas/ustedes
+pasando|pasar|passing|gerund
+queremos|querer|we want|present nosotros
+hará|hacer|will do; you will do|future él/ella/usted
+conoces|conocer|you know|present tú
+piensas|pensar|you think|present tú
+hacemos|hacer|we do|present nosotros
+seas|ser|you be (subjunctive)|subj tú
+puesto|poner|put|participle
+mire|mirar|I look at (subjunctive)|subj yo
+deben|deber|must, should, ought to|present ellos/ellas/ustedes
+quieras|querer|you want (subjunctive)|subj tú
+llamo|llamar|I call|present yo
+llamado|llamar|called|participle
+estaré|estar|I will be|future yo
+tuvo|tener|had; you had|preterite él/ella/usted
+siendo|ser|being|gerund
+recuerdas|recordar|you remember|present tú
+haz|hacer|do!, make!|imp tú
+haría|hacer|I would do|conditional yo
+preguntas|preguntar|you ask|present tú
+conoce|conocer|knows; you know|present él/ella/usted
+trato|tratar|I try|present yo
+vuelto|volver|returned|participle
+hablas|hablar|you speak|present tú
+vive|vivir|lives; you live|present él/ella/usted
+creí|creer|I believed|preterite yo
+pase|pasar|I pass (subjunctive)|subj yo
+llegado|llegar|arrived|participle
+estuve|estar|I was; I went|preterite yo
+anda|andar|walks; you walk|present él/ella/usted
+espere|esperar|I wait (subjunctive)|subj yo
+podríamos|poder|we could, would be able to|conditional nosotros
+recuerda|recordar|remembers; you remember|present él/ella/usted
+deberíamos|deber|we should, ought to|conditional nosotros
+gustan|gustar|they please|present ellos/ellas/ustedes
+siente|sentir|feels; you feel|present él/ella/usted
+quiera|querer|I want (subjunctive)|subj yo
+llegó|llegar|arrived; you arrived|preterite él/ella/usted
+viste|ver|you saw|preterite tú
+dan|dar|they give|present ellos/ellas/ustedes
+dejó|dejar|left; you left|preterite él/ella/usted
+llevo|llevar|I carry|present yo
+haremos|hacer|we will do|future nosotros
+tendrá|tener|will have; you will have|future él/ella/usted
+ten|tener|have!; hold on!|imp tú
+sientes|sentir|you feel|present tú
+entendido|entender|understood|participle
+pensaba|pensar|I used to think, was thinking|imperfect yo
+decía|decir|I used to say, was saying|imperfect yo
+vio|ver|saw; you saw|preterite él/ella/usted
+trabajando|trabajar|working|gerund
+entra|entrar|enters; you enter|present él/ella/usted
+hacía|hacer|I used to do, was doing|imperfect yo
+traje|traer|I brought|preterite yo
+encontrado|encontrar|found|participle
+encontré|encontrar|I found|preterite yo
+tendrás|tener|you will have|future tú
+eras|ser|you were|imperfect tú
+abre|abrir|opens; you open|present él/ella/usted
+dijeron|decir|they said|preterite ellos/ellas/ustedes
+fuiste|ser|you were; you went|preterite tú
+das|dar|you give|present tú
+estábamos|estar|we were|imperfect nosotros
+estaría|estar|I would be|conditional yo
+daré|dar|I will give|future yo
+vayas|ir|you go (subjunctive)|subj tú
+miren|mirar|they look at (subjunctive)|subj ellos/ellas/ustedes
+pude|poder|I could, was able to|preterite yo
+doy|dar|I give|present yo
+llamas|llamar|you call|present tú
+vine|venir|I came|preterite yo
+tendré|tener|I will have|future yo
+sale|salir|leaves; you leave|present él/ella/usted
+tratando|tratar|trying|gerund
+hablo|hablar|I speak|present yo
+terminado|terminar|finished|participle
+dejado|dejar|left|participle
+trae|traer|brings; you bring|present él/ella/usted
+vienen|venir|they come|present ellos/ellas/ustedes
+sean|ser|they be (subjunctive)|subj ellos/ellas/ustedes
+llega|llegar|arrives; you arrive|present él/ella/usted
+tengas|tener|you have (subjunctive)|subj tú
+tendremos|tener|we will have|future nosotros
+hubo|haber|there was, there were|preterite él/ella/usted
+hicieron|hacer|they did|preterite ellos/ellas/ustedes
+busca|buscar|looks for; you look for|present él/ella/usted
+pudo|poder|he could, was able to|preterite él/ella/usted
+tenías|tener|you used to have, was having|imperfect tú
+verás|ver|you will see|future tú
+deje|dejar|I leave (subjunctive)|subj yo
+iremos|ir|we will go|future nosotros
+encuentra|encontrar|finds; you find|present él/ella/usted
+diría|decir|I would say|conditional yo
+salió|salir|left; you left|preterite él/ella/usted
+pregunto|preguntar|I ask|present yo
+vuelva|volver|I return (subjunctive)|subj yo
+creía|creer|I used to believe|imperfect yo
+corre|correr|runs; you run|present él/ella/usted
+vienes|venir|you come|present tú
+pensado|pensar|thought|participle
+volveré|volver|I will return|future yo
+harás|hacer|you will do|future tú
+baile|bailar|I dance (subjunctive)|subj yo
+oí|oír|I heard|preterite yo
+mirando|mirar|looking at|gerund
+conocido|conocer|known|participle
+trabaja|trabajar|works; you work|present él/ella/usted
+quise|querer|I wanted|preterite yo
+querías|querer|you used to want|imperfect tú
+esperaba|esperar|I used to wait, was waiting|imperfect yo
+pone|poner|puts; you put|present él/ella/usted
+estés|estar|you be (subjunctive)|subj tú
+encuentro|encontrar|I find|present yo
+veré|ver|I will see|future yo
+llamó|llamar|called; you called|preterite él/ella/usted
+ganas|ganar|you win|present tú
+veamos|ver|we see (subjunctive)|subj nosotros
+creen|creer|they believe|present ellos/ellas/ustedes
+parecía|parecer|I used to seem|imperfect yo
+viva|vivir|I live (subjunctive)|subj yo
+regreso|regresar|I return|present yo
+veremos|ver|we will see|future nosotros
+seré|ser|I will be|future yo
+cambiado|cambiar|changed|participle
+habían|haber|they had|imperfect ellos/ellas/ustedes
+dejes|dejar|you leave (subjunctive)|subj tú
+tendría|tener|I would have|conditional yo
+hicimos|hacer|we did|preterite nosotros
+vuelvo|volver|I return|present yo
+serán|ser|they will be|future ellos/ellas/ustedes
+toca|tocar|touches; you touch|present él/ella/usted
+tome|tomar|I take (subjunctive)|subj yo
+vayan|ir|they go (subjunctive)|subj ellos/ellas/ustedes
+lee|leer|reads; you read|present él/ella/usted
+podrían|poder|they could, would be able to|conditional ellos/ellas/ustedes
+sabías|saber|you used to know|imperfect tú
+pido|pedir|I ask for|present yo
+cierra|cerrar|closes; you close|present él/ella/usted
+irá|ir|will go; you will go|future él/ella/usted
+necesitan|necesitar|they need|present ellos/ellas/ustedes
+empieza|empezar|begins; you begin|present él/ella/usted
+vea|ver|I see (subjunctive)|subj yo
+entiende|entender|understands; you understand|present él/ella/usted
+estarás|estar|you will be|future tú
+serás|ser|you will be|future tú
+puso|poner|put; you put|preterite él/ella/usted
+llaman|llamar|they call|present ellos/ellas/ustedes
+oiga|oír|I hear (subjunctive)|subj yo
+hagan|hacer|they do (subjunctive)|subj ellos/ellas/ustedes
+podido|poder|been able to|participle
+vengan|venir|they come (subjunctive)|subj ellos/ellas/ustedes
+llevas|llevar|you carry|present tú
+dejo|dejar|I leave|present yo
+esperen|esperar|they wait (subjunctive)|subj ellos/ellas/ustedes
+teníamos|tener|we used to have, was having|imperfect nosotros
+llamaré|llamar|I will call|future yo
+conocí|conocer|I met, got to know|preterite yo
+dejé|dejar|I left|preterite yo
+come|comer|eats; you eat|present él/ella/usted
+dejaré|dejar|I will leave|future yo
+hablamos|hablar|we speak|present nosotros
+ganado|ganar|won|participle
+pareces|parecer|you seem|present tú
+hablado|hablar|spoken|participle
+sepa|saber|I know (subjunctive)|subj yo
+viendo|ver|seeing|gerund
+quedan|quedar|they stay|present ellos/ellas/ustedes
+llevó|llevar|carried; you carried|preterite él/ella/usted
+puedas|poder|you can (subjunctive)|subj tú
+podrá|poder|he will be able to|future él/ella/usted
+tenían|tener|they used to have, was having|imperfect ellos/ellas/ustedes
+estaremos|estar|we will be|future nosotros
+sigues|seguir|you follow|present tú
+debía|deber|had to, was supposed to|imperfect yo
+vendrá|venir|will come; you will come|future él/ella/usted
+encontramos|encontrar|we find|present nosotros
+volvió|volver|returned; you returned|preterite él/ella/usted
+salga|salir|I leave (subjunctive)|subj yo
+olvidado|olvidar|forgotten|participle
+empezó|empezar|began; you began|preterite él/ella/usted
+llegue|llegar|I arrive (subjunctive)|subj yo
+pidió|pedir|asked for; you asked for|preterite él/ella/usted
+prefiero|preferir|I prefer|present yo
+llevaré|llevar|I will carry|future yo
+usa|usar|uses; you use|present él/ella/usted
+escrito|escribir|written|participle
+jugando|jugar|playing|gerund
+escuche|escuchar|I listen (subjunctive)|subj yo
+sirve|servir|serves; you serve|present él/ella/usted
+verá|ver|will see; you will see|future él/ella/usted
+traído|traer|brought|participle
+vengo|venir|I come|present yo
+perdí|perder|I lost|preterite yo
+volverá|volver|will return; you will return|future él/ella/usted
+debido|deber|had to|participle
+muere|morir|dies; you die|present él/ella/usted
+encontró|encontrar|found; you found|preterite él/ella/usted
+podamos|poder|we can (subjunctive)|subj nosotros
+regresa|regresar|returns; you return|present él/ella/usted
+pedido|pedir|asked for, ordered|participle
+dieron|dar|they gave|preterite ellos/ellas/ustedes
+salido|salir|left|participle
+dejas|dejar|you leave|present tú
+habías|haber|you had|imperfect tú
+parecen|parecer|they seem|present ellos/ellas/ustedes
+llame|llamar|I call (subjunctive)|subj yo
+hayas|haber|you have (subjunctive)|subj tú
+sigo|seguir|I follow|present yo
+tuvimos|tener|we had|preterite nosotros
+fuimos|ser|we were; we went|preterite nosotros
+hable|hablar|I speak (subjunctive)|subj yo
+vayamos|ir|we go (subjunctive)|subj nosotros
+deberían|deber|they should, ought to|conditional ellos/ellas/ustedes
+paga|pagar|pays; you pay|present él/ella/usted
+oyes|oír|you hear|present tú
+estuviste|estar|you were; you went|preterite tú
+cuentas|contar|you count|present tú
+bebe|beber|drinks; you drink|present él/ella/usted
+cayó|caer|fell; you fell|preterite él/ella/usted
+pasará|pasar|will pass; you will pass|future él/ella/usted
+estudio|estudiar|I study|present yo
+dando|dar|giving|gerund
+llegamos|llegar|we arrive|present nosotros
+terminó|terminar|finished; you finished|preterite él/ella/usted
+quedó|quedar|stayed; you stayed|preterite él/ella/usted
+podrás|poder|you will be able to|future tú
+tomado|tomar|taken|participle
+gana|ganar|wins; you win|present él/ella/usted
+estén|estar|they be (subjunctive)|subj ellos/ellas/ustedes
+dé|dar|I give (subjunctive)|subj yo
+tomó|tomar|took; you took|preterite él/ella/usted
+cuesta|costar|costs; you cost|present él/ella/usted
+corriendo|correr|running|gerund
+necesitaba|necesitar|I used to need, was needing|imperfect yo
+estarán|estar|they will be|future ellos/ellas/ustedes
+podré|poder|I will be able to|future yo
+dará|dar|will give; you will give|future él/ella/usted
+siga|seguir|I follow (subjunctive)|subj yo
+tengan|tener|they have (subjunctive)|subj ellos/ellas/ustedes
+oigan|oír|they hear (subjunctive)|subj ellos/ellas/ustedes
+sentí|sentir|I felt|preterite yo
+debí|deber|I had to|preterite yo
+quede|quedar|I stay (subjunctive)|subj yo
+hagamos|hacer|we do (subjunctive)|subj nosotros
+pon|poner|put!|imp tú
+perdió|perder|lost; you lost|preterite él/ella/usted
+lleve|llevar|I carry (subjunctive)|subj yo
+gustaba|gustar|used to please; me gustaba = I used to like|imperfect yo
+llevan|llevar|they carry|present ellos/ellas/ustedes
+dejen|dejar|they leave (subjunctive)|subj ellos/ellas/ustedes
+dormido|dormir|slept|participle
+yendo|ir|going|gerund
+tuviste|tener|you had|preterite tú
+ponga|poner|I put (subjunctive)|subj yo
+olvides|olvidar|you forget (subjunctive)|subj tú
+escuché|escuchar|I listenned|preterite yo
+trajo|traer|brought; you brought|preterite él/ella/usted
+gustó|gustar|pleased; you pleased|preterite él/ella/usted
+supe|saber|I found out, learned|preterite yo
+ibas|ir|you used to go, was going|imperfect tú
+llegué|llegar|I arrived|preterite yo
+quedo|quedar|I stay|present yo
+podremos|poder|we will be able to|future nosotros
+pedí|pedir|I asked for|preterite yo
+harán|hacer|they will do|future ellos/ellas/ustedes
+llevaba|llevar|I used to carry, was carrying|imperfect yo
+éramos|ser|we were|imperfect nosotros
+ayude|ayudar|I help (subjunctive)|subj yo
+quiso|querer|wanted; you wanted|preterite él/ella/usted
+puse|poner|I put|preterite yo
+irás|ir|you will go|future tú
+pago|pagar|I pay|present yo
+sentía|sentir|I used to feel|imperfect yo
+escuchen|escuchar|they listen (subjunctive)|subj ellos/ellas/ustedes
+conocía|conocer|I used to know|imperfect yo
+llamaba|llamar|I used to call, was calling|imperfect yo
+tomas|tomar|you take|present tú
+roto|romper|broken|participle
+olvidé|olvidar|I forgot|preterite yo
+hables|hablar|you speak (subjunctive)|subj tú
+tomando|tomar|taking|gerund
+toque|tocar|I touch (subjunctive)|subj yo
+toques|tocar|you touch (subjunctive)|subj tú
+habló|hablar|spoke; you spoke|preterite él/ella/usted
+saca|sacar|takes out; you take out|present él/ella/usted
+digamos|decir|we say (subjunctive)|subj nosotros
+dejaste|dejar|you left|preterite tú
+muestra|mostrar|shows; you show|present él/ella/usted
+viviendo|vivir|living|gerund
+pareció|parecer|seemed; you seemed|preterite él/ella/usted
+uso|usar|I use|present yo
+duerme|dormir|sleeps; you sleep|present él/ella/usted
+vuelvas|volver|you return (subjunctive)|subj tú
+cambia|cambiar|changes; you change|present él/ella/usted
+siguen|seguir|they follow|present ellos/ellas/ustedes
+saliendo|salir|leaving|gerund
+pide|pedir|asks for; you ask for|present él/ella/usted
+debió|deber|he had to|preterite él/ella/usted
+termina|terminar|finishes; you finish|present él/ella/usted
+encuentras|encontrar|you find|present tú
+diste|dar|you gave|preterite tú
+tendrán|tener|they will have|future ellos/ellas/ustedes
+hablé|hablar|I spoke|preterite yo
+querría|querer|I would want|conditional yo
+oigo|oír|I hear|present yo
+pongo|poner|I put|present yo
+saldrá|salir|will leave; you will leave|future él/ella/usted
+veía|ver|I used to see, was seeing|imperfect yo
+quedado|quedar|stayed|participle
+llevará|llevar|will carry; you will carry|future él/ella/usted
+cae|caer|falls; you fall|present él/ella/usted
+busco|buscar|I look for|present yo
+pasé|pasar|I passed|preterite yo
+encontraron|encontrar|they found|preterite ellos/ellas/ustedes
+salgan|salir|they leave (subjunctive)|subj ellos/ellas/ustedes
+piensan|pensar|they think|present ellos/ellas/ustedes
+hablemos|hablar|we speak (subjunctive)|subj nosotros
+hablan|hablar|they speak|present ellos/ellas/ustedes
+durmiendo|dormir|sleeping|gerund
+recibido|recibir|received|participle

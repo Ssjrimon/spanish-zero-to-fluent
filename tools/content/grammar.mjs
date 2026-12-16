@@ -181,7 +181,7 @@ export const topics = [
     [['Creo que tienes razón.', 'I think you are right.'], ['No creo que sea buena idea.', 'I do not think it is a good idea.'], ['Estoy de acuerdo contigo.', 'I agree with you.']],
     ['Estoy acuerdo (use estoy de acuerdo).', 'No creo que es (use sea).']],
   ['Register: tú, usted and formality', 'A2', ['5-5', 'm-3'], 'Choosing how formal to sound.',
-    ['Usted with elders, officials, service settings until invited to tú.', 'Mexico uses usted more than many regions and adds softeners: ¿Me regala...?, por favor, disculpe.', 'Slang belongs with friends; many common slang words are vulgar.'],
+    ['Usted with elders, officials, service settings until invited to tú.', 'Mexico uses usted more than many regions and adds softeners: ¿Me regala...?, por favor, disculpe.', 'Slang and swear words are common among friends in Mexico.'],
     [['¿Me podría ayudar, por favor?', 'Could you help me, please?'], ['¿Me regala un vaso de agua?', 'Could I have a glass of water?']],
     ['Using güey with strangers.']],
   ['Diminutives', 'A2', ['m-2'], 'Add -ito/-ita (or -cito/-cita) to make something small, cute, or polite.',
@@ -189,7 +189,7 @@ export const topics = [
     [['Un momentito, por favor.', 'Just a moment, please.'], ['¿Un cafecito?', 'A little coffee?'], ['Ahorita vengo.', 'I will be right back.']],
     ['Pocito for poquito.']],
   ['Mexican vocabulary and expressions', 'A2', ['m-3', 'm-4'], 'Everyday Mexican words that differ from Spain and other regions.',
-    ['carro, celular, computadora, departamento, camión (bus), jugo, boleto, chamarra, lentes, popote.', 'Use tomar (not coger) for taking a bus: coger is vulgar in Mexico.', 'Mexico uses ustedes, never vosotros.'],
+    ['carro, celular, computadora, departamento, camión (bus), jugo, boleto, chamarra, lentes, popote.', 'For taking a bus Mexicans say tomar; in Mexico coger means to have sex.', 'Mexico uses ustedes, never vosotros.'],
     [['Tomo el camión.', 'I take the bus.'], ['¿Me pasas mi celular?', 'Can you pass me my cell phone?'], ['¿Qué onda?', 'What is up?']],
     ['Coger el autobús in Mexico.']],
 ];

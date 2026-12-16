@@ -60,6 +60,10 @@ export function render() {
   el.append(h('a', { class: 'card link-card', href: '#/accents' }, h('div', { class: 'row-between' }, h('h2', {}, '🌎 Accents'), h('span', { class: 'chip static' }, s1 ? 'Ready for you' : 'Best after Stage 1')),
     h('p', { class: 'muted small' }, 'Hear the same phrase from Mexico, Spain, Argentina, Colombia and more, then test your ear.')));
 
+  el.append(h('section', { class: 'card' }, h('h2', {}, '📖 Glossary and flashcard sets'),
+    h('p', { class: 'muted small' }, 'Search the dictionary with audio, or study top words, phrasebook situations and Mexican slang as flashcards.'),
+    h('div', { class: 'row-actions' }, h('a', { class: 'btn', href: '#/glossary' }, 'Glossary'), h('a', { class: 'btn', href: '#/decks' }, 'Flashcard sets'))));
+
   el.append(h('section', { class: 'card' }, h('h2', {}, 'Daily routine (35 min)'),
     h('ol', { class: 'steps' }, course.routine.steps.map((s) => h('li', {}, h('b', {}, s.title), h('span', {}, s.detail)))),
     h('a', { class: 'link-row', href: '#/about' }, 'Weekly rhythm, labels and video guide →')));

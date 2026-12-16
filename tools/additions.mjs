@@ -39,8 +39,8 @@ export const goals = {
   '5-5': ['give and support an opinion (En mi opinión…, Me parece que…).', 'agree and disagree politely (Tienes razón. Entiendo tu punto, pero…).', 'structure an argument with connectors (además, por otro lado, en conclusión).', 'buy thinking time with fillers (a ver, es decir, o sea).'],
   'm-1': ['pronounce c and z as s, the way Mexican Spanish does (seseo).', 'say final s and the d between vowels clearly (nada, todo).', 'copy the melody of Mexican questions and friendly statements by shadowing.'],
   'm-2': ['form diminutives with -ito, -ita and -cito (cafecito, casita) and apply the spelling change (poco → poquito).', 'understand ahorita, momentito and other common diminutives in context.', 'soften a request with a diminutive and know when it can sound childish.'],
-  'm-3': ['react like a friend in Mexico (¿Qué onda?, ¡Órale!, ¡No manches!).', 'say ¿Mande? when you did not hear and use chido and padre.', 'choose casual or formal register on purpose.', 'recognize crude slang without using it.'],
-  'm-4': ['use the Mexican words for car, computer, cell phone, apartment, juice, ticket, jacket and glasses.', 'recognize the Spain equivalents (ordenador, móvil, piso, zumo).', 'avoid coger and use tomar for “to take” a bus.', 'use Échale ganas to encourage someone.'],
+  'm-3': ['react like a friend in Mexico (¿Qué onda?, ¡Órale!, ¡No manches!).', 'say ¿Mande? when you did not hear and use chido and padre.', 'choose casual or formal register on purpose.', 'use and understand strong Mexican slang and swear words (no mames, pedo, chingar).'],
+  'm-4': ['use the Mexican words for car, computer, cell phone, apartment, juice, ticket, jacket and glasses.', 'recognize the Spain equivalents (ordenador, móvil, piso, zumo).', 'use tomar for “to take” a bus (in Mexico coger means to have sex).', 'use Échale ganas to encourage someone.'],
   'm-5': ['choose Mexican podcasts, music, shows and news that match your level.', 'use the media vocabulary (telenovela, noticiero, canción, letra, subtítulos).', 'plan a weekly mix of listening, watching and reading in Mexican Spanish.'],
   'm-6': ['use five or more Mexican expressions in a casual conversation.', 'switch to a formal version of the same conversation without slang.', 'use diminutives and Mexican vocabulary naturally.'],
 };
@@ -126,7 +126,7 @@ export const exercises = {
     T('Say “OK, sounds good” to agree to a plan.', 'Sale.', ['Sale vale', 'Sale']),
     T('Say “Wow!” / “Oh no!” with the Mexican interjection.', '¡Híjole!', ['Híjole']),
     T('Say “to chat” with the Mexican verb.', 'platicar'),
-    R('Which kind of slang should you avoid until you know the social context?', 'Strong swear words and crude slang; learn to understand them from native media first.'),
+    R('What does ¿Qué pedo? mean among friends in Mexico?', 'What is up? or What is the problem?'),
   ],
   'm-4': [
     T('Say “cell phone” the Mexican way.', 'celular'),
@@ -262,7 +262,7 @@ export const checks = {
     T('Say “Cool!” with a Mexican word.', 'chido', ['padre', '¡Qué chido!', '¡Qué padre!', 'Qué chido', 'Qué padre']),
     T('Say “cell phone” in Mexico.', 'celular'),
     T('Say “apartment” in Mexico.', 'departamento'),
-    C('Which verb should you avoid for “to take the bus” in Mexico?', 'coger', ['tomar', 'subir', 'esperar'], 'Use tomar instead.'),
+    C('Which verb do Mexicans use for “to take the bus”?', 'tomar', ['coger', 'subir', 'esperar'], 'In Mexico coger means to have sex.'),
     T('Say “Enjoy your meal.”', 'Buen provecho.', ['Provecho', 'Buen provecho']),
     T('Translate (Mexican words): I drive a car.', 'Manejo un carro.', ['Manejo un coche.', 'Yo manejo un carro.']),
     C('Which tense do Mexicans usually prefer for the recent past?', 'The preterite: Hoy comí tarde', ['The present perfect: Hoy he comido tarde', 'The future', 'The conditional']),
@@ -273,6 +273,6 @@ export const checkItemsMexican = [
   'You can say c and z as s and keep final s and d between vowels clear.',
   'You can use common diminutives and know when they soften or sound childish.',
   'You can react casually (¿Qué onda?, ¡Órale!, ¿Mande?) and switch to a formal register on purpose.',
-  'You know the Mexican words for everyday things and avoid coger.',
+  'You know the Mexican words for everyday things and use tomar for “to take” a bus.',
   'You can pick Mexican media that matches your level.',
 ];

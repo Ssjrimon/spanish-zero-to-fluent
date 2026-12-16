@@ -7,8 +7,11 @@ const state = () => S.get();
 
 export function deckCards() {
   const deck = state().deck;
-  return allUnits.filter((u) => deck[u.id]).flatMap((u) => u.vocab.map((c) => ({ ...c, unit: u.id })));
+  return [...allUnits.filter((u) => deck[u.id]).flatMap((u) => u.vocab.map((c) => ({ ...c, unit: u.id }))), ...extraCards];
 }
+// Cards from extra sets (top words, phrasebook, Mexican slang) that were added to the deck; filled by loadExtraDeck().
+let extraCards = [];
+export function setExtraCards(cards) { extraCards = cards; }
 export const isDue = (id) => { const c = state().cards[id]; return !!c && c.due <= today(); };
 export const isNew = (id) => !state().cards[id];
 export const newQuotaLeft = () => Math.max(0, S.settings().newPerDay - (state().newSeen[today()] || 0));

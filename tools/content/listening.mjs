@@ -71,7 +71,7 @@ export const external = [
   ['C1', 'podcast', 'Radio Ambulante', 'NPR / Radio Ambulante Studios', 'https://podcasts.apple.com/us/podcast/radio-ambulante/id527614348', 'Long-form Latin American stories, many accents.', false, 'r38'],
   ['C1', 'website', 'Radio Ambulante (transcripts and Lupa app)', 'Radio Ambulante Studios', 'https://radioambulante.org/', 'Episode pages with full Spanish transcripts.', false],
   ['C1', 'podcast', 'El hilo', 'Radio Ambulante Studios', 'https://podcasts.apple.com/us/podcast/el-hilo/id1504713161', 'Weekly Latin American news analysis.', false, 'r39'],
-  ['C1', 'podcast', 'Leyendas Legendarias', 'Sonoro', 'https://podcasts.apple.com/us/podcast/leyendas-legendarias/id1454073357', 'Mexican true-crime comedy; fast and very colloquial (contains crude language).', true, 'r40'],
+  ['C1', 'podcast', 'Leyendas Legendarias', 'Sonoro', 'https://podcasts.apple.com/us/podcast/leyendas-legendarias/id1454073357', 'Mexican true-crime comedy; fast and very colloquial (contains swearing).', true, 'r40'],
   ['C1', 'podcast', 'Se Regalan Dudas', 'Dudas Media', 'https://podcasts.apple.com/us/podcast/se-regalan-dudas/id1416903369', 'Mexican hosts on life and relationships; natural speed.', true, 'r41'],
   ['C1', 'song', 'La Llorona', 'Chavela Vargas', 'https://www.youtube.com/watch?v=5yxYh1DbaPA', 'Traditional Mexican song; poetic, older language.', true, 'r19'],
   ['C1', 'film', 'Roma (2018)', 'Alfonso Cuarón', 'https://en.wikipedia.org/wiki/Roma_(2018_film)', 'Mexico City in the 1970s; natural dialogue with some Mixtec.', true, 'r87'],

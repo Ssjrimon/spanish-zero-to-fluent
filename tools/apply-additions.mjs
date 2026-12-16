@@ -4,6 +4,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { execFileSync } from 'node:child_process';
 import { goals, vocab, exercises, checks, checkItemsMexican } from './additions.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -43,3 +44,6 @@ n.checkQuestions += checks.m.length;
 
 writeFileSync(file, JSON.stringify(course, null, 1));
 console.log('additions applied:', JSON.stringify(n));
+
+// Extra lesson vocabulary from the new phrase/word material (idempotent).
+execFileSync(process.execPath, [join(root, 'tools', 'apply-lesson-extra.mjs')], { stdio: 'inherit' });

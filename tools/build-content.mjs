@@ -249,7 +249,7 @@ const canDo = CEFR.map((level) => ({ level, items: placementSrc.canDo.filter((c)
 }) }));
 
 // ---- mexican ----
-const mexSlang = mexSrc.slang.map(([e, en, register, exEs, exEn, note], i) => ({ id: `mx-${pad(i + 1)}-${slug(e).slice(0, 30)}`, es: es(e), en, register, vulgar: register === 'vulgar', example: { es: es(exEs), en: exEn }, ...(note ? { note } : {}), label: L }));
+const mexSlang = mexSrc.slang.map(([e, en, _register, exEs, exEn, note], i) => ({ id: `mx-${pad(i + 1)}-${slug(e).slice(0, 30)}`, es: es(e), en, example: { es: es(exEs), en: exEn }, ...(note ? { note } : {}), label: L }));
 const mexDiff = mexSrc.differences.map(([topic, mexico, other, en, note], i) => ({ id: `mxd-${pad(i + 1)}`, topic, mexico, other, en, ...(note ? { note } : {}), label: L }));
 const mexCulture = mexSrc.culture.map(([titleEn, textEn], i) => ({ id: `mxc-${pad(i + 1)}`, titleEn, textEn, label: L }));
 const mexMedia = [
@@ -258,7 +258,6 @@ const mexMedia = [
 ].map((m, i) => ({ id: `mxm-${pad(i + 1)}`, ...m, label: L }));
 const LEVEL_ORDER = { A0: 0, A1: 1, A2: 2, B1: 3, B2: 4, C1: 5 };
 mexMedia.sort((a, b) => LEVEL_ORDER[a.level] - LEVEL_ORDER[b.level]);
-for (const s of mexSlang) if (!['neutral', 'casual', 'very casual', 'vulgar'].includes(s.register)) bad(`${s.id}: register ${s.register}`);
 
 // ---- validation for batch 2 ----
 for (const p of passages) { uniq(p.id); for (const s of p.sentences) { uniq(s.id); checkEs(s.id, s.es); checkEn(s.id, s.en); } }
@@ -296,8 +295,8 @@ out('placement.json', 'Placement test: 40 multiple-choice items tagged by CEFR l
   linearFallback: 'Without adaptivity, serve all 40 in level order and apply the same pass rule per level.',
   bands: placementSrc.bands, items: placementItems });
 out('can-do.json', 'CEFR A1-C1 "I can" checklists (10 per level) mapped to course units. Users tick items; a level counts as reached when 8 of 10 are ticked.', { levels: canDo });
-out('mexican.json', 'Mexican Spanish module: slang and expressions with register (vulgar ones flagged vulgar:true; hide or warn by default), Mexico vs neutral differences, culture notes, and verified Mexican media by level.', { registers: { neutral: 'safe anywhere', casual: 'friends, informal settings', 'very casual': 'close friends; can sound rude to strangers or elders', vulgar: 'crude; recognize it, do not use it with strangers, elders, or at work' }, slang: mexSlang, differences: mexDiff, culture: mexCulture, media: mexMedia });
+out('mexican.json', 'Mexican Spanish module: Mexican slang and expressions (everything is shown, with no register or vulgar labels), Mexico vs neutral differences, culture notes, and verified Mexican media by level. note = plain usage context where it helps.', { slang: mexSlang, differences: mexDiff, culture: mexCulture, media: mexMedia });
 console.log(`listening ${listeningItems.length} external (${listeningItems.filter((x) => x.mexican).length} Mexican) + ${passages.length} passages (${passages.reduce((a, p) => a + p.sentences.length, 0)} sentences) | dropped links: ${dropped.length ? dropped.join('; ') : 'none'}`);
 console.log(`shadowing ${shadowing.length} | dictation ${dictation.length} | dictionary ${dictionary.length} (${dictionary.filter((d) => d.src).length} linked to course vocab; ${dictDropped.length} duplicate rows skipped: ${dictDropped.join(', ')}) | conjugations ${conjugations.length} (${conjugations.filter((v) => v.regular).length} fully regular)`);
-console.log(`grammar ${grammar.length} | placement ${placementItems.length} | can-do ${canDo.reduce((a, l) => a + l.items.length, 0)} | mexican slang ${mexSlang.length} (${mexSlang.filter((s) => s.vulgar).length} vulgar), differences ${mexDiff.length}, culture ${mexCulture.length}, media ${mexMedia.length}`);
+console.log(`grammar ${grammar.length} | placement ${placementItems.length} | can-do ${canDo.reduce((a, l) => a + l.items.length, 0)} | mexican slang ${mexSlang.length} , differences ${mexDiff.length}, culture ${mexCulture.length}, media ${mexMedia.length}`);
 if (courseMissing.length) console.log(`course single words not in dictionary (${courseMissing.length}): ${courseMissing.join(', ')}`);

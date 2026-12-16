@@ -1,20 +1,12 @@
 {
  "version": 1,
  "label": "Added",
- "description": "Mexican Spanish module: slang and expressions with register (vulgar ones flagged vulgar:true; hide or warn by default), Mexico vs neutral differences, culture notes, and verified Mexican media by level.",
- "registers": {
-  "neutral": "safe anywhere",
-  "casual": "friends, informal settings",
-  "very casual": "close friends; can sound rude to strangers or elders",
-  "vulgar": "crude; recognize it, do not use it with strangers, elders, or at work"
- },
+ "description": "Mexican Spanish module: Mexican slang and expressions (everything is shown, with no register or vulgar labels), Mexico vs neutral differences, culture notes, and verified Mexican media by level. note = plain usage context where it helps.",
  "slang": [
   {
    "id": "mx-01-mande",
    "es": "¿Mande?",
    "en": "Pardon? / Yes? (polite reply when called)",
-   "register": "neutral",
-   "vulgar": false,
    "example": {
     "es": "¿Mande? No te escuché.",
     "en": "Pardon? I did not hear you."
@@ -26,8 +18,6 @@
    "id": "mx-02-bueno",
    "es": "¿Bueno?",
    "en": "Hello? (answering the phone)",
-   "register": "neutral",
-   "vulgar": false,
    "example": {
     "es": "¿Bueno? ¿Quién habla?",
     "en": "Hello? Who is speaking?"
@@ -38,8 +28,6 @@
    "id": "mx-03-ahorita",
    "es": "ahorita",
    "en": "right now, in a bit, or maybe later",
-   "register": "neutral",
-   "vulgar": false,
    "example": {
     "es": "Ahorita lo hago.",
     "en": "I will do it in a bit."
@@ -51,8 +39,6 @@
    "id": "mx-04-andale",
    "es": "ándale",
    "en": "come on, OK, that is it",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "¡Ándale, vámonos!",
     "en": "Come on, let us go!"
@@ -63,8 +49,6 @@
    "id": "mx-05-orale",
    "es": "órale",
    "en": "OK, wow, come on (context)",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "¿Vamos al cine? Órale.",
     "en": "Shall we go to the movies? OK."
@@ -75,8 +59,6 @@
    "id": "mx-06-hijole",
    "es": "¡Híjole!",
    "en": "Oh no! / Wow! (surprise or trouble)",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "¡Híjole! Se me olvidó la cartera.",
     "en": "Oh no! I forgot my wallet."
@@ -87,8 +69,6 @@
    "id": "mx-07-que-onda",
    "es": "¿Qué onda?",
    "en": "What is up?",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "¿Qué onda? ¿Cómo estás?",
     "en": "What is up? How are you?"
@@ -99,8 +79,6 @@
    "id": "mx-08-sale",
    "es": "sale",
    "en": "OK, deal, sounds good",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "Nos vemos a las ocho. Sale.",
     "en": "See you at eight. Deal."
@@ -111,8 +89,6 @@
    "id": "mx-09-va",
    "es": "va",
    "en": "OK, deal",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "¿Comemos tacos? Va.",
     "en": "Shall we eat tacos? OK."
@@ -123,8 +99,6 @@
    "id": "mx-10-chido",
    "es": "chido",
    "en": "cool, great",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "Tu casa está muy chida.",
     "en": "Your house is really cool."
@@ -135,8 +109,6 @@
    "id": "mx-11-padre",
    "es": "padre",
    "en": "cool, great",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "¡Qué padre!",
     "en": "How cool!"
@@ -147,8 +119,6 @@
    "id": "mx-12-padrisimo",
    "es": "padrísimo",
    "en": "really cool, awesome",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "El concierto estuvo padrísimo.",
     "en": "The concert was awesome."
@@ -159,8 +129,6 @@
    "id": "mx-13-la-neta",
    "es": "la neta",
    "en": "the truth; honestly; the best",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "La neta, no sé.",
     "en": "Honestly, I do not know."
@@ -171,8 +139,6 @@
    "id": "mx-14-neta",
    "es": "¿Neta?",
    "en": "Really? Seriously?",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "¿Neta? No te creo.",
     "en": "Really? I do not believe you."
@@ -183,8 +149,6 @@
    "id": "mx-15-que-padre",
    "es": "qué padre",
    "en": "how cool",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "Qué padre que viniste.",
     "en": "How cool that you came."
@@ -195,8 +159,6 @@
    "id": "mx-16-platicar",
    "es": "platicar",
    "en": "to chat",
-   "register": "neutral",
-   "vulgar": false,
    "example": {
     "es": "Vamos a platicar un rato.",
     "en": "Let us chat for a while."
@@ -207,8 +169,6 @@
    "id": "mx-17-la-platica",
    "es": "la plática",
    "en": "the chat, the talk",
-   "register": "neutral",
-   "vulgar": false,
    "example": {
     "es": "Fue una plática muy buena.",
     "en": "It was a very good talk."
@@ -219,8 +179,6 @@
    "id": "mx-18-chamba",
    "es": "chamba",
    "en": "work, job",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "Tengo mucha chamba.",
     "en": "I have a lot of work."
@@ -231,8 +189,6 @@
    "id": "mx-19-chambear",
    "es": "chambear",
    "en": "to work",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "Mañana chambeo temprano.",
     "en": "Tomorrow I work early."
@@ -243,8 +199,6 @@
    "id": "mx-20-lana",
    "es": "lana",
    "en": "money",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "No tengo lana.",
     "en": "I do not have money."
@@ -255,8 +209,6 @@
    "id": "mx-21-varo",
    "es": "varo",
    "en": "money; a peso",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "Me debes cien varos.",
     "en": "You owe me a hundred pesos."
@@ -267,8 +219,6 @@
    "id": "mx-22-chela",
    "es": "chela",
    "en": "beer",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "¿Unas chelas?",
     "en": "Some beers?"
@@ -279,8 +229,6 @@
    "id": "mx-23-cuate",
    "es": "cuate",
    "en": "buddy, friend",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "Es mi cuate de la escuela.",
     "en": "He is my buddy from school."
@@ -291,8 +239,6 @@
    "id": "mx-24-carnal",
    "es": "carnal",
    "en": "brother, close friend",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "¿Qué pasó, carnal?",
     "en": "What is up, bro?"
@@ -303,8 +249,6 @@
    "id": "mx-25-compa",
    "es": "compa",
    "en": "buddy (from compadre)",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "Mi compa me ayudó.",
     "en": "My buddy helped me."
@@ -315,8 +259,6 @@
    "id": "mx-26-morro",
    "es": "morro",
    "en": "kid, young guy",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "Ese morro juega muy bien.",
     "en": "That kid plays very well."
@@ -327,8 +269,6 @@
    "id": "mx-27-chavo",
    "es": "chavo",
    "en": "young person, guy",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "Es un chavo muy amable.",
     "en": "He is a very kind guy."
@@ -339,8 +279,6 @@
    "id": "mx-28-fresa",
    "es": "fresa",
    "en": "posh, snobby (person)",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "Esa colonia es muy fresa.",
     "en": "That neighborhood is very posh."
@@ -351,21 +289,17 @@
    "id": "mx-29-naco",
    "es": "naco",
    "en": "tacky (can be offensive, classist)",
-   "register": "very casual",
-   "vulgar": false,
    "example": {
     "es": "No digas naco, es ofensivo.",
     "en": "Do not say naco, it is offensive."
    },
-   "note": "Classist insult: understand it, avoid using it.",
+   "note": "Classist insult, used about people or things seen as low-class.",
    "label": "Added"
   },
   {
    "id": "mx-30-chafa",
    "es": "chafa",
    "en": "low quality, lame",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "Este celular es muy chafa.",
     "en": "This phone is really cheap."
@@ -376,8 +310,6 @@
    "id": "mx-31-gacho",
    "es": "gacho",
    "en": "bad, mean, ugly",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "Qué gacho lo que te hizo.",
     "en": "What he did to you was so mean."
@@ -388,8 +320,6 @@
    "id": "mx-32-codo",
    "es": "codo",
    "en": "stingy (literally elbow)",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "No seas codo, invita.",
     "en": "Do not be stingy, treat us."
@@ -400,8 +330,6 @@
    "id": "mx-33-aguas",
    "es": "aguas",
    "en": "watch out!",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "¡Aguas con el carro!",
     "en": "Watch out for the car!"
@@ -412,8 +340,6 @@
    "id": "mx-34-echar-la-hueva",
    "es": "echar la hueva",
    "en": "to laze around",
-   "register": "very casual",
-   "vulgar": false,
    "example": {
     "es": "Hoy voy a echar la hueva.",
     "en": "Today I am going to laze around."
@@ -424,8 +350,6 @@
    "id": "mx-35-que-hueva",
    "es": "qué hueva",
    "en": "what a drag, I cannot be bothered",
-   "register": "very casual",
-   "vulgar": false,
    "example": {
     "es": "Qué hueva ir a trabajar.",
     "en": "What a drag to go to work."
@@ -436,8 +360,6 @@
    "id": "mx-36-crudo",
    "es": "crudo",
    "en": "hungover",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "Ando bien crudo.",
     "en": "I am really hungover."
@@ -448,8 +370,6 @@
    "id": "mx-37-la-cruda",
    "es": "la cruda",
    "en": "the hangover",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "Tengo una cruda horrible.",
     "en": "I have a horrible hangover."
@@ -460,34 +380,28 @@
    "id": "mx-38-pedo",
    "es": "pedo",
    "en": "drunk (adj.); problem (n.)",
-   "register": "vulgar",
-   "vulgar": true,
    "example": {
     "es": "No hay pedo.",
     "en": "No problem."
    },
-   "note": "Very common among friends but crude. Avoid with strangers.",
+   "note": "Very common among friends in Mexico.",
    "label": "Added"
   },
   {
    "id": "mx-39-que-pedo",
    "es": "¿Qué pedo?",
    "en": "What is up? / What is the problem?",
-   "register": "vulgar",
-   "vulgar": true,
    "example": {
     "es": "¿Qué pedo, güey?",
     "en": "What is up, dude?"
    },
-   "note": "Crude; friends only.",
+   "note": "Common among friends in Mexico.",
    "label": "Added"
   },
   {
    "id": "mx-40-guey",
    "es": "güey",
    "en": "dude",
-   "register": "very casual",
-   "vulgar": false,
    "example": {
     "es": "Güey, ¿dónde estás?",
     "en": "Dude, where are you?"
@@ -499,8 +413,6 @@
    "id": "mx-41-no-manches",
    "es": "no manches",
    "en": "no way! (polite version)",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "¡No manches! ¿En serio?",
     "en": "No way! Seriously?"
@@ -512,86 +424,72 @@
    "id": "mx-42-no-mames",
    "es": "no mames",
    "en": "no way! you are kidding!",
-   "register": "vulgar",
-   "vulgar": true,
    "example": {
     "es": "No mames, ¿ganaste?",
     "en": "No way, you won?"
    },
-   "note": "Vulgar. Use no manches instead.",
+   "note": "Common among friends; no manches is the milder version.",
    "label": "Added"
   },
   {
    "id": "mx-43-chingon",
    "es": "chingón",
    "en": "awesome; very skilled",
-   "register": "vulgar",
-   "vulgar": true,
    "example": {
     "es": "Es un músico bien chingón.",
     "en": "He is an awesome musician."
    },
-   "note": "Vulgar root (chingar).",
+   "note": "From chingar; common among friends.",
    "label": "Added"
   },
   {
    "id": "mx-44-chingar",
    "es": "chingar",
-   "en": "to screw (up), to bother (very rude)",
-   "register": "vulgar",
-   "vulgar": true,
+   "en": "to screw (up), to bother, to fuck",
    "example": {
     "es": "No me chingues.",
     "en": "Do not mess with me."
    },
-   "note": "One of the strongest Mexican swear roots. Recognize, do not use.",
+   "note": "One of the most common Mexican swear roots, with many derived expressions.",
    "label": "Added"
   },
   {
    "id": "mx-45-pinche",
    "es": "pinche",
    "en": "damn, lousy (intensifier)",
-   "register": "vulgar",
-   "vulgar": true,
    "example": {
     "es": "Este pinche tráfico.",
     "en": "This damn traffic."
    },
-   "note": "Vulgar intensifier.",
+   "note": "Intensifier, common in casual speech.",
    "label": "Added"
   },
   {
    "id": "mx-46-a-toda-madre",
    "es": "a toda madre",
    "en": "awesome, excellent",
-   "register": "vulgar",
-   "vulgar": true,
    "example": {
     "es": "La fiesta estuvo a toda madre.",
     "en": "The party was awesome."
    },
-   "note": "Positive but crude.",
+   "note": "Positive, used among friends.",
    "label": "Added"
   },
   {
    "id": "mx-47-que-poca-madre",
    "es": "qué poca madre",
    "en": "how shameless, how rude",
-   "register": "vulgar",
-   "vulgar": true,
    "example": {
     "es": "Qué poca madre, no me pagó.",
     "en": "How shameless, he did not pay me."
    },
-   "note": "Crude.",
+   "note": "Common among friends.",
    "label": "Added"
   },
   {
    "id": "mx-48-esta-canon",
    "es": "está cañón",
    "en": "it is tough, it is intense",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "Está cañón encontrar departamento.",
     "en": "It is tough to find an apartment."
@@ -602,8 +500,6 @@
    "id": "mx-49-de-volada",
    "es": "de volada",
    "en": "right away, super quick",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "Voy de volada a la tienda.",
     "en": "I am going to the store real quick."
@@ -614,8 +510,6 @@
    "id": "mx-50-al-chile",
    "es": "al chile",
    "en": "honestly, frankly",
-   "register": "very casual",
-   "vulgar": false,
    "example": {
     "es": "Al chile, no me gustó.",
     "en": "Honestly, I did not like it."
@@ -626,8 +520,6 @@
    "id": "mx-51-ni-modo",
    "es": "ni modo",
    "en": "oh well, it cannot be helped",
-   "register": "neutral",
-   "vulgar": false,
    "example": {
     "es": "Ya cerraron. Ni modo.",
     "en": "They already closed. Oh well."
@@ -638,8 +530,6 @@
    "id": "mx-52-a-poco",
    "es": "¿A poco?",
    "en": "Really? No way!",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "¿A poco ya terminaste?",
     "en": "Really, you already finished?"
@@ -650,8 +540,6 @@
    "id": "mx-53-ay-wey",
    "es": "¡Ay, wey!",
    "en": "Oh man!",
-   "register": "very casual",
-   "vulgar": false,
    "example": {
     "es": "¡Ay, wey! Se me cayó.",
     "en": "Oh man! I dropped it."
@@ -662,8 +550,6 @@
    "id": "mx-54-esta-padre",
    "es": "está padre",
    "en": "it is cool",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "Está padre tu playera.",
     "en": "Your T-shirt is cool."
@@ -674,8 +560,6 @@
    "id": "mx-55-la-playera",
    "es": "la playera",
    "en": "the T-shirt",
-   "register": "neutral",
-   "vulgar": false,
    "example": {
     "es": "Me compré una playera.",
     "en": "I bought a T-shirt."
@@ -686,8 +570,6 @@
    "id": "mx-56-la-chamarra",
    "es": "la chamarra",
    "en": "the jacket",
-   "register": "neutral",
-   "vulgar": false,
    "example": {
     "es": "Lleva chamarra, hace frío.",
     "en": "Bring a jacket, it is cold."
@@ -698,8 +580,6 @@
    "id": "mx-57-el-camion",
    "es": "el camión",
    "en": "the city bus",
-   "register": "neutral",
-   "vulgar": false,
    "example": {
     "es": "Tomo el camión a las siete.",
     "en": "I take the bus at seven."
@@ -710,8 +590,6 @@
    "id": "mx-58-la-pesera",
    "es": "la pesera",
    "en": "the minibus (Mexico City)",
-   "register": "neutral",
-   "vulgar": false,
    "example": {
     "es": "La pesera pasa cada diez minutos.",
     "en": "The minibus comes every ten minutes."
@@ -722,8 +600,6 @@
    "id": "mx-59-el-antro",
    "es": "el antro",
    "en": "the nightclub",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "Vamos al antro el viernes.",
     "en": "Let us go to the club on Friday."
@@ -734,8 +610,6 @@
    "id": "mx-60-el-reventon",
    "es": "el reventón",
    "en": "the party (big)",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "El reventón empieza a las diez.",
     "en": "The party starts at ten."
@@ -746,8 +620,6 @@
    "id": "mx-61-la-tiendita",
    "es": "la tiendita",
    "en": "the corner shop",
-   "register": "neutral",
-   "vulgar": false,
    "example": {
     "es": "Voy a la tiendita por refrescos.",
     "en": "I am going to the corner shop for sodas."
@@ -758,8 +630,6 @@
    "id": "mx-62-el-refresco",
    "es": "el refresco",
    "en": "the soda",
-   "register": "neutral",
-   "vulgar": false,
    "example": {
     "es": "Un refresco de naranja, por favor.",
     "en": "An orange soda, please."
@@ -770,8 +640,6 @@
    "id": "mx-63-el-popote",
    "es": "el popote",
    "en": "the drinking straw",
-   "register": "neutral",
-   "vulgar": false,
    "example": {
     "es": "Sin popote, por favor.",
     "en": "No straw, please."
@@ -782,8 +650,6 @@
    "id": "mx-64-el-elote",
    "es": "el elote",
    "en": "corn on the cob",
-   "register": "neutral",
-   "vulgar": false,
    "example": {
     "es": "Un elote con chile y limón.",
     "en": "A corn on the cob with chili and lime."
@@ -794,8 +660,6 @@
    "id": "mx-65-el-antojito",
    "es": "el antojito",
    "en": "snack, street food",
-   "register": "neutral",
-   "vulgar": false,
    "example": {
     "es": "Los antojitos mexicanos son deliciosos.",
     "en": "Mexican street snacks are delicious."
@@ -806,8 +670,6 @@
    "id": "mx-66-botanear",
    "es": "botanear",
    "en": "to snack",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "Vamos a botanear algo.",
     "en": "Let us snack on something."
@@ -818,8 +680,6 @@
    "id": "mx-67-la-botana",
    "es": "la botana",
    "en": "snacks (with drinks)",
-   "register": "neutral",
-   "vulgar": false,
    "example": {
     "es": "Trae botana para la fiesta.",
     "en": "Bring snacks for the party."
@@ -830,8 +690,6 @@
    "id": "mx-68-el-guero",
    "es": "el güero",
    "en": "blond or light-skinned person (friendly nickname)",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "Pásale, güero.",
     "en": "Come in, blondie."
@@ -843,8 +701,6 @@
    "id": "mx-69-pasale",
    "es": "pásale",
    "en": "come in, go ahead",
-   "register": "neutral",
-   "vulgar": false,
    "example": {
     "es": "Pásale, estás en tu casa.",
     "en": "Come in, make yourself at home."
@@ -855,8 +711,6 @@
    "id": "mx-70-que-tal",
    "es": "¿Qué tal?",
    "en": "How is it going?",
-   "register": "neutral",
-   "vulgar": false,
    "example": {
     "es": "¿Qué tal tu día?",
     "en": "How is your day going?"
@@ -867,8 +721,6 @@
    "id": "mx-71-como-andas",
    "es": "¿Cómo andas?",
    "en": "How are you doing?",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "Hola, ¿cómo andas?",
     "en": "Hi, how are you doing?"
@@ -879,8 +731,6 @@
    "id": "mx-72-un-buen",
    "es": "un buen",
    "en": "a lot",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "Había un buen de gente.",
     "en": "There were a lot of people."
@@ -891,8 +741,6 @@
    "id": "mx-73-bien",
    "es": "bien",
    "en": "really (intensifier)",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "Está bien rico.",
     "en": "It is really tasty."
@@ -903,8 +751,6 @@
    "id": "mx-74-mero",
    "es": "mero",
    "en": "exact, the very",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "Ya mero llegamos.",
     "en": "We are almost there."
@@ -915,8 +761,6 @@
    "id": "mx-75-ya-mero",
    "es": "ya mero",
    "en": "almost",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "Ya mero termino.",
     "en": "I am almost done."
@@ -927,8 +771,6 @@
    "id": "mx-76-aguas",
    "es": "¡Aguas!",
    "en": "Careful!",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "¡Aguas, el piso está mojado!",
     "en": "Careful, the floor is wet!"
@@ -939,8 +781,6 @@
    "id": "mx-77-echar-aguas",
    "es": "echar aguas",
    "en": "to keep watch",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "Échame aguas, ahorita vengo.",
     "en": "Keep an eye out for me, I will be right back."
@@ -951,8 +791,6 @@
    "id": "mx-78-provecho",
    "es": "¡Provecho!",
    "en": "Enjoy your meal!",
-   "register": "neutral",
-   "vulgar": false,
    "example": {
     "es": "¡Provecho!",
     "en": "Enjoy your meal!"
@@ -964,8 +802,6 @@
    "id": "mx-79-con-permiso",
    "es": "con permiso",
    "en": "excuse me (to pass or leave)",
-   "register": "neutral",
-   "vulgar": false,
    "example": {
     "es": "Con permiso, voy a pasar.",
     "en": "Excuse me, I am going to pass."
@@ -976,8 +812,6 @@
    "id": "mx-80-me-regala",
    "es": "¿Me regala…?",
    "en": "Could I have...? (polite request)",
-   "register": "neutral",
-   "vulgar": false,
    "example": {
     "es": "¿Me regala un vaso de agua?",
     "en": "Could I have a glass of water?"
@@ -989,8 +823,6 @@
    "id": "mx-81-esta-de-pelos",
    "es": "está de pelos",
    "en": "it is great",
-   "register": "casual",
-   "vulgar": false,
    "example": {
     "es": "Tu idea está de pelos.",
     "en": "Your idea is great."
@@ -1001,8 +833,6 @@
    "id": "mx-82-nieve",
    "es": "nieve",
    "en": "ice cream / sorbet (Mexico)",
-   "register": "neutral",
-   "vulgar": false,
    "example": {
     "es": "Una nieve de limón.",
     "en": "A lime sorbet."
@@ -1137,7 +967,7 @@
    "mexico": "tomar el camión",
    "other": "coger el autobús (Spain)",
    "en": "to take the bus",
-   "note": "Coger is vulgar in Mexico; use tomar.",
+   "note": "In Mexico coger means to have sex; Mexicans say tomar.",
    "label": "Added"
   },
   {
@@ -1287,8 +1117,8 @@
   },
   {
    "id": "mxc-11",
-   "titleEn": "Swearing and register",
-   "textEn": "Mexican slang is rich, but many common words (güey, no mames, pinche, chingón) are crude. Learn to recognize them; use the neutral versions until you know the group well.",
+   "titleEn": "Swearing",
+   "textEn": "Mexican slang is rich, and swear words like güey, no mames, pinche and chingón are part of everyday speech among friends.",
    "label": "Added"
   },
   {
@@ -1731,7 +1561,7 @@
    "title": "Leyendas Legendarias",
    "creator": "Sonoro",
    "url": "https://podcasts.apple.com/us/podcast/leyendas-legendarias/id1454073357",
-   "why": "Mexican true-crime comedy; fast and very colloquial (contains crude language).",
+   "why": "Mexican true-crime comedy; fast and very colloquial (contains swearing).",
    "listeningId": "lis-sonoro-leyendas-legendarias",
    "label": "Added"
   },

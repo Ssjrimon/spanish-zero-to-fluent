@@ -1,4 +1,4 @@
-// Mexican Spanish module. register: 'neutral' | 'casual' | 'very casual' | 'vulgar' (vulgar = never with strangers, elders, at work).
+// Mexican Spanish module. Row: [es, en, register, exampleEs, exampleEn, note?]. The register column is ignored by the build (no register/vulgar labels in the data).
 // [es, en, register, exampleEs, exampleEn, note?]
 export const slang = [
   ['¿Mande?', 'Pardon? / Yes? (polite reply when called)', 'neutral', '¿Mande? No te escuché.', 'Pardon? I did not hear you.', 'Very polite; the standard Mexican way to ask someone to repeat.'],
@@ -29,7 +29,7 @@ export const slang = [
   ['morro', 'kid, young guy', 'casual', 'Ese morro juega muy bien.', 'That kid plays very well.'],
   ['chavo', 'young person, guy', 'casual', 'Es un chavo muy amable.', 'He is a very kind guy.'],
   ['fresa', 'posh, snobby (person)', 'casual', 'Esa colonia es muy fresa.', 'That neighborhood is very posh.'],
-  ['naco', 'tacky (can be offensive, classist)', 'very casual', 'No digas naco, es ofensivo.', 'Do not say naco, it is offensive.', 'Classist insult: understand it, avoid using it.'],
+  ['naco', 'tacky (can be offensive, classist)', 'very casual', 'No digas naco, es ofensivo.', 'Do not say naco, it is offensive.', 'Classist insult, used about people or things seen as low-class.'],
   ['chafa', 'low quality, lame', 'casual', 'Este celular es muy chafa.', 'This phone is really cheap.'],
   ['gacho', 'bad, mean, ugly', 'casual', 'Qué gacho lo que te hizo.', 'What he did to you was so mean.'],
   ['codo', 'stingy (literally elbow)', 'casual', 'No seas codo, invita.', 'Do not be stingy, treat us.'],
@@ -38,16 +38,16 @@ export const slang = [
   ['qué hueva', 'what a drag, I cannot be bothered', 'very casual', 'Qué hueva ir a trabajar.', 'What a drag to go to work.'],
   ['crudo', 'hungover', 'casual', 'Ando bien crudo.', 'I am really hungover.'],
   ['la cruda', 'the hangover', 'casual', 'Tengo una cruda horrible.', 'I have a horrible hangover.'],
-  ['pedo', 'drunk (adj.); problem (n.)', 'vulgar', 'No hay pedo.', 'No problem.', 'Very common among friends but crude. Avoid with strangers.'],
-  ['¿Qué pedo?', 'What is up? / What is the problem?', 'vulgar', '¿Qué pedo, güey?', 'What is up, dude?', 'Crude; friends only.'],
+  ['pedo', 'drunk (adj.); problem (n.)', 'vulgar', 'No hay pedo.', 'No problem.', 'Very common among friends in Mexico.'],
+  ['¿Qué pedo?', 'What is up? / What is the problem?', 'vulgar', '¿Qué pedo, güey?', 'What is up, dude?', 'Common among friends in Mexico.'],
   ['güey', 'dude', 'very casual', 'Güey, ¿dónde estás?', 'Dude, where are you?', 'Extremely common among young people; rude with strangers or elders. Also spelled wey.'],
   ['no manches', 'no way! (polite version)', 'casual', '¡No manches! ¿En serio?', 'No way! Seriously?', 'Safe substitute for no mames.'],
-  ['no mames', 'no way! you are kidding!', 'vulgar', 'No mames, ¿ganaste?', 'No way, you won?', 'Vulgar. Use no manches instead.'],
-  ['chingón', 'awesome; very skilled', 'vulgar', 'Es un músico bien chingón.', 'He is an awesome musician.', 'Vulgar root (chingar).'],
-  ['chingar', 'to screw (up), to bother (very rude)', 'vulgar', 'No me chingues.', 'Do not mess with me.', 'One of the strongest Mexican swear roots. Recognize, do not use.'],
-  ['pinche', 'damn, lousy (intensifier)', 'vulgar', 'Este pinche tráfico.', 'This damn traffic.', 'Vulgar intensifier.'],
-  ['a toda madre', 'awesome, excellent', 'vulgar', 'La fiesta estuvo a toda madre.', 'The party was awesome.', 'Positive but crude.'],
-  ['qué poca madre', 'how shameless, how rude', 'vulgar', 'Qué poca madre, no me pagó.', 'How shameless, he did not pay me.', 'Crude.'],
+  ['no mames', 'no way! you are kidding!', 'vulgar', 'No mames, ¿ganaste?', 'No way, you won?', 'Common among friends; no manches is the milder version.'],
+  ['chingón', 'awesome; very skilled', 'vulgar', 'Es un músico bien chingón.', 'He is an awesome musician.', 'From chingar; common among friends.'],
+  ['chingar', 'to screw (up), to bother, to fuck', 'vulgar', 'No me chingues.', 'Do not mess with me.', 'One of the most common Mexican swear roots, with many derived expressions.'],
+  ['pinche', 'damn, lousy (intensifier)', 'vulgar', 'Este pinche tráfico.', 'This damn traffic.', 'Intensifier, common in casual speech.'],
+  ['a toda madre', 'awesome, excellent', 'vulgar', 'La fiesta estuvo a toda madre.', 'The party was awesome.', 'Positive, used among friends.'],
+  ['qué poca madre', 'how shameless, how rude', 'vulgar', 'Qué poca madre, no me pagó.', 'How shameless, he did not pay me.', 'Common among friends.'],
   ['está cañón', 'it is tough, it is intense', 'casual', 'Está cañón encontrar departamento.', 'It is tough to find an apartment.'],
   ['de volada', 'right away, super quick', 'casual', 'Voy de volada a la tienda.', 'I am going to the store real quick.'],
   ['al chile', 'honestly, frankly', 'very casual', 'Al chile, no me gustó.', 'Honestly, I did not like it.'],
@@ -102,7 +102,7 @@ export const differences = [
   ['pen', 'la pluma', 'el bolígrafo (Spain), el lapicero', 'pen'],
   ['potato', 'la papa', 'la patata (Spain)', 'potato'],
   ['avocado', 'el aguacate', 'la palta (South America)', 'avocado'],
-  ['to take (a bus)', 'tomar el camión', 'coger el autobús (Spain)', 'to take the bus', 'Coger is vulgar in Mexico; use tomar.'],
+  ['to take (a bus)', 'tomar el camión', 'coger el autobús (Spain)', 'to take the bus', 'In Mexico coger means to have sex; Mexicans say tomar.'],
   ['you all', 'ustedes', 'vosotros (Spain, informal)', 'you all', 'Mexico never uses vosotros.'],
   ['to be angry', 'estar enojado', 'estar enfadado (Spain)', 'to be angry'],
   ['kid', 'el niño, el chavo, el morro', 'el chaval (Spain), el pibe (Argentina)', 'kid'],
@@ -127,7 +127,7 @@ export const culture = [
   ['Posadas and Christmas', 'December 16 to 24 has posadas: processions, piñatas, ponche and tamales. Christmas Eve (Nochebuena) is the main celebration.'],
   ['Independence Day', 'September 15 at night is el Grito, the cry of independence; September 16 is the holiday.'],
   ['Las mañanitas', 'The birthday song. Expect it at midnight or early morning, sometimes with mariachi.'],
-  ['Swearing and register', 'Mexican slang is rich, but many common words (güey, no mames, pinche, chingón) are crude. Learn to recognize them; use the neutral versions until you know the group well.'],
+  ['Swearing', 'Mexican slang is rich, and swear words like güey, no mames, pinche and chingón are part of everyday speech among friends.'],
   ['Tipping', 'Leave about 10 to 15 percent in restaurants (la propina). Many people also tip gas station attendants and grocery baggers.'],
 ];
 

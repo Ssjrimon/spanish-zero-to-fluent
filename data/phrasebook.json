@@ -1,7 +1,7 @@
 {
  "version": 1,
  "label": "Added",
- "description": "Travel/real-life phrasebook by situation. src (optional) = course vocab id when the phrase already exists in data/course.json. stage = earliest stage 0-5 or \"m\".",
+ "description": "Travel/real-life phrasebook by situation. src (optional) = course vocab id when the phrase already exists in data/course.json. srcTag (optional) = phrases500 (\"500 Frases y Palabras Diarias\") or cheatsheet (\"Spanish Cheat Sheet for Real-Life Scenarios\"), or both. note (optional) = usage note. stage = earliest stage 0-5 or \"m\".",
  "situations": [
   {
    "id": "greetings",
@@ -109,6 +109,222 @@
      "en": "Goodbye.",
      "stage": 0,
      "src": "0-2-v20"
+    },
+    {
+     "id": "pb-greetings-16",
+     "es": "Oye.",
+     "en": "Hey.",
+     "stage": 0,
+     "srcTag": [
+      "phrases500",
+      "cheatsheet"
+     ],
+     "note": "Casual way to get a friend's attention."
+    },
+    {
+     "id": "pb-greetings-17",
+     "es": "¿Qué pasa?",
+     "en": "What is up?",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-greetings-18",
+     "es": "Estoy bien.",
+     "en": "I am good.",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-greetings-19",
+     "es": "Estoy genial.",
+     "en": "I am great.",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-greetings-20",
+     "es": "Estoy ocupado.",
+     "en": "I am busy.",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-greetings-21",
+     "es": "Este es mi amigo.",
+     "en": "This is my friend.",
+     "stage": 0,
+     "srcTag": "phrases500",
+     "note": "Use esta es mi amiga for a woman."
+    },
+    {
+     "id": "pb-greetings-22",
+     "es": "Este es mi novio.",
+     "en": "This is my boyfriend.",
+     "stage": 1,
+     "srcTag": "phrases500",
+     "note": "Use esta es mi novia for a girlfriend."
+    },
+    {
+     "id": "pb-greetings-23",
+     "es": "Por favor.",
+     "en": "Please.",
+     "stage": 0,
+     "srcTag": [
+      "phrases500",
+      "cheatsheet"
+     ]
+    },
+    {
+     "id": "pb-greetings-24",
+     "es": "Gracias.",
+     "en": "Thank you.",
+     "stage": 0,
+     "srcTag": [
+      "phrases500",
+      "cheatsheet"
+     ]
+    },
+    {
+     "id": "pb-greetings-25",
+     "es": "Muchas gracias.",
+     "en": "Thank you very much.",
+     "stage": 0,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-greetings-26",
+     "es": "Muchísimas gracias.",
+     "en": "Thank you so much.",
+     "stage": 0,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-greetings-27",
+     "es": "De nada.",
+     "en": "You are welcome.",
+     "stage": 0,
+     "srcTag": [
+      "phrases500",
+      "cheatsheet"
+     ]
+    },
+    {
+     "id": "pb-greetings-28",
+     "es": "Con mucho gusto.",
+     "en": "You are welcome.",
+     "stage": 1,
+     "srcTag": "cheatsheet",
+     "note": "Common polite reply in Mexico."
+    },
+    {
+     "id": "pb-greetings-29",
+     "es": "Te lo agradezco.",
+     "en": "I appreciate it.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-greetings-30",
+     "es": "Claro que sí.",
+     "en": "Of course.",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-greetings-31",
+     "es": "No hay problema.",
+     "en": "No problem.",
+     "stage": 0,
+     "srcTag": [
+      "phrases500",
+      "cheatsheet"
+     ]
+    },
+    {
+     "id": "pb-greetings-32",
+     "es": "¡Claro!",
+     "en": "Sure!",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-greetings-33",
+     "es": "Lo siento.",
+     "en": "Sorry.",
+     "stage": 0,
+     "srcTag": [
+      "phrases500",
+      "cheatsheet"
+     ]
+    },
+    {
+     "id": "pb-greetings-34",
+     "es": "Está bien.",
+     "en": "It is okay.",
+     "stage": 0,
+     "srcTag": [
+      "phrases500",
+      "cheatsheet"
+     ]
+    },
+    {
+     "id": "pb-greetings-35",
+     "es": "No te preocupes.",
+     "en": "Do not worry.",
+     "stage": 0,
+     "srcTag": [
+      "phrases500",
+      "cheatsheet"
+     ],
+     "note": "Informal (tú)."
+    },
+    {
+     "id": "pb-greetings-36",
+     "es": "No se preocupe.",
+     "en": "Do not worry.",
+     "stage": 1,
+     "srcTag": "cheatsheet",
+     "note": "Formal (usted)."
+    },
+    {
+     "id": "pb-greetings-37",
+     "es": "No es nada.",
+     "en": "It is nothing.",
+     "stage": 1,
+     "srcTag": "cheatsheet",
+     "note": "Reply to an apology: no big deal."
+    },
+    {
+     "id": "pb-greetings-38",
+     "es": "Perdóname.",
+     "en": "Forgive me.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-greetings-39",
+     "es": "Perdone.",
+     "en": "Excuse me.",
+     "stage": 1,
+     "srcTag": "cheatsheet",
+     "note": "Formal; squeezing past people, interrupting, or noticing a mistake."
+    },
+    {
+     "id": "pb-greetings-40",
+     "es": "De acuerdo.",
+     "en": "Agreed.",
+     "stage": 1,
+     "srcTag": "cheatsheet",
+     "note": "Ok, dale, de acuerdo all mean okay."
+    },
+    {
+     "id": "pb-greetings-41",
+     "es": "Dale.",
+     "en": "Okay, go ahead.",
+     "stage": 1,
+     "srcTag": "cheatsheet",
+     "note": "Casual okay."
     }
    ]
   },
@@ -202,6 +418,305 @@
      "es": "¿Tiene algo sin gluten?",
      "en": "Do you have anything gluten-free?",
      "stage": 2
+    },
+    {
+     "id": "pb-cafe-restaurant-15",
+     "es": "Buenos días, ¿cuántos son?",
+     "en": "Good morning, how many are in your party?",
+     "stage": 1,
+     "srcTag": "cheatsheet",
+     "note": "What a host asks when you arrive."
+    },
+    {
+     "id": "pb-cafe-restaurant-16",
+     "es": "Buenos días, somos dos.",
+     "en": "Good morning, there are two of us.",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-cafe-restaurant-17",
+     "es": "¿Hay lugar para dos?",
+     "en": "Is there room for two?",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-cafe-restaurant-18",
+     "es": "¿Podríamos sentarnos allí?",
+     "en": "Could we sit over there?",
+     "stage": 2,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-cafe-restaurant-19",
+     "es": "¿Se necesita reservación?",
+     "en": "Do you need a reservation?",
+     "stage": 2,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-cafe-restaurant-20",
+     "es": "¿Cómo le puedo ayudar?",
+     "en": "How can I help you?",
+     "stage": 1,
+     "srcTag": "cheatsheet",
+     "note": "Said by staff."
+    },
+    {
+     "id": "pb-cafe-restaurant-21",
+     "es": "¿En qué le puedo servir?",
+     "en": "How can I serve you?",
+     "stage": 1,
+     "srcTag": "cheatsheet",
+     "note": "Said by staff."
+    },
+    {
+     "id": "pb-cafe-restaurant-22",
+     "es": "¿Qué desea?",
+     "en": "What would you like?",
+     "stage": 1,
+     "srcTag": "cheatsheet",
+     "note": "Said by staff."
+    },
+    {
+     "id": "pb-cafe-restaurant-23",
+     "es": "¿Alguien lo está atendiendo?",
+     "en": "Is anyone helping you?",
+     "stage": 2,
+     "srcTag": "cheatsheet",
+     "note": "Said by staff."
+    },
+    {
+     "id": "pb-cafe-restaurant-24",
+     "es": "¿Ya decidió?",
+     "en": "Have you decided?",
+     "stage": 1,
+     "srcTag": "cheatsheet",
+     "note": "Said by the server."
+    },
+    {
+     "id": "pb-cafe-restaurant-25",
+     "es": "Dígame.",
+     "en": "Tell me.",
+     "stage": 1,
+     "srcTag": "cheatsheet",
+     "note": "Staff inviting your order; also Hello? on the phone."
+    },
+    {
+     "id": "pb-cafe-restaurant-26",
+     "es": "Voy a pedir…",
+     "en": "I am going to order…",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-cafe-restaurant-27",
+     "es": "Voy a tomar…",
+     "en": "I will have…",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-cafe-restaurant-28",
+     "es": "Y también voy a pedir…",
+     "en": "And I am also going to order…",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-cafe-restaurant-29",
+     "es": "¿Eso es todo?",
+     "en": "Is that all?",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-cafe-restaurant-30",
+     "es": "No, eso es todo.",
+     "en": "No, that is all.",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-cafe-restaurant-31",
+     "es": "No, eso sería todo.",
+     "en": "No, that would be all.",
+     "stage": 2,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-cafe-restaurant-32",
+     "es": "¿Se lo caliento?",
+     "en": "Shall I heat it up for you?",
+     "stage": 2,
+     "srcTag": "cheatsheet",
+     "note": "Heard at counters and bakeries."
+    },
+    {
+     "id": "pb-cafe-restaurant-33",
+     "es": "¿Para llevar o para comer aquí?",
+     "en": "To go or to eat here?",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-cafe-restaurant-34",
+     "es": "¿Necesita cubiertos?",
+     "en": "Do you need silverware?",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-cafe-restaurant-35",
+     "es": "¿Necesita bolsa?",
+     "en": "Do you need a bag?",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-cafe-restaurant-36",
+     "es": "Lo mismo.",
+     "en": "The same.",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-cafe-restaurant-37",
+     "es": "¿Quiere otra cerveza?",
+     "en": "Would you like another beer?",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-cafe-restaurant-38",
+     "es": "Sí, quisiera otra, gracias.",
+     "en": "Yes, I would like another, thanks.",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-cafe-restaurant-39",
+     "es": "¿El baño, por favor?",
+     "en": "The restroom, please?",
+     "stage": 0,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-cafe-restaurant-40",
+     "es": "¿Puedo usar el baño?",
+     "en": "Can I use the restroom?",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-cafe-restaurant-41",
+     "es": "Hay que consumir algo.",
+     "en": "You have to buy something.",
+     "stage": 2,
+     "srcTag": "cheatsheet",
+     "note": "Sometimes said when you ask to use a cafe restroom."
+    },
+    {
+     "id": "pb-cafe-restaurant-42",
+     "es": "¿Cómo va a pagar?",
+     "en": "How will you pay?",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-cafe-restaurant-43",
+     "es": "¿Efectivo?",
+     "en": "Cash?",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-cafe-restaurant-44",
+     "es": "Como usted quiera.",
+     "en": "However you like.",
+     "stage": 2,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-cafe-restaurant-45",
+     "es": "Voy a pagar todo.",
+     "en": "I am paying for everything.",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-cafe-restaurant-46",
+     "es": "Vamos a pagar mitad y mitad.",
+     "en": "We are splitting it half and half.",
+     "stage": 2,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-cafe-restaurant-47",
+     "es": "Vamos a pagar por separado.",
+     "en": "We are paying separately.",
+     "stage": 2,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-cafe-restaurant-48",
+     "es": "¿Nos trae la cuenta, por favor?",
+     "en": "Can we get the check, please?",
+     "stage": 1,
+     "srcTag": [
+      "phrases500",
+      "cheatsheet"
+     ]
+    },
+    {
+     "id": "pb-cafe-restaurant-49",
+     "es": "Tengo hambre.",
+     "en": "I am hungry.",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-cafe-restaurant-50",
+     "es": "¿Qué hay de desayunar?",
+     "en": "What is there for breakfast?",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-cafe-restaurant-51",
+     "es": "¿Qué hay de comer?",
+     "en": "What is there for lunch?",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-cafe-restaurant-52",
+     "es": "¿Qué hay de cenar?",
+     "en": "What is there for dinner?",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-cafe-restaurant-53",
+     "es": "Esto está sabroso.",
+     "en": "This is tasty.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-cafe-restaurant-54",
+     "es": "Esto está delicioso.",
+     "en": "This is delicious.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-cafe-restaurant-55",
+     "es": "Estoy lleno.",
+     "en": "I am full.",
+     "stage": 1,
+     "srcTag": "phrases500"
     }
    ]
   },
@@ -396,6 +911,141 @@
      "es": "¿A qué hora cierran?",
      "en": "What time do you close?",
      "stage": 2
+    },
+    {
+     "id": "pb-shopping-15",
+     "es": "¿Tiene…?",
+     "en": "Do you have…?",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-shopping-16",
+     "es": "¿Dónde puedo encontrar…?",
+     "en": "Where can I find…?",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-shopping-17",
+     "es": "¿Está en oferta?",
+     "en": "Is it on sale?",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-shopping-18",
+     "es": "Lo quiero.",
+     "en": "I want it.",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-shopping-19",
+     "es": "Es caro.",
+     "en": "It is expensive.",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-shopping-20",
+     "es": "Es barato.",
+     "en": "It is cheap.",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-shopping-21",
+     "es": "Está en descuento.",
+     "en": "It is discounted.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-shopping-22",
+     "es": "No dude en preguntarme si necesita algo.",
+     "en": "Do not hesitate to ask me if you need anything.",
+     "stage": 3,
+     "srcTag": "cheatsheet",
+     "note": "Said by store staff."
+    },
+    {
+     "id": "pb-shopping-23",
+     "es": "Quizás la próxima vez.",
+     "en": "Maybe next time.",
+     "stage": 2,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-shopping-24",
+     "es": "No, lo siento, no es lo que busco.",
+     "en": "No, sorry, it is not what I am looking for.",
+     "stage": 2,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-shopping-25",
+     "es": "Gracias, buen día.",
+     "en": "Thanks, have a nice day.",
+     "stage": 0,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-shopping-26",
+     "es": "¿Está formado en la fila?",
+     "en": "Are you in line?",
+     "stage": 2,
+     "srcTag": "cheatsheet",
+     "note": "In Mexico the line is la fila."
+    },
+    {
+     "id": "pb-shopping-27",
+     "es": "No, puede pasar.",
+     "en": "No, go ahead.",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-shopping-28",
+     "es": "Adelante.",
+     "en": "Go ahead.",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-shopping-29",
+     "es": "¿Quiere pasar adelante?",
+     "en": "Do you want to go ahead?",
+     "stage": 2,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-shopping-30",
+     "es": "¿Tiene tarjeta de cliente?",
+     "en": "Do you have a store membership card?",
+     "stage": 2,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-shopping-31",
+     "es": "¿Quiere su recibo?",
+     "en": "Do you want your receipt?",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-shopping-32",
+     "es": "No, no lo necesito.",
+     "en": "No, I do not need it.",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-shopping-33",
+     "es": "No, así está bien.",
+     "en": "No, that is fine.",
+     "stage": 1,
+     "srcTag": "cheatsheet"
     }
    ]
   },
@@ -968,6 +1618,1256 @@
      "es": "Gracias por llamar.",
      "en": "Thanks for calling.",
      "stage": 2
+    }
+   ]
+  },
+  {
+   "id": "stuck",
+   "titleEn": "When you are stuck or need clarification",
+   "titleEs": "Cuando no sabes qué decir",
+   "label": "Added",
+   "phrases": [
+    {
+     "id": "pb-stuck-01",
+     "es": "¿Perdón?",
+     "en": "Sorry? What?",
+     "stage": 0,
+     "srcTag": [
+      "phrases500",
+      "cheatsheet"
+     ],
+     "note": "Asking someone to repeat."
+    },
+    {
+     "id": "pb-stuck-02",
+     "es": "¿Cómo?",
+     "en": "What? I did not catch that.",
+     "stage": 0,
+     "srcTag": [
+      "phrases500",
+      "cheatsheet"
+     ],
+     "note": "Asking someone to repeat."
+    },
+    {
+     "id": "pb-stuck-03",
+     "es": "¿Qué?",
+     "en": "What?",
+     "stage": 0,
+     "srcTag": [
+      "phrases500",
+      "cheatsheet"
+     ],
+     "note": "Blunter than ¿Cómo? or ¿Perdón?"
+    },
+    {
+     "id": "pb-stuck-04",
+     "es": "Entiendo.",
+     "en": "I understand.",
+     "stage": 0,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-stuck-05",
+     "es": "¿Cómo se dice … en español?",
+     "en": "How do you say … in Spanish?",
+     "stage": 0,
+     "srcTag": [
+      "phrases500",
+      "cheatsheet"
+     ]
+    },
+    {
+     "id": "pb-stuck-06",
+     "es": "¿Me podrías decir…?",
+     "en": "Could you tell me…?",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-stuck-07",
+     "es": "¿Sabes…?",
+     "en": "Do you know…?",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-stuck-08",
+     "es": "No sé.",
+     "en": "I do not know.",
+     "stage": 0,
+     "srcTag": [
+      "phrases500",
+      "cheatsheet"
+     ]
+    },
+    {
+     "id": "pb-stuck-09",
+     "es": "No tengo ni idea.",
+     "en": "I have no idea.",
+     "stage": 1,
+     "srcTag": [
+      "phrases500",
+      "cheatsheet"
+     ]
+    },
+    {
+     "id": "pb-stuck-10",
+     "es": "Ni idea.",
+     "en": "No idea.",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-stuck-11",
+     "es": "¿Tiene sentido?",
+     "en": "Does that make sense?",
+     "stage": 2,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-stuck-12",
+     "es": "¿Me puedes ayudar?",
+     "en": "Can you help me?",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-stuck-13",
+     "es": "¿Podrías…?",
+     "en": "Could you…?",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-stuck-14",
+     "es": "Espera.",
+     "en": "Hold on.",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-stuck-15",
+     "es": "Un segundo.",
+     "en": "One second.",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-stuck-16",
+     "es": "Dame un minuto.",
+     "en": "Give me a minute.",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-stuck-17",
+     "es": "Ten paciencia.",
+     "en": "Be patient.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-stuck-18",
+     "es": "¿Disculpe?",
+     "en": "Excuse me?",
+     "stage": 1,
+     "srcTag": "cheatsheet",
+     "note": "Getting a waiter's or stranger's attention."
+    }
+   ]
+  },
+  {
+   "id": "correcting",
+   "titleEn": "Correcting yourself",
+   "titleEs": "Corregirte",
+   "label": "Added",
+   "phrases": [
+    {
+     "id": "pb-correcting-01",
+     "es": "Quiero decir…",
+     "en": "I mean…",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-correcting-02",
+     "es": "Quise decir…",
+     "en": "I meant…",
+     "stage": 2,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-correcting-03",
+     "es": "¡Eso es lo que quería decir!",
+     "en": "That is what I meant!",
+     "stage": 2,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-correcting-04",
+     "es": "Recordé.",
+     "en": "I remembered.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-correcting-05",
+     "es": "Olvidé.",
+     "en": "I forgot.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-correcting-06",
+     "es": "Correcto.",
+     "en": "Correct.",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-correcting-07",
+     "es": "Eso es.",
+     "en": "That is right.",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-correcting-08",
+     "es": "Incorrecto.",
+     "en": "Incorrect.",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-correcting-09",
+     "es": "Eso es incorrecto.",
+     "en": "That is wrong.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    }
+   ]
+  },
+  {
+   "id": "opinions",
+   "titleEn": "Opinions and agreeing",
+   "titleEs": "Opiniones y acuerdos",
+   "label": "Added",
+   "phrases": [
+    {
+     "id": "pb-opinions-01",
+     "es": "¿Qué opinas de…?",
+     "en": "What do you think about…?",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-opinions-02",
+     "es": "Pienso que…",
+     "en": "I think…",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-opinions-03",
+     "es": "Opino que…",
+     "en": "In my opinion…",
+     "stage": 2,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-opinions-04",
+     "es": "Exacto.",
+     "en": "Exactly.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-opinions-05",
+     "es": "Estoy de acuerdo.",
+     "en": "I agree.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-opinions-06",
+     "es": "Creo que no.",
+     "en": "I do not think so.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-opinions-07",
+     "es": "Pero…",
+     "en": "But…",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-opinions-08",
+     "es": "Estoy seguro.",
+     "en": "I am certain.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-opinions-09",
+     "es": "No tengo duda.",
+     "en": "I have no doubt.",
+     "stage": 2,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-opinions-10",
+     "es": "Probablemente no.",
+     "en": "Probably not.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-opinions-11",
+     "es": "Esto es bueno.",
+     "en": "This is good.",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-opinions-12",
+     "es": "Esto es malo.",
+     "en": "This is bad.",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-opinions-13",
+     "es": "Esto es fácil.",
+     "en": "This is easy.",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-opinions-14",
+     "es": "Esto es difícil.",
+     "en": "This is hard.",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-opinions-15",
+     "es": "Esto es interesante.",
+     "en": "This is interesting.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-opinions-16",
+     "es": "¡Qué fascinante!",
+     "en": "How fascinating!",
+     "stage": 2,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-opinions-17",
+     "es": "¡Bien hecho!",
+     "en": "Well done!",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-opinions-18",
+     "es": "¡Buen trabajo!",
+     "en": "Great job!",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-opinions-19",
+     "es": "Funciona.",
+     "en": "That works.",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-opinions-20",
+     "es": "¡Comencemos!",
+     "en": "Let us start!",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    }
+   ]
+  },
+  {
+   "id": "feelings",
+   "titleEn": "Feelings and reactions",
+   "titleEs": "Sentimientos y reacciones",
+   "label": "Added",
+   "phrases": [
+    {
+     "id": "pb-feelings-01",
+     "es": "¡Genial!",
+     "en": "Awesome!",
+     "stage": 0,
+     "srcTag": [
+      "phrases500",
+      "cheatsheet"
+     ]
+    },
+    {
+     "id": "pb-feelings-02",
+     "es": "¡Me parece bien!",
+     "en": "Sounds good!",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-feelings-03",
+     "es": "¿De veras?",
+     "en": "Really?",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-feelings-04",
+     "es": "¡No puede ser!",
+     "en": "No way!",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-feelings-05",
+     "es": "No te creo.",
+     "en": "I do not believe you.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-feelings-06",
+     "es": "Estoy tan contento.",
+     "en": "I am so happy.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-feelings-07",
+     "es": "Estoy triste.",
+     "en": "I am sad.",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-feelings-08",
+     "es": "Estoy aburrido.",
+     "en": "I am bored.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-feelings-09",
+     "es": "Esto es aburrido.",
+     "en": "This is boring.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-feelings-10",
+     "es": "¿Estás bien?",
+     "en": "Are you okay?",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-feelings-11",
+     "es": "¿Todo bien?",
+     "en": "Everything okay?",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-feelings-12",
+     "es": "Eso es decepcionante.",
+     "en": "That is disappointing.",
+     "stage": 2,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-feelings-13",
+     "es": "Qué lástima.",
+     "en": "What a shame.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-feelings-14",
+     "es": "Estoy cansado.",
+     "en": "I am tired.",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-feelings-15",
+     "es": "Estoy agotado.",
+     "en": "I am exhausted.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-feelings-16",
+     "es": "Te lo prometo.",
+     "en": "I promise.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-feelings-17",
+     "es": "Te lo juro.",
+     "en": "I swear.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-feelings-18",
+     "es": "No quiero hablar de eso.",
+     "en": "I do not want to talk about it.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-feelings-19",
+     "es": "¡Buena suerte!",
+     "en": "Good luck!",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-feelings-20",
+     "es": "Mala suerte.",
+     "en": "Bad luck.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-feelings-21",
+     "es": "Estoy preocupado de que…",
+     "en": "I am worried that…",
+     "stage": 2,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-feelings-22",
+     "es": "Te ves bien.",
+     "en": "You look nice.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-feelings-23",
+     "es": "Te ves muy bien.",
+     "en": "You look really good.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-feelings-24",
+     "es": "Eres muy bueno para…",
+     "en": "You are really good at…",
+     "stage": 2,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-feelings-25",
+     "es": "¡Guau!",
+     "en": "Wow!",
+     "stage": 0,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-feelings-26",
+     "es": "¡Uf!",
+     "en": "Geez!",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-feelings-27",
+     "es": "Ya veo.",
+     "en": "I see.",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-feelings-28",
+     "es": "Lo sé.",
+     "en": "I know.",
+     "stage": 0,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-feelings-29",
+     "es": "Yo también.",
+     "en": "Me too.",
+     "stage": 0,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-feelings-30",
+     "es": "Yo tampoco.",
+     "en": "Me neither.",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-feelings-31",
+     "es": "Ajá.",
+     "en": "Uh-huh, yeah.",
+     "stage": 0,
+     "srcTag": "cheatsheet",
+     "note": "A listening sound in conversation."
+    },
+    {
+     "id": "pb-feelings-32",
+     "es": "Ah, sí.",
+     "en": "Oh, yes.",
+     "stage": 0,
+     "srcTag": "cheatsheet"
+    }
+   ]
+  },
+  {
+   "id": "plans",
+   "titleEn": "Plans and invitations",
+   "titleEs": "Planes e invitaciones",
+   "label": "Added",
+   "phrases": [
+    {
+     "id": "pb-plans-01",
+     "es": "Estoy yendo a…",
+     "en": "I am going to…",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-plans-02",
+     "es": "Voy a…",
+     "en": "I am going to…",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-plans-03",
+     "es": "Quiero ir a…",
+     "en": "I want to go to…",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-plans-04",
+     "es": "Tal vez…",
+     "en": "Maybe…",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-plans-05",
+     "es": "Me encanta…",
+     "en": "I love…",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-plans-06",
+     "es": "Te quiero.",
+     "en": "I love you.",
+     "stage": 1,
+     "srcTag": "phrases500",
+     "note": "Affectionate; common with family and partners."
+    },
+    {
+     "id": "pb-plans-07",
+     "es": "Te amo.",
+     "en": "I love you.",
+     "stage": 1,
+     "srcTag": "phrases500",
+     "note": "Stronger, romantic."
+    },
+    {
+     "id": "pb-plans-08",
+     "es": "Me gusta…",
+     "en": "I like…",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-plans-09",
+     "es": "Me gusta mucho…",
+     "en": "I really like…",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-plans-10",
+     "es": "No me gusta…",
+     "en": "I do not like…",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-plans-11",
+     "es": "Tal vez podríamos…",
+     "en": "Maybe we could…",
+     "stage": 2,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-plans-12",
+     "es": "¿Estás libre…?",
+     "en": "Are you free…?",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-plans-13",
+     "es": "¿Quieres…?",
+     "en": "Do you want to…?",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-plans-14",
+     "es": "¿Quieres algo de comer?",
+     "en": "Do you want something to eat?",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-plans-15",
+     "es": "¿Quieres algo de beber?",
+     "en": "Do you want something to drink?",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-plans-16",
+     "es": "Yo invito.",
+     "en": "It is on me.",
+     "stage": 1,
+     "srcTag": "phrases500",
+     "note": "Also yo pago."
+    },
+    {
+     "id": "pb-plans-17",
+     "es": "Estoy esperando a mi amigo.",
+     "en": "I am waiting for my friend.",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-plans-18",
+     "es": "Voy a encontrarme con mi amigo.",
+     "en": "I am meeting my friend.",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-plans-19",
+     "es": "Te espero adentro.",
+     "en": "I will wait for you inside.",
+     "stage": 1,
+     "srcTag": "cheatsheet",
+     "note": "Or afuera: outside."
+    },
+    {
+     "id": "pb-plans-20",
+     "es": "Ya voy.",
+     "en": "I am on my way.",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-plans-21",
+     "es": "Estoy aquí.",
+     "en": "I am here.",
+     "stage": 0,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-plans-22",
+     "es": "Ya vuelvo.",
+     "en": "I will be right back.",
+     "stage": 1,
+     "srcTag": "cheatsheet",
+     "note": "Also ya vengo."
+    }
+   ]
+  },
+  {
+   "id": "weather",
+   "titleEn": "Weather",
+   "titleEs": "El clima",
+   "label": "Added",
+   "phrases": [
+    {
+     "id": "pb-weather-01",
+     "es": "Hoy hace frío.",
+     "en": "It is cold today.",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-weather-02",
+     "es": "Hoy hace calor.",
+     "en": "It is hot today.",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-weather-03",
+     "es": "Está nublado.",
+     "en": "It is cloudy.",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-weather-04",
+     "es": "Está soleado.",
+     "en": "It is sunny.",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-weather-05",
+     "es": "Hay niebla.",
+     "en": "It is foggy.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-weather-06",
+     "es": "Está húmedo.",
+     "en": "It is humid.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-weather-07",
+     "es": "Está lloviznando.",
+     "en": "It is drizzling.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-weather-08",
+     "es": "Está lloviendo.",
+     "en": "It is raining.",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-weather-09",
+     "es": "Está lloviendo a cántaros.",
+     "en": "It is raining cats and dogs.",
+     "stage": 2,
+     "srcTag": "phrases500"
+    }
+   ]
+  },
+  {
+   "id": "work",
+   "titleEn": "Work and studies",
+   "titleEs": "Trabajo y estudios",
+   "label": "Added",
+   "phrases": [
+    {
+     "id": "pb-work-01",
+     "es": "¿Cuál es tu trabajo?",
+     "en": "What is your job?",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-work-02",
+     "es": "¿Dónde trabajas?",
+     "en": "Where do you work?",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-work-03",
+     "es": "Trabajo en…",
+     "en": "I work at…",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-work-04",
+     "es": "Mi trabajo es…",
+     "en": "My job is…",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-work-05",
+     "es": "No tengo trabajo.",
+     "en": "I do not have a job.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-work-06",
+     "es": "Soy estudiante.",
+     "en": "I am a student.",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-work-07",
+     "es": "Estoy buscando trabajo.",
+     "en": "I am looking for a job.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-work-08",
+     "es": "Tengo mi propio negocio.",
+     "en": "I have my own business.",
+     "stage": 2,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-work-09",
+     "es": "Estoy jubilado.",
+     "en": "I am retired.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    }
+   ]
+  },
+  {
+   "id": "family",
+   "titleEn": "Family and relationships",
+   "titleEs": "Familia y relaciones",
+   "label": "Added",
+   "phrases": [
+    {
+     "id": "pb-family-01",
+     "es": "Tengo novio.",
+     "en": "I have a boyfriend.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-family-02",
+     "es": "Tengo novia.",
+     "en": "I have a girlfriend.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-family-03",
+     "es": "Soy soltero.",
+     "en": "I am single.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-family-04",
+     "es": "Estoy casado.",
+     "en": "I am married.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-family-05",
+     "es": "Estoy divorciado.",
+     "en": "I am divorced.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-family-06",
+     "es": "Soy joven.",
+     "en": "I am young.",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-family-07",
+     "es": "Soy de mediana edad.",
+     "en": "I am middle-aged.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-family-08",
+     "es": "Soy viejo.",
+     "en": "I am old.",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-family-09",
+     "es": "Soy hijo único.",
+     "en": "I am an only son.",
+     "stage": 1,
+     "srcTag": "phrases500",
+     "note": "Soy hija única for a daughter."
+    },
+    {
+     "id": "pb-family-10",
+     "es": "Soy padre.",
+     "en": "I am a father.",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-family-11",
+     "es": "Soy madre.",
+     "en": "I am a mother.",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-family-12",
+     "es": "Soy abuelo.",
+     "en": "I am a grandfather.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-family-13",
+     "es": "Soy abuela.",
+     "en": "I am a grandmother.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-family-14",
+     "es": "Ella es inteligente.",
+     "en": "She is smart.",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-family-15",
+     "es": "Él es inteligente.",
+     "en": "He is smart.",
+     "stage": 0,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-family-16",
+     "es": "Ella es tonta.",
+     "en": "She is dumb.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-family-17",
+     "es": "Él es tonto.",
+     "en": "He is dumb.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-family-18",
+     "es": "Él es rico.",
+     "en": "He is rich.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-family-19",
+     "es": "Ella es rica.",
+     "en": "She is rich.",
+     "stage": 1,
+     "srcTag": "phrases500"
+    },
+    {
+     "id": "pb-family-20",
+     "es": "Él está quebrado.",
+     "en": "He is broke.",
+     "stage": 2,
+     "srcTag": "phrases500",
+     "note": "In Mexico also está sin dinero."
+    },
+    {
+     "id": "pb-family-21",
+     "es": "Ella está quebrada.",
+     "en": "She is broke.",
+     "stage": 2,
+     "srcTag": "phrases500"
+    }
+   ]
+  },
+  {
+   "id": "fillers",
+   "titleEn": "Fillers and connectors",
+   "titleEs": "Muletillas y conectores",
+   "label": "Added",
+   "phrases": [
+    {
+     "id": "pb-fillers-01",
+     "es": "Eh…",
+     "en": "Um…",
+     "stage": 0,
+     "srcTag": "cheatsheet",
+     "note": "Filler while thinking."
+    },
+    {
+     "id": "pb-fillers-02",
+     "es": "Pues…",
+     "en": "Well…",
+     "stage": 1,
+     "srcTag": "cheatsheet",
+     "note": "Very common filler, often ehh pues."
+    },
+    {
+     "id": "pb-fillers-03",
+     "es": "Y",
+     "en": "And",
+     "stage": 0,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-fillers-04",
+     "es": "O",
+     "en": "Or",
+     "stage": 0,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-fillers-05",
+     "es": "También",
+     "en": "Also",
+     "stage": 0,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-fillers-06",
+     "es": "Ahora",
+     "en": "Now",
+     "stage": 0,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-fillers-07",
+     "es": "Siempre",
+     "en": "Always",
+     "stage": 0,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-fillers-08",
+     "es": "Otra vez",
+     "en": "Again",
+     "stage": 0,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-fillers-09",
+     "es": "Ya no",
+     "en": "Not anymore",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-fillers-10",
+     "es": "Con",
+     "en": "With",
+     "stage": 0,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-fillers-11",
+     "es": "Sin",
+     "en": "Without",
+     "stage": 0,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-fillers-12",
+     "es": "Si",
+     "en": "If",
+     "stage": 0,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-fillers-13",
+     "es": "Sobre",
+     "en": "About",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-fillers-14",
+     "es": "Entonces",
+     "en": "So, then",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-fillers-15",
+     "es": "Mientras",
+     "en": "While",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-fillers-16",
+     "es": "Desde",
+     "en": "Since, from",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-fillers-17",
+     "es": "Como",
+     "en": "Like, as",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-fillers-18",
+     "es": "Muy",
+     "en": "Very",
+     "stage": 0,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-fillers-19",
+     "es": "Demasiado",
+     "en": "Too much",
+     "stage": 1,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-fillers-20",
+     "es": "Incluso",
+     "en": "Even",
+     "stage": 2,
+     "srcTag": "cheatsheet"
+    },
+    {
+     "id": "pb-fillers-21",
+     "es": "Es que…",
+     "en": "It is just that…",
+     "stage": 2,
+     "srcTag": "cheatsheet",
+     "note": "Starts an explanation or excuse."
+    },
+    {
+     "id": "pb-fillers-22",
+     "es": "Esa cosa",
+     "en": "That thing",
+     "stage": 1,
+     "srcTag": "cheatsheet",
+     "note": "Placeholder when you forget a word."
+    },
+    {
+     "id": "pb-fillers-23",
+     "es": "De hecho",
+     "en": "In fact",
+     "stage": 2,
+     "srcTag": "cheatsheet"
     }
    ]
   }

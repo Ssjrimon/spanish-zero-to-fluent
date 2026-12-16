@@ -15,6 +15,7 @@ const defaults = () => ({
   newSeen: {}, // date -> count of brand-new cards first graded that day
   activity: {}, // date -> activity count (streak)
   speakBest: {}, // cardId -> best score 0-100
+  sets: {}, // extraDeckId -> ISO timestamp (top-word bands, phrasebook situations, Mexican slang added to the review deck)
   accentStats: {}, // accents screen: {rounds, correct, bestStreak, typed:{n, ok}, byCountry:{MX:{n, ok}}}
 });
 
@@ -69,6 +70,15 @@ export function completeUnit(id) {
 }
 export function openUnit(id) {
   if (!state.deck[id]) update((s) => { s.deck[id] = new Date().toISOString(); });
+}
+
+/* ---------- extra flashcard sets (top words, phrasebook, Mexican slang) ---------- */
+export const inSet = (id) => !!state.sets[id];
+export function addSet(id) {
+  if (!state.sets[id]) update((s) => { s.sets[id] = new Date().toISOString(); });
+}
+export function removeSet(id) {
+  if (state.sets[id]) update((s) => { delete s.sets[id]; });
 }
 
 /* ---------- export / import / reset ---------- */

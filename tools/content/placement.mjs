@@ -90,7 +90,7 @@ export const canDo = [
   ['B2', 'I can use connectors to build longer, organized answers.', ['4-4', '5-5']],
   ['B2', 'I can talk about regrets and past possibilities.', ['5-4']],
   ['C1', 'I can follow long podcasts like Radio Ambulante without a transcript.', ['4-4', 'm-5']],
-  ['C1', 'I can understand fast, colloquial speech with slang, and know when it is vulgar.', ['m-3', 'm-6']],
+  ['C1', 'I can understand fast, colloquial speech with slang and swear words.', ['m-3', 'm-6']],
   ['C1', 'I can express nuanced opinions and hedge politely.', ['5-5']],
   ['C1', 'I can use all subjunctive tenses naturally in speech.', ['5-1', '5-2', '5-3', '5-4']],
   ['C1', 'I can read novels by Mexican authors with occasional dictionary help.', ['m-5']],

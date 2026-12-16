@@ -25,5 +25,7 @@ export function contentTexts() {
   for (const g of read('grammar.json')?.topics || []) for (const x of g.examples) t.push([x.es, 'grammar']);
   for (const p of read('placement.json')?.items || []) t.push([p.sentenceFullEs, 'placement']);
   for (const s of read('mexican.json')?.slang || []) { t.push([s.es, 'mexican']); t.push([s.example.es, 'mexican']); }
+  // batch 3: top-words bands (dictionary words; listed for completeness)
+  for (const b of read('top-words.json')?.bands || []) for (const i of b.items) t.push([i.word, 'top-words']);
   return t;
 }

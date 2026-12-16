@@ -2,8 +2,10 @@ import { h, clear, icon } from '../util.js';
 import * as S from '../store.js';
 import * as SRS from '../srs.js';
 import { runCards, summary } from './cards.js';
+import { extraDeckCards } from '../sets.js';
 
-export function render() {
+export async function render() {
+  SRS.setExtraCards(await extraDeckCards().catch(() => []));
   const el = h('div', { class: 'view review' }, h('h1', {}, 'Review'));
   const body = h('div', { class: 'quiz' });
   el.append(body);
@@ -12,7 +14,7 @@ export function render() {
     clear(body);
     const q = SRS.reviewQueue();
     if (!q.deckSize) {
-      body.append(h('div', { class: 'card' }, h('h2', {}, 'Your deck is empty'), h('p', { class: 'muted' }, 'Open a lesson and its vocabulary joins your review deck automatically.'), h('a', { class: 'btn primary', href: '#/course' }, 'Go to the course')));
+      body.append(h('div', { class: 'card' }, h('h2', {}, 'Your deck is empty'), h('p', { class: 'muted' }, 'Open a lesson and its vocabulary joins your review deck automatically. You can also add flashcard sets (top words, phrasebook, Mexican slang).'), h('a', { class: 'btn primary', href: '#/course' }, 'Go to the course'), ' ', h('a', { class: 'btn', href: '#/decks' }, 'Flashcard sets')));
       return;
     }
     const cards = Object.values(S.get().cards);

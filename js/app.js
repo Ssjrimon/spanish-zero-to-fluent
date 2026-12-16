@@ -14,7 +14,7 @@ const TABS = [
   ['#/course', 'Course', ICONS.course, /^\/(course|unit|practice|cards|check)/],
   ['#/review', 'Review', ICONS.review, /^\/review/],
   ['#/speak', 'Speak', ICONS.mic, /^\/(speak|accents)/],
-  ['#/library', 'Library', ICONS.library, /^\/library/],
+  ['#/library', 'Library', ICONS.library, /^\/(library|glossary|decks)/],
 ];
 
 const view = (name) => () => import(`./views/${name}.js`);
@@ -30,6 +30,9 @@ route('/speak/:id', view('speak'));
 route('/accents', view('accents'));
 route('/accents/:mode', view('accents'));
 route('/library', view('library'));
+route('/glossary', view('glossary'));
+route('/decks', view('decks'));
+route('/decks/:id', view('decks'));
 route('/settings', view('settings'));
 route('/about', view('about'));
 

@@ -39,5 +39,5 @@ export const roleplays = [
   ['Chatting with a friend in Mexico City', 'm', 'A taco stand in Mexico City, casual and relaxed.', 'Mateo, a Mexican friend who uses casual slang and diminutives.', 'Greet casually, make plans with a Mexican expression, and ask for a moment politely.',
     '¿Qué onda? ¿Cómo andas?', 'What’s up? How are you doing?',
     [['¿Qué onda, Mateo?', 'What’s up, Mateo?'], ['Sale, vamos.', 'Sounds good, let’s go.'], ['Dame un momentito.', 'Give me a moment.'], ['¡Qué padre!', 'How cool!']],
-    ['Uses at least two Mexican expressions correctly', 'Uses one diminutive', 'Keeps a casual register without crude slang', 'Asks ¿Mande? or repeats if something is unclear']],
+    ['Uses at least two Mexican expressions correctly', 'Uses one diminutive', 'Uses casual slang naturally', 'Asks ¿Mande? or repeats if something is unclear']],
 ];

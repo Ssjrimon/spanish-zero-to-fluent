@@ -673,6 +673,55 @@
        "en": "See you later / See you soon",
        "notes": "Neutral",
        "id": "0-2-v21"
+      },
+      {
+       "es": "Oye.",
+       "en": "Hey.",
+       "notes": "Casual way to get a friend's attention.",
+       "label": "Added",
+       "id": "0-2-x01"
+      },
+      {
+       "es": "Este es mi novio.",
+       "en": "This is my boyfriend.",
+       "notes": "Use esta es mi novia for a girlfriend.",
+       "label": "Added",
+       "id": "0-2-x02"
+      },
+      {
+       "es": "Muchísimas gracias.",
+       "en": "Thank you so much.",
+       "notes": "",
+       "label": "Added",
+       "id": "0-2-x03"
+      },
+      {
+       "es": "Te lo agradezco.",
+       "en": "I appreciate it.",
+       "notes": "",
+       "label": "Added",
+       "id": "0-2-x04"
+      },
+      {
+       "es": "Claro que sí.",
+       "en": "Of course.",
+       "notes": "",
+       "label": "Added",
+       "id": "0-2-x05"
+      },
+      {
+       "es": "No hay problema.",
+       "en": "No problem.",
+       "notes": "",
+       "label": "Added",
+       "id": "0-2-x06"
+      },
+      {
+       "es": "¿Tiene sentido?",
+       "en": "Does that make sense?",
+       "notes": "",
+       "label": "Added",
+       "id": "0-2-x07"
       }
      ],
      "vocabSource": "tables",
@@ -1566,6 +1615,41 @@
        "notes": "",
        "label": "From the video",
        "id": "0-4-v27"
+      },
+      {
+       "es": "esto",
+       "en": "this (neuter)",
+       "notes": "",
+       "label": "Added",
+       "id": "0-4-x01"
+      },
+      {
+       "es": "eso",
+       "en": "that (neuter)",
+       "notes": "",
+       "label": "Added",
+       "id": "0-4-x02"
+      },
+      {
+       "es": "ahora",
+       "en": "now",
+       "notes": "",
+       "label": "Added",
+       "id": "0-4-x03"
+      },
+      {
+       "es": "Es que…",
+       "en": "It is just that…",
+       "notes": "Starts an explanation or excuse.",
+       "label": "Added",
+       "id": "0-4-x04"
+      },
+      {
+       "es": "Esa cosa",
+       "en": "That thing",
+       "notes": "Placeholder when you forget a word.",
+       "label": "Added",
+       "id": "0-4-x05"
       }
      ],
      "vocabSource": "tables",
@@ -2123,6 +2207,69 @@
        "en": "meat",
        "notes": "",
        "id": "1-1-v29"
+      },
+      {
+       "es": "jardín",
+       "en": "garden",
+       "notes": "",
+       "label": "Added",
+       "id": "1-1-x01"
+      },
+      {
+       "es": "pared",
+       "en": "wall",
+       "notes": "",
+       "label": "Added",
+       "id": "1-1-x02"
+      },
+      {
+       "es": "piedra",
+       "en": "stone, rock",
+       "notes": "",
+       "label": "Added",
+       "id": "1-1-x03"
+      },
+      {
+       "es": "anillo",
+       "en": "ring",
+       "notes": "",
+       "label": "Added",
+       "id": "1-1-x04"
+      },
+      {
+       "es": "abrigo",
+       "en": "coat",
+       "notes": "",
+       "label": "Added",
+       "id": "1-1-x05"
+      },
+      {
+       "es": "lago",
+       "en": "lake",
+       "notes": "",
+       "label": "Added",
+       "id": "1-1-x06"
+      },
+      {
+       "es": "dedo",
+       "en": "finger",
+       "notes": "",
+       "label": "Added",
+       "id": "1-1-x07"
+      },
+      {
+       "es": "cabello",
+       "en": "hair",
+       "notes": "",
+       "label": "Added",
+       "id": "1-1-x08"
+      },
+      {
+       "es": "cama",
+       "en": "bed",
+       "notes": "",
+       "label": "Added",
+       "id": "1-1-x09"
       }
      ],
      "vocabSource": "tables",
@@ -2323,6 +2470,55 @@
        "notes": "",
        "label": "Added",
        "id": "1-2-v8"
+      },
+      {
+       "es": "americano",
+       "en": "American",
+       "notes": "",
+       "label": "Added",
+       "id": "1-2-x01"
+      },
+      {
+       "es": "francés",
+       "en": "French (language, person)",
+       "notes": "",
+       "label": "Added",
+       "id": "1-2-x02"
+      },
+      {
+       "es": "alemán",
+       "en": "German (language, person)",
+       "notes": "",
+       "label": "Added",
+       "id": "1-2-x03"
+      },
+      {
+       "es": "joven",
+       "en": "young",
+       "notes": "",
+       "label": "Added",
+       "id": "1-2-x04"
+      },
+      {
+       "es": "Soy estudiante.",
+       "en": "I am a student.",
+       "notes": "",
+       "label": "Added",
+       "id": "1-2-x05"
+      },
+      {
+       "es": "Soy viejo.",
+       "en": "I am old.",
+       "notes": "",
+       "label": "Added",
+       "id": "1-2-x06"
+      },
+      {
+       "es": "Soy hijo único.",
+       "en": "I am an only son.",
+       "notes": "Soy hija única for a daughter.",
+       "label": "Added",
+       "id": "1-2-x07"
       }
      ],
      "vocabSource": "tables",
@@ -2552,6 +2748,76 @@
        "en": "We don't watch TV.",
        "notes": "from the practice exercises",
        "id": "1-3-v17"
+      },
+      {
+       "es": "trabajar",
+       "en": "to work",
+       "notes": "",
+       "label": "Added",
+       "id": "1-3-x01"
+      },
+      {
+       "es": "necesitar",
+       "en": "to need",
+       "notes": "",
+       "label": "Added",
+       "id": "1-3-x02"
+      },
+      {
+       "es": "esperar",
+       "en": "to wait, to hope",
+       "notes": "",
+       "label": "Added",
+       "id": "1-3-x03"
+      },
+      {
+       "es": "buscar",
+       "en": "to look for",
+       "notes": "",
+       "label": "Added",
+       "id": "1-3-x04"
+      },
+      {
+       "es": "ayudar",
+       "en": "to help",
+       "notes": "",
+       "label": "Added",
+       "id": "1-3-x05"
+      },
+      {
+       "es": "escuchar",
+       "en": "to listen to",
+       "notes": "",
+       "label": "Added",
+       "id": "1-3-x06"
+      },
+      {
+       "es": "comprar",
+       "en": "to buy",
+       "notes": "",
+       "label": "Added",
+       "id": "1-3-x07"
+      },
+      {
+       "es": "caminar",
+       "en": "to walk",
+       "notes": "",
+       "label": "Added",
+       "id": "1-3-x08"
+      },
+      {
+       "es": "usar",
+       "en": "to use",
+       "notes": "",
+       "label": "Added",
+       "id": "1-3-x09"
+      },
+      {
+       "es": "estudiar",
+       "en": "to study",
+       "notes": "",
+       "label": "Added",
+       "id": "1-3-x10"
       }
      ],
      "vocabSource": "practice",
@@ -2745,6 +3011,69 @@
        "notes": "",
        "label": "Added",
        "id": "1-4-v5"
+      },
+      {
+       "es": "cansado",
+       "en": "tired",
+       "notes": "",
+       "label": "Added",
+       "id": "1-4-x01"
+      },
+      {
+       "es": "preocupado",
+       "en": "worried",
+       "notes": "",
+       "label": "Added",
+       "id": "1-4-x02"
+      },
+      {
+       "es": "enfermo",
+       "en": "sick",
+       "notes": "",
+       "label": "Added",
+       "id": "1-4-x03"
+      },
+      {
+       "es": "listo",
+       "en": "ready; clever",
+       "notes": "",
+       "label": "Added",
+       "id": "1-4-x04"
+      },
+      {
+       "es": "ocupado",
+       "en": "busy",
+       "notes": "",
+       "label": "Added",
+       "id": "1-4-x05"
+      },
+      {
+       "es": "Estoy bien.",
+       "en": "I am good.",
+       "notes": "",
+       "label": "Added",
+       "id": "1-4-x06"
+      },
+      {
+       "es": "Estoy ocupado.",
+       "en": "I am busy.",
+       "notes": "",
+       "label": "Added",
+       "id": "1-4-x07"
+      },
+      {
+       "es": "Estoy cansado.",
+       "en": "I am tired.",
+       "notes": "",
+       "label": "Added",
+       "id": "1-4-x08"
+      },
+      {
+       "es": "Estoy agotado.",
+       "en": "I am exhausted.",
+       "notes": "",
+       "label": "Added",
+       "id": "1-4-x09"
       }
      ],
      "vocabSource": "tables",
@@ -2926,6 +3255,76 @@
        "notes": "",
        "label": "Added",
        "id": "1-5-v6"
+      },
+      {
+       "es": "guapo",
+       "en": "good-looking",
+       "notes": "",
+       "label": "Added",
+       "id": "1-5-x01"
+      },
+      {
+       "es": "inteligente",
+       "en": "intelligent",
+       "notes": "",
+       "label": "Added",
+       "id": "1-5-x02"
+      },
+      {
+       "es": "interesante",
+       "en": "interesting",
+       "notes": "",
+       "label": "Added",
+       "id": "1-5-x03"
+      },
+      {
+       "es": "aburrido",
+       "en": "boring; bored",
+       "notes": "",
+       "label": "Added",
+       "id": "1-5-x04"
+      },
+      {
+       "es": "feliz",
+       "en": "happy",
+       "notes": "",
+       "label": "Added",
+       "id": "1-5-x05"
+      },
+      {
+       "es": "triste",
+       "en": "sad",
+       "notes": "",
+       "label": "Added",
+       "id": "1-5-x06"
+      },
+      {
+       "es": "hermoso",
+       "en": "beautiful",
+       "notes": "",
+       "label": "Added",
+       "id": "1-5-x07"
+      },
+      {
+       "es": "rápido",
+       "en": "fast, quickly",
+       "notes": "",
+       "label": "Added",
+       "id": "1-5-x08"
+      },
+      {
+       "es": "fuerte",
+       "en": "strong; loud",
+       "notes": "",
+       "label": "Added",
+       "id": "1-5-x09"
+      },
+      {
+       "es": "oscuro",
+       "en": "dark",
+       "notes": "",
+       "label": "Added",
+       "id": "1-5-x10"
       }
      ],
      "vocabSource": "tables",
@@ -3121,6 +3520,83 @@
        "notes": "",
        "label": "Added",
        "id": "1-6-v6"
+      },
+      {
+       "es": "hambre",
+       "en": "hunger",
+       "notes": "",
+       "label": "Added",
+       "id": "1-6-x01"
+      },
+      {
+       "es": "sed",
+       "en": "thirst",
+       "notes": "",
+       "label": "Added",
+       "id": "1-6-x02"
+      },
+      {
+       "es": "desayuno",
+       "en": "breakfast",
+       "notes": "",
+       "label": "Added",
+       "id": "1-6-x03"
+      },
+      {
+       "es": "cena",
+       "en": "dinner",
+       "notes": "",
+       "label": "Added",
+       "id": "1-6-x04"
+      },
+      {
+       "es": "Tengo hambre.",
+       "en": "I am hungry.",
+       "notes": "",
+       "label": "Added",
+       "id": "1-6-x05"
+      },
+      {
+       "es": "¿Qué hay de cenar?",
+       "en": "What is there for dinner?",
+       "notes": "",
+       "label": "Added",
+       "id": "1-6-x06"
+      },
+      {
+       "es": "Esto está sabroso.",
+       "en": "This is tasty.",
+       "notes": "",
+       "label": "Added",
+       "id": "1-6-x07"
+      },
+      {
+       "es": "Buenos días, ¿cuántos son?",
+       "en": "Good morning, how many are in your party?",
+       "notes": "What a host asks when you arrive.",
+       "label": "Added",
+       "id": "1-6-x08"
+      },
+      {
+       "es": "Buenos días, somos dos.",
+       "en": "Good morning, there are two of us.",
+       "notes": "",
+       "label": "Added",
+       "id": "1-6-x09"
+      },
+      {
+       "es": "¿Quieres algo de comer?",
+       "en": "Do you want something to eat?",
+       "notes": "",
+       "label": "Added",
+       "id": "1-6-x10"
+      },
+      {
+       "es": "¿Quieres algo de beber?",
+       "en": "Do you want something to drink?",
+       "notes": "",
+       "label": "Added",
+       "id": "1-6-x11"
       }
      ],
      "vocabSource": "tables",
@@ -3515,6 +3991,76 @@
        "en": "I give it to him/her/them",
        "notes": "",
        "id": "2-1-v4"
+      },
+      {
+       "es": "hacerlo",
+       "en": "to do it",
+       "notes": "",
+       "label": "Added",
+       "id": "2-1-x01"
+      },
+      {
+       "es": "verlo",
+       "en": "to see him/it",
+       "notes": "",
+       "label": "Added",
+       "id": "2-1-x02"
+      },
+      {
+       "es": "decirlo",
+       "en": "to say it",
+       "notes": "",
+       "label": "Added",
+       "id": "2-1-x03"
+      },
+      {
+       "es": "saberlo",
+       "en": "to know it",
+       "notes": "",
+       "label": "Added",
+       "id": "2-1-x04"
+      },
+      {
+       "es": "darme",
+       "en": "to give me",
+       "notes": "",
+       "label": "Added",
+       "id": "2-1-x05"
+      },
+      {
+       "es": "darte",
+       "en": "to give you",
+       "notes": "",
+       "label": "Added",
+       "id": "2-1-x06"
+      },
+      {
+       "es": "decirte",
+       "en": "to tell you",
+       "notes": "",
+       "label": "Added",
+       "id": "2-1-x07"
+      },
+      {
+       "es": "ayudarte",
+       "en": "to help you",
+       "notes": "",
+       "label": "Added",
+       "id": "2-1-x08"
+      },
+      {
+       "es": "verte",
+       "en": "to see you",
+       "notes": "",
+       "label": "Added",
+       "id": "2-1-x09"
+      },
+      {
+       "es": "déjalo",
+       "en": "leave it, let it go",
+       "notes": "",
+       "label": "Added",
+       "id": "2-1-x10"
       }
      ],
      "vocabSource": "examples",
@@ -3689,6 +4235,76 @@
        "en": "My head hurts",
        "notes": "",
        "id": "2-2-v4"
+      },
+      {
+       "es": "encanta",
+       "en": "enchants; me encanta = I love (it)",
+       "notes": "",
+       "label": "Added",
+       "id": "2-2-x01"
+      },
+      {
+       "es": "interesa",
+       "en": "interests; me interesa = I am interested",
+       "notes": "",
+       "label": "Added",
+       "id": "2-2-x02"
+      },
+      {
+       "es": "molesta",
+       "en": "bothers; me molesta = it bothers me",
+       "notes": "",
+       "label": "Added",
+       "id": "2-2-x03"
+      },
+      {
+       "es": "preocupa",
+       "en": "worries; me preocupa = it worries me",
+       "notes": "",
+       "label": "Added",
+       "id": "2-2-x04"
+      },
+      {
+       "es": "importa",
+       "en": "it matters",
+       "notes": "",
+       "label": "Added",
+       "id": "2-2-x05"
+      },
+      {
+       "es": "parece",
+       "en": "seems; you seem",
+       "notes": "",
+       "label": "Added",
+       "id": "2-2-x06"
+      },
+      {
+       "es": "Me gusta…",
+       "en": "I like…",
+       "notes": "",
+       "label": "Added",
+       "id": "2-2-x07"
+      },
+      {
+       "es": "No me gusta…",
+       "en": "I do not like…",
+       "notes": "",
+       "label": "Added",
+       "id": "2-2-x08"
+      },
+      {
+       "es": "Tal vez podríamos…",
+       "en": "Maybe we could…",
+       "notes": "",
+       "label": "Added",
+       "id": "2-2-x09"
+      },
+      {
+       "es": "¡Me parece bien!",
+       "en": "Sounds good!",
+       "notes": "",
+       "label": "Added",
+       "id": "2-2-x10"
       }
      ],
      "vocabSource": "examples",
@@ -3956,6 +4572,69 @@
        "en": "yo form of conducir (to drive)",
        "notes": "Rest is regular: yes",
        "id": "2-3-v9"
+      },
+      {
+       "es": "pienso",
+       "en": "I think",
+       "notes": "",
+       "label": "Added",
+       "id": "2-3-x01"
+      },
+      {
+       "es": "recuerdo",
+       "en": "I remember",
+       "notes": "",
+       "label": "Added",
+       "id": "2-3-x02"
+      },
+      {
+       "es": "prefiero",
+       "en": "I prefer",
+       "notes": "",
+       "label": "Added",
+       "id": "2-3-x03"
+      },
+      {
+       "es": "empezar",
+       "en": "to begin, to start",
+       "notes": "",
+       "label": "Added",
+       "id": "2-3-x04"
+      },
+      {
+       "es": "dormir",
+       "en": "to sleep",
+       "notes": "",
+       "label": "Added",
+       "id": "2-3-x05"
+      },
+      {
+       "es": "pido",
+       "en": "I ask for",
+       "notes": "",
+       "label": "Added",
+       "id": "2-3-x06"
+      },
+      {
+       "es": "encuentro",
+       "en": "meeting, encounter; I find",
+       "notes": "",
+       "label": "Added",
+       "id": "2-3-x07"
+      },
+      {
+       "es": "sigo",
+       "en": "I follow",
+       "notes": "",
+       "label": "Added",
+       "id": "2-3-x08"
+      },
+      {
+       "es": "vuelvo",
+       "en": "I return",
+       "notes": "",
+       "label": "Added",
+       "id": "2-3-x09"
       }
      ],
      "vocabSource": "tables",
@@ -4123,6 +4802,62 @@
        "en": "I know (I'm familiar with) Mexico City",
        "notes": "",
        "id": "2-4-v4"
+      },
+      {
+       "es": "conocerte",
+       "en": "to meet you",
+       "notes": "",
+       "label": "Added",
+       "id": "2-4-x01"
+      },
+      {
+       "es": "conocido",
+       "en": "known",
+       "notes": "",
+       "label": "Added",
+       "id": "2-4-x02"
+      },
+      {
+       "es": "supongo",
+       "en": "I suppose",
+       "notes": "",
+       "label": "Added",
+       "id": "2-4-x03"
+      },
+      {
+       "es": "imagino",
+       "en": "I imagine",
+       "notes": "",
+       "label": "Added",
+       "id": "2-4-x04"
+      },
+      {
+       "es": "¿Sabes…?",
+       "en": "Do you know…?",
+       "notes": "",
+       "label": "Added",
+       "id": "2-4-x05"
+      },
+      {
+       "es": "No sé.",
+       "en": "I do not know.",
+       "notes": "",
+       "label": "Added",
+       "id": "2-4-x06"
+      },
+      {
+       "es": "No tengo ni idea.",
+       "en": "I have no idea.",
+       "notes": "",
+       "label": "Added",
+       "id": "2-4-x07"
+      },
+      {
+       "es": "Te ves bien.",
+       "en": "You look nice.",
+       "notes": "",
+       "label": "Added",
+       "id": "2-4-x08"
       }
      ],
      "vocabSource": "examples",
@@ -4444,6 +5179,76 @@
        "en": "She told me the truth.",
        "notes": "from the practice exercises",
        "id": "2-5-v12"
+      },
+      {
+       "es": "dijo",
+       "en": "said; you said",
+       "notes": "",
+       "label": "Added",
+       "id": "2-5-x01"
+      },
+      {
+       "es": "hice",
+       "en": "I did",
+       "notes": "",
+       "label": "Added",
+       "id": "2-5-x02"
+      },
+      {
+       "es": "fui",
+       "en": "I was; I went",
+       "notes": "",
+       "label": "Added",
+       "id": "2-5-x03"
+      },
+      {
+       "es": "tuve",
+       "en": "I had",
+       "notes": "",
+       "label": "Added",
+       "id": "2-5-x04"
+      },
+      {
+       "es": "llegó",
+       "en": "arrived; you arrived",
+       "notes": "",
+       "label": "Added",
+       "id": "2-5-x05"
+      },
+      {
+       "es": "pasó",
+       "en": "passed; you passed",
+       "notes": "",
+       "label": "Added",
+       "id": "2-5-x06"
+      },
+      {
+       "es": "vio",
+       "en": "saw; you saw",
+       "notes": "",
+       "label": "Added",
+       "id": "2-5-x07"
+      },
+      {
+       "es": "hablé",
+       "en": "I spoke",
+       "notes": "",
+       "label": "Added",
+       "id": "2-5-x08"
+      },
+      {
+       "es": "salir",
+       "en": "to leave, to go out",
+       "notes": "",
+       "label": "Added",
+       "id": "2-5-x09"
+      },
+      {
+       "es": "vine",
+       "en": "I came",
+       "notes": "",
+       "label": "Added",
+       "id": "2-5-x10"
       }
      ],
      "vocabSource": "practice",
@@ -4619,6 +5424,62 @@
        "en": "to be called",
        "notes": "Me llamo Simon.",
        "id": "2-6-v11"
+      },
+      {
+       "es": "levántate",
+       "en": "get up!",
+       "notes": "",
+       "label": "Added",
+       "id": "2-6-x01"
+      },
+      {
+       "es": "siéntate",
+       "en": "sit down!",
+       "notes": "",
+       "label": "Added",
+       "id": "2-6-x02"
+      },
+      {
+       "es": "quédate",
+       "en": "stay!",
+       "notes": "",
+       "label": "Added",
+       "id": "2-6-x03"
+      },
+      {
+       "es": "cálmate",
+       "en": "calm down!",
+       "notes": "",
+       "label": "Added",
+       "id": "2-6-x04"
+      },
+      {
+       "es": "vete",
+       "en": "go away!",
+       "notes": "",
+       "label": "Added",
+       "id": "2-6-x05"
+      },
+      {
+       "es": "vámonos",
+       "en": "let us go!",
+       "notes": "",
+       "label": "Added",
+       "id": "2-6-x06"
+      },
+      {
+       "es": "irme",
+       "en": "to leave",
+       "notes": "",
+       "label": "Added",
+       "id": "2-6-x07"
+      },
+      {
+       "es": "quedarme",
+       "en": "to stay",
+       "notes": "",
+       "label": "Added",
+       "id": "2-6-x08"
       }
      ],
      "vocabSource": "tables",
@@ -5054,6 +5915,76 @@
        "en": "I was reading when the phone rang.",
        "notes": "",
        "id": "3-1-v8"
+      },
+      {
+       "es": "era",
+       "en": "I was",
+       "notes": "",
+       "label": "Added",
+       "id": "3-1-x01"
+      },
+      {
+       "es": "estaba",
+       "en": "I was",
+       "notes": "",
+       "label": "Added",
+       "id": "3-1-x02"
+      },
+      {
+       "es": "tenía",
+       "en": "I used to have, was having",
+       "notes": "",
+       "label": "Added",
+       "id": "3-1-x03"
+      },
+      {
+       "es": "había",
+       "en": "I had",
+       "notes": "",
+       "label": "Added",
+       "id": "3-1-x04"
+      },
+      {
+       "es": "iba",
+       "en": "I used to go, was going",
+       "notes": "",
+       "label": "Added",
+       "id": "3-1-x05"
+      },
+      {
+       "es": "quería",
+       "en": "I used to want",
+       "notes": "",
+       "label": "Added",
+       "id": "3-1-x06"
+      },
+      {
+       "es": "sabía",
+       "en": "I used to know",
+       "notes": "",
+       "label": "Added",
+       "id": "3-1-x07"
+      },
+      {
+       "es": "hacía",
+       "en": "I used to do, was doing",
+       "notes": "",
+       "label": "Added",
+       "id": "3-1-x08"
+      },
+      {
+       "es": "solía",
+       "en": "used to",
+       "notes": "",
+       "label": "Added",
+       "id": "3-1-x09"
+      },
+      {
+       "es": "éramos",
+       "en": "we were",
+       "notes": "",
+       "label": "Added",
+       "id": "3-1-x10"
       }
      ],
      "vocabSource": "tables",
@@ -5205,6 +6136,27 @@
        "en": "in the morning / afternoon / evening",
        "notes": "",
        "id": "3-2-v5"
+      },
+      {
+       "es": "Sobre",
+       "en": "About",
+       "notes": "",
+       "label": "Added",
+       "id": "3-2-x01"
+      },
+      {
+       "es": "Entonces",
+       "en": "So, then",
+       "notes": "",
+       "label": "Added",
+       "id": "3-2-x02"
+      },
+      {
+       "es": "Como",
+       "en": "Like, as",
+       "notes": "",
+       "label": "Added",
+       "id": "3-2-x03"
       }
      ],
      "vocabSource": "tables",
@@ -5391,6 +6343,34 @@
        "en": "pequeño (small, for age: young)",
        "notes": "",
        "id": "3-3-v4"
+      },
+      {
+       "es": "tanto",
+       "en": "so much, so many",
+       "notes": "",
+       "label": "Added",
+       "id": "3-3-x01"
+      },
+      {
+       "es": "tan",
+       "en": "so, as",
+       "notes": "",
+       "label": "Added",
+       "id": "3-3-x02"
+      },
+      {
+       "es": "más",
+       "en": "more",
+       "notes": "",
+       "label": "Added",
+       "id": "3-3-x03"
+      },
+      {
+       "es": "menos",
+       "en": "less, fewer",
+       "notes": "",
+       "label": "Added",
+       "id": "3-3-x04"
       }
      ],
      "vocabSource": "tables",
@@ -5576,6 +6556,27 @@
        "en": "neither… nor…",
        "notes": "",
        "id": "3-4-v12"
+      },
+      {
+       "es": "alguno",
+       "en": "some, any",
+       "notes": "",
+       "label": "Added",
+       "id": "3-4-x01"
+      },
+      {
+       "es": "ninguno",
+       "en": "none, not any",
+       "notes": "",
+       "label": "Added",
+       "id": "3-4-x02"
+      },
+      {
+       "es": "Te ves muy bien.",
+       "en": "You look really good.",
+       "notes": "",
+       "label": "Added",
+       "id": "3-4-x03"
       }
      ],
      "vocabSource": "tables",
@@ -5754,6 +6755,76 @@
        "en": "(tú) Do your homework. (hacer)",
        "notes": "from the practice exercises",
        "id": "3-5-v7"
+      },
+      {
+       "es": "dame",
+       "en": "give me",
+       "notes": "",
+       "label": "Added",
+       "id": "3-5-x01"
+      },
+      {
+       "es": "hazlo",
+       "en": "do it!",
+       "notes": "",
+       "label": "Added",
+       "id": "3-5-x02"
+      },
+      {
+       "es": "escúchame",
+       "en": "listen to me!",
+       "notes": "",
+       "label": "Added",
+       "id": "3-5-x03"
+      },
+      {
+       "es": "mírame",
+       "en": "look at me!",
+       "notes": "",
+       "label": "Added",
+       "id": "3-5-x04"
+      },
+      {
+       "es": "ayúdame",
+       "en": "help me!",
+       "notes": "",
+       "label": "Added",
+       "id": "3-5-x05"
+      },
+      {
+       "es": "llámame",
+       "en": "call me!",
+       "notes": "",
+       "label": "Added",
+       "id": "3-5-x06"
+      },
+      {
+       "es": "siéntese",
+       "en": "sit down!",
+       "notes": "",
+       "label": "Added",
+       "id": "3-5-x07"
+      },
+      {
+       "es": "espere",
+       "en": "wait! (usted command); wait (subjunctive)",
+       "notes": "",
+       "label": "Added",
+       "id": "3-5-x08"
+      },
+      {
+       "es": "olvídalo",
+       "en": "forget it!",
+       "notes": "",
+       "label": "Added",
+       "id": "3-5-x09"
+      },
+      {
+       "es": "cállate",
+       "en": "shut up!",
+       "notes": "",
+       "label": "Added",
+       "id": "3-5-x10"
       }
      ],
      "vocabSource": "examples+practice",
@@ -5906,6 +6977,69 @@
        "en": "The door is open.",
        "notes": "from the practice exercises",
        "id": "3-6-v7"
+      },
+      {
+       "es": "hecho",
+       "en": "done",
+       "notes": "",
+       "label": "Added",
+       "id": "3-6-x01"
+      },
+      {
+       "es": "visto",
+       "en": "seen",
+       "notes": "",
+       "label": "Added",
+       "id": "3-6-x02"
+      },
+      {
+       "es": "dicho",
+       "en": "said",
+       "notes": "",
+       "label": "Added",
+       "id": "3-6-x03"
+      },
+      {
+       "es": "estado",
+       "en": "been",
+       "notes": "",
+       "label": "Added",
+       "id": "3-6-x04"
+      },
+      {
+       "es": "ido",
+       "en": "gone",
+       "notes": "",
+       "label": "Added",
+       "id": "3-6-x05"
+      },
+      {
+       "es": "puesto",
+       "en": "put",
+       "notes": "",
+       "label": "Added",
+       "id": "3-6-x06"
+      },
+      {
+       "es": "roto",
+       "en": "broken",
+       "notes": "",
+       "label": "Added",
+       "id": "3-6-x07"
+      },
+      {
+       "es": "muerto",
+       "en": "dead, died",
+       "notes": "",
+       "label": "Added",
+       "id": "3-6-x08"
+      },
+      {
+       "es": "terminado",
+       "en": "finished",
+       "notes": "",
+       "label": "Added",
+       "id": "3-6-x09"
       }
      ],
      "vocabSource": "examples+practice",
@@ -6327,6 +7461,48 @@
        "en": "future of haber → habr-",
        "notes": "",
        "id": "4-1-v10"
+      },
+      {
+       "es": "será",
+       "en": "will be; you will be",
+       "notes": "",
+       "label": "Added",
+       "id": "4-1-x01"
+      },
+      {
+       "es": "iré",
+       "en": "I will go",
+       "notes": "",
+       "label": "Added",
+       "id": "4-1-x02"
+      },
+      {
+       "es": "veré",
+       "en": "I will see",
+       "notes": "",
+       "label": "Added",
+       "id": "4-1-x03"
+      },
+      {
+       "es": "estaré",
+       "en": "I will be",
+       "notes": "",
+       "label": "Added",
+       "id": "4-1-x04"
+      },
+      {
+       "es": "volveré",
+       "en": "I will return",
+       "notes": "",
+       "label": "Added",
+       "id": "4-1-x05"
+      },
+      {
+       "es": "llamaré",
+       "en": "I will call",
+       "notes": "",
+       "label": "Added",
+       "id": "4-1-x06"
       }
      ],
      "vocabSource": "tables",
@@ -6460,6 +7636,69 @@
        "en": "I would have gone, but I was sick",
        "notes": "",
        "id": "4-2-v6"
+      },
+      {
+       "es": "sería",
+       "en": "I would be",
+       "notes": "",
+       "label": "Added",
+       "id": "4-2-x01"
+      },
+      {
+       "es": "podría",
+       "en": "I could, would be able to",
+       "notes": "",
+       "label": "Added",
+       "id": "4-2-x02"
+      },
+      {
+       "es": "gustaría",
+       "en": "would please; me gustaría = I would like",
+       "notes": "",
+       "label": "Added",
+       "id": "4-2-x03"
+      },
+      {
+       "es": "debería",
+       "en": "I should, ought to",
+       "notes": "",
+       "label": "Added",
+       "id": "4-2-x04"
+      },
+      {
+       "es": "haría",
+       "en": "I would do",
+       "notes": "",
+       "label": "Added",
+       "id": "4-2-x05"
+      },
+      {
+       "es": "tendría",
+       "en": "I would have",
+       "notes": "",
+       "label": "Added",
+       "id": "4-2-x06"
+      },
+      {
+       "es": "diría",
+       "en": "I would say",
+       "notes": "",
+       "label": "Added",
+       "id": "4-2-x07"
+      },
+      {
+       "es": "Te quiero.",
+       "en": "I love you.",
+       "notes": "Affectionate; common with family and partners.",
+       "label": "Added",
+       "id": "4-2-x08"
+      },
+      {
+       "es": "¿Me podrías decir…?",
+       "en": "Could you tell me…?",
+       "notes": "",
+       "label": "Added",
+       "id": "4-2-x09"
       }
      ],
      "vocabSource": "examples",
@@ -6589,6 +7828,34 @@
        "en": "What did you say?",
        "notes": "from the practice exercises",
        "id": "4-3-v3"
+      },
+      {
+       "es": "¿Qué opinas de…?",
+       "en": "What do you think about…?",
+       "notes": "",
+       "label": "Added",
+       "id": "4-3-x01"
+      },
+      {
+       "es": "Quiero decir…",
+       "en": "I mean…",
+       "notes": "",
+       "label": "Added",
+       "id": "4-3-x02"
+      },
+      {
+       "es": "Quise decir…",
+       "en": "I meant…",
+       "notes": "",
+       "label": "Added",
+       "id": "4-3-x03"
+      },
+      {
+       "es": "¡Eso es lo que quería decir!",
+       "en": "That is what I meant!",
+       "notes": "",
+       "label": "Added",
+       "id": "4-3-x04"
       }
      ],
      "vocabSource": "examples+practice",
@@ -6741,6 +8008,13 @@
        "notes": "",
        "label": "Added",
        "id": "4-4-v8"
+      },
+      {
+       "es": "De hecho",
+       "en": "In fact",
+       "notes": "",
+       "label": "Added",
+       "id": "4-4-x01"
       }
      ],
      "vocabSource": "tables",
@@ -7130,6 +8404,34 @@
        "en": "It's important that you study",
        "notes": "",
        "id": "5-1-v6"
+      },
+      {
+       "es": "ojalá",
+       "en": "I hope, hopefully",
+       "notes": "",
+       "label": "Added",
+       "id": "5-1-x01"
+      },
+      {
+       "es": "Ni idea.",
+       "en": "No idea.",
+       "notes": "",
+       "label": "Added",
+       "id": "5-1-x02"
+      },
+      {
+       "es": "quizás",
+       "en": "maybe, perhaps",
+       "notes": "",
+       "label": "Added",
+       "id": "5-1-x03"
+      },
+      {
+       "es": "tal vez",
+       "en": "maybe, perhaps",
+       "notes": "",
+       "label": "Added",
+       "id": "5-1-x04"
       }
      ],
      "vocabSource": "examples",
@@ -7409,6 +8711,76 @@
        "en": "Hopefully everything goes well.",
        "notes": "from the practice exercises",
        "id": "5-2-v19"
+      },
+      {
+       "es": "sea",
+       "en": "I be (subjunctive)",
+       "notes": "",
+       "label": "Added",
+       "id": "5-2-x01"
+      },
+      {
+       "es": "vaya",
+       "en": "I go (subjunctive)",
+       "notes": "",
+       "label": "Added",
+       "id": "5-2-x02"
+      },
+      {
+       "es": "tenga",
+       "en": "I have (subjunctive)",
+       "notes": "",
+       "label": "Added",
+       "id": "5-2-x03"
+      },
+      {
+       "es": "haga",
+       "en": "I do (subjunctive)",
+       "notes": "",
+       "label": "Added",
+       "id": "5-2-x04"
+      },
+      {
+       "es": "pueda",
+       "en": "I can (subjunctive)",
+       "notes": "",
+       "label": "Added",
+       "id": "5-2-x05"
+      },
+      {
+       "es": "venga",
+       "en": "I come (subjunctive)",
+       "notes": "",
+       "label": "Added",
+       "id": "5-2-x06"
+      },
+      {
+       "es": "diga",
+       "en": "I say (subjunctive)",
+       "notes": "",
+       "label": "Added",
+       "id": "5-2-x07"
+      },
+      {
+       "es": "sepa",
+       "en": "I know (subjunctive)",
+       "notes": "",
+       "label": "Added",
+       "id": "5-2-x08"
+      },
+      {
+       "es": "esté",
+       "en": "I be (subjunctive)",
+       "notes": "",
+       "label": "Added",
+       "id": "5-2-x09"
+      },
+      {
+       "es": "hable",
+       "en": "I speak (subjunctive)",
+       "notes": "",
+       "label": "Added",
+       "id": "5-2-x10"
       }
      ],
      "vocabSource": "examples+practice",
@@ -7581,6 +8953,48 @@
        "en": "If I have time, I'll go",
        "notes": "",
        "id": "5-3-v4"
+      },
+      {
+       "es": "hubiera",
+       "en": "had",
+       "notes": "",
+       "label": "Added",
+       "id": "5-3-x01"
+      },
+      {
+       "es": "tuviera",
+       "en": "had",
+       "notes": "",
+       "label": "Added",
+       "id": "5-3-x02"
+      },
+      {
+       "es": "pudiera",
+       "en": "could",
+       "notes": "",
+       "label": "Added",
+       "id": "5-3-x03"
+      },
+      {
+       "es": "estuviera",
+       "en": "were",
+       "notes": "",
+       "label": "Added",
+       "id": "5-3-x04"
+      },
+      {
+       "es": "hiciera",
+       "en": "did, would do",
+       "notes": "",
+       "label": "Added",
+       "id": "5-3-x05"
+      },
+      {
+       "es": "fuese",
+       "en": "were",
+       "notes": "",
+       "label": "Added",
+       "id": "5-3-x06"
       }
      ],
      "vocabSource": "examples",
@@ -7695,6 +9109,34 @@
        "en": "I doubt they have arrived.",
        "notes": "from the practice exercises",
        "id": "5-4-v3"
+      },
+      {
+       "es": "hubieras",
+       "en": "had",
+       "notes": "",
+       "label": "Added",
+       "id": "5-4-x01"
+      },
+      {
+       "es": "hubiese",
+       "en": "had",
+       "notes": "",
+       "label": "Added",
+       "id": "5-4-x02"
+      },
+      {
+       "es": "hayas",
+       "en": "you have (subjunctive)",
+       "notes": "",
+       "label": "Added",
+       "id": "5-4-x03"
+      },
+      {
+       "es": "haya",
+       "en": "I have (subjunctive)",
+       "notes": "",
+       "label": "Added",
+       "id": "5-4-x04"
       }
      ],
      "vocabSource": "examples+practice",
@@ -7953,6 +9395,55 @@
        "notes": "",
        "label": "Added",
        "id": "5-5-v20"
+      },
+      {
+       "es": "Pienso que…",
+       "en": "I think…",
+       "notes": "",
+       "label": "Added",
+       "id": "5-5-x01"
+      },
+      {
+       "es": "Opino que…",
+       "en": "In my opinion…",
+       "notes": "",
+       "label": "Added",
+       "id": "5-5-x02"
+      },
+      {
+       "es": "Creo que no.",
+       "en": "I do not think so.",
+       "notes": "",
+       "label": "Added",
+       "id": "5-5-x03"
+      },
+      {
+       "es": "Estoy seguro.",
+       "en": "I am certain.",
+       "notes": "",
+       "label": "Added",
+       "id": "5-5-x04"
+      },
+      {
+       "es": "No tengo duda.",
+       "en": "I have no doubt.",
+       "notes": "",
+       "label": "Added",
+       "id": "5-5-x05"
+      },
+      {
+       "es": "Probablemente no.",
+       "en": "Probably not.",
+       "notes": "",
+       "label": "Added",
+       "id": "5-5-x06"
+      },
+      {
+       "es": "Mala suerte.",
+       "en": "Bad luck.",
+       "notes": "",
+       "label": "Added",
+       "id": "5-5-x07"
       }
      ],
      "vocabSource": "tables",
@@ -8672,12 +10163,12 @@
      "react like a friend in Mexico (¿Qué onda?, ¡Órale!, ¡No manches!).",
      "say ¿Mande? when you did not hear and use chido and padre.",
      "choose casual or formal register on purpose.",
-     "recognize crude slang without using it."
+     "use and understand strong Mexican slang and swear words (no mames, pedo, chingar)."
     ],
     "grammar": [
      {
       "type": "text",
-      "text": "Strong swear words and crude slang are left out on purpose. Learn passive understanding of them from native media later; avoid using them until you know the social context well."
+      "text": "Strong swear words and crude slang are part of everyday Mexican speech. This unit includes them: no mames (no way!), ¿qué pedo? (what is up?), pedo (drunk; problem: no hay pedo = no problem), chingar (to fuck, to screw up), chingón (awesome), pinche (damn), a toda madre (awesome) and qué poca madre (how shameless)."
      }
     ],
     "vocab": [
@@ -8788,6 +10279,55 @@
       "en": "Cheers! / Bless you!",
       "notes": "Neutral",
       "id": "m-3-v18"
+     },
+     {
+      "es": "pedo",
+      "en": "drunk (adj.); problem (n.)",
+      "notes": "Very common among friends in Mexico.",
+      "label": "Added",
+      "id": "m-3-x01"
+     },
+     {
+      "es": "chingón",
+      "en": "awesome; very skilled",
+      "notes": "From chingar; common among friends.",
+      "label": "Added",
+      "id": "m-3-x02"
+     },
+     {
+      "es": "pinche",
+      "en": "damn, lousy (intensifier)",
+      "notes": "Intensifier, common in casual speech.",
+      "label": "Added",
+      "id": "m-3-x03"
+     },
+     {
+      "es": "no mames",
+      "en": "no way! you are kidding!",
+      "notes": "Common among friends; no manches is the milder version.",
+      "label": "Added",
+      "id": "m-3-x04"
+     },
+     {
+      "es": "cabrón",
+      "en": "bastard, asshole",
+      "notes": "Insult; among friends can be familiar.",
+      "label": "Added",
+      "id": "m-3-x05"
+     },
+     {
+      "es": "chingar",
+      "en": "to screw (up), to bother, to fuck",
+      "notes": "One of the most common Mexican swear roots, with many derived expressions.",
+      "label": "Added",
+      "id": "m-3-x06"
+     },
+     {
+      "es": "neta",
+      "en": "truth (Mexico, casual)",
+      "notes": "",
+      "label": "Added",
+      "id": "m-3-x07"
      }
     ],
     "vocabSource": "tables",
@@ -8881,8 +10421,8 @@
      },
      {
       "id": "m-3-e8",
-      "prompt": "Which kind of slang should you avoid until you know the social context?",
-      "answer": "Strong swear words and crude slang; learn to understand them from native media first.",
+      "prompt": "What does ¿Qué pedo? mean among friends in Mexico?",
+      "answer": "What is up? or What is the problem?",
       "explanation": "",
       "kind": "reveal",
       "accepted": [],
@@ -8904,7 +10444,7 @@
     "goals": [
      "use the Mexican words for car, computer, cell phone, apartment, juice, ticket, jacket and glasses.",
      "recognize the Spain equivalents (ordenador, móvil, piso, zumo).",
-     "avoid coger and use tomar for “to take” a bus.",
+     "use tomar for “to take” a bus (in Mexico coger means to have sex).",
      "use Échale ganas to encourage someone."
     ],
     "grammar": [
@@ -8944,7 +10484,7 @@
        [
         "to take (a bus)",
         "tomar",
-        "coger (Spain; vulgar in Mexico, avoid)"
+        "coger (Spain; in Mexico = to have sex)"
        ],
        [
         "pen",
@@ -9027,7 +10567,7 @@
      {
       "es": "tomar",
       "en": "to take (a bus)",
-      "notes": "Spain / other: coger (Spain; vulgar in Mexico, avoid)",
+      "notes": "Spain / other: coger (Spain; in Mexico = to have sex)",
       "id": "m-4-v6"
      },
      {
@@ -9077,6 +10617,27 @@
       "en": "you all",
       "notes": "Spain / other: vosotros (Spain)",
       "id": "m-4-v14"
+     },
+     {
+      "es": "carro",
+      "en": "car (Latin America)",
+      "notes": "",
+      "label": "Added",
+      "id": "m-4-x01"
+     },
+     {
+      "es": "camión",
+      "en": "bus (Mexico); truck",
+      "notes": "",
+      "label": "Added",
+      "id": "m-4-x02"
+     },
+     {
+      "es": "coger",
+      "en": "to take, to grab; to fuck (Mexico)",
+      "notes": "In Mexico coger means to have sex; Mexicans say tomar.",
+      "label": "Added",
+      "id": "m-4-x03"
      }
     ],
     "vocabSource": "tables",
@@ -9332,6 +10893,27 @@
       "notes": "a Mexican folk-song style that tells a story",
       "label": "Added",
       "id": "m-5-v14"
+     },
+     {
+      "es": "telenovela",
+      "en": "soap opera",
+      "notes": "",
+      "label": "Added",
+      "id": "m-5-x01"
+     },
+     {
+      "es": "película",
+      "en": "movie",
+      "notes": "",
+      "label": "Added",
+      "id": "m-5-x02"
+     },
+     {
+      "es": "canción",
+      "en": "song",
+      "notes": "",
+      "label": "Added",
+      "id": "m-5-x03"
      }
     ],
     "vocabSource": "added",
@@ -9468,6 +11050,20 @@
       "en": "Say \"car\" and \"cell phone\" the Mexican way.",
       "notes": "from the practice exercises",
       "id": "m-6-v5"
+     },
+     {
+      "es": "¡No puede ser!",
+      "en": "No way!",
+      "notes": "",
+      "label": "Added",
+      "id": "m-6-x01"
+     },
+     {
+      "es": "No te creo.",
+      "en": "I do not believe you.",
+      "notes": "",
+      "label": "Added",
+      "id": "m-6-x02"
      }
     ],
     "vocabSource": "practice",
@@ -9524,8 +11120,8 @@
      },
      {
       "id": "m-6-e6",
-      "prompt": "Which verb for \"to take the bus\" should you avoid in Mexico, and what do you use instead?",
-      "answer": "Avoid coger; use tomar.",
+      "prompt": "Which verb do Mexicans use for \"to take the bus\", and what does coger mean in Mexico?",
+      "answer": "Tomar; in Mexico coger means to have sex.",
       "explanation": "",
       "kind": "reveal",
       "accepted": []
@@ -9544,7 +11140,7 @@
     "You can say c and z as s and keep final s and d between vowels clear.",
     "You can use common diminutives and know when they soften or sound childish.",
     "You can react casually (¿Qué onda?, ¡Órale!, ¿Mande?) and switch to a formal register on purpose.",
-    "You know the Mexican words for everyday things and avoid coger.",
+    "You know the Mexican words for everyday things and use tomar for “to take” a bus.",
     "You can pick Mexican media that matches your level."
    ],
    "itemsLabel": "Added",
@@ -9676,14 +11272,14 @@
     },
     {
      "id": "chk-m-q11",
-     "prompt": "Which verb should you avoid for “to take the bus” in Mexico?",
-     "answer": "coger",
-     "explanation": "Use tomar instead.",
+     "prompt": "Which verb do Mexicans use for “to take the bus”?",
+     "answer": "tomar",
+     "explanation": "In Mexico coger means to have sex.",
      "kind": "choice",
      "accepted": [],
      "choices": [
-      "coger",
       "tomar",
+      "coger",
       "subir",
       "esperar"
      ],
