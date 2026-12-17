@@ -10,12 +10,17 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Barlow+Condensed:wght@500;600;700&family=Big+Shoulders+Display:wght@600;700&family=Courier+Prime:wght@400;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Oswald:wght@500;600;700&family=Special+Elite&family=Spectral:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/themes.css">
+  <script>try{var t=(JSON.parse(localStorage.getItem('szf:v1'))||{}).settings||{};t=t.theme;var ok=/^(bo-(a|b|c|d|e|f|mix)|obs-(console|paper|situation)|original)$/.test(t||'');t=ok?t:'bo-mix';document.documentElement.setAttribute('data-theme',t);if(t!=='original')document.documentElement.setAttribute('data-skin',t.indexOf('obs-')===0?'obs':'bo');}catch(e){document.documentElement.setAttribute('data-theme','bo-mix');document.documentElement.setAttribute('data-skin','bo');}</script>
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="#/"><span class="brand-mark">ñ</span> Español</a>
-    <a id="gear" class="icon-btn" href="#/settings" aria-label="Settings"></a>
+    <a class="brand" href="#/"><span class="brand-mark">ñ</span> <span class="brand-name">Español</span></a>
+    <div class="top-actions"><button id="theme-cycle" class="icon-btn" type="button" data-theme-name aria-label="Next theme"></button><a id="gear" class="icon-btn" href="#/settings" aria-label="Settings"></a></div>
   </header>
   <div id="update" class="update-banner" hidden role="status">
     <span>A new version is ready.</span> <button class="btn small primary" type="button">Reload</button>

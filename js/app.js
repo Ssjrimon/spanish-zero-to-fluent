@@ -1,8 +1,8 @@
-import { h, icon, ICONS, clear } from './util.js';
+import { h, icon, ICONS, clear, toast } from './util.js';
 import { loadData } from './data.js';
 import { route, resolve } from './router.js';
 import { stopAll } from './speech.js';
-import { applyTheme } from './theme.js';
+import { applyTheme, cycleTheme } from './theme.js';
 import { registerSW, applyUpdate } from './pwa.js';
 import './store.js';
 import './install.js';
@@ -41,6 +41,10 @@ function shell() {
   const nav = document.getElementById('tabbar');
   TABS.forEach(([href, label, path]) => nav.append(h('a', { class: 'tab', href, 'data-href': href }, icon(path, 26), h('span', {}, label))));
   document.getElementById('gear').append(icon(ICONS.gear, 24));
+  const cyc = document.getElementById('theme-cycle');
+  cyc.append(icon(ICONS.theme, 24));
+  cyc.addEventListener('click', () => { const t = cycleTheme(); toast(t.code === 'OBS' ? 'OBSIDIAN · ' + t.name : t.code === 'ORIG' ? 'Original look' : t.code + ' · ' + t.name); });
+  applyTheme();
   return { app, nav };
 }
 

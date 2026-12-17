@@ -5,7 +5,7 @@ import { TEST_PHRASE } from '../text.js';
 import { progressBar } from '../util.js';
 import * as OFF from '../offline.js';
 import { installPrompt, isStandalone } from '../install.js';
-import { applyTheme } from '../theme.js';
+import { THEMES, currentTheme, setTheme } from '../theme.js';
 import { checkForUpdate, APP_VERSION } from '../pwa.js';
 
 export function render() {
@@ -19,8 +19,8 @@ export function render() {
   const row = (label, control, hint) => h('div', { class: 'srow' }, h('div', { class: 'slabel' }, h('b', {}, label), hint ? h('small', { class: 'muted' }, hint) : null), control);
 
   el.append(
-    h('section', { class: 'card' }, h('h2', {}, 'Appearance & audio'),
-      row('Theme', seg('theme', [['auto', 'Auto'], ['light', 'Light'], ['dark', 'Dark']], applyTheme)),
+    themeCard(),
+    h('section', { class: 'card' }, h('h2', {}, 'Audio'),
       row('Speech speed', seg('speed', [['normal', 'Normal'], ['slow', 'Slow (0.75×)']]), 'Used for tap-to-hear'),
       voiceRow(),
       h('p', { class: 'muted small' }, `Speech recognition: ${srSupported ? 'available (es-MX)' : 'not available; speaking uses self-rating'}.`)),
@@ -42,6 +42,27 @@ export function render() {
         h('a', { class: 'btn', href: '#/about' }, 'Course guide'),
         h('button', { class: 'btn', onclick: async () => toast(await checkForUpdate()) }, 'Check for updates'),
         installPrompt() ? h('button', { class: 'btn primary', onclick: installPrompt() }, 'Install app') : null)));
+
+  function themeCard() {
+    const groups = [['Black Ops', 'Cold War classified files'], ['OBSIDIAN', 'The looks from the OBSIDIAN app'], ['Original', 'The first look of this app']];
+    const cards = [];
+    const mark = () => { const cur = currentTheme(); cards.forEach((b) => { const on = b.dataset.id === cur; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); }); };
+    const swatch = (t) => {
+      const [bg, card, accent, stamp] = t.sw;
+      const b = h('button', { class: 'tsw', type: 'button', 'data-id': t.id, 'aria-pressed': 'false', onclick: () => { setTheme(t.id); mark(); } },
+        h('span', { class: 'tsw-prev', 'data-tp': t.id, 'aria-hidden': 'true', style: '--p-bg:' + bg + ';--p-card:' + card + ';--p-acc:' + accent + ';--p-stamp:' + stamp },
+          h('span', { class: 'tsw-h' }), h('span', { class: 'tsw-card' }, h('i', {}), h('i', {}), h('b', {}), h('em', {}, t.group === 'Black Ops' ? 'TOP SECRET' : ''))),
+        h('span', { class: 'tsw-name' }, h('b', {}, t.code === 'OBS' || t.code === 'ORIG' ? t.name : t.code), t.code === 'OBS' || t.code === 'ORIG' ? null : h('small', {}, t.name)));
+      cards.push(b);
+      return b;
+    };
+    const sec = h('section', { class: 'card theme-card' }, h('h2', {}, 'Theme'),
+      h('p', { class: 'muted small' }, 'Tap a look to switch now. The round button at the top of every screen cycles through them.'),
+      groups.map(([g, note]) => [h('div', { class: 'chip-label tsw-group' }, g, h('span', {}, ' · ' + note)), h('div', { class: 'tsw-grid' }, THEMES.filter((t) => t.group === g).map(swatch))]));
+    document.addEventListener('themechange', mark);
+    mark();
+    return sec;
+  }
 
   function voiceRow() {
     const opt = (v, label, preview) => h('label', { class: 'radio' },

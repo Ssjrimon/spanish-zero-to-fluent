@@ -12,6 +12,7 @@ const TYPES = [
   ['all', 'All'], ['n', 'Nouns'], ['v', 'Verbs'], ['adj', 'Adjectives'], ['adv', 'Adverbs'], ['pron', 'Pronouns'],
   ['prep', 'Prepositions'], ['conj', 'Conjunctions'], ['num', 'Numbers'], ['interj', 'Interjections'], ['other', 'Other'],
 ];
+const POS_SHORT = { n: 'noun', v: 'verb', adj: 'adj', adv: 'adv', pron: 'pron', prep: 'prep', conj: 'conj', num: 'num', interj: 'interj', phrase: 'phrase' };
 const MAIN_POS = new Set(['n', 'v', 'adj', 'adv', 'pron', 'prep', 'conj', 'num', 'interj']);
 const SOURCES = [['all', 'All'], ['top', 'Top 2,000'], ['phrase', 'Phrasebook'], ['mex', 'Mexican slang']];
 
@@ -128,6 +129,8 @@ export async function render() {
     if (topicItems.length) filters.append(chipRow('Topic', topicItems, state.topic, (id) => { state.topic = id; shown = PAGE; paintFilters(); paint(); }));
     filters.append(chipRow('Source', SOURCES, state.source, (id) => { state.source = id; state.situation = 'all'; shown = PAGE; paintFilters(); paint(); }));
     if (state.source === 'phrase' && situations.length) filters.append(chipRow('Situation', [['all', 'All situations'], ...situations], state.situation, (id) => { state.situation = id; shown = PAGE; paintFilters(); paint(); }));
+    // Keep each row's picked chip in view (the rows scroll sideways).
+    requestAnimationFrame(() => filters.querySelectorAll('.chips').forEach((row) => { const on = row.querySelector('.chip.on'); if (on) row.scrollLeft = Math.max(0, on.offsetLeft - row.offsetLeft); }));
   }
 
   function filterTitle() {
@@ -165,7 +168,7 @@ export async function render() {
     if (!rows.length) list.append(h('p', { class: 'muted center' }, 'Nothing matches.'));
     rows.slice(0, shown).forEach((e) => list.append(h('div', { class: 'card gloss-row' },
       h('div', { class: 'row-between' },
-        h('div', {}, h('b', { class: 'es gloss-word' }, e.word), e.lemma ? h('small', { class: 'muted' }, ` · from ${e.lemma}`) : null, h('div', {}, e.en)),
+        h('div', {}, e.freqRank ? h('span', { class: 'gloss-rank' }, '#' + String(e.freqRank).padStart(4, '0')) : null, h('b', { class: 'es gloss-word' }, e.word), e.pos && POS_SHORT[e.pos] ? h('em', { class: 'gloss-pos' }, POS_SHORT[e.pos] + (e.gender ? ' · ' + e.gender : '')) : null, e.lemma ? h('small', { class: 'muted' }, ` · from ${e.lemma}`) : null, h('div', {}, e.en)),
         h('button', { class: 'btn ghost', 'aria-label': `Hear ${e.word}`, onclick: () => speak(e.word) }, icon(ICONS.speaker, 20))),
       e.example ? h('div', { class: 'gloss-ex' }, h('span', { class: 'es' }, e.example.es), ' ', h('button', { class: 'btn ghost small', 'aria-label': 'Hear the example', onclick: () => speak(e.example.es) }, icon(ICONS.speaker, 16)), h('div', { class: 'muted small' }, e.example.en)) : null,
       e.note ? h('div', { class: 'muted small' }, e.note) : null)));

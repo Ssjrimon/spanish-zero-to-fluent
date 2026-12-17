@@ -6,7 +6,7 @@ export const VERSION = 1;
 
 const defaults = () => ({
   v: VERSION,
-  settings: { theme: 'auto', speed: 'normal', unlockAll: true, unlockDefault2: true, direction: 'es-en', newPerDay: 10, exStyle: 'type', voice: 'dalia' }, // voice: dalia | jorge | alt
+  settings: { theme: 'bo-mix', speed: 'normal', unlockAll: true, unlockDefault2: true, direction: 'es-en', newPerDay: 10, exStyle: 'type', voice: 'dalia' }, // voice: dalia | jorge | alt
   completed: {}, // unitId -> ISO timestamp
   scores: {}, // unitId -> {best, last, at}
   checks: {}, // stageId -> {passed, best, last, at}
