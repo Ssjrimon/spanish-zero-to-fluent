@@ -5,6 +5,8 @@ import { nextTask, nextMexican, overall, isDone, checkPassed } from '../progress
 import { reviewQueue } from '../srs.js';
 import { installPrompt } from '../install.js';
 
+const emo = (e) => h('span', { class: 'emo' }, e); // hidden in every Black Ops / OBSIDIAN theme (css/themes.css)
+
 export function render() {
   const el = h('div', { class: 'view home' });
   const o = overall();
@@ -12,7 +14,12 @@ export function render() {
   const st = S.streak();
   const task = nextTask();
 
-  el.append(h('h1', {}, 'Hola, Simon 👋'), h('p', { class: 'muted' }, course.title));
+  el.append(h('h1', {}, 'Hola, ', h('span', { class: 'agent-word' }, 'Agent '), 'Simon', emo(' 👋')),
+    h('p', { class: 'muted home-sub' }, h('span', { class: 'sub-default' }, course.title),
+      h('span', { class: 'sub-a' }, '> Daily briefing ready — 35 min routine', h('i', { class: 'caret' })),
+      h('span', { class: 'sub-d' }, h('b', {}, 'Group 0731 ▸ '), 'Daily briefing · 35-minute routine'),
+      h('span', { class: 'sub-f' }, 'Daily briefing · 35-minute routine'),
+      h('span', { class: 'sub-mix' }, '> Daily briefing · 35-minute routine', h('i', { class: 'caret' }))));
 
   /* today's lesson */
   const today_ = h('section', { class: 'card hero' }, h('div', { class: 'kicker' }, "Today's lesson"));
@@ -25,17 +32,17 @@ export function render() {
     today_.append(h('h2', {}, `${task.stage.title} check`), h('p', { class: 'muted' }, 'All units done. Take the check to unlock the next stage.'),
       h('a', { class: 'btn primary wide', href: `#/check/${task.stage.id}` }, 'Take the check'));
   } else {
-    today_.append(h('h2', {}, '🎉 Course complete'), h('p', { class: 'muted' }, 'Keep going with reviews, the Mexican track and the resource library.'));
+    today_.append(h('h2', {}, emo('🎉 '), 'Course complete'), h('p', { class: 'muted' }, 'Keep going with reviews, the Mexican track and the resource library.'));
   }
   const mx = nextMexican();
-  if (mx) today_.append(h('a', { class: 'link-row', href: `#/unit/${mx.id}` }, `🇲🇽 Mexican track next: ${mx.code} · ${mx.title}`));
+  if (mx) today_.append(h('a', { class: 'link-row', href: `#/unit/${mx.id}` }, [emo('🇲🇽 '), `Mexican track next: ${mx.code} · ${mx.title}`]));
   el.append(today_);
 
   /* stats */
   const stats = h('div', { class: 'stats' },
-    h('a', { class: 'card stat', href: '#/review' }, h('div', { class: 'big' }, q.all.length), h('div', { class: 'muted' }, 'reviews due'),
+    h('a', { class: 'card stat', href: '#/review' }, h('div', { class: 'stat-tag' }, 'CRT-01 // Queue'), h('div', { class: 'big' }, q.all.length), h('div', { class: 'muted' }, 'reviews due'),
       h('small', {}, q.deckSize ? `${q.due.length} due · ${q.fresh.length} new` : 'open a lesson to start your deck')),
-    h('div', { class: 'card stat' }, h('div', { class: 'big' }, '🔥 ' + st), h('div', { class: 'muted' }, st === 1 ? 'day streak' : 'day streak'),
+    h('div', { class: 'card stat' }, h('div', { class: 'stat-tag' }, 'CRT-02 // Streak'), h('div', { class: 'big' }, emo('🔥 '), String(st)), h('div', { class: 'muted' }, st === 1 ? 'day streak' : 'day streak'),
       h('small', {}, S.activeToday() ? 'done for today ✓' : 'study today to keep it')));
   el.append(stats);
 
@@ -57,10 +64,10 @@ export function render() {
     h('a', { class: 'link-row', href: '#/course' }, 'Open the course map →')));
 
   const s1 = checkPassed(1);
-  el.append(h('a', { class: 'card link-card', href: '#/accents' }, h('div', { class: 'row-between' }, h('h2', {}, '🌎 Accents'), h('span', { class: 'chip static' }, s1 ? 'Ready for you' : 'Best after Stage 1')),
+  el.append(h('a', { class: 'card link-card', href: '#/accents' }, h('div', { class: 'row-between' }, h('h2', {}, emo('🌎 '), 'Accents'), h('span', { class: 'chip static' }, s1 ? 'Ready for you' : 'Best after Stage 1')),
     h('p', { class: 'muted small' }, 'Hear the same phrase from Mexico, Spain, Argentina, Colombia and more, then test your ear.')));
 
-  el.append(h('section', { class: 'card' }, h('h2', {}, '📖 Glossary and flashcard sets'),
+  el.append(h('section', { class: 'card' }, h('h2', {}, emo('📖 '), 'Glossary and flashcard sets'),
     h('p', { class: 'muted small' }, 'Search the dictionary with audio, or study top words, phrasebook situations and Mexican slang as flashcards.'),
     h('div', { class: 'row-actions' }, h('a', { class: 'btn', href: '#/glossary' }, 'Glossary'), h('a', { class: 'btn', href: '#/decks' }, 'Flashcard sets'))));
 

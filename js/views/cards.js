@@ -25,9 +25,39 @@ export function runCards(root, { cards, schedule = true, onDone }) {
     let flipped = false;
     const front = esFirst ? c.es : c.en;
     const back = esFirst ? c.en : c.es;
+    const card = h('div', { class: 'flashcard', role: 'button', tabindex: 0, 'aria-label': 'Flip card', onclick: flip });
     const face = h('div', { class: 'flash-face' });
+    const isBO = () => document.documentElement.getAttribute('data-skin') === 'bo';
+    // Mockup flashcard labels (BO1 themes show both sides at once).
+    const sideLabel = (isEs) => {
+      const t = document.documentElement.getAttribute('data-theme');
+      if (t === 'bo-a') return isEs ? 'Transmisión · Spanish' : 'Decrypted · English';
+      if (t === 'bo-d') return isEs ? 'Transmission · Spanish' : 'Decoded · English';
+      return isEs ? 'Spanish' : 'Translation';
+    };
+    const setTitle = () => (root.closest('.view')?.querySelector('h1')?.textContent || '').replace(/^Flashcards · /, '');
     const paint = () => {
       clear(face);
+      const both = isBO();
+      face.classList.toggle('flipped', flipped && !both);
+      face.classList.toggle('both', both);
+      card.classList.toggle('both', both);
+      if (both) {
+        const topEs = esFirst, botEs = !esFirst;
+        face.append(
+          h('div', { class: 'flash-hd' }, h('span', {}, 'Intercept // ' + (topEs ? 'phrase' : 'translation')), h('b', {}, setTitle())),
+          h('div', { class: 'flash-side top' },
+            h('div', { class: 'flash-lbl' }, sideLabel(topEs)),
+            h('div', { class: 'flash-text' + (topEs ? ' es' : '') }, front),
+            h('div', { class: 'flash-play' }, h('button', { class: 'btn ghost play-btn', type: 'button', 'aria-label': 'Hear it', onclick: (e) => { e.stopPropagation(); speak(vocabText(c)); } }, icon(ICONS.speaker, 20)),
+              h('span', {}, document.documentElement.getAttribute('data-theme') === 'bo-a' ? 'Playback' : 'Listen'))),
+          h('div', { class: 'flash-side bottom' + (flipped ? ' shown' : '') },
+            h('div', { class: 'flash-lbl' }, sideLabel(botEs)),
+            flipped ? h('div', { class: 'flash-text' + (botEs ? ' es' : '') }, back) : h('div', { class: 'flash-text flash-cover' }, 'Tap the card to decode'),
+            flipped && c.notes ? h('div', { class: 'flash-note' }, c.notes) : null,
+            flipped && c.label ? h('div', { class: 'flash-src' }, c.label) : null));
+        return;
+      }
       face.classList.toggle('flipped', flipped);
       const isEs = (!flipped && esFirst) || (flipped && !esFirst);
       append(face, [
@@ -35,7 +65,7 @@ export function runCards(root, { cards, schedule = true, onDone }) {
         flipped && c.notes ? h('div', { class: 'flash-note' }, c.notes) : null,
         h('div', { class: 'flash-hint' }, flipped ? '' : 'Tap to flip')]);
     };
-    const card = h('div', { class: 'flashcard', role: 'button', tabindex: 0, 'aria-label': 'Flip card', onclick: flip }, face);
+    card.append(face);
     function flip() {
       if (flipped) return;
       flipped = true; paint(); buildRate();
@@ -58,13 +88,16 @@ export function runCards(root, { cards, schedule = true, onDone }) {
       show();
     }
     paint();
+    if (isBO() && flipped) buildRate();
+    const onTheme = () => { if (!face.isConnected) { document.removeEventListener('themechange', onTheme); return; } paint();  if (!isBO() && !flipped) clear(rate); };
+    document.addEventListener('themechange', onTheme);
     append(root, [
       h('div', { class: 'q-head' }, h('span', {}, `${queue.length} left`), h('div', { class: 'progress slim' }, h('div', { class: 'progress-fill', style: `width:${(seen / (seen + queue.length)) * 100}%` }))),
       card,
       h('div', { class: 'flash-tools' }, h('button', { class: 'btn ghost', onclick: () => speak(vocabText(c)) }, icon(ICONS.speaker, 20), ' Hear it'),
         c.label ? h('span', { class: 'muted small' }, c.label) : null),
       rate,
-      h('p', { class: 'muted small center flip-help' }, 'Flip the card, then rate how well you knew it.')]);
+      h('p', { class: 'muted small center flip-help' }, isBO() ? 'Read the prompt, tap the card to decode the other side, then rate how well you knew it.' : 'Flip the card, then rate how well you knew it.')]);
   }
   show();
 }

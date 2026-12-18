@@ -9,6 +9,22 @@ import './install.js';
 
 applyTheme();
 
+// Per-theme header strips (A status line, D tape deck, F grid readout, MIX ops line): the left label follows the page.
+const PAGE_LABELS = [[/^\/$/, null], [/^\/decks\/.+/, 'PB'], [/^\/(glossary|decks|library)/, 'LEXICON'], [/^\/(cards|review)/, 'PB'], [/^\/speak/, 'VOICE'], [/^\/accents/, 'SIGNALS'], [/^\/(course|unit|practice|check)/, 'COURSE'], [/^\/(settings|about)/, 'SETTINGS']];
+function paintDeco(path) {
+  const hit = PAGE_LABELS.find(([re]) => re.test(path));
+  const lab = hit ? hit[1] : 'FILE';
+  const deco = document.getElementById('theme-deco');
+  if (!deco) return;
+  deco.classList.toggle('on-home', lab === null);
+  const f = { LEXICON: 'RECON MAP // LEXICON', PB: 'RECON MAP // PB-07', VOICE: 'SECTOR ESP-01 // VOICE', SIGNALS: 'SECTOR ESP-01 // SIGNALS', COURSE: 'SECTOR ESP-01 // COURSE', SETTINGS: 'SECTOR ESP-01 // SETTINGS', FILE: 'SECTOR ESP-01' };
+  const m = { LEXICON: 'INTEL INDEX // LEXICON', PB: 'PHRASEBOOK // PB-07', VOICE: 'OPS BOARD // VOICE', SIGNALS: 'OPS BOARD // SIGNALS', COURSE: 'OPS BOARD // COURSE', SETTINGS: 'OPS BOARD // SETTINGS', FILE: 'OPS BOARD // ESP-01' };
+  const d = { LEXICON: 'LEXICON LOG', PB: 'PB-07', VOICE: 'VOICE LOG', SIGNALS: 'SIGNALS', COURSE: 'COURSE FILE', SETTINGS: 'STATION LOG', FILE: 'NUMBERS STATION' };
+  deco.querySelectorAll('.deco-f .dl-page').forEach((e) => { e.textContent = f[lab] || ''; });
+  deco.querySelectorAll('.deco-mix .dl-page').forEach((e) => { e.textContent = m[lab] || ''; });
+  deco.querySelectorAll('.deco-d .dl-page').forEach((e) => { e.textContent = d[lab] || ''; });
+}
+
 const TABS = [
   ['#/', 'Home', ICONS.home, /^\/$/],
   ['#/course', 'Course', ICONS.course, /^\/(course|unit|practice|cards|check)/],
@@ -64,6 +80,7 @@ async function boot() {
   }, (path) => {
     stopAll();
     nav.querySelectorAll('.tab').forEach((t, i) => t.classList.toggle('active', TABS[i][3].test(path)));
+    paintDeco(path);
     document.getElementById('gear').classList.toggle('active', /^\/(settings|about)/.test(path));
   }).catch((e) => { console.error(e); clear(app); app.append(h('div', { class: 'view' }, h('p', {}, 'Something went wrong: ' + e.message), h('a', { class: 'btn', href: '#/' }, 'Home'))); });
   window.addEventListener('hashchange', go);
