@@ -17,6 +17,9 @@ const defaults = () => ({
   speakBest: {}, // cardId -> best score 0-100
   sets: {}, // extraDeckId -> ISO timestamp (top-word bands, phrasebook situations, Mexican slang added to the review deck)
   accentStats: {}, // accents screen: {rounds, correct, bestStreak, typed:{n, ok}, byCountry:{MX:{n, ok}}}
+  canDo: {}, // can-do itemId -> true
+  roleplayDone: {}, // roleplayId -> { [criterionIdx]: true }
+  placementLast: null, // { cefr, label, startStage, startUnit, note, correct, total, mode, at }
 });
 
 function normalize(raw) {
@@ -79,6 +82,26 @@ export function addSet(id) {
 }
 export function removeSet(id) {
   if (state.sets[id]) update((s) => { delete s.sets[id]; });
+}
+
+/* ---------- practice hub state ---------- */
+export function toggleCanDo(id) {
+  update((s) => {
+    if (!s.canDo) s.canDo = {};
+    if (s.canDo[id]) delete s.canDo[id];
+    else s.canDo[id] = true;
+  });
+}
+export function toggleRoleplayCriterion(rpId, idx) {
+  update((s) => {
+    if (!s.roleplayDone) s.roleplayDone = {};
+    if (!s.roleplayDone[rpId]) s.roleplayDone[rpId] = {};
+    if (s.roleplayDone[rpId][idx]) delete s.roleplayDone[rpId][idx];
+    else s.roleplayDone[rpId][idx] = true;
+  });
+}
+export function savePlacement(result) {
+  update((s) => { s.placementLast = { ...result, at: new Date().toISOString() }; });
 }
 
 /* ---------- export / import / reset ---------- */

@@ -10,16 +10,26 @@ import './install.js';
 applyTheme();
 
 // Per-theme header strips (A status line, D tape deck, F grid readout, MIX ops line): the left label follows the page.
-const PAGE_LABELS = [[/^\/$/, null], [/^\/decks\/.+/, 'PB'], [/^\/(glossary|decks|library)/, 'LEXICON'], [/^\/(cards|review)/, 'PB'], [/^\/speak/, 'VOICE'], [/^\/accents/, 'SIGNALS'], [/^\/(course|unit|practice|check)/, 'COURSE'], [/^\/(settings|about)/, 'SETTINGS']];
+const PAGE_LABELS = [
+  [/^\/$/, null],
+  [/^\/decks\/.+/, 'PB'],
+  [/^\/(glossary|decks|library)/, 'LEXICON'],
+  [/^\/(cards|review)/, 'PB'],
+  [/^\/speak/, 'VOICE'],
+  [/^\/accents/, 'SIGNALS'],
+  [/^\/practice-hub/, 'PRACTICE'],
+  [/^\/(course|unit|practice|check)/, 'COURSE'],
+  [/^\/(settings|about)/, 'SETTINGS'],
+];
 function paintDeco(path) {
   const hit = PAGE_LABELS.find(([re]) => re.test(path));
   const lab = hit ? hit[1] : 'FILE';
   const deco = document.getElementById('theme-deco');
   if (!deco) return;
   deco.classList.toggle('on-home', lab === null);
-  const f = { LEXICON: 'RECON MAP // LEXICON', PB: 'RECON MAP // PB-07', VOICE: 'SECTOR ESP-01 // VOICE', SIGNALS: 'SECTOR ESP-01 // SIGNALS', COURSE: 'SECTOR ESP-01 // COURSE', SETTINGS: 'SECTOR ESP-01 // SETTINGS', FILE: 'SECTOR ESP-01' };
-  const m = { LEXICON: 'INTEL INDEX // LEXICON', PB: 'PHRASEBOOK // PB-07', VOICE: 'OPS BOARD // VOICE', SIGNALS: 'OPS BOARD // SIGNALS', COURSE: 'OPS BOARD // COURSE', SETTINGS: 'OPS BOARD // SETTINGS', FILE: 'OPS BOARD // ESP-01' };
-  const d = { LEXICON: 'LEXICON LOG', PB: 'PB-07', VOICE: 'VOICE LOG', SIGNALS: 'SIGNALS', COURSE: 'COURSE FILE', SETTINGS: 'STATION LOG', FILE: 'NUMBERS STATION' };
+  const f = { LEXICON: 'RECON MAP // LEXICON', PB: 'RECON MAP // PB-07', VOICE: 'SECTOR ESP-01 // VOICE', SIGNALS: 'SECTOR ESP-01 // SIGNALS', PRACTICE: 'SECTOR ESP-01 // PRACTICE', COURSE: 'SECTOR ESP-01 // COURSE', SETTINGS: 'SECTOR ESP-01 // SETTINGS', FILE: 'SECTOR ESP-01' };
+  const m = { LEXICON: 'INTEL INDEX // LEXICON', PB: 'PHRASEBOOK // PB-07', VOICE: 'OPS BOARD // VOICE', SIGNALS: 'OPS BOARD // SIGNALS', PRACTICE: 'OPS BOARD // PRACTICE', COURSE: 'OPS BOARD // COURSE', SETTINGS: 'OPS BOARD // SETTINGS', FILE: 'OPS BOARD // ESP-01' };
+  const d = { LEXICON: 'LEXICON LOG', PB: 'PB-07', VOICE: 'VOICE LOG', SIGNALS: 'SIGNALS', PRACTICE: 'PRACTICE LOG', COURSE: 'COURSE FILE', SETTINGS: 'STATION LOG', FILE: 'NUMBERS STATION' };
   deco.querySelectorAll('.deco-f .dl-page').forEach((e) => { e.textContent = f[lab] || ''; });
   deco.querySelectorAll('.deco-mix .dl-page').forEach((e) => { e.textContent = m[lab] || ''; });
   deco.querySelectorAll('.deco-d .dl-page').forEach((e) => { e.textContent = d[lab] || ''; });
@@ -38,6 +48,28 @@ route('/', view('home'));
 route('/course', view('course'));
 route('/unit/:id', view('lesson'));
 route('/practice/:id', view('practice'));
+route('/practice-hub', view('practice-hub'));
+route('/practice-hub/drills', view('hub-drills'));
+route('/practice-hub/cloze', view('hub-cloze'));
+route('/practice-hub/think', view('hub-think'));
+route('/practice-hub/think-it-out', view('hub-think'));
+route('/practice-hub/grammar', view('hub-grammar'));
+route('/practice-hub/grammar/:id', view('hub-grammar'));
+route('/practice-hub/verbs', view('hub-verbs'));
+route('/practice-hub/verbs/:id', view('hub-verbs'));
+route('/practice-hub/conjugations', view('hub-verbs'));
+route('/practice-hub/conjugations/:id', view('hub-verbs'));
+route('/practice-hub/listening', view('hub-listening'));
+route('/practice-hub/dictation', view('hub-dictation'));
+route('/practice-hub/shadowing', view('hub-shadowing'));
+route('/practice-hub/dialogues', view('hub-dialogues'));
+route('/practice-hub/dialogues/:id', view('hub-dialogues'));
+route('/practice-hub/stories', view('hub-stories'));
+route('/practice-hub/stories/:id', view('hub-stories'));
+route('/practice-hub/roleplays', view('hub-roleplays'));
+route('/practice-hub/roleplays/:id', view('hub-roleplays'));
+route('/practice-hub/placement', view('hub-placement'));
+route('/practice-hub/can-do', view('hub-cando'));
 route('/cards/:id', view('cards'));
 route('/check/:n', view('check'));
 route('/review', view('review'));

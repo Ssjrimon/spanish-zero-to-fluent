@@ -201,3 +201,81 @@ mark { background: #fde68a; color: #422006; padding: 0 3px; border-radius: 4px; 
 .filter-row .chip-label { margin-top: 6px; }
 .gloss-count { margin: 8px 0 4px; }
 .gloss-actions { margin: 0 0 10px; flex-wrap: wrap; }
+
+
+/* ---------- Practice Hub & 13 activity views ---------- */
+.practice-hub .hub-group { margin: 18px 0; }
+.hub-group-head { margin-bottom: 10px; }
+.hub-group-head h2 { margin: 2px 0 0; }
+.hub-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+@media (min-width: 680px) { .hub-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.hub-card { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.hub-card h3 { margin: 0; font-size: 1.05rem; }
+.hub-card p { margin: 0; }
+.hub-stack { display: flex; flex-direction: column; gap: 10px; }
+.hub-head { margin-bottom: 12px; }
+.hub-head h1 { margin: 6px 0 4px; }
+.hub-head p { margin: 0; }
+.hub-filters { display: flex; flex-direction: column; gap: 8px; margin-bottom: 12px; }
+.hub-filter-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.hub-filter-row .select { flex: 1 1 200px; }
+.hub-meta { margin: 4px 0 6px; gap: 8px; flex-wrap: wrap; }
+.hub-card-active { display: flex; flex-direction: column; gap: 10px; }
+.hub-prompt { font-size: 1.45rem; font-weight: 700; line-height: 1.3; margin: 4px 0; overflow-wrap: anywhere; }
+.hub-prompt-text { font-size: 1.08rem; line-height: 1.45; margin: 4px 0; }
+.hub-answer-es { font-size: 1.45rem; font-weight: 700; color: var(--accent); line-height: 1.3; margin: 4px 0; overflow-wrap: anywhere; }
+.hub-timer { font-variant-numeric: tabular-nums; min-height: 1.2em; }
+.hub-type-wrap { display: flex; flex-direction: column; gap: 8px; }
+.hub-reveal { padding: 12px; border-radius: 12px; background: var(--surface2); border: 1px solid var(--line); display: flex; flex-direction: column; gap: 8px; }
+.accent-bar { display: flex; gap: 6px; flex-wrap: wrap; }
+.cloze-blank { display: inline-block; padding: 0 8px; margin: 0 2px; border-bottom: 2px solid var(--accent); color: var(--accent); font-weight: 700; }
+.cloze-blank.filled { background: var(--accent-soft); border-radius: 6px; }
+.hub-chain-prev { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.hub-list-ol, .hub-list-ul { margin: 8px 0 0; padding-left: 1.25rem; display: flex; flex-direction: column; gap: 6px; }
+.hub-examples { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+.hub-ex-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 12px; background: var(--surface2); border: 1px solid var(--line); }
+.hub-ex-text { min-width: 0; flex: 1; }
+.hub-ex-text .es { font-weight: 650; overflow-wrap: anywhere; }
+.hub-ex-btns { display: flex; gap: 6px; flex: none; }
+.hub-chips-wrap { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.hub-nav-row { margin-top: 12px; gap: 10px; }
+.center-actions { justify-content: center; margin-top: 12px; }
+.missed-wrap { text-align: left; margin-top: 14px; }
+
+/* Conjugations */
+.verb-card { gap: 4px; }
+.verb-inf { font-size: 1.2rem; font-weight: 700; }
+.verb-nonfinite { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 10px; }
+.verb-pill { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; padding: 10px 12px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--surface2); color: var(--text); font: inherit; cursor: pointer; text-align: left; }
+.verb-pill:hover { border-color: var(--accent); }
+.conj-table { display: flex; flex-direction: column; gap: 6px; margin-top: 10px; }
+.conj-row { display: grid; grid-template-columns: minmax(90px, 1fr) minmax(0, 1.4fr) auto; align-items: center; gap: 10px; padding: 11px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface2); color: var(--text); font: inherit; cursor: pointer; text-align: left; min-height: 46px; }
+.conj-row:hover { border-color: var(--accent); }
+.conj-person { font-size: .88rem; }
+.conj-form { font-size: 1.08rem; font-weight: 700; overflow-wrap: anywhere; }
+
+/* Listening, Dialogues, Stories */
+.hub-seg { width: 100%; margin-bottom: 12px; }
+.hub-seg .seg-btn { flex: 1; text-align: center; }
+.hub-lines { display: flex; flex-direction: column; gap: 8px; margin-top: 12px; }
+.hub-line { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface2); cursor: pointer; }
+.hub-line.active { border-color: var(--accent); background: var(--accent-soft); }
+.hub-line-body { min-width: 0; flex: 1; display: flex; flex-direction: column; gap: 3px; }
+.dlg-speaker { margin-bottom: 2px; }
+.dlg-note { color: var(--muted); font-style: italic; margin-top: 2px; }
+.story-paras { display: flex; flex-direction: column; gap: 12px; margin-top: 12px; }
+.story-para { padding: 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface2); }
+.story-para.active { border-color: var(--accent); background: var(--accent-soft); }
+.story-es { font-size: 1.06rem; line-height: 1.5; margin: 0 0 6px; }
+.story-q { padding: 12px 0; border-bottom: 1px solid var(--line); display: flex; flex-direction: column; gap: 6px; }
+.story-q:last-child { border-bottom: 0; padding-bottom: 0; }
+.story-ans { padding: 10px 12px; border-radius: 10px; background: var(--surface2); border: 1px solid var(--line); margin-top: 4px; }
+
+/* Placement & Can-Do */
+.pl-breakdown { display: flex; flex-direction: column; gap: 6px; margin: 14px auto; max-width: 320px; padding: 10px 12px; border-radius: 12px; background: var(--surface2); border: 1px solid var(--line); }
+.badge.b-good { background: var(--good-soft); color: var(--good); border-color: var(--good); }
+.cando-list li { border-bottom: 1px solid var(--line); }
+.cando-list li:last-child { border-bottom: 0; }
+.cando-body { display: flex; flex-direction: column; gap: 6px; min-width: 0; flex: 1; }
+.cando-units { display: flex; flex-wrap: wrap; gap: 6px; }
+.cando-unit { text-decoration: none; }

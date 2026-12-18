@@ -21,7 +21,11 @@ export function render() {
   const lvlRow = h('div', { class: 'chips', role: 'group', 'aria-label': 'Filter by level' });
   const list = h('div', { class: 'res-list' });
   const count = h('p', { class: 'muted small' });
-  el.append(search, h('div', { class: 'chip-label' }, 'Type'), typeRow, h('div', { class: 'chip-label' }, 'Level'), lvlRow, count, list);
+  el.append(
+    h('a', { class: 'card link-card', href: '#/practice-hub' },
+      h('div', { class: 'row-between' }, h('h2', {}, 'Practice Hub'), h('span', { class: 'chip static' }, '13 activities')),
+      h('p', { class: 'muted small' }, 'Drills, cloze, grammar, verbs, listening passages, dictation, shadowing, dialogues, stories, roleplays, placement & can-do.')),
+    search, h('div', { class: 'chip-label' }, 'Type'), typeRow, h('div', { class: 'chip-label' }, 'Level'), lvlRow, count, list);
 
   function chips(row, items, key, countFn) {
     clear(row);

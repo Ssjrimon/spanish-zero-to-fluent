@@ -63,6 +63,10 @@ export function render() {
     h('p', { class: 'muted small' }, `${o.done} of ${o.total} units complete across Stages 0–5`),
     h('a', { class: 'link-row', href: '#/course' }, 'Open the course map →')));
 
+  el.append(h('a', { class: 'card link-card', href: '#/practice-hub' },
+    h('div', { class: 'row-between' }, h('h2', {}, 'Practice Hub'), h('span', { class: 'chip static' }, '13 activities')),
+    h('p', { class: 'muted small' }, 'Drills, cloze, grammar, verb tables, dictation, shadowing, dialogues, stories, roleplays, listening, placement and can-do.')));
+
   const s1 = checkPassed(1);
   el.append(h('a', { class: 'card link-card', href: '#/accents' }, h('div', { class: 'row-between' }, h('h2', {}, emo('🌎 '), 'Accents'), h('span', { class: 'chip static' }, s1 ? 'Ready for you' : 'Best after Stage 1')),
     h('p', { class: 'muted small' }, 'Hear the same phrase from Mexico, Spain, Argentina, Colombia and more, then test your ear.')));
