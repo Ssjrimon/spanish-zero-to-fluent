@@ -77,20 +77,31 @@ export const tokenize = (s) => s.match(/[\p{L}\p{N}]+/gu) || [];
 /** Build lookup indexes once: headwords and every conjugated form -> infinitive. */
 export function buildIndex(dictionary, conjugations = []) {
   const byWord = new Map();
-  for (const e of dictionary.entries || dictionary) if (!byWord.has(norm(e.word))) byWord.set(norm(e.word), e);
+  const byId = new Map();
+  for (const e of dictionary.entries || dictionary) { if (!byWord.has(norm(e.word))) byWord.set(norm(e.word), e); if (e.id && !byId.has(e.id)) byId.set(e.id, e); }
   const formToInf = new Map();
   for (const v of conjugations.verbs || conjugations) {
     const forms = [...Object.values(v.indicative).flat(), ...v.subjunctive.present, v.gerund, v.participle, ...(v.imperative ? Object.values(v.imperative).map((f) => f.replace(/^no /, '')) : [])];
     for (const f of forms) if (!formToInf.has(norm(f))) formToInf.set(norm(f), v.infinitive);
   }
-  return { byWord, formToInf };
+  return { byWord, byId, formToInf };
 }
 
 const CLITIC = /(me|te|se|nos|lo|la|los|las|le|les)+$/;
 /** Look a surface word up: exact, verb form, enclitic pronouns, plural, feminine. Returns {entry, lemma, how} or null. */
 export function lookup(word, idx) {
   const w = norm(word);
-  const tryWord = (x, how) => { const e = idx.byWord.get(x); return e ? { entry: e, lemma: e.word, how } : null; };
+  // Inflected forms that are dictionary entries of their own (e.g. "fui", lemma "ser") resolve to their lemma,
+  // the same way conjugated forms from conjugations.json do.
+  const tryWord = (x, how) => {
+    const e = idx.byWord.get(x);
+    if (!e) return null;
+    if (e.lemma && norm(e.lemma) !== norm(e.word)) {
+      const base = (e.lemmaId && idx.byId.get(e.lemmaId)) || idx.byWord.get(norm(e.lemma)) || null;
+      return { entry: base || e, lemma: base ? base.word : e.lemma, how: how === 'exact' ? 'inflected form' : how };
+    }
+    return { entry: e, lemma: e.word, how };
+  };
   const tryVerb = (x, how) => { const inf = idx.formToInf.get(x); if (!inf) return null; const e = idx.byWord.get(inf); return { entry: e || null, lemma: inf, how }; };
   let r = tryWord(w, 'exact') || tryVerb(w, 'verb form');
   if (r) return r;
