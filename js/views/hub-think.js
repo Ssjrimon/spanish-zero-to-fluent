@@ -1,4 +1,4 @@
-import { h, clear, progressBar } from '../util.js';
+import { h, append, clear, progressBar } from '../util.js';
 import { speak, stopPlayback } from '../speech.js';
 import { checkAnswer } from '../match.js';
 import * as S from '../store.js';
@@ -129,10 +129,10 @@ export async function render() {
       if (e.key === 'Enter') { e.preventDefault(); if (!state.revealed) submit(); }
     });
 
-    actions.append(
+    append(actions, [
       h('button', { class: 'btn primary', type: 'button', onclick: submit }, 'Reveal answer'),
       step.hint ? h('button', { class: 'btn ghost', type: 'button', onclick: () => { hintBox.hidden = !hintBox.hidden; } }, 'Hint') : null
-    );
+    ]);
 
     card.append(
       h('div', { class: 'kicker' }, `STEP ${state.stepIdx + 1}`),
@@ -153,7 +153,7 @@ export async function render() {
       ))
     ) : null;
 
-    body.append(meta, prog, card, prevWrap);
+    append(body, [meta, prog, card, prevWrap]);
   }
 
   el.append(h('div', { class: 'hub-filters' }, stageSlot, chainSel), body);

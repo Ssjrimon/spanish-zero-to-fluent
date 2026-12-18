@@ -1,4 +1,4 @@
-import { h, clear, progressBar, pct } from '../util.js';
+import { h, append, clear, progressBar, pct } from '../util.js';
 import { speak, stopPlayback } from '../speech.js';
 import * as S from '../store.js';
 import { loadHubJson, hubHeader, STAGES, stageChipRow, unitStage, unitLabel, unitsForStage, audioBtn, slowAudioBtn } from '../hub-data.js';
@@ -141,7 +141,7 @@ export async function render() {
       choicesWrap.append(btn);
     });
 
-    card.append(
+    append(card, [
       h('div', { class: 'kicker' }, 'FILL THE BLANK'),
       sentenceEl,
       hintBtn ? h('div', { class: 'row-actions' }, hintBtn) : null,
@@ -149,7 +149,7 @@ export async function render() {
       choicesWrap,
       feedback,
       actions
-    );
+    ]);
     body.append(meta, prog, card);
   }
 

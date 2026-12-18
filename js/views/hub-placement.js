@@ -1,4 +1,4 @@
-import { h, clear, progressBar, pct } from '../util.js';
+import { h, append, clear, progressBar, pct } from '../util.js';
 import { speak, stopPlayback } from '../speech.js';
 import * as S from '../store.js';
 import { loadHubJson, hubHeader, unitLabel, audioBtn, slowAudioBtn } from '../hub-data.js';
@@ -86,7 +86,7 @@ export async function render() {
 
     if (!session) {
       const last = S.get().placementLast;
-      body.append(
+      append(body, [
         h('section', { class: 'card' },
           h('div', { class: 'kicker' }, 'CHOOSE MODE'),
           h('h2', {}, 'Find your suggested starting unit'),
@@ -105,7 +105,7 @@ export async function render() {
           h('p', { class: 'muted small' }, last.note),
           h('a', { class: 'btn primary', href: `#/unit/${last.startUnit}` }, `Open ${unitLabel(last.startUnit)} →`)
         ) : null
-      );
+      ]);
       return;
     }
 
@@ -231,7 +231,7 @@ export async function render() {
       }, choice));
     });
 
-    card.append(
+    append(card, [
       h('div', { class: 'kicker' }, item.skill.toUpperCase()),
       h('div', { class: 'hub-prompt es' }, item.promptEs),
       item.skill === 'listening' ? h('div', { class: 'row-actions' }, audioBtn(item.sentenceFullEs, 'Play audio'), slowAudioBtn(item.sentenceFullEs, 'Slow')) : null,
@@ -240,7 +240,7 @@ export async function render() {
       choicesWrap,
       feedback,
       actions
-    );
+    ]);
 
     body.append(meta, prog, card);
   }
