@@ -279,3 +279,77 @@ mark { background: #fde68a; color: #422006; padding: 0 3px; border-radius: 4px; 
 .cando-body { display: flex; flex-direction: column; gap: 6px; min-width: 0; flex: 1; }
 .cando-units { display: flex; flex-wrap: wrap; gap: 6px; }
 .cando-unit { text-decoration: none; }
+
+/* Music, lyrics & tap-to-highlight word inspector */
+.res-top { flex-wrap: wrap; align-items: center; }
+.res-top .badge { margin-left: 0; }
+.song-meta-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.song-meta-pills .badge { margin-left: 0; text-transform: none; letter-spacing: .01em; font-weight: 650; max-width: 100%; white-space: normal; line-height: 1.25; }
+.badge.b-genre { background: var(--surface2); color: var(--text); border: 1px solid var(--line); }
+.badge.b-viral { background: var(--accent-soft); color: var(--accent); border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent); }
+.res-actions { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-top: 8px; }
+.res-actions .res-open { text-decoration: none; display: inline-flex; align-items: center; min-height: 40px; }
+.lyr-toggle { min-height: 40px; padding: 6px 12px; font-size: .86rem; font-weight: 650; flex: none; }
+.lyr-drawer { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 14px; }
+.lyr-drawer[hidden] { display: none; }
+.lyr-block { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.lyr-block-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.lyr-line { padding: 10px 12px; border-radius: 12px; background: var(--surface2); border: 1px solid var(--line); display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.lyr-line-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.lyr-es { flex: 1; min-width: 0; font-size: 1.02rem; line-height: 1.65; overflow-wrap: anywhere; }
+.lyr-en { line-height: 1.4; }
+.lyr-word { display: inline; padding: 2px 5px; margin: 0 1px; border: 1px solid transparent; border-radius: 6px; background: transparent; color: var(--text); font: inherit; font-weight: 650; cursor: pointer; text-decoration: underline; text-decoration-style: dotted; text-decoration-color: var(--muted); text-underline-offset: 3px; transition: background .12s, color .12s, border-color .12s; }
+.lyr-word:hover { background: var(--accent-soft); border-color: color-mix(in srgb, var(--accent) 45%, transparent); text-decoration: none; }
+.lyr-word:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.lyr-word.on { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); text-decoration: none; }
+.lyr-hear { display: inline-flex; align-items: center; gap: 4px; flex: none; min-height: 36px; padding: 4px 10px; border-radius: 99px; border: 1px solid var(--line); background: var(--surface); color: var(--text); font: inherit; font-size: .78rem; font-weight: 650; cursor: pointer; }
+.lyr-hear:hover { border-color: var(--accent); color: var(--accent); }
+.lyr-insp-slot { margin-top: 4px; }
+.lyr-insp-slot[hidden] { display: none; }
+.lyr-inspector { padding: 12px; border-radius: 12px; background: var(--surface); border: 1.5px solid var(--accent); display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.lyr-insp-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.lyr-insp-title { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; min-width: 0; }
+.lyr-insp-word { font-size: 1.15rem; font-weight: 800; color: var(--text); }
+.lyr-insp-actions { display: flex; align-items: center; gap: 6px; flex: none; }
+.lyr-close { min-width: 36px; min-height: 36px; border-radius: 99px; border: 1px solid var(--line); background: var(--surface2); color: var(--text); font: inherit; font-size: 1.15rem; line-height: 1; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
+.lyr-close:hover { border-color: var(--accent); }
+.lyr-insp-note { margin-top: -4px; }
+.lyr-insp-section { display: flex; flex-direction: column; gap: 6px; padding-top: 8px; border-top: 1px solid var(--line); min-width: 0; }
+.lyr-insp-kicker { font-size: .7rem; font-weight: 750; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.lyr-meaning-row { display: flex; flex-direction: column; gap: 2px; }
+.lyr-meaning-top { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.lyr-meaning-top .badge, .lyr-tag-row .badge, .lyr-verb-title .badge, .lyr-insp-title .badge { margin-left: 0; }
+.badge.b-decomp { background: var(--accent-soft); color: var(--accent); text-transform: none; }
+.badge.b-song-vocab { background: var(--accent); color: var(--accent-ink); }
+.badge.b-slang { background: var(--good-soft); color: var(--good); }
+.lyr-meaning-en { font-size: .95rem; font-weight: 600; color: var(--text); }
+.lyr-meaning-ex { font-style: italic; }
+.lyr-verb-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.lyr-verb-title { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; font-size: .94rem; }
+.lyr-verb-link { font-size: .82rem; font-weight: 700; color: var(--accent); text-decoration: none; white-space: nowrap; }
+.lyr-verb-link:hover { text-decoration: underline; }
+.lyr-tag-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.lyr-nonfinite { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+.lyr-nf-btn { display: flex; align-items: baseline; justify-content: space-between; gap: 6px; padding: 7px 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface2); color: var(--text); font: inherit; font-size: .86rem; cursor: pointer; text-align: left; }
+.lyr-nf-btn:hover { border-color: var(--accent); }
+.lyr-tense-chips { display: flex; gap: 6px; overflow-x: auto; padding: 2px 0; scrollbar-width: none; }
+.lyr-tense-chip { flex: none; min-height: 34px; padding: 4px 10px; border-radius: 99px; border: 1px solid var(--line); background: var(--surface2); color: var(--text); font: inherit; font-size: .78rem; font-weight: 600; cursor: pointer; }
+.lyr-tense-chip.on { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 700; }
+.lyr-conj-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 5px; }
+@media (min-width: 520px) { .lyr-conj-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.lyr-conj-cell { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 7px 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface2); color: var(--text); font: inherit; font-size: .86rem; cursor: pointer; text-align: left; min-width: 0; }
+.lyr-conj-cell:hover { border-color: var(--accent); }
+.lyr-conj-cell.match { border-color: var(--accent); background: var(--accent-soft); }
+.lyr-conj-person { color: var(--muted); font-size: .78rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lyr-conj-form { font-weight: 700; color: var(--text); white-space: nowrap; }
+.lyr-rel-list { display: flex; flex-wrap: wrap; gap: 6px; }
+.lyr-rel-chip { display: inline-flex; align-items: baseline; gap: 5px; padding: 5px 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface2); color: var(--text); font: inherit; font-size: .84rem; cursor: pointer; max-width: 100%; }
+.lyr-rel-chip:hover { border-color: var(--accent); }
+.lyr-fallback { margin: 0; }
+.lyr-vocab-list { display: flex; flex-direction: column; gap: 6px; }
+.lyr-vocab-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; padding: 8px 10px; border-radius: 10px; background: var(--surface2); border: 1px solid var(--line); }
+.lyr-vocab-text { flex: 1; min-width: 0; }
+.lyr-vocab-es { font-weight: 700; font-size: .95rem; overflow-wrap: anywhere; }
+.lyr-vocab-en { font-size: .9rem; color: var(--text); }
+.lyr-footer { display: flex; justify-content: flex-end; }
+.lyr-full-link { min-height: 40px; padding: 6px 14px; font-size: .86rem; font-weight: 700; text-decoration: none; flex: none; }

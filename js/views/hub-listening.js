@@ -1,6 +1,7 @@
 import { h, clear, icon, ICONS } from '../util.js';
 import { speak, stopPlayback, SLOW_RATE } from '../speech.js';
 import { loadHubJson, hubHeader, stageLabel, audioBtn } from '../hub-data.js';
+import { renderSongMetaPills, renderSongLyrics } from '../lyrics-panel.js';
 
 const TYPE_LABELS = {
   all: 'All types',
@@ -19,7 +20,7 @@ export async function render() {
   const external = data.external || [];
 
   const el = h('div', { class: 'view hub-view' });
-  el.append(hubHeader('Graded listening', '6 offline recorded passages with transcript toggles, plus 72 curated external listening links.'));
+  el.append(hubHeader('Graded listening', `${passages.length} offline recorded passages with transcript toggles, plus ${external.length} curated external listening links.`));
 
   const state = {
     tab: 'passages',
@@ -151,7 +152,7 @@ export async function render() {
     const search = h('input', {
       class: 'search',
       type: 'search',
-      placeholder: 'Search title, creator, notes…',
+      placeholder: 'Search title, creator, genre, notes…',
       value: state.q,
       'aria-label': 'Search listening links',
       oninput: (e) => { state.q = e.target.value; paintExtList(); },
@@ -177,7 +178,7 @@ export async function render() {
       if (ignore !== 'type' && state.type !== 'all' && item.type !== state.type) return false;
       if (state.mexicanOnly && !item.mexican) return false;
       const q = state.q.trim().toLowerCase();
-      if (q && !`${item.title} ${item.creator} ${item.why} ${item.level} ${item.type}`.toLowerCase().includes(q)) return false;
+      if (q && !`${item.title} ${item.creator} ${item.why} ${item.level} ${item.type} ${item.genre || ''} ${item.viralTag || ''}`.toLowerCase().includes(q)) return false;
       return true;
     }
 
@@ -215,19 +216,39 @@ export async function render() {
         return;
       }
       rows.forEach((r) => {
-        listEl.append(
-          h('a', { class: 'card res', href: r.url, target: '_blank', rel: 'noopener noreferrer' },
-            h('div', { class: 'res-top' },
-              h('span', { class: 'badge b-level' }, r.level),
-              h('span', { class: 'badge b-type' }, TYPE_LABELS[r.type] || r.type),
-              r.mexican ? h('span', { class: 'badge' }, 'MX') : null
-            ),
-            h('h3', {}, r.title),
-            h('div', { class: 'muted small' }, r.creator),
-            h('p', { class: 'res-use' }, r.why),
-            h('span', { class: 'res-open' }, 'Open ↗')
-          )
-        );
+        const lyr = r.lyrics ? renderSongLyrics(r, r.url) : null;
+        if (lyr) {
+          listEl.append(
+            h('article', { class: 'card res res-song' },
+              h('div', { class: 'res-top' },
+                h('span', { class: 'badge b-level' }, r.level),
+                h('span', { class: 'badge b-type' }, TYPE_LABELS[r.type] || r.type),
+                r.mexican ? h('span', { class: 'badge' }, 'MX') : null
+              ),
+              renderSongMetaPills(r),
+              h('h3', {}, r.title),
+              h('div', { class: 'muted small' }, r.creator),
+              h('p', { class: 'res-use' }, r.why),
+              lyr.actionsEl,
+              lyr.drawerEl
+            )
+          );
+        } else {
+          listEl.append(
+            h('a', { class: 'card res', href: r.url, target: '_blank', rel: 'noopener noreferrer' },
+              h('div', { class: 'res-top' },
+                h('span', { class: 'badge b-level' }, r.level),
+                h('span', { class: 'badge b-type' }, TYPE_LABELS[r.type] || r.type),
+                r.mexican ? h('span', { class: 'badge' }, 'MX') : null
+              ),
+              renderSongMetaPills(r),
+              h('h3', {}, r.title),
+              h('div', { class: 'muted small' }, r.creator),
+              h('p', { class: 'res-use' }, r.why),
+              h('span', { class: 'res-open' }, 'Open ↗')
+            )
+          );
+        }
       });
     }
 
