@@ -84,7 +84,29 @@
         "title": "Los días de la semana en español. Learn the Days of the week in Spanish",
         "channel": "Rockalingua"
       },
-      "label": "Added"
+      "label": "Added",
+      "genre": "Learning / Kids",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Lunes, martes, miércoles, jueves, viernes, sábado y domingo",
+            "en": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, and Sunday"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "los días de la semana",
+            "en": "the days of the week",
+            "note": "Days are lowercase and masculine (el lunes)"
+          },
+          {
+            "es": "sábado y domingo",
+            "en": "Saturday and Sunday",
+            "note": "The weekend (el fin de semana)"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Rockalingua%20Los%20dias%20de%20la%20semana"
+      }
     },
     {
       "id": "lis-spanish-playground-spanish-playground",
@@ -461,7 +483,34 @@
         "title": "JESSE & JOY – ¡Corre! (Video Oficial)",
         "channel": "jesseyjoyoficial"
       },
-      "label": "Added"
+      "label": "Added",
+      "genre": "Mexican Pop Ballad",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Así que corre, corre, corre corazón",
+            "en": "So run, run, run, sweetheart"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "así que",
+            "en": "so / therefore",
+            "note": "High-frequency spoken connector"
+          },
+          {
+            "es": "¡corre!",
+            "en": "run!",
+            "note": "Informal tú command of correr"
+          },
+          {
+            "es": "corazón",
+            "en": "heart / sweetheart",
+            "note": "Common term of endearment in Mexico"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Jesse%20y%20Joy%20Corre"
+      }
     },
     {
       "id": "lis-cafe-tacvba-eres-video-oficial",
@@ -479,7 +528,29 @@
         "title": "Café Tacvba - Eres (Video Oficial)",
         "channel": "CafeTacubaVEVO"
       },
-      "label": "Added"
+      "label": "Added",
+      "genre": "Mexican Alternative Rock",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Eres lo que más quiero en este mundo, eso eres",
+            "en": "You are what I love most in this world, that’s what you are"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "eres",
+            "en": "you are",
+            "note": "Present tú form of ser (identity/essence)"
+          },
+          {
+            "es": "lo que más quiero",
+            "en": "what I love most",
+            "note": "lo que = what / that which"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Cafe%20Tacvba%20Eres"
+      }
     },
     {
       "id": "lis-selena-y-los-dinos-como-la-flor",
@@ -497,7 +568,34 @@
         "title": "Selena Y Los Dinos - Como La Flor",
         "channel": "SelenaVEVO"
       },
-      "label": "Added"
+      "label": "Added",
+      "genre": "Tejano / Cumbia Pop",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Como la flor, con tanto amor me diste tú, se marchitó",
+            "en": "Like the flower, with so much love you gave me, it withered"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "como",
+            "en": "like / as",
+            "note": "No accent when comparing; cómo with accent means how"
+          },
+          {
+            "es": "me diste",
+            "en": "you gave me",
+            "note": "Irregular preterite of dar"
+          },
+          {
+            "es": "se marchitó",
+            "en": "it withered",
+            "note": "Reflexive preterite of marchitarse"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Selena%20Como%20La%20Flor"
+      }
     },
     {
       "id": "lis-gael-garcia-bernal-l-recuerdame-arrullo-from-coco",
@@ -514,7 +612,29 @@
         "title": "Gael García Bernal, Lucy Hernández - Recuérdame (Arrullo) (De “Coco”/Con letra)",
         "channel": "DisneyMusicLAVEVO"
       },
-      "label": "Added"
+      "label": "Added",
+      "genre": "Mexican Folk / Soundtrack",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Recuérdame, hoy me tengo que ir, mi amor",
+            "en": "Remember me, today I have to leave, my love"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "recuérdame",
+            "en": "remember me",
+            "note": "Stem-changing command (recordar -> recuerda + me)"
+          },
+          {
+            "es": "me tengo que ir",
+            "en": "I have to go",
+            "note": "tener que + irse"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Recuerdame%20Coco"
+      }
     },
     {
       "id": "lis-lyricstraining-lyricstraining",
@@ -677,7 +797,29 @@
         "title": "Natalia Lafourcade - Hasta la Raíz",
         "channel": "NLaFourcadeVEVO"
       },
-      "label": "Added"
+      "label": "Added",
+      "genre": "Mexican Folk / Indie",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Yo te llevo dentro hasta la raíz",
+            "en": "I carry you inside all the way to the root"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "llevar dentro",
+            "en": "to carry inside",
+            "note": "Metaphorical use of llevar"
+          },
+          {
+            "es": "hasta la raíz",
+            "en": "down to the root",
+            "note": "Deep cultural identity phrase"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Natalia%20Lafourcade%20Hasta%20la%20Raiz"
+      }
     },
     {
       "id": "lis-julieta-venegas-me-voy",
@@ -695,7 +837,34 @@
         "title": "Julieta Venegas - Me Voy (Video Stereo)",
         "channel": "julietavenegasVEVO"
       },
-      "label": "Added"
+      "label": "Added",
+      "genre": "Mexican Indie Pop",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Qué lástima pero adiós, me despido de ti y me voy",
+            "en": "What a shame, but goodbye, I say farewell to you and I’m leaving"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "me voy",
+            "en": "I’m leaving",
+            "note": "Reflexive irse = to leave (vs ir = to go)"
+          },
+          {
+            "es": "qué lástima",
+            "en": "what a shame / pity",
+            "note": "High-frequency conversational phrase"
+          },
+          {
+            "es": "me despido de ti",
+            "en": "I say goodbye to you",
+            "note": "despedirse de"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Julieta%20Venegas%20Me%20Voy"
+      }
     },
     {
       "id": "lis-los-angeles-azules-como-te-voy-a-olvidar-video-oficial",
@@ -713,7 +882,29 @@
         "title": "Los Ángeles Azules - Cómo Te Voy A Olvidar (Video Oficial)",
         "channel": "LosAngelesAzulesVEVO"
       },
-      "label": "Added"
+      "label": "Added",
+      "genre": "Mexican Cumbia",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "¿Cómo te voy a olvidar?",
+            "en": "How am I going to forget you?"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "voy a + infinitivo",
+            "en": "I’m going to ...",
+            "note": "Near-future ir a + infinitive"
+          },
+          {
+            "es": "olvidar",
+            "en": "to forget",
+            "note": "Core verb across Latin ballads and cumbia"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Los%20Angeles%20Azules%20Como%20Te%20Voy%20a%20Olvidar"
+      }
     },
     {
       "id": "lis-mana-rayando-el-sol-video-oficial",
@@ -731,7 +922,29 @@
         "title": "Maná - Rayando El Sol (Video Oficial)",
         "channel": "OficialMana"
       },
-      "label": "Added"
+      "label": "Added",
+      "genre": "Mexican Rock en Español",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Rayando el sol, desesperación",
+            "en": "At the crack of dawn, desperation"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "rayando el sol",
+            "en": "at daybreak / crack of dawn",
+            "note": "Poetic gerund idiom"
+          },
+          {
+            "es": "es más fácil llegar al sol que a tu corazón",
+            "en": "it’s easier to reach the sun than your heart",
+            "note": "Comparative más + adjective + que"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Mana%20Rayando%20el%20Sol"
+      }
     },
     {
       "id": "lis-vicente-fernandez-volver-volver-en-vivo",
@@ -749,7 +962,29 @@
         "title": "Vicente Fernández - Volver, Volver (En Vivo)[Un Azteca en el Azteca]",
         "channel": "vicentefernandezVEVO"
       },
-      "label": "Added"
+      "label": "Added",
+      "genre": "Ranchera / Mariachi",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Y volver, volver, volver a tus brazos otra vez",
+            "en": "And to return, return, return to your arms once again"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "volver",
+            "en": "to return / come back",
+            "note": "Stem-changing verb (o -> ue: vuelvo)"
+          },
+          {
+            "es": "otra vez",
+            "en": "again / once more",
+            "note": "Everyday time expression"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Vicente%20Fernandez%20Volver%20Volver"
+      }
     },
     {
       "id": "lis-juanes-la-camisa-negra",
@@ -767,7 +1002,29 @@
         "title": "Juanes - La Camisa Negra",
         "channel": "JuanesVEVO"
       },
-      "label": "Added"
+      "label": "Added",
+      "genre": "Colombian Rock / Pop",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Tengo la camisa negra, hoy mi amor está de luto",
+            "en": "I have on my black shirt, today my love is in mourning"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "estar de luto",
+            "en": "to be in mourning",
+            "note": "Idiom for wearing black after a loss or breakup"
+          },
+          {
+            "es": "maldita mala suerte",
+            "en": "damn bad luck",
+            "note": "Everyday expressive phrase"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Juanes%20La%20Camisa%20Negra"
+      }
     },
     {
       "id": "lis-mercedes-sosa-gracias-a-la-vida",
@@ -785,7 +1042,29 @@
         "title": "Gracias A La Vida",
         "channel": "Mercedes Sosa - Topic"
       },
-      "label": "Added"
+      "label": "Added",
+      "genre": "Nueva Canción / Folk",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Gracias a la vida, que me ha dado tanto",
+            "en": "Thanks to life, which has given me so much"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "me ha dado",
+            "en": "it has given me",
+            "note": "Present perfect haber + dado"
+          },
+          {
+            "es": "tanto",
+            "en": "so much",
+            "note": "High-frequency intensifier"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Mercedes%20Sosa%20Gracias%20a%20la%20Vida"
+      }
     },
     {
       "id": "lis-roberto-gomez-bolano-el-chavo-del-ocho",
@@ -947,7 +1226,33 @@
         "title": "Juan Gabriel - Amor Eterno (En el Palacio de Bellas Artes)",
         "channel": "JuanGabrielVEVO"
       },
-      "label": "Added"
+      "label": "Added",
+      "genre": "Mexican Ballad / Ranchera",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Tú eres la tristeza de mis ojos",
+            "en": "You are the sadness of my eyes"
+          },
+          {
+            "es": "Cómo quisiera que tú vivieras",
+            "en": "How I wish you were alive"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "cómo quisiera que + imperfecto de subjuntivo",
+            "en": "how I wish that ...",
+            "note": "Gold-standard B2 subjunctive trigger"
+          },
+          {
+            "es": "inolvidable / eterno",
+            "en": "unforgettable / eternal",
+            "note": "Iconic Mexican cultural tribute song"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Juan%20Gabriel%20Amor%20Eterno"
+      }
     },
     {
       "id": "lis-gaz-alazraki-club-de-cuervos",
@@ -1092,7 +1397,29 @@
         "title": "La Llorona",
         "channel": "Chavela Vargas - Topic"
       },
-      "label": "Added"
+      "label": "Added",
+      "genre": "Mexican Traditional Folk",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Salías del templo un día, Llorona, cuando al pasar yo te vi",
+            "en": "You were leaving the church one day, Llorona, when passing by I saw you"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "salías ... yo te vi",
+            "en": "you were leaving ... I saw you",
+            "note": "Textbook imperfect (background) vs preterite (interrupting action)"
+          },
+          {
+            "es": "al + infinitivo",
+            "en": "upon / when -ing",
+            "note": "al pasar = while passing by"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Chavela%20Vargas%20La%20Llorona"
+      }
     },
     {
       "id": "lis-alfonso-cuaron-roma-2018",
@@ -1202,7 +1529,44 @@
         "title": "BAD BUNNY - DtMF (Visualizer) | DeBÍ TiRAR MáS FOToS",
         "channel": "Bad Bunny"
       },
-      "label": "Added"
+      "label": "Added",
+      "genre": "Reggaetón / Plena",
+      "viralTag": "TikTok / Reels Viral · Global #1",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Debí tirar más fotos de cuando te tuve",
+            "en": "I should have taken more photos of when I had you"
+          },
+          {
+            "es": "Pal perreo, la salsa, la bomba y la plena",
+            "en": "For perreo, salsa, bomba, and plena"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "debí + infinitivo",
+            "en": "I should have ...",
+            "note": "Preterite of deber for past regret"
+          },
+          {
+            "es": "tirar fotos",
+            "en": "to take photos",
+            "note": "Caribbean / Puerto Rican equivalent of tomar/sacar fotos"
+          },
+          {
+            "es": "perreo",
+            "en": "grinding / reggaetón dancing",
+            "note": "Core reggaetón club slang"
+          },
+          {
+            "es": "pal (para el)",
+            "en": "for the",
+            "note": "Everyday spoken contraction across LATAM"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Bad%20Bunny%20DtMF"
+      }
     },
     {
       "id": "lis-bad-bunny-baile-inolvidable",
@@ -1219,7 +1583,44 @@
         "title": "BAD BUNNY - BAILE INoLVIDABLE (Video Oficial) | DeBÍ TiRAR MáS FOToS",
         "channel": "Bad Bunny"
       },
-      "label": "Added"
+      "label": "Added",
+      "genre": "Salsa / Urbano",
+      "viralTag": "TikTok Dance Viral · Top 5 Hot Latin",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "No, no te puedo olvidar, no, no te puedo borrar",
+            "en": "No, I can’t forget you, no, I can’t erase you"
+          },
+          {
+            "es": "Tú me enseñaste a querer, me enseñaste a bailar",
+            "en": "You taught me to love, you taught me to dance"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "enseñaste",
+            "en": "you taught",
+            "note": "Preterite tú form of enseñar"
+          },
+          {
+            "es": "borrar",
+            "en": "to erase / delete",
+            "note": "Used for both memories and files/messages"
+          },
+          {
+            "es": "cerquita",
+            "en": "really close",
+            "note": "Diminutive of cerca; very common in everyday speech"
+          },
+          {
+            "es": "inolvidable",
+            "en": "unforgettable",
+            "note": "in- + olvidar + -able"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Bad%20Bunny%20Baile%20Inolvidable"
+      }
     },
     {
       "id": "lis-karol-g-judeline-rusowsky-bby-wow",
@@ -1236,7 +1637,48 @@
         "title": "KAROL G, Judeline, rusowsky - BbY WOW (Visualizer)",
         "channel": "KarolGVEVO"
       },
-      "label": "Added"
+      "label": "Added",
+      "genre": "Dancehall / Reggaetón Pop",
+      "viralTag": "Billboard #1 (17 Weeks) · TikTok / Reels Viral",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "¿Terapia pa’ qué? ¿Pa’ qué sacarte del pecho?",
+            "en": "Therapy for what? Why pull you out of my chest?"
+          },
+          {
+            "es": "Baby, wow, me gustas demasiao",
+            "en": "Baby, wow, I like you way too much"
+          },
+          {
+            "es": "Quererte es tan fácil y a la vez tan complicao",
+            "en": "Loving you is so easy and at the same time so complicated"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "pa’ qué (para qué)",
+            "en": "what for / why bother",
+            "note": "Spoken contraction of para"
+          },
+          {
+            "es": "demasiao / complicao / llamao",
+            "en": "too much / complicated / called",
+            "note": "Dropped intervocalic -d- in casual Colombian, Caribbean & Andalusian speech"
+          },
+          {
+            "es": "estar tragao / tragado",
+            "en": "to be head over heels / obsessed with someone",
+            "note": "Colombian slang"
+          },
+          {
+            "es": "a mi lao (a mi lado)",
+            "en": "by my side",
+            "note": "Natural fast-speech reduction"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Karol%20G%20Judeline%20rusowsky%20BbY%20WOW"
+      }
     },
     {
       "id": "lis-latin-mafia-fred-again-te-estoy-correteando",
@@ -1253,7 +1695,44 @@
         "title": "LATIN MAFIA, Fred again.. - Te Estoy Correteando // Letra. ♡",
         "channel": "L I Z M I N E L L I"
       },
-      "label": "Added"
+      "label": "Added",
+      "genre": "Electrocumbia / Indie",
+      "viralTag": "Billboard #1 Latin Song 2026 · Reels Viral",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Te estoy correteando, ya sal de mi mente que te quiero ver",
+            "en": "I’m chasing after you, get out of my head because I want to see you"
+          },
+          {
+            "es": "Dale, ven, cúrame; cuéntame, ¿qué ha sido de ti?",
+            "en": "Come on, come heal me; tell me, what’s been going on with you?"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "corretear",
+            "en": "to chase after / run after",
+            "note": "Very common Mexican everyday verb"
+          },
+          {
+            "es": "sal / ven / cúrame / cuéntame",
+            "en": "get out / come / heal me / tell me",
+            "note": "Informal tú commands (sal & ven are irregular)"
+          },
+          {
+            "es": "¿qué ha sido de ti?",
+            "en": "what’s become of you / how have you been?",
+            "note": "Present perfect catching-up phrase"
+          },
+          {
+            "es": "extráñame",
+            "en": "miss me",
+            "note": "extrañar (to miss) + me"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Latin%20Mafia%20Fred%20again%20Te%20Estoy%20Correteando"
+      }
     },
     {
       "id": "lis-peso-pluma-tito-double-p-dano",
@@ -1270,7 +1749,35 @@
         "title": "daño - Peso Pluma & Tito Double P (Lyric Video)",
         "channel": "Peso Pluma"
       },
-      "label": "Added"
+      "label": "Added",
+      "genre": "Corridos Tumbados",
+      "viralTag": "Mexico #1 Most Streamed 2026 · Reels Audio",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "daño — Peso Pluma & Tito Double P",
+            "en": "Harm / Hurt — contemporary Sinaloa corridos tumbados"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "hacer daño",
+            "en": "to hurt / do damage",
+            "note": "Standard phrase for emotional or physical hurt"
+          },
+          {
+            "es": "corrido tumbado",
+            "en": "trap-infused Mexican corrido",
+            "note": "Signature modern Mexican genre mixing requinto guitars, tololoche, and urban delivery"
+          },
+          {
+            "es": "desamor",
+            "en": "heartbreak",
+            "note": "Core theme across modern Mexican corridos"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Peso%20Pluma%20Tito%20Double%20P%20da%C3%B1o"
+      }
     },
     {
       "id": "lis-natanael-cano-mar-azul",
@@ -1287,7 +1794,35 @@
         "title": "Natanael Cano - Mar Azul [Official Video]",
         "channel": "Natanael Cano"
       },
-      "label": "Added"
+      "label": "Added",
+      "genre": "Corrido Romántico",
+      "viralTag": "Billboard Top 3 of 2026",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Mar Azul — Natanael Cano",
+            "en": "Blue Sea — slower romantic corrido from Sonora"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "mar azul",
+            "en": "blue sea",
+            "note": "Clear coastal imagery in romantic Mexican corridos"
+          },
+          {
+            "es": "corrido romántico",
+            "en": "romantic ballad corrido",
+            "note": "Slower tempo makes Mexican vowel cadence easier to follow"
+          },
+          {
+            "es": "sentimiento",
+            "en": "feeling / emotion",
+            "note": "Common noun in Mexican ballads"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Natanael%20Cano%20Mar%20Azul"
+      }
     },
     {
       "id": "lis-aleman-neton-vega-te-queria-ver",
@@ -1304,7 +1839,35 @@
         "title": "Te Quería Ver",
         "channel": "Alemán - Topic"
       },
-      "label": "Added"
+      "label": "Added",
+      "genre": "Mexican Hip-Hop / Corrido",
+      "viralTag": "TikTok Global Top 20 Viral",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Te quería ver",
+            "en": "I wanted to see you"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "te quería ver",
+            "en": "I wanted to see you",
+            "note": "Imperfect quería for ongoing past desire"
+          },
+          {
+            "es": "andar / andadas",
+            "en": "to hang out / old ways",
+            "note": "From the album title De Vuelta a las Andadas (back to my old ways)"
+          },
+          {
+            "es": "puro (México)",
+            "en": "pure / straight-up",
+            "note": "Mexican intensifier heard in rap & regional tracks"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Aleman%20Neton%20Vega%20Te%20Queria%20Ver"
+      }
     },
     {
       "id": "lis-fuerza-regida-tu-name",
@@ -1321,7 +1884,53 @@
         "title": "Fuerza Regida - TU NAME [Official Video]",
         "channel": "FUERZA REGIDA"
       },
-      "label": "Added"
+      "label": "Added",
+      "genre": "Regional Mexicano / Corridos Tumbados",
+      "viralTag": "TikTok / Reels Viral · 167M+ Views",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Se me olvidó tu name",
+            "en": "I forgot your name"
+          },
+          {
+            "es": "Me fui con camaradas... y ahora te la pelas",
+            "en": "I went out with the homies... and now you’re screwed / out of luck"
+          },
+          {
+            "es": "Ya no eres la dueña y ahora por pendeja todo se te fue",
+            "en": "You’re not the boss anymore and now for being a dumbass you lost it all"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "se me olvidó",
+            "en": "I forgot (lit. it slipped my mind)",
+            "note": "Accidental se construction — super natural Spanish"
+          },
+          {
+            "es": "camaradas",
+            "en": "homies / buddies",
+            "note": "Everyday Mexican slang for friends"
+          },
+          {
+            "es": "poner el cuerno",
+            "en": "to cheat on someone",
+            "note": "Universal Mexican breakup idiom"
+          },
+          {
+            "es": "te la pelas",
+            "en": "you’re screwed / too bad for you",
+            "note": "Uncensored Mexican street slang"
+          },
+          {
+            "es": "pendeja / pendejo",
+            "en": "dumbass / idiot",
+            "note": "Uncensored Mexican profanity"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Fuerza%20Regida%20TU%20NAME"
+      }
     },
     {
       "id": "lis-el-de-las-rs-la-cheyenne",
@@ -1338,7 +1947,35 @@
         "title": "El De Las R's - La Cheyenne",
         "channel": "ElDeLasRsVEVO"
       },
-      "label": "Added"
+      "label": "Added",
+      "genre": "Regional Mexicano / Corrido",
+      "viralTag": "686K+ TikTok Videos in Mexico",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "La Cheyenne — El De Las R’s",
+            "en": "The Chevy Cheyenne — viral TikTok/Reels edit corrido"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "la Cheyenne",
+            "en": "Chevy Cheyenne pickup truck",
+            "note": "Iconic Mexican northern truck culture reference (feminine la because of camioneta)"
+          },
+          {
+            "es": "troca / camioneta",
+            "en": "pickup truck",
+            "note": "Border & northern Mexican everyday vocab"
+          },
+          {
+            "es": "corrido de edit",
+            "en": "edit-sound corrido",
+            "note": "123 BPM beat heavily used in boxing, UFC & gym TikTok edits"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=El%20De%20Las%20Rs%20La%20Cheyenne"
+      }
     },
     {
       "id": "lis-koddy-g-peli-de-terror",
@@ -1355,7 +1992,35 @@
         "title": "Peli De Terror - Køddy G (VIDEO OFICIAL)",
         "channel": "KØDDY-G"
       },
-      "label": "Added"
+      "label": "Added",
+      "genre": "Urbano / TikTok Viral",
+      "viralTag": "1.5M+ TikTok Videos · Mexico Top 5 Sound",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Peli De Terror — Køddy G & THE FAVORITES",
+            "en": "Horror Movie — massive TikTok/Reels trending sound"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "peli (película)",
+            "en": "movie / flick",
+            "note": "Casual shortened form used across Spanish-speaking countries"
+          },
+          {
+            "es": "de terror",
+            "en": "horror (lit. of terror)",
+            "note": "Standard way to say horror movie: película de terror"
+          },
+          {
+            "es": "hacer tendencia",
+            "en": "to trend / go viral",
+            "note": "Social media vocabulary"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Koddy%20G%20Peli%20De%20Terror"
+      }
     },
     {
       "id": "lis-ya-ice-dilan-dichavate",
@@ -1372,7 +2037,35 @@
         "title": "YA ICE DILAN ❌ REY TONY ❌ HELABUSADOR ❌ JIPMUSIC GLOBAL ❌ DJ HONDA - DICHAVATE - VIDEO OFICIAL",
         "channel": "JipMusic Global Group LLC"
       },
-      "label": "Added"
+      "label": "Added",
+      "genre": "Cuban Reparto",
+      "viralTag": "1M+ TikTok Videos · Viral Song of the Year 2026",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Dichavate — Ya Ice Dilan, Rey Tony & Helabusador",
+            "en": "Breakout Cuban reparto viral track"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "reparto",
+            "en": "Cuban urban street genre",
+            "note": "Fuses Cuban timba, rumba & clave with reggaetón"
+          },
+          {
+            "es": "asere / consorte",
+            "en": "bro / homie",
+            "note": "Classic Cuban street slang you hear in reparto"
+          },
+          {
+            "es": "clave",
+            "en": "rhythmic backbone pattern",
+            "note": "Core beat in Cuban salsa, timba, and reparto"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Ya%20Ice%20Dilan%20Rey%20Tony%20Helabusador%20Dichavate"
+      }
     },
     {
       "id": "lis-rawayana-manuel-turizo-ingles-en-miami",
@@ -1389,7 +2082,35 @@
         "title": "Inglés En Miami",
         "channel": "Rawayana - Topic"
       },
-      "label": "Added"
+      "label": "Added",
+      "genre": "Merengue / Caribbean Pop",
+      "viralTag": "Billboard Top 10 2026 · Reels Viral Hook",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Inglés En Miami — Rawayana & Manuel Turizo",
+            "en": "English in Miami — modern merengue crossover"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "merengue",
+            "en": "upbeat Caribbean dance genre",
+            "note": "Fast 2/4 rhythm originally from the Dominican Republic"
+          },
+          {
+            "es": "pana / parce",
+            "en": "buddy / bro",
+            "note": "Venezuelan (Rawayana) & Colombian (Manuel Turizo) slang"
+          },
+          {
+            "es": "spanglish",
+            "en": "Spanish-English code-switching",
+            "note": "Reflects Miami bilingual street culture"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Rawayana%20Manuel%20Turizo%20Ingles%20En%20Miami"
+      }
     },
     {
       "id": "lis-aria-vega-ryan-castro-chevere",
@@ -1406,7 +2127,35 @@
         "title": "ARIA VEGA, Ryan Castro - CHÉVERE",
         "channel": "Vibe Music"
       },
-      "label": "Added"
+      "label": "Added",
+      "genre": "Colombian Urbano / Pop",
+      "viralTag": "Billboard Top 10 2026 · TikTok Viral",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Ay, ay, chévere",
+            "en": "Oh yeah, cool / awesome"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "chévere",
+            "en": "cool / awesome / great",
+            "note": "Signature Colombian, Venezuelan & Caribbean word (Mexico uses chido/padre)"
+          },
+          {
+            "es": "parche / parchar",
+            "en": "hangout / to hang out",
+            "note": "Everyday Colombian slang heard in Ryan Castro tracks"
+          },
+          {
+            "es": "bacano",
+            "en": "awesome / nice",
+            "note": "Another Colombian everyday favorite"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Aria%20Vega%20Ryan%20Castro%20Chevere"
+      }
     },
     {
       "id": "lis-shakira-burna-boy-dai-dai",
@@ -1423,7 +2172,35 @@
         "title": "Shakira, Burna Boy - Dai Dai (Spanish Version - Official Lyric Video)",
         "channel": "shakiraVEVO"
       },
-      "label": "Added"
+      "label": "Added",
+      "genre": "Latin Pop / Afrobeats",
+      "viralTag": "2026 World Cup Global Anthem",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Dai Dai (Versión en Español) — Shakira & Burna Boy",
+            "en": "Official Spanish lyric video — global World Cup hit"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "Mundial",
+            "en": "World Cup",
+            "note": "Short for Copa Mundial de Fútbol"
+          },
+          {
+            "es": "ritmo",
+            "en": "rhythm / beat",
+            "note": "Clear, crisp Colombian pop articulation great for A2 learners"
+          },
+          {
+            "es": "letra oficial",
+            "en": "official lyrics",
+            "note": "YouTube link includes on-screen Spanish lyrics"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Shakira%20Burna%20Boy%20Dai%20Dai%20Spanish"
+      }
     },
     {
       "id": "lis-ca7riel-paco-amoroso-sting-hasta-jesus",
@@ -1440,7 +2217,35 @@
         "title": "CA7RIEL & Paco Amoroso, Sting - Hasta Jesús Tuvo un Mal Día",
         "channel": "ca7rielypacoVEVO"
       },
-      "label": "Added"
+      "label": "Added",
+      "genre": "Latin Alternative / Funk-Rock",
+      "viralTag": "Billboard Top 4 of 2026",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Hasta Jesús tuvo un mal día",
+            "en": "Even Jesus had a bad day"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "hasta",
+            "en": "even (here)",
+            "note": "Also means until; before a noun it often means even"
+          },
+          {
+            "es": "tuvo un mal día",
+            "en": "had a bad day",
+            "note": "Preterite of tener + shortened mal before masculine singular día"
+          },
+          {
+            "es": "voseo / che",
+            "en": "Argentine vos & che",
+            "note": "Rioplatense Spanish features heard across CA7RIEL & Paco Amoroso"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=CA7RIEL%20Paco%20Amoroso%20Sting%20Hasta%20Jesus%20Tuvo%20un%20Mal%20Dia"
+      }
     },
     {
       "id": "lis-manuel-turizo-la-bachata",
@@ -1457,7 +2262,44 @@
         "title": "La Bachata - MTZ Manuel Turizo | Video Oficial",
         "channel": "Manuel Turizo"
       },
-      "label": "Added"
+      "label": "Added",
+      "genre": "Bachata",
+      "viralTag": "1B+ Views · Evergreen TikTok / Reels Sound",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Ando manejando por las calles que me besaste",
+            "en": "I’m driving down the streets where you kissed me"
+          },
+          {
+            "es": "Oyendo las canciones que un día me dedicaste",
+            "en": "Listening to the songs you once dedicated to me"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "ando + gerundio",
+            "en": "I’m out here -ing",
+            "note": "Super natural LATAM alternative to estoy + gerundio"
+          },
+          {
+            "es": "manejar",
+            "en": "to drive",
+            "note": "Standard across Mexico & Latin America (Spain uses conducir)"
+          },
+          {
+            "es": "dedicar una canción",
+            "en": "to dedicate a song to someone",
+            "note": "Huge part of Latin music & TikTok culture"
+          },
+          {
+            "es": "besaste / dedicaste",
+            "en": "you kissed / you dedicated",
+            "note": "Clean preterite -ar tú endings"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Manuel%20Turizo%20La%20Bachata"
+      }
     },
     {
       "id": "lis-j-balvin-azul",
@@ -1474,7 +2316,35 @@
         "title": "Azul",
         "channel": "J Balvin - Topic"
       },
-      "label": "Added"
+      "label": "Added",
+      "genre": "Reggaetón",
+      "viralTag": "TikTok Global Top 5 Viral Resurgence",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Se puso un vestido azul",
+            "en": "She put on a blue dress"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "se puso",
+            "en": "she put on (clothing)",
+            "note": "Reflexive preterite of ponerse"
+          },
+          {
+            "es": "vestido azul",
+            "en": "blue dress",
+            "note": "Adjective follows noun in Spanish"
+          },
+          {
+            "es": "perrear / rumbear",
+            "en": "to dance reggaetón / to party",
+            "note": "Colombian nightlife slang"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=J%20Balvin%20Azul"
+      }
     }
   ],
   "passages": [
