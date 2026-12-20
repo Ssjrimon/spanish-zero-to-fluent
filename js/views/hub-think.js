@@ -12,7 +12,7 @@ export function chainTopic(c) {
   if (c.topic) return c.topic;
   const first = (c.steps && c.steps[0] && c.steps[0].promptEn) || '';
   let m = first.match(/^Spanish With Paul Mini Course (\d+)/);
-  if (m) return 'Spanish With Paul · Mini Course ' + m[1];
+  if (m) return 'Paul Mini Course ' + m[1];
   if (/^Language Transfer/.test(first) || /^think-lt-/.test(c.id)) {
     const n = (c.id.match(/(\d+)$/) || [])[1];
     const rule = first.replace(/^Language Transfer(?:['’]s)?[:\s]*/, '').replace(/[“”"]/g, '').split(/\.\s|\?/)[0].replace(/[.:]$/, '').trim();
