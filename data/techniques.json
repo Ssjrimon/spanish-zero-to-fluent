@@ -1,0 +1,717 @@
+{
+  "version": 1,
+  "label": "Added",
+  "description": "Language-learning techniques distilled from the technique and advice videos in Simon’s YouTube playlists (spanish learning, language learning, books and other crazy things, Dreaming Spanish “How to Learn a Language”, Lingo Dreams). Each technique lists concrete ways to apply it with this app’s tools and links back to Simon’s saved videos.",
+  "source": "/workspace audit of Simon’s YouTube playlists (youtube-spanish-playlists.json)",
+  "techniques": [
+    {
+      "id": "tech-comprehensible-input",
+      "title": "Comprehensible Input (Dreaming Spanish method)",
+      "category": "Input",
+      "summary": "Acquire Spanish the way you learned your first language: spend most of your time understanding messages that are just a little above your level (comprehensible input), using pictures, gestures and context instead of grammar rules. Dreaming Spanish explains that studying grammar is unnecessary and can hurt fluency, and its roadmap tracks progress by hours of input.",
+      "howToApply": [
+        "Start with Superbeginner/Beginner videos in Practice Hub → Listening (Dreaming Spanish Superbeginner compilation and stories).",
+        "Watch for meaning, not for analysis: follow the story and the drawings; do not pause to translate every word.",
+        "Move up a level only when the current level feels easy; later switch to the Dreaming Spanish Podcast and native media.",
+        "Log listening time as part of your daily habit."
+      ],
+      "bestForLevel": "Zero to B2",
+      "sources": [
+        {
+          "title": "How to Learn a Language #2: What Is Comprehensible Input?",
+          "channel": "Dreaming Spanish",
+          "url": "https://www.youtube.com/watch?v=M5RwvFnsZ_g",
+          "playlist": "How to Learn a Language - ENGLISH SUBTITLES AVAILABLE (Dreaming Spanish)"
+        },
+        {
+          "title": "How to Learn a Language #3: Why Studying Grammar Can Be Bad",
+          "channel": "Dreaming Spanish",
+          "url": "https://www.youtube.com/watch?v=BA8fMigJ7Z4",
+          "playlist": "How to Learn a Language - ENGLISH SUBTITLES AVAILABLE (Dreaming Spanish)"
+        },
+        {
+          "title": "How to Learn a Language #4: How to Watch Dreaming Spanish Videos",
+          "channel": "Dreaming Spanish",
+          "url": "https://www.youtube.com/watch?v=JfZxwlBW5wI",
+          "playlist": "How to Learn a Language - ENGLISH SUBTITLES AVAILABLE (Dreaming Spanish)"
+        },
+        {
+          "title": "How to Learn a Language #1: My Language Learning Journey",
+          "channel": "Dreaming Spanish",
+          "url": "https://www.youtube.com/watch?v=E2wd0zuR5uQ",
+          "playlist": "How to Learn a Language - ENGLISH SUBTITLES AVAILABLE (Dreaming Spanish)"
+        },
+        {
+          "title": "How to Learn a Language: FAQ #1",
+          "channel": "Dreaming Spanish",
+          "url": "https://www.youtube.com/watch?v=p5NTs-5Ld-8",
+          "playlist": "How to Learn a Language - ENGLISH SUBTITLES AVAILABLE (Dreaming Spanish)"
+        },
+        {
+          "title": "How to Learn a Language: FAQ #2",
+          "channel": "Dreaming Spanish",
+          "url": "https://www.youtube.com/watch?v=jRZ8JczPm-M",
+          "playlist": "How to Learn a Language - ENGLISH SUBTITLES AVAILABLE (Dreaming Spanish)"
+        },
+        {
+          "title": "Spanish Stories for Complete Beginners (1 Hour Compilation)",
+          "channel": "Dreaming Spanish",
+          "url": "https://www.youtube.com/watch?v=AI997gnz-1U",
+          "playlist": "Superbeginner Dreaming Spanish (Dreaming Spanish)"
+        },
+        {
+          "title": "Is Dreaming Spanish A Cult?",
+          "channel": "Tyreece Green",
+          "url": "https://www.youtube.com/watch?v=pDR-0DGJzgs",
+          "playlist": "spanish learning"
+        },
+        {
+          "title": "Polyglot Explains How to Become Fluent in 2026",
+          "channel": "Dreaming Spanish",
+          "url": "https://www.youtube.com/watch?v=ghTNVZI7YT4",
+          "playlist": "Dreaming Spanish Podcast – Chats in Beginner Spanish"
+        },
+        {
+          "title": "AVOID These MISTAKES When Getting INPUT - Superbeginner Spanish",
+          "channel": "Dreaming Spanish",
+          "url": "https://www.youtube.com/watch?v=clEm7dCTYQc",
+          "playlist": "Superbeginner Dreaming Spanish (Dreaming Spanish)"
+        }
+      ],
+      "evidence": "Video titles/descriptions: #2 “What Is Comprehensible Input?”, #3 “Why Studying Grammar Can Be Bad”, #4 “How to Watch Dreaming Spanish Videos”; superbeginner video “AVOID These MISTAKES When Getting INPUT” chapters include Traducir, Tomar notas, Buscar palabras en el diccionario."
+    },
+    {
+      "id": "tech-how-to-watch-input",
+      "title": "Watch for Meaning: No Translating, Notes or Dictionary Lookups",
+      "category": "Input",
+      "summary": "When watching comprehensible input, do not translate in your head, take notes, ask constant questions or look up every word. Pick content you enjoy, because boring input is harder to stick with.",
+      "howToApply": [
+        "Play a Listening video once straight through without subtitles in English.",
+        "If you miss a word, keep going and let context fill it in.",
+        "Save lookups for later: tap unknown words only after the video ends.",
+        "Choose topics you actually like from the Listening list."
+      ],
+      "bestForLevel": "Zero to A2",
+      "sources": [
+        {
+          "title": "AVOID These MISTAKES When Getting INPUT - Superbeginner Spanish",
+          "channel": "Dreaming Spanish",
+          "url": "https://www.youtube.com/watch?v=clEm7dCTYQc",
+          "playlist": "Superbeginner Dreaming Spanish (Dreaming Spanish)"
+        },
+        {
+          "title": "How to Learn a Language #4: How to Watch Dreaming Spanish Videos",
+          "channel": "Dreaming Spanish",
+          "url": "https://www.youtube.com/watch?v=JfZxwlBW5wI",
+          "playlist": "How to Learn a Language - ENGLISH SUBTITLES AVAILABLE (Dreaming Spanish)"
+        }
+      ],
+      "evidence": "Superbeginner video chapters: Traducir; Preguntar; Tomar notas; Buscar palabras en el diccionario; Videos aburridos. #4 description: “Do you need to take notes while watching our videos? How much should you understand?”"
+    },
+    {
+      "id": "tech-crosstalk",
+      "title": "Crosstalk",
+      "category": "Speaking & Exchange",
+      "summary": "A language exchange where each person speaks their own stronger language: your partner speaks Spanish, you answer in English, and both of you use gestures, drawings or context to stay understandable. It gives input without the stress of speaking early.",
+      "howToApply": [
+        "Find a Spanish-speaking exchange partner and agree that they speak Spanish and you speak English.",
+        "Ask them to slow down, draw or gesture when you get lost.",
+        "Use Roleplays in the Practice Hub afterwards to reuse phrases you heard."
+      ],
+      "bestForLevel": "Zero to B1",
+      "sources": [
+        {
+          "title": "How to Learn a Language #7: Crosstalk – A Better Way of Doing Language Exchange",
+          "channel": "Dreaming Spanish",
+          "url": "https://www.youtube.com/watch?v=SMhzHnP5Q-Q",
+          "playlist": "How to Learn a Language - ENGLISH SUBTITLES AVAILABLE (Dreaming Spanish)"
+        },
+        {
+          "title": "Polyglot Explains How to Become Fluent in 2026",
+          "channel": "Dreaming Spanish",
+          "url": "https://www.youtube.com/watch?v=ghTNVZI7YT4",
+          "playlist": "Dreaming Spanish Podcast – Chats in Beginner Spanish"
+        }
+      ],
+      "evidence": "#7 title: “Crosstalk – A Better Way of Doing Language Exchange”; polyglot interview chapters include “About Crosstalk”."
+    },
+    {
+      "id": "tech-speaking-timing",
+      "title": "Decide When to Start Speaking",
+      "category": "Speaking & Exchange",
+      "summary": "Creators disagree: Dreaming Spanish discusses waiting until you have built a lot of comprehension before speaking, while elysse and Eray Sona recommend speaking from day one, even to yourself. A practical middle path: listen heavily first, speak to yourself early, and start conversations when you feel ready.",
+      "howToApply": [
+        "Talk to yourself in Spanish about your day (self-talk) from the beginning.",
+        "Record yourself and compare recordings over time.",
+        "Use Shadowing and Roleplays for low-pressure speaking practice.",
+        "Start speaking with natives when you can follow beginner conversations comfortably."
+      ],
+      "bestForLevel": "Zero to B1",
+      "sources": [
+        {
+          "title": "How to Learn a Language #5: When to Start Speaking",
+          "channel": "Dreaming Spanish",
+          "url": "https://www.youtube.com/watch?v=Tx40fMBLrzw",
+          "playlist": "How to Learn a Language - ENGLISH SUBTITLES AVAILABLE (Dreaming Spanish)"
+        },
+        {
+          "title": "How I would learn Spanish (if I could start over)",
+          "channel": "elysse, the spanish fairy",
+          "url": "https://www.youtube.com/watch?v=W0N-WRjP61I",
+          "playlist": "spanish learning"
+        },
+        {
+          "title": "Learn ANY Language Fast For The Rest of Your Life",
+          "channel": "Eray Sona",
+          "url": "https://www.youtube.com/watch?v=4IRTuL93RJw",
+          "playlist": "spanish learning"
+        },
+        {
+          "title": "Is Dreaming Spanish A Cult?",
+          "channel": "Tyreece Green",
+          "url": "https://www.youtube.com/watch?v=pDR-0DGJzgs",
+          "playlist": "spanish learning"
+        }
+      ],
+      "evidence": "#5 title “When to Start Speaking”; elysse chapters “speak from day one! (yes you can.)”, “speak even to yourself”, “record your progress!”; Eray Sona “Start speaking from day one”."
+    },
+    {
+      "id": "tech-reading-input",
+      "title": "Reading as Input: When and How to Read",
+      "category": "Reading",
+      "summary": "Reading is another form of input. Dreaming Spanish explains when to start reading; Days and Words highlights reading a book while listening to its audiobook, and re-reading short texts many times.",
+      "howToApply": [
+        "Start with short graded texts such as the Stories in the Practice Hub.",
+        "Read along while listening to the audio.",
+        "Re-read the same short text several times until it feels automatic."
+      ],
+      "bestForLevel": "A1 to C1",
+      "sources": [
+        {
+          "title": "How to Learn a Language #6: When and How to Read",
+          "channel": "Dreaming Spanish",
+          "url": "https://www.youtube.com/watch?v=FQsOHFu6Bsg",
+          "playlist": "How to Learn a Language - ENGLISH SUBTITLES AVAILABLE (Dreaming Spanish)"
+        },
+        {
+          "title": "You missed the best language learning video ever",
+          "channel": "Days and Words",
+          "url": "https://www.youtube.com/watch?v=LErKSRE0ZTk",
+          "playlist": "spanish learning"
+        }
+      ],
+      "evidence": "#6 title “When and How to Read”; Days and Words transcript describes reading a book while listening to the audiobook and re-reading stories many times."
+    },
+    {
+      "id": "tech-listen-a-lot-repetition",
+      "title": "Listen as Much as Possible and Repeat the Same Content",
+      "category": "Input",
+      "summary": "From the Days and Words breakdown of a learner who reached fluency fast: listen as much as possible, tolerate the early discomfort, and replay the same audiobook or passage many times, the way children replay favorite books.",
+      "howToApply": [
+        "Pick one short Listening passage or story and replay it several times over a few days.",
+        "Use commutes, chores and workouts for extra listening.",
+        "Keep going through the stage where you understand little."
+      ],
+      "bestForLevel": "Zero to B2",
+      "sources": [
+        {
+          "title": "You missed the best language learning video ever",
+          "channel": "Days and Words",
+          "url": "https://www.youtube.com/watch?v=LErKSRE0ZTk",
+          "playlist": "spanish learning"
+        }
+      ],
+      "evidence": "Transcript: “number one listen as much as possible”; replaying the same audiobook many times; children re-listening to books."
+    },
+    {
+      "id": "tech-learn-passages-by-heart",
+      "title": "Learn Short Passages and Sentences by Heart",
+      "category": "Memory",
+      "summary": "Memorize a short passage (about five sentences) or useful sentences until you know them by heart. This teaches vocabulary, grammar, conjugation and pronunciation together in context, and gives you ready-made sentences to speak.",
+      "howToApply": [
+        "Choose a short passage from Stories or Dialogues.",
+        "Listen and read it daily for one to two weeks until you can say it without looking.",
+        "Copy useful sentences by hand into your notebook.",
+        "Reuse those sentences when speaking to yourself or in Roleplays."
+      ],
+      "bestForLevel": "A1 to B2",
+      "sources": [
+        {
+          "title": "You missed the best language learning video ever",
+          "channel": "Days and Words",
+          "url": "https://www.youtube.com/watch?v=LErKSRE0ZTk",
+          "playlist": "spanish learning"
+        }
+      ],
+      "evidence": "Transcript: learning “everything … about the language in one text”; learning stories by heart over one to two weeks; copying useful sentences into a notebook."
+    },
+    {
+      "id": "tech-rewatch-subtitles",
+      "title": "Rewatch Dialogue Scenes with Changing Subtitles",
+      "category": "Listening",
+      "summary": "Watch a short, dialogue-heavy scene several times: first with no subtitles, then with Spanish subtitles, then with English subtitles, then Spanish again. Copy sentences you find useful.",
+      "howToApply": [
+        "Use a short Dialogue or Story scene in the Practice Hub.",
+        "First pass: audio only. Second: Spanish transcript on. Third: check meaning. Fourth: transcript on again.",
+        "Add useful sentences to your Phrasebook or notebook."
+      ],
+      "bestForLevel": "A2 to C1",
+      "sources": [
+        {
+          "title": "You missed the best language learning video ever",
+          "channel": "Days and Words",
+          "url": "https://www.youtube.com/watch?v=LErKSRE0ZTk",
+          "playlist": "spanish learning"
+        }
+      ],
+      "evidence": "Transcript: watching a scene without subtitles, then with target-language subtitles, then English subtitles, then target-language again; copying useful sentences."
+    },
+    {
+      "id": "tech-shadowing",
+      "title": "Repeat and Shadowing Method",
+      "category": "Pronunciation & Speaking",
+      "summary": "Listen to a native speaker and repeat right away, copying pronunciation, rhythm and intonation. Lingo Dreams uses this repeat-and-shadowing method for Mexican Spanish fluency.",
+      "howToApply": [
+        "Open Practice Hub → Shadowing and pick a clip at your level.",
+        "Listen once, then repeat immediately, matching speed and melody.",
+        "Record yourself and compare; repeat until it sounds close.",
+        "Use the Lingo Dreams shadowing video for extra Mexican Spanish practice."
+      ],
+      "bestForLevel": "A1 to B2",
+      "sources": [
+        {
+          "title": "Mexican Spanish Fluency with Repeat and Shadowing Method",
+          "channel": "Lingo Dreams",
+          "url": "https://www.youtube.com/watch?v=3u8aV-TfSls",
+          "playlist": "Mexican Spanish Before Your Trip to Mexico | Learn Mexican Spanish While You Sleep (Lingo Dreams)"
+        },
+        {
+          "title": "Spanish Listening Comprehension Practice: In 27 minutes listen, repeat, and practice your Spanish",
+          "channel": "Butterfly Spanish",
+          "url": "https://www.youtube.com/watch?v=ug5phaoXk3g",
+          "playlist": "5 hours of Spanish. Practice your Spanish Listening & Comprehension skills. (Butterfly Spanish)"
+        }
+      ],
+      "evidence": "Title: “Mexican Spanish Fluency with Repeat and Shadowing Method”; Butterfly Spanish listening video: “In 27 minutes listen, repeat, and practice your Spanish”."
+    },
+    {
+      "id": "tech-military-core-phrases",
+      "title": "Military Method: Core Structure, Phrases and Back-and-Forth Practice",
+      "category": "Speaking & Exchange",
+      "summary": "Tony Marsh describes a military-style approach as a pyramid: build a base of essential verbs, vocabulary and common phrases, move quickly from memorization into active back-and-forth conversation (a “tennis game”), and keep listening throughout.",
+      "howToApply": [
+        "Learn the high-frequency verbs and phrases first (Top Words, Phrasebook).",
+        "Drill them with quick question-and-answer exchanges in Roleplays.",
+        "Keep daily listening going alongside speaking practice."
+      ],
+      "bestForLevel": "Zero to B1",
+      "sources": [
+        {
+          "title": "Learn a Language in 30 Days with the Military Language Method",
+          "channel": "Tony Marsh",
+          "url": "https://www.youtube.com/watch?v=ddsuShJV2rQ",
+          "playlist": "language learning"
+        }
+      ],
+      "evidence": "Description: pyramid foundation of verbs, vocabulary and common phrases; “tennis game” back-and-forth; listening as constant support."
+    },
+    {
+      "id": "tech-spy-techniques",
+      "title": "Spy and Intensive-Program Techniques",
+      "category": "Strategy",
+      "summary": "Olly Richards covers lessons from professional spy language training: the perfection paradox, varying routines, accents, immersive training, memory techniques, listening skills, staying calm while speaking, code switching and cultural fluency. VER. covers focus, memory palace techniques and learning in the drowsy (hypnagogic) state.",
+      "howToApply": [
+        "Aim for being understood rather than perfect when speaking.",
+        "Change up your routine so practice does not get stale.",
+        "Use memory techniques for stubborn vocabulary.",
+        "Practice staying calm and continuing when you make mistakes in Roleplays."
+      ],
+      "bestForLevel": "All levels",
+      "sources": [
+        {
+          "title": "How Professional Spies Learn Languages FAST",
+          "channel": "Olly Richards",
+          "url": "https://www.youtube.com/watch?v=bzc27UJR_2I",
+          "playlist": "spanish learning"
+        },
+        {
+          "title": "How to Speed Learn Like a CIA’s Spy (‘Easy Mode’ Neurohack Learning)",
+          "channel": "VER.",
+          "url": "https://www.youtube.com/watch?v=r2OckF3Gk_8",
+          "playlist": "books and other crazy things"
+        }
+      ],
+      "evidence": "Olly Richards chapters: Perfection paradox; anti-routine trick; fluency trap; accents; immersive training; memory techniques; listening skills; keeping cool while speaking; code switching; cultural fluency. VER. chapters: CIA focus program; memory palace techniques; hypnagogic learning."
+    },
+    {
+      "id": "tech-sentence-mining-speaking",
+      "title": "Speaking Practice Plus Sentence Mining",
+      "category": "Vocabulary",
+      "summary": "Xiaomanyc’s method for quick basic conversation: prioritize speaking practice and mine useful sentences, reviewing them with spaced repetition (Anki).",
+      "howToApply": [
+        "Collect whole useful sentences (not single words) from Dialogues, Phrasebook and songs.",
+        "Review them with spaced repetition.",
+        "Say each sentence aloud and swap in new words."
+      ],
+      "bestForLevel": "Zero to B1",
+      "sources": [
+        {
+          "title": "How I Learn to Speak Any Language in 24 Hours",
+          "channel": "Xiaomanyc 小马在纽约",
+          "url": "https://www.youtube.com/watch?v=YSpYBTGa8t8",
+          "playlist": "spanish learning"
+        }
+      ],
+      "evidence": "Chapters: “Part 1: Speaking practice”; “Part 2: Sentence mining with Anki”."
+    },
+    {
+      "id": "tech-think-without-translating",
+      "title": "Think in Spanish Without Translating (Build a Second Brain)",
+      "category": "Thinking",
+      "summary": "Mila Vibes explains how to stop translating in your head: build a “second brain” that thinks directly in the new language, stop chasing perfection, make emotional connections, build daily habits, and turn passive input into active learning.",
+      "howToApply": [
+        "Use Practice Hub → Think It Out to form answers directly in Spanish.",
+        "Label objects and narrate actions around you in Spanish.",
+        "After passive listening, retell what you heard in Spanish."
+      ],
+      "bestForLevel": "A1 to B2",
+      "sources": [
+        {
+          "title": "How to Think in Another Language Without Translating: Build Your Second Brain",
+          "channel": "Mila Vibes",
+          "url": "https://www.youtube.com/watch?v=2ohDltPVQS0",
+          "playlist": "spanish learning"
+        },
+        {
+          "title": "The only video about \"language-learning\" you will ever need",
+          "channel": "linguaholic",
+          "url": "https://www.youtube.com/watch?v=X9Nl9PnUj38",
+          "playlist": "spanish learning"
+        }
+      ],
+      "evidence": "Mila Vibes description and chapters: Building Your Second Brain; Stop Chasing Perfection; Create Emotional Connections; Daily Habits; No More Translating. linguaholic chapter “stop translating”."
+    },
+    {
+      "id": "tech-acquisition-patterns",
+      "title": "Acquisition Over Study: Frequent Words, Context and Patterns",
+      "category": "Strategy",
+      "summary": "linguaholic explains language acquisition vs. study: pronunciation first, most frequent words, mnemonics, lots of input (YouTube), learning in context, learning patterns, spaced repetition and speaking practice. Eray Sona argues for engaging with the language first, using it fully, and creating constantly.",
+      "howToApply": [
+        "Prioritize the most frequent words (Top Words).",
+        "Learn words inside phrases and patterns, not isolated lists.",
+        "Review with spaced repetition and then produce your own sentences."
+      ],
+      "bestForLevel": "Zero to B1",
+      "sources": [
+        {
+          "title": "The only video about \"language-learning\" you will ever need",
+          "channel": "linguaholic",
+          "url": "https://www.youtube.com/watch?v=X9Nl9PnUj38",
+          "playlist": "spanish learning"
+        },
+        {
+          "title": "Learn ANY Language Fast For The Rest of Your Life",
+          "channel": "Eray Sona",
+          "url": "https://www.youtube.com/watch?v=4IRTuL93RJw",
+          "playlist": "spanish learning"
+        }
+      ],
+      "evidence": "linguaholic chapters: language acquisition; Input & Output; Pronunciation; Most frequent words; mnemonics; get the input; learn in context; learn patterns; SRS; Speaking practice. Eray Sona chapters: just use the language; create constantly."
+    },
+    {
+      "id": "tech-gaming-immersion",
+      "title": "Learn Through Gaming and Immersion",
+      "category": "Immersion",
+      "summary": "karii learned Spanish by switching games, Discord and everyday media to the target language, talking with natives and finding language-exchange partners, then adding more comprehensible and immersive input.",
+      "howToApply": [
+        "Change the language of games, phone and apps you use to Spanish.",
+        "Join Spanish-language chats or communities.",
+        "Follow up with Listening and Stories for more input."
+      ],
+      "bestForLevel": "A2 to C1",
+      "sources": [
+        {
+          "title": "how to learn ANY language by gaming",
+          "channel": "karii",
+          "url": "https://www.youtube.com/watch?v=Dig0V4p69FM",
+          "playlist": "language learning"
+        }
+      ],
+      "evidence": "Chapters: starting from the beginning; improving with gaming, discord, and more; improving with comprehensive and immersive input. Description: change language of things you use/watch/play; find exchange partners."
+    },
+    {
+      "id": "tech-passive-sleep-listening",
+      "title": "Passive and Sleep Audio Exposure",
+      "category": "Listening",
+      "summary": "Several saved videos use long, calm audio of phrases, conversations and patterns designed to play while resting or sleeping, giving extra exposure without active study.",
+      "howToApply": [
+        "Play a Lingo Dreams “While You Sleep” track or the motivational-statements audio while resting.",
+        "Next day, replay actively and shadow a few phrases.",
+        "Treat passive listening as extra exposure, not a replacement for focused practice."
+      ],
+      "bestForLevel": "Zero to A2",
+      "sources": [
+        {
+          "title": "Learn Mexican Spanish While You Sleep | Prepare for Mexico Before You Go!",
+          "channel": "Lingo Dreams",
+          "url": "https://www.youtube.com/watch?v=Lf7-tMKnDCE",
+          "playlist": "Mexican Spanish Before Your Trip to Mexico | Learn Mexican Spanish While You Sleep (Lingo Dreams)"
+        },
+        {
+          "title": "Learn Mexican Spanish While You Sleep Through ASMR Spanish Whispers",
+          "channel": "Lingo Dreams",
+          "url": "https://www.youtube.com/watch?v=wayVM6uHSTE",
+          "playlist": "Mexican Spanish Before Your Trip to Mexico | Learn Mexican Spanish While You Sleep (Lingo Dreams)"
+        },
+        {
+          "title": "Mexican Spanish with Just 20 Language Patterns: Learn While You Sleep",
+          "channel": "Lingo Dreams",
+          "url": "https://www.youtube.com/watch?v=xOpu2zHsidY",
+          "playlist": "Mexican Spanish Before Your Trip to Mexico | Learn Mexican Spanish While You Sleep (Lingo Dreams)"
+        },
+        {
+          "title": "Master Mexican Spanish with 30 Patterns – Learn Even While You Sleep!",
+          "channel": "Lingo Dreams",
+          "url": "https://www.youtube.com/watch?v=Xjh2TZvmi4o",
+          "playlist": "Mexican Spanish Before Your Trip to Mexico | Learn Mexican Spanish While You Sleep (Lingo Dreams)"
+        },
+        {
+          "title": "1000 Motivational Statements: Learn Spanish While Transforming Your Life",
+          "channel": "Science-Based Learning",
+          "url": "https://www.youtube.com/watch?v=CKmUsKTosJw",
+          "playlist": "spanish learning"
+        },
+        {
+          "title": "Learn Spanish While You Sleep | 50 Real-Life Phrases to Sound Like a Native",
+          "channel": "Learn Spanish World",
+          "url": "https://www.youtube.com/watch?v=el_xzy1f8-8",
+          "playlist": "spanish learning"
+        }
+      ],
+      "evidence": "Titles: “Learn Mexican Spanish While You Sleep”, “Through ASMR Spanish Whispers”, “Just 20 Language Patterns: Learn While You Sleep”, “1000 Motivational Statements”, “Learn Spanish While You Sleep | 50 Real-Life Phrases”."
+    },
+    {
+      "id": "tech-sentence-patterns",
+      "title": "Sentence-Building Patterns",
+      "category": "Grammar & Output",
+      "summary": "Learn reusable sentence frames (patterns) and swap words into them to make many sentences quickly. Lingo Dreams teaches Mexican Spanish through 20 and 30 patterns; Qroo Paul’s Master Course builds sentences quickly with querer, poder and tener; Spanish With Paul has a sentence-building series; Liliana teaches sentence structures such as QUERER, NO SÉ and NO PUEDO.",
+      "howToApply": [
+        "Learn one pattern (for example “Quiero + infinitive”).",
+        "Make five new sentences with it using words from Top Words.",
+        "Say them aloud, then use them in Roleplays or Think It Out."
+      ],
+      "bestForLevel": "Zero to A2",
+      "sources": [
+        {
+          "title": "Mexican Spanish with Just 20 Language Patterns: Learn While You Sleep",
+          "channel": "Lingo Dreams",
+          "url": "https://www.youtube.com/watch?v=xOpu2zHsidY",
+          "playlist": "Mexican Spanish Before Your Trip to Mexico | Learn Mexican Spanish While You Sleep (Lingo Dreams)"
+        },
+        {
+          "title": "Master Mexican Spanish with 30 Patterns – Learn Even While You Sleep!",
+          "channel": "Lingo Dreams",
+          "url": "https://www.youtube.com/watch?v=Xjh2TZvmi4o",
+          "playlist": "Mexican Spanish Before Your Trip to Mexico | Learn Mexican Spanish While You Sleep (Lingo Dreams)"
+        },
+        {
+          "title": "Lesson 3: Making Sentences Quickly with QUERER",
+          "channel": "Spanish With Qroo Paul",
+          "url": "https://www.youtube.com/watch?v=u2KVjHrYdO0",
+          "playlist": "Spanish Master Course (For Beginners) (Qroo Paul, course)"
+        },
+        {
+          "title": "Lesson 4: Making Sentences Quickly with PODER",
+          "channel": "Spanish With Qroo Paul",
+          "url": "https://www.youtube.com/watch?v=aJ6jCrx0nrc",
+          "playlist": "Spanish Master Course (For Beginners) (Qroo Paul, course)"
+        },
+        {
+          "title": "Lesson 5: Expressing Obligation with TENER (To Have)",
+          "channel": "Spanish With Qroo Paul",
+          "url": "https://www.youtube.com/watch?v=6In_6ycIzXk",
+          "playlist": "Spanish Master Course (For Beginners) (Qroo Paul, course)"
+        },
+        {
+          "title": "How To Build Sentences In Spanish (Episode 1) - Learn Spanish With Paul",
+          "channel": "Spanish With Paul",
+          "url": "https://www.youtube.com/watch?v=tojUKFZBmR4",
+          "playlist": "Monday's Spanish Lesson - Spanish With Paul (course)"
+        },
+        {
+          "title": "How To Build Sentences In Spanish (Episode 2) - Learn Spanish With Paul",
+          "channel": "Spanish With Paul",
+          "url": "https://www.youtube.com/watch?v=jVk6-9IacIw",
+          "playlist": "Monday's Spanish Lesson - Spanish With Paul (course)"
+        },
+        {
+          "title": "Easy Spanish Sentence Structures (QUERER)",
+          "channel": "Spanish With Liliana",
+          "url": "https://www.youtube.com/watch?v=z98g8BhWOv4",
+          "playlist": "Spanish for Beginners (Spanish With Liliana) — first 100 of 268 captured"
+        },
+        {
+          "title": "Learn Spanish Structures with NO SÉ",
+          "channel": "Spanish With Liliana",
+          "url": "https://www.youtube.com/watch?v=3AvmDNYcOUM",
+          "playlist": "Spanish for Beginners (Spanish With Liliana) — first 100 of 268 captured"
+        },
+        {
+          "title": "Learn sentences with NO PUEDO in Spanish",
+          "channel": "Spanish With Liliana",
+          "url": "https://www.youtube.com/watch?v=SS5WPvGNnlc",
+          "playlist": "Spanish for Beginners (Spanish With Liliana) — first 100 of 268 captured"
+        }
+      ],
+      "evidence": "Titles: “Mexican Spanish with Just 20 Language Patterns”, “Master Mexican Spanish with 30 Patterns”, “Making Sentences Quickly with QUERER/PODER”, “How To Build Sentences In Spanish (Episode 1/2)”, “Easy Spanish Sentence Structures (QUERER)”, “Learn Spanish Structures with NO SÉ”, “Learn sentences with NO PUEDO”."
+    },
+    {
+      "id": "tech-habits-immersion-design",
+      "title": "Immersion and Habit Design",
+      "category": "Habits",
+      "summary": "Fluency stories and advice videos stress daily routines, small habits, surrounding yourself with Spanish (music, stories, media), sticking to one dialect, learning vocabulary by topic, and patience because progress is hard to see at first.",
+      "howToApply": [
+        "Set a small daily goal and track it.",
+        "Build a Spanish environment: music from your Music playlist, podcasts, series.",
+        "Focus on one dialect (for example Mexican Spanish) early on.",
+        "Learn vocabulary by topic with the category filters."
+      ],
+      "bestForLevel": "All levels",
+      "sources": [
+        {
+          "title": "How I would learn Spanish (if I could start over)",
+          "channel": "elysse, the spanish fairy",
+          "url": "https://www.youtube.com/watch?v=W0N-WRjP61I",
+          "playlist": "spanish learning"
+        },
+        {
+          "title": "How I Became Fluent in Spanish...FAST (self taught)",
+          "channel": "Kiara Barcenas",
+          "url": "https://www.youtube.com/watch?v=qf4QELxolIY",
+          "playlist": "spanish learning"
+        },
+        {
+          "title": "4 Shifts you MUST make to Transform your Spanish | Cómo Mejorar tu español para hablar fluido",
+          "channel": "Hola Spanish",
+          "url": "https://www.youtube.com/watch?v=wZL5SiIZHWo",
+          "playlist": "spanish learning"
+        },
+        {
+          "title": "Polyglot Explains How to Become Fluent in 2026",
+          "channel": "Dreaming Spanish",
+          "url": "https://www.youtube.com/watch?v=ghTNVZI7YT4",
+          "playlist": "Dreaming Spanish Podcast – Chats in Beginner Spanish"
+        },
+        {
+          "title": "How to Learn Spanish (for Free)",
+          "channel": "Brian Wiles",
+          "url": "https://www.youtube.com/watch?v=oFatOXcFPB8",
+          "playlist": "spanish learning"
+        },
+        {
+          "title": "How I Became Fluent In Spanish NOT In 30 Days",
+          "channel": "Jerry Registre",
+          "url": "https://www.youtube.com/watch?v=YsH3B9qVShE",
+          "playlist": "spanish learning"
+        },
+        {
+          "title": "You missed the best language learning video ever",
+          "channel": "Days and Words",
+          "url": "https://www.youtube.com/watch?v=LErKSRE0ZTk",
+          "playlist": "spanish learning"
+        }
+      ],
+      "evidence": "elysse chapters: stick to a specific dialect; learn spanish through stories; learn vocabulary by topics. Kiara chapters: Learning through music; Creating an environment. Hola Spanish “4 Shifts… atomic habits”. Polyglot interview: Establish a Routine and Daily Goals."
+    },
+    {
+      "id": "tech-native-media",
+      "title": "Move to Native Media and Use Time in the Country",
+      "category": "Immersion",
+      "summary": "Dreaming Spanish covers moving from learner content to native media, what to do when you are in a Spanish-speaking country, and answers common questions. Days and Words adds that learning some of the language before going abroad makes time there far more effective.",
+      "howToApply": [
+        "When learner videos feel easy, move to native podcasts, series and music.",
+        "Before travel, build comprehension with beginner and intermediate input.",
+        "Use the Library’s TV, film & YouTube and Podcasts lists for native content."
+      ],
+      "bestForLevel": "B1 to C1",
+      "sources": [
+        {
+          "title": "How to Learn a Language #8: Immerse Yourself in Native Media",
+          "channel": "Dreaming Spanish",
+          "url": "https://www.youtube.com/watch?v=cRUPIV2Uqh4",
+          "playlist": "How to Learn a Language - ENGLISH SUBTITLES AVAILABLE (Dreaming Spanish)"
+        },
+        {
+          "title": "How to Learn a Language #9: What to Do When You’re in the Country",
+          "channel": "Dreaming Spanish",
+          "url": "https://www.youtube.com/watch?v=KZyeInL8004",
+          "playlist": "How to Learn a Language - ENGLISH SUBTITLES AVAILABLE (Dreaming Spanish)"
+        },
+        {
+          "title": "How to Learn a Language #10: The Future of Language Learning",
+          "channel": "Dreaming Spanish",
+          "url": "https://www.youtube.com/watch?v=1wtX6hZsvhs",
+          "playlist": "How to Learn a Language - ENGLISH SUBTITLES AVAILABLE (Dreaming Spanish)"
+        },
+        {
+          "title": "How to Learn a Language: FAQ #1",
+          "channel": "Dreaming Spanish",
+          "url": "https://www.youtube.com/watch?v=p5NTs-5Ld-8",
+          "playlist": "How to Learn a Language - ENGLISH SUBTITLES AVAILABLE (Dreaming Spanish)"
+        },
+        {
+          "title": "How to Learn a Language: FAQ #2",
+          "channel": "Dreaming Spanish",
+          "url": "https://www.youtube.com/watch?v=jRZ8JczPm-M",
+          "playlist": "How to Learn a Language - ENGLISH SUBTITLES AVAILABLE (Dreaming Spanish)"
+        },
+        {
+          "title": "You missed the best language learning video ever",
+          "channel": "Days and Words",
+          "url": "https://www.youtube.com/watch?v=LErKSRE0ZTk",
+          "playlist": "spanish learning"
+        },
+        {
+          "title": "10 Best Movies IN SPANISH on Netflix 🎬🍿 Mejora tu español con Películas en español",
+          "channel": "Hola Spanish",
+          "url": "https://www.youtube.com/watch?v=YKVmZxgVgk0",
+          "playlist": "spanish learning"
+        },
+        {
+          "title": "10 Best TV Series IN SPANISH to Watch on Netflix 📺 Mejora tu español con Series de TV",
+          "channel": "Hola Spanish",
+          "url": "https://www.youtube.com/watch?v=m6SboQ7LtR0",
+          "playlist": "spanish learning"
+        }
+      ],
+      "evidence": "#8 “Immerse Yourself in Native Media”; #9 “What to Do When You’re in the Country”; #10 “The Future of Language Learning”; FAQ #1/#2. Days and Words transcript: arrive already understanding the language."
+    },
+    {
+      "id": "tech-speak-from-day-one",
+      "title": "Use the Language Early and Create Constantly",
+      "category": "Speaking & Exchange",
+      "summary": "elysse and Eray Sona recommend using Spanish early: speak from day one, speak to yourself, record your progress, don’t be scared to speak with natives, and create constantly instead of waiting to finish grammar.",
+      "howToApply": [
+        "Say simple sentences about your day out loud.",
+        "Record a short voice note each week to track progress.",
+        "Write or say your own sentences with new words instead of only reviewing."
+      ],
+      "bestForLevel": "Zero to A2",
+      "sources": [
+        {
+          "title": "How I would learn Spanish (if I could start over)",
+          "channel": "elysse, the spanish fairy",
+          "url": "https://www.youtube.com/watch?v=W0N-WRjP61I",
+          "playlist": "spanish learning"
+        },
+        {
+          "title": "Learn ANY Language Fast For The Rest of Your Life",
+          "channel": "Eray Sona",
+          "url": "https://www.youtube.com/watch?v=4IRTuL93RJw",
+          "playlist": "spanish learning"
+        }
+      ],
+      "evidence": "elysse chapters: speak from day one; speak even to yourself; record your progress; don’t be scared to speak with natives. Eray Sona: “create constantly to learn a new language”."
+    }
+  ]
+}
