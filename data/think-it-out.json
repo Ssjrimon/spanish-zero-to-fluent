@@ -2223,6 +2223,653 @@
    ],
    "finalSentenceEs": "¡Échale ganas!",
    "label": "Added"
+  },
+  {
+   "id": "think-paul-mc1",
+   "unit": "0-4",
+   "steps": [
+    {
+     "id": "think-paul-mc1-01",
+     "promptEn": "Spanish With Paul Mini Course 1: “It's normal.”",
+     "buildsOn": [],
+     "answerEs": "Es normal.",
+     "hint": "es = it is."
+    },
+    {
+     "id": "think-paul-mc1-02",
+     "promptEn": "“It isn't normal.”",
+     "buildsOn": [
+      "think-paul-mc1-01"
+     ],
+     "answerEs": "No es normal.",
+     "hint": "Put no before es."
+    },
+    {
+     "id": "think-paul-mc1-03",
+     "promptEn": "“It's important for me.”",
+     "buildsOn": [
+      "think-paul-mc1-01"
+     ],
+     "answerEs": "Es importante para mí.",
+     "hint": "para mí = for me."
+    },
+    {
+     "id": "think-paul-mc1-04",
+     "promptEn": "“It's important for me to be here today.”",
+     "buildsOn": [
+      "think-paul-mc1-03"
+     ],
+     "answerEs": "Es importante para mí estar aquí hoy.",
+     "hint": "Add estar aquí (to be here) and hoy (today)."
+    },
+    {
+     "id": "think-paul-mc1-05",
+     "promptEn": "“I need to be here today because it's important.”",
+     "buildsOn": [
+      "think-paul-mc1-04"
+     ],
+     "answerEs": "Necesito estar aquí hoy porque es importante.",
+     "hint": "necesito = I need; porque = because."
+    },
+    {
+     "id": "think-paul-mc1-06",
+     "promptEn": "“I want to know if it's possible to do it today.”",
+     "buildsOn": [
+      "think-paul-mc1-05"
+     ],
+     "answerEs": "Quiero saber si es posible hacerlo hoy.",
+     "hint": "quiero saber si = I want to know if; hacerlo = to do it."
+    }
+   ],
+   "finalSentenceEs": "Quiero saber si es posible hacerlo hoy.",
+   "label": "Added"
+  },
+  {
+   "id": "think-paul-mc2",
+   "unit": "2-2",
+   "steps": [
+    {
+     "id": "think-paul-mc2-01",
+     "promptEn": "Spanish With Paul Mini Course 2: “I like it.”",
+     "buildsOn": [],
+     "answerEs": "Me gusta.",
+     "hint": "me gusta = I like (it)."
+    },
+    {
+     "id": "think-paul-mc2-02",
+     "promptEn": "“I like to read every day.”",
+     "buildsOn": [
+      "think-paul-mc2-01"
+     ],
+     "answerEs": "Me gusta leer todos los días.",
+     "hint": "Keep leer as the full verb; todos los días = every day."
+    },
+    {
+     "id": "think-paul-mc2-03",
+     "promptEn": "“I would like to speak with you tonight.”",
+     "buildsOn": [
+      "think-paul-mc2-01"
+     ],
+     "answerEs": "Me gustaría hablar contigo esta noche.",
+     "hint": "me gustaría = I would like; contigo = with you."
+    },
+    {
+     "id": "think-paul-mc2-04",
+     "promptEn": "“I would like to know if it's possible to do it tomorrow.”",
+     "buildsOn": [
+      "think-paul-mc2-03"
+     ],
+     "answerEs": "Me gustaría saber si es posible hacerlo mañana.",
+     "hint": "Stack: me gustaría + saber + si + es posible + hacerlo."
+    },
+    {
+     "id": "think-paul-mc2-05",
+     "promptEn": "“I would like to be here, but I can't because I have to work.”",
+     "buildsOn": [
+      "think-paul-mc2-03"
+     ],
+     "answerEs": "Me gustaría estar aquí, pero no puedo porque tengo que trabajar.",
+     "hint": "pero = but; tengo que = I have to."
+    },
+    {
+     "id": "think-paul-mc2-06",
+     "promptEn": "“It was good to see you yesterday, and I would like to do it again.”",
+     "buildsOn": [
+      "think-paul-mc2-03"
+     ],
+     "answerEs": "Fue bueno verte ayer, y me gustaría hacerlo otra vez.",
+     "hint": "fue = it was; verte = to see you; otra vez = again."
+    }
+   ],
+   "finalSentenceEs": "Fue bueno verte ayer, y me gustaría hacerlo otra vez.",
+   "label": "Added"
+  },
+  {
+   "id": "think-paul-mc3",
+   "unit": "1-6",
+   "steps": [
+    {
+     "id": "think-paul-mc3-01",
+     "promptEn": "Spanish With Paul Mini Course 3: “He can be here.”",
+     "buildsOn": [],
+     "answerEs": "Puede estar aquí.",
+     "hint": "puede = he/she/it can."
+    },
+    {
+     "id": "think-paul-mc3-02",
+     "promptEn": "“She wants to call me later.”",
+     "buildsOn": [
+      "think-paul-mc3-01"
+     ],
+     "answerEs": "Quiere llamarme más tarde.",
+     "hint": "Hook -me onto llamar: llamarme."
+    },
+    {
+     "id": "think-paul-mc3-03",
+     "promptEn": "“She wants to call me herself.”",
+     "buildsOn": [
+      "think-paul-mc3-02"
+     ],
+     "answerEs": "Quiere llamarme ella misma.",
+     "hint": "ella misma = herself."
+    },
+    {
+     "id": "think-paul-mc3-04",
+     "promptEn": "“I need to know if he can do it for me today.”",
+     "buildsOn": [
+      "think-paul-mc3-01"
+     ],
+     "answerEs": "Necesito saber si puede hacerlo por mí hoy.",
+     "hint": "hacerlo = to do it."
+    },
+    {
+     "id": "think-paul-mc3-05",
+     "promptEn": "“She has to wait for me here.”",
+     "buildsOn": [
+      "think-paul-mc3-01"
+     ],
+     "answerEs": "Tiene que esperarme aquí.",
+     "hint": "esperar already means to wait for, so just add -me."
+    },
+    {
+     "id": "think-paul-mc3-06",
+     "promptEn": "“She has to wait for me here because today I'm very busy.”",
+     "buildsOn": [
+      "think-paul-mc3-05"
+     ],
+     "answerEs": "Tiene que esperarme aquí porque hoy estoy muy ocupado.",
+     "hint": "Female speakers say ocupada."
+    },
+    {
+     "id": "think-paul-mc3-07",
+     "promptEn": "“I can't wait anymore.”",
+     "buildsOn": [],
+     "answerEs": "No puedo esperar más.",
+     "hint": "más (with accent) = more / anymore."
+    }
+   ],
+   "finalSentenceEs": "Tiene que esperarme aquí porque hoy estoy muy ocupado.",
+   "label": "Added"
+  },
+  {
+   "id": "think-paul-mc4",
+   "unit": "2-1",
+   "steps": [
+    {
+     "id": "think-paul-mc4-01",
+     "promptEn": "Spanish With Paul Mini Course 4: “You want to explain.”",
+     "buildsOn": [],
+     "answerEs": "Quieres explicar.",
+     "hint": "quieres = you want."
+    },
+    {
+     "id": "think-paul-mc4-02",
+     "promptEn": "“Why can't you tell me now?”",
+     "buildsOn": [
+      "think-paul-mc4-01"
+     ],
+     "answerEs": "¿Por qué no puedes decirme ahora?",
+     "hint": "por qué = why; decirme = to tell me."
+    },
+    {
+     "id": "think-paul-mc4-03",
+     "promptEn": "“You have to tell me the truth.”",
+     "buildsOn": [
+      "think-paul-mc4-02"
+     ],
+     "answerEs": "Tienes que decirme la verdad.",
+     "hint": "tienes que = you have to."
+    },
+    {
+     "id": "think-paul-mc4-04",
+     "promptEn": "“I want to tell you something important.”",
+     "buildsOn": [
+      "think-paul-mc4-03"
+     ],
+     "answerEs": "Quiero decirte algo importante.",
+     "hint": "decirte = to tell you."
+    },
+    {
+     "id": "think-paul-mc4-05",
+     "promptEn": "“I can't call you now because I'm busy.”",
+     "buildsOn": [
+      "think-paul-mc4-04"
+     ],
+     "answerEs": "No puedo llamarte ahora porque estoy ocupado.",
+     "hint": "llamarte = to call you."
+    },
+    {
+     "id": "think-paul-mc4-06",
+     "promptEn": "“I want to give you the book.”",
+     "buildsOn": [
+      "think-paul-mc4-04"
+     ],
+     "answerEs": "Quiero darte el libro.",
+     "hint": "darte = to give (to) you."
+    },
+    {
+     "id": "think-paul-mc4-07",
+     "promptEn": "“You have to tell me what happened last night.”",
+     "buildsOn": [
+      "think-paul-mc4-03"
+     ],
+     "answerEs": "Tienes que decirme lo que pasó anoche.",
+     "hint": "lo que pasó = what happened; anoche = last night."
+    }
+   ],
+   "finalSentenceEs": "Tienes que decirme lo que pasó anoche.",
+   "label": "Added"
+  },
+  {
+   "id": "think-paul-mc5",
+   "unit": "2-5",
+   "steps": [
+    {
+     "id": "think-paul-mc5-01",
+     "promptEn": "Spanish With Paul Mini Course 5: “I just did it.”",
+     "buildsOn": [],
+     "answerEs": "Acabo de hacerlo.",
+     "hint": "acabo de + full verb = I just…"
+    },
+    {
+     "id": "think-paul-mc5-02",
+     "promptEn": "“I just explained the reason.”",
+     "buildsOn": [
+      "think-paul-mc5-01"
+     ],
+     "answerEs": "Acabo de explicar la razón.",
+     "hint": "la razón = the reason."
+    },
+    {
+     "id": "think-paul-mc5-03",
+     "promptEn": "“I just found out the reason why he can't be here today.”",
+     "buildsOn": [
+      "think-paul-mc5-02"
+     ],
+     "answerEs": "Acabo de descubrir la razón por la que no puede estar aquí hoy.",
+     "hint": "descubrir = to find out / discover."
+    },
+    {
+     "id": "think-paul-mc5-04",
+     "promptEn": "“He just told me he can't do it today.”",
+     "buildsOn": [
+      "think-paul-mc5-01"
+     ],
+     "answerEs": "Acaba de decirme que no puede hacerlo hoy.",
+     "hint": "acaba de = he/she just; keep que (that)."
+    },
+    {
+     "id": "think-paul-mc5-05",
+     "promptEn": "“She just told me she doesn't want to talk with you.”",
+     "buildsOn": [
+      "think-paul-mc5-04"
+     ],
+     "answerEs": "Acaba de decirme que no quiere hablar contigo.",
+     "hint": "Same pattern: acaba de decirme que…"
+    },
+    {
+     "id": "think-paul-mc5-06",
+     "promptEn": "“I can't do it today because he just told me that I have to work.”",
+     "buildsOn": [
+      "think-paul-mc5-04"
+     ],
+     "answerEs": "No puedo hacerlo hoy porque acaba de decirme que tengo que trabajar.",
+     "hint": "Join the pieces with porque."
+    }
+   ],
+   "finalSentenceEs": "No puedo hacerlo hoy porque acaba de decirme que tengo que trabajar.",
+   "label": "Added"
+  },
+  {
+   "id": "think-paul-mc6",
+   "unit": "3-4",
+   "steps": [
+    {
+     "id": "think-paul-mc6-01",
+     "promptEn": "Spanish With Paul Mini Course 6: “Nobody wants to do it today.”",
+     "buildsOn": [],
+     "answerEs": "Nadie quiere hacerlo hoy.",
+     "hint": "nadie = nobody / no one."
+    },
+    {
+     "id": "think-paul-mc6-02",
+     "promptEn": "“Someone wants to speak with you.”",
+     "buildsOn": [
+      "think-paul-mc6-01"
+     ],
+     "answerEs": "Alguien quiere hablar contigo.",
+     "hint": "alguien = someone."
+    },
+    {
+     "id": "think-paul-mc6-03",
+     "promptEn": "“Everyone wants to see you.”",
+     "buildsOn": [
+      "think-paul-mc6-01"
+     ],
+     "answerEs": "Todo el mundo quiere verte.",
+     "hint": "todo el mundo = everyone (literally “all the world”)."
+    },
+    {
+     "id": "think-paul-mc6-04",
+     "promptEn": "“I should do it today.”",
+     "buildsOn": [
+      "think-paul-mc6-01"
+     ],
+     "answerEs": "Debería hacerlo hoy.",
+     "hint": "debería = I/he/she should."
+    },
+    {
+     "id": "think-paul-mc6-05",
+     "promptEn": "“I don't know if I should wait here.”",
+     "buildsOn": [
+      "think-paul-mc6-04"
+     ],
+     "answerEs": "No sé si debería esperar aquí.",
+     "hint": "no sé si = I don't know if."
+    },
+    {
+     "id": "think-paul-mc6-06",
+     "promptEn": "“I should be able to do it.”",
+     "buildsOn": [
+      "think-paul-mc6-04"
+     ],
+     "answerEs": "Debería poder hacerlo.",
+     "hint": "Three verbs stacked: debería + poder + hacerlo."
+    },
+    {
+     "id": "think-paul-mc6-07",
+     "promptEn": "“You shouldn't be able to do it.”",
+     "buildsOn": [
+      "think-paul-mc6-06"
+     ],
+     "answerEs": "No deberías poder hacerlo.",
+     "hint": "deberías = you should."
+    }
+   ],
+   "finalSentenceEs": "No deberías poder hacerlo.",
+   "label": "Added"
+  },
+  {
+   "id": "think-paul-mc7",
+   "unit": "1-3",
+   "steps": [
+    {
+     "id": "think-paul-mc7-01",
+     "promptEn": "Spanish With Paul Mini Course 7: “We can go out tonight.”",
+     "buildsOn": [],
+     "answerEs": "Podemos salir esta noche.",
+     "hint": "podemos = we can."
+    },
+    {
+     "id": "think-paul-mc7-02",
+     "promptEn": "“We have to study tonight.”",
+     "buildsOn": [],
+     "answerEs": "Tenemos que estudiar esta noche.",
+     "hint": "tenemos que = we have to."
+    },
+    {
+     "id": "think-paul-mc7-03",
+     "promptEn": "“We can't go out tonight because we have to study.”",
+     "buildsOn": [
+      "think-paul-mc7-01",
+      "think-paul-mc7-02"
+     ],
+     "answerEs": "No podemos salir esta noche porque tenemos que estudiar.",
+     "hint": "Join steps 1 and 2 with porque."
+    },
+    {
+     "id": "think-paul-mc7-04",
+     "promptEn": "“We want to know what happened last night.”",
+     "buildsOn": [],
+     "answerEs": "Queremos saber lo que pasó anoche.",
+     "hint": "queremos = we want."
+    },
+    {
+     "id": "think-paul-mc7-05",
+     "promptEn": "“She would like to know if we can go there with her tomorrow.”",
+     "buildsOn": [
+      "think-paul-mc7-01"
+     ],
+     "answerEs": "Le gustaría saber si mañana podemos ir allí con ella.",
+     "hint": "Natural order: put mañana right after si."
+    },
+    {
+     "id": "think-paul-mc7-06",
+     "promptEn": "“Everyone wants to know why we have to go there again tomorrow.”",
+     "buildsOn": [
+      "think-paul-mc7-04"
+     ],
+     "answerEs": "Todo el mundo quiere saber por qué tenemos que ir allí otra vez mañana.",
+     "hint": "allí = there; otra vez = again."
+    },
+    {
+     "id": "think-paul-mc7-07",
+     "promptEn": "“It's not urgent, so we can do it tomorrow.”",
+     "buildsOn": [
+      "think-paul-mc7-01"
+     ],
+     "answerEs": "No es urgente, entonces podemos hacerlo mañana.",
+     "hint": "entonces = so / then."
+    }
+   ],
+   "finalSentenceEs": "No es urgente, entonces podemos hacerlo mañana.",
+   "label": "Added"
+  },
+  {
+   "id": "think-paul-mc8",
+   "unit": "2-2",
+   "steps": [
+    {
+     "id": "think-paul-mc8-01",
+     "promptEn": "Spanish With Paul Mini Course 8: “I feel like going out tonight.”",
+     "buildsOn": [],
+     "answerEs": "Tengo ganas de salir esta noche.",
+     "hint": "tengo ganas de + verb = I feel like…"
+    },
+    {
+     "id": "think-paul-mc8-02",
+     "promptEn": "“I don't feel like working today.”",
+     "buildsOn": [
+      "think-paul-mc8-01"
+     ],
+     "answerEs": "No tengo ganas de trabajar hoy.",
+     "hint": "no tengo ganas de = I don't feel like."
+    },
+    {
+     "id": "think-paul-mc8-03",
+     "promptEn": "“I don't know where it is.”",
+     "buildsOn": [],
+     "answerEs": "No sé dónde está.",
+     "hint": "dónde está = where it/he/she is."
+    },
+    {
+     "id": "think-paul-mc8-04",
+     "promptEn": "“I wonder where it is.”",
+     "buildsOn": [
+      "think-paul-mc8-03"
+     ],
+     "answerEs": "Me pregunto dónde está.",
+     "hint": "me pregunto = I wonder (literally “I ask myself”)."
+    },
+    {
+     "id": "think-paul-mc8-05",
+     "promptEn": "“They want to know where it is.”",
+     "buildsOn": [
+      "think-paul-mc8-03"
+     ],
+     "answerEs": "Quieren saber dónde está.",
+     "hint": "quieren = they want (quiere + n)."
+    },
+    {
+     "id": "think-paul-mc8-06",
+     "promptEn": "“They have to tell me the truth.”",
+     "buildsOn": [
+      "think-paul-mc8-05"
+     ],
+     "answerEs": "Tienen que decirme la verdad.",
+     "hint": "tienen que = they have to."
+    },
+    {
+     "id": "think-paul-mc8-07",
+     "promptEn": "“I feel like going there today, but I don't know where it is, so I have to ask.”",
+     "buildsOn": [
+      "think-paul-mc8-01",
+      "think-paul-mc8-03"
+     ],
+     "answerEs": "Tengo ganas de ir allí hoy, pero no sé dónde está, entonces tengo que preguntar.",
+     "hint": "Build it block by block: tengo ganas de… pero no sé… entonces tengo que…"
+    }
+   ],
+   "finalSentenceEs": "Tengo ganas de ir allí hoy, pero no sé dónde está, entonces tengo que preguntar.",
+   "label": "Added"
+  },
+  {
+   "id": "think-paul-mc9",
+   "unit": "1-6",
+   "steps": [
+    {
+     "id": "think-paul-mc9-01",
+     "promptEn": "Spanish With Paul Mini Course 9: “I'm going to call him.”",
+     "buildsOn": [],
+     "answerEs": "Voy a llamarlo.",
+     "hint": "voy a + full verb = I'm going to; llamarlo = to call him."
+    },
+    {
+     "id": "think-paul-mc9-02",
+     "promptEn": "“I'm going to call him tomorrow because I need to know if he can do it for me.”",
+     "buildsOn": [
+      "think-paul-mc9-01"
+     ],
+     "answerEs": "Voy a llamarlo mañana porque necesito saber si puede hacerlo por mí.",
+     "hint": "Add the reason with porque."
+    },
+    {
+     "id": "think-paul-mc9-03",
+     "promptEn": "“I'm going to tell her that I can't be here tomorrow because I have to work.”",
+     "buildsOn": [
+      "think-paul-mc9-01"
+     ],
+     "answerEs": "Voy a decirle que no puedo estar aquí mañana porque tengo que trabajar.",
+     "hint": "Always keep que (that) in Spanish."
+    },
+    {
+     "id": "think-paul-mc9-04",
+     "promptEn": "“I don't know where it is, so I'm going to ask.”",
+     "buildsOn": [],
+     "answerEs": "No sé dónde está, entonces voy a preguntar.",
+     "hint": "entonces = so."
+    },
+    {
+     "id": "think-paul-mc9-05",
+     "promptEn": "“I'm not going to try it again because it's too difficult for me.”",
+     "buildsOn": [
+      "think-paul-mc9-01"
+     ],
+     "answerEs": "No voy a intentarlo otra vez porque es demasiado difícil para mí.",
+     "hint": "intentarlo = to try it; demasiado = too."
+    },
+    {
+     "id": "think-paul-mc9-06",
+     "promptEn": "“I don't know if I'm going to be able to do it.”",
+     "buildsOn": [
+      "think-paul-mc9-01"
+     ],
+     "answerEs": "No sé si voy a poder hacerlo.",
+     "hint": "Verb stacking: voy a + poder + hacerlo."
+    },
+    {
+     "id": "think-paul-mc9-07",
+     "promptEn": "“I'm going to see if I can help you later.”",
+     "buildsOn": [
+      "think-paul-mc9-01"
+     ],
+     "answerEs": "Voy a ver si puedo ayudarte más tarde.",
+     "hint": "ayudarte = to help you."
+    }
+   ],
+   "finalSentenceEs": "Voy a ver si puedo ayudarte más tarde.",
+   "label": "Added"
+  },
+  {
+   "id": "think-paul-mc10",
+   "unit": "1-6",
+   "steps": [
+    {
+     "id": "think-paul-mc10-01",
+     "promptEn": "Spanish With Paul Mini Course 10: “She's going to wait for me.”",
+     "buildsOn": [],
+     "answerEs": "Va a esperarme.",
+     "hint": "va a = he/she/it is going to; esperarme = to wait for me."
+    },
+    {
+     "id": "think-paul-mc10-02",
+     "promptEn": "“I need to know if she's going to wait for me.”",
+     "buildsOn": [
+      "think-paul-mc10-01"
+     ],
+     "answerEs": "Necesito saber si va a esperarme.",
+     "hint": "necesito saber si = I need to know if."
+    },
+    {
+     "id": "think-paul-mc10-03",
+     "promptEn": "“She's not going to buy it because it's too expensive.”",
+     "buildsOn": [
+      "think-paul-mc10-01"
+     ],
+     "answerEs": "No va a comprarlo porque es demasiado caro.",
+     "hint": "caro = expensive."
+    },
+    {
+     "id": "think-paul-mc10-04",
+     "promptEn": "“I don't know when it's going to arrive.”",
+     "buildsOn": [],
+     "answerEs": "No sé cuándo va a llegar.",
+     "hint": "cuándo = when; llegar = to arrive."
+    },
+    {
+     "id": "think-paul-mc10-05",
+     "promptEn": "“Nothing is going to happen.”",
+     "buildsOn": [],
+     "answerEs": "Nada va a pasar.",
+     "hint": "pasar = to happen."
+    },
+    {
+     "id": "think-paul-mc10-06",
+     "promptEn": "“Someone is going to help me.”",
+     "buildsOn": [],
+     "answerEs": "Alguien va a ayudarme.",
+     "hint": "alguien takes va a."
+    },
+    {
+     "id": "think-paul-mc10-07",
+     "promptEn": "“Can you tell me what it means, please?”",
+     "buildsOn": [],
+     "answerEs": "¿Puedes decirme qué significa, por favor?",
+     "hint": "qué significa = what it means."
+    }
+   ],
+   "finalSentenceEs": "¿Puedes decirme qué significa, por favor?",
+   "label": "Added"
   }
  ]
 }

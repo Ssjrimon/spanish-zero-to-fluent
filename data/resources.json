@@ -5660,12 +5660,12 @@
   {
     "id": "r264",
     "type": "TV, film & YouTube",
-    "name": "Spanish With Paul Mini Courses – 1 Hour Spanish Mini-Course For Beginners! Course Book Included",
+    "name": "Spanish With Paul Mini Course 1 – 1 Hour Spanish Mini-Course For Beginners! Course Book Included",
     "by": "Spanish With Paul",
     "level": "Zero to A2",
     "region": "Neutral",
     "href": "https://www.youtube.com/watch?v=gBJMt1_xjTM",
-    "use": "Simon’s “Spanish With Paul Mini Courses” (14 videos): Mini Courses 1–10 plus a mini-course test and essentials lessons."
+    "use": "Mini Course 1 (from Simon’s “Spanish With Paul Mini Courses” playlist, 14 videos): es/no es + descriptions (normal, importante, perfecto), para mí, necesito, quiero, tengo que, puedo, saber si, and time words (hoy, ahora, mañana, más tarde). Pause and translate each prompt. Mini Courses 2–10, the Mini Course Test and The Essentials Series are listed separately."
   },
   {
     "id": "r265",
@@ -6216,5 +6216,125 @@
     "region": "Mexican",
     "href": "https://www.youtube.com/watch?v=3u8aV-TfSls",
     "use": "From Simon’s Lingo Dreams playlist: Mexican Spanish practice with the repeat-and-shadowing method. Technique breakdown in data/techniques.json."
+  },
+  {
+    "id": "r320",
+    "type": "TV, film & YouTube",
+    "name": "Spanish With Paul – Mini Course 2",
+    "by": "Spanish With Paul",
+    "level": "Zero to A1",
+    "region": "Neutral",
+    "href": "https://www.youtube.com/watch?v=VLGhEfLB_Tk",
+    "use": "Mini Course 2: me gusta / me gustaría, new modal verbs and everyday vocabulary, past-tense phrases with “fue” (it was), doing things “yo mismo/yo misma”, and longer sentences that reuse Mini Course 1. From Simon’s “Spanish With Paul Mini Courses” playlist."
+  },
+  {
+    "id": "r321",
+    "type": "TV, film & YouTube",
+    "name": "Spanish With Paul – Mini Course 3",
+    "by": "Spanish With Paul",
+    "level": "A1",
+    "region": "Neutral",
+    "href": "https://www.youtube.com/watch?v=fxb-O2xPRso",
+    "use": "Mini Course 3: moves from “I” to he/she/it (puede, quiere, tiene que, le gustaría), calling someone (llamarme), “él mismo / ella misma”, esperar (to wait / wait for me) and “ya no” (anymore). From Simon’s “Spanish With Paul Mini Courses” playlist."
+  },
+  {
+    "id": "r322",
+    "type": "TV, film & YouTube",
+    "name": "Spanish With Paul – Mini Course 4",
+    "by": "Spanish With Paul",
+    "level": "A1",
+    "region": "Neutral",
+    "href": "https://www.youtube.com/watch?v=Hx54i93bRgM",
+    "use": "Mini Course 4: the “you” forms of the power verbs (quieres, puedes, tienes que), decir and explicar, why / the reason why (por qué, la razón por la que), object pronouns me/te/le hooked onto verbs (decirte, llamarle, darte), and “what happened” (lo que pasó). From Simon’s “Spanish With Paul Mini Courses” playlist."
+  },
+  {
+    "id": "r323",
+    "type": "TV, film & YouTube",
+    "name": "Spanish With Paul – Mini Course 5",
+    "by": "Spanish With Paul",
+    "level": "A1 to A2",
+    "region": "Neutral",
+    "href": "https://www.youtube.com/watch?v=ekxnE5Yazu4",
+    "use": "Mini Course 5: Paul’s “magic trick” for the past, acabar de + verb (“I just…”), with object pronouns (acaba de decirme), que (“that”), and review of Mini Courses 1–4 in longer sentences. From Simon’s “Spanish With Paul Mini Courses” playlist."
+  },
+  {
+    "id": "r324",
+    "type": "TV, film & YouTube",
+    "name": "Spanish With Paul – Mini Course 6",
+    "by": "Spanish With Paul",
+    "level": "A1 to A2",
+    "region": "Neutral",
+    "href": "https://www.youtube.com/watch?v=aw_1ZNeGGd8",
+    "use": "Mini Course 6: nadie, alguien and todo el mundo (no one, someone, everyone), the new modal verb debería (should), “no sé si…” and “para mí está bien así”, and three-verb stacks like “debería poder hacerlo”. From Simon’s “Spanish With Paul Mini Courses” playlist."
+  },
+  {
+    "id": "r325",
+    "type": "TV, film & YouTube",
+    "name": "Spanish With Paul – Mini Course 7",
+    "by": "Spanish With Paul",
+    "level": "A1 to A2",
+    "region": "Neutral",
+    "href": "https://www.youtube.com/watch?v=BOlEJbq43bI",
+    "use": "Mini Course 7: the “we” forms podemos, queremos and tenemos que, going there (ir allí), entonces (“so”), urgente, and natural word order with time words after “si” (si mañana…). From Simon’s “Spanish With Paul Mini Courses” playlist."
+  },
+  {
+    "id": "r326",
+    "type": "TV, film & YouTube",
+    "name": "Spanish With Paul – Mini Course 8",
+    "by": "Spanish With Paul",
+    "level": "A1 to A2",
+    "region": "Neutral",
+    "href": "https://www.youtube.com/watch?v=E1crvxg5y0s",
+    "use": "Mini Course 8: tengo ganas de (I feel like), me pregunto (I wonder), dónde está, and the “they” forms pueden, quieren and tienen que, completing the power verbs can / want / have to. From Simon’s “Spanish With Paul Mini Courses” playlist."
+  },
+  {
+    "id": "r327",
+    "type": "TV, film & YouTube",
+    "name": "Spanish With Paul – Mini Course Test",
+    "by": "Spanish With Paul",
+    "level": "A1 to A2",
+    "region": "Neutral",
+    "href": "https://www.youtube.com/watch?v=PBNnXsVeaes",
+    "use": "Mini Course Test: a compilation of translation questions reviewing Mini Courses 1–8, to check whether to revise or move on to Mini Course 9. From Simon’s “Spanish With Paul Mini Courses” playlist."
+  },
+  {
+    "id": "r328",
+    "type": "TV, film & YouTube",
+    "name": "Spanish With Paul – Mini Course 9",
+    "by": "Spanish With Paul",
+    "level": "A1 to A2",
+    "region": "Neutral",
+    "href": "https://www.youtube.com/watch?v=ThcU0KWJCUk",
+    "use": "Mini Course 9: the easy future with voy a + verb, “entonces” linking sentences, verb stacking (voy a poder hacerlo), intentar, and polite phrases (gracias por…, ¿alguien puede ayudarme, por favor?). From Simon’s “Spanish With Paul Mini Courses” playlist."
+  },
+  {
+    "id": "r329",
+    "type": "TV, film & YouTube",
+    "name": "Spanish With Paul – Mini Course 10",
+    "by": "Spanish With Paul",
+    "level": "A1 to A2",
+    "region": "Neutral",
+    "href": "https://www.youtube.com/watch?v=Pc9ND3-sAxc",
+    "use": "Mini Course 10: va a for he/she/it is going to (and someone/no one/everyone is going to), pasar (to happen), qué significa (what it means), and the -ant → -ante vocabulary trick for free words. From Simon’s “Spanish With Paul Mini Courses” playlist."
+  },
+  {
+    "id": "r330",
+    "type": "TV, film & YouTube",
+    "name": "Spanish With Paul – Learn Spanish Lessons - 2000 Words In Just Minutes A Day!",
+    "by": "Spanish With Paul",
+    "level": "A1 to B1",
+    "region": "Neutral",
+    "href": "https://www.youtube.com/watch?v=OG5c5s-t7R8",
+    "use": "Short Spanish With Paul lesson (from Simon’s Mini Courses playlist): “Spanish Vocabulary Genius”, turning thousands of English words into Spanish with word-ending patterns (the same Latin-roots trick previewed in Mini Course 10). From Simon’s “Spanish With Paul Mini Courses” playlist."
+  },
+  {
+    "id": "r331",
+    "type": "TV, film & YouTube",
+    "name": "Spanish With Paul – Learn Spanish - The Essentials Series: \"Once, Twice, Three Times\"",
+    "by": "Spanish With Paul",
+    "level": "A1",
+    "region": "Neutral",
+    "href": "https://www.youtube.com/watch?v=WgQOcN_zBBk",
+    "use": "The Essentials Series, part 1: saying once, twice, three times (una vez, dos veces, tres veces) for sentences like “I tried 3 times” or “She called me twice”. From Simon’s “Spanish With Paul Mini Courses” playlist."
   }
 ]

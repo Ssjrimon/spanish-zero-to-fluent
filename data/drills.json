@@ -5854,6 +5854,836 @@
    "pauseSec": 4,
    "reaskOf": null,
    "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc1-01",
+   "unit": "0-4",
+   "order": 13,
+   "cueEn": "(Paul Mini Course 1) It's important for me.",
+   "answerEs": "Es importante para mí.",
+   "accepted": [
+    "Es importante para mí."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc1-02",
+   "unit": "0-4",
+   "order": 14,
+   "cueEn": "(Paul Mini Course 1) I need to be here today because it's important.",
+   "answerEs": "Necesito estar aquí hoy porque es importante.",
+   "accepted": [
+    "Necesito estar aquí hoy porque es importante."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc1-03",
+   "unit": "0-4",
+   "order": 15,
+   "cueEn": "(Paul Mini Course 1) I want to know if it's possible to do it today.",
+   "answerEs": "Quiero saber si es posible hacerlo hoy.",
+   "accepted": [
+    "Quiero saber si es posible hacerlo hoy."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc1-04",
+   "unit": "0-4",
+   "order": 16,
+   "cueEn": "(Paul Mini Course 1) I have to go out tonight.",
+   "answerEs": "Tengo que salir esta noche.",
+   "accepted": [
+    "Tengo que salir esta noche."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc1-05",
+   "unit": "0-4",
+   "order": 17,
+   "cueEn": "(Paul Mini Course 1) I can't be here tomorrow.",
+   "answerEs": "No puedo estar aquí mañana.",
+   "accepted": [
+    "No puedo estar aquí mañana."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc1-06",
+   "unit": "0-4",
+   "order": 18,
+   "cueEn": "(Paul Mini Course 1) Nothing is impossible.",
+   "answerEs": "Nada es imposible.",
+   "accepted": [
+    "Nada es imposible."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc2-01",
+   "unit": "2-2",
+   "order": 13,
+   "cueEn": "(Paul Mini Course 2) I like to read every day.",
+   "answerEs": "Me gusta leer todos los días.",
+   "accepted": [
+    "Me gusta leer todos los días.",
+    "Me gusta leer cada día."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc2-02",
+   "unit": "2-2",
+   "order": 14,
+   "cueEn": "(Paul Mini Course 2) I would like to speak with you tonight.",
+   "answerEs": "Me gustaría hablar contigo esta noche.",
+   "accepted": [
+    "Me gustaría hablar contigo esta noche."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc2-03",
+   "unit": "2-2",
+   "order": 15,
+   "cueEn": "(Paul Mini Course 2) I would like to know if it's possible to do it tomorrow.",
+   "answerEs": "Me gustaría saber si es posible hacerlo mañana.",
+   "accepted": [
+    "Me gustaría saber si es posible hacerlo mañana."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc2-04",
+   "unit": "2-2",
+   "order": 16,
+   "cueEn": "(Paul Mini Course 2) I would like to be here, but I can't because I have to work.",
+   "answerEs": "Me gustaría estar aquí, pero no puedo porque tengo que trabajar.",
+   "accepted": [
+    "Me gustaría estar aquí, pero no puedo porque tengo que trabajar."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc2-05",
+   "unit": "2-2",
+   "order": 17,
+   "cueEn": "(Paul Mini Course 2) Yesterday it was impossible to go out.",
+   "answerEs": "Ayer fue imposible salir.",
+   "accepted": [
+    "Ayer fue imposible salir."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc2-06",
+   "unit": "2-2",
+   "order": 18,
+   "cueEn": "(Paul Mini Course 2) It was good to see you yesterday, and I would like to do it again.",
+   "answerEs": "Fue bueno verte ayer, y me gustaría hacerlo otra vez.",
+   "accepted": [
+    "Fue bueno verte ayer, y me gustaría hacerlo otra vez.",
+    "Fue bueno verte ayer, y me gustaría hacerlo de nuevo."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc3-01",
+   "unit": "1-6",
+   "order": 13,
+   "cueEn": "(Paul Mini Course 3) She wants to call me later.",
+   "answerEs": "Quiere llamarme más tarde.",
+   "accepted": [
+    "Quiere llamarme más tarde.",
+    "Ella quiere llamarme más tarde."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc3-02",
+   "unit": "1-6",
+   "order": 14,
+   "cueEn": "(Paul Mini Course 3) He can call me tomorrow.",
+   "answerEs": "Puede llamarme mañana.",
+   "accepted": [
+    "Puede llamarme mañana.",
+    "Él puede llamarme mañana."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc3-03",
+   "unit": "1-6",
+   "order": 15,
+   "cueEn": "(Paul Mini Course 3) I need to know if he can do it for me today.",
+   "answerEs": "Necesito saber si puede hacerlo por mí hoy.",
+   "accepted": [
+    "Necesito saber si puede hacerlo por mí hoy.",
+    "Necesito saber si puede hacerlo para mí hoy."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc3-04",
+   "unit": "1-6",
+   "order": 16,
+   "cueEn": "(Paul Mini Course 3) He can do it himself.",
+   "answerEs": "Puede hacerlo él mismo.",
+   "accepted": [
+    "Puede hacerlo él mismo."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc3-05",
+   "unit": "1-6",
+   "order": 17,
+   "cueEn": "(Paul Mini Course 3) She has to wait for me here because today I'm very busy.",
+   "answerEs": "Tiene que esperarme aquí porque hoy estoy muy ocupado.",
+   "accepted": [
+    "Tiene que esperarme aquí porque hoy estoy muy ocupado.",
+    "Tiene que esperarme aquí porque hoy estoy muy ocupada."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc3-06",
+   "unit": "1-6",
+   "order": 18,
+   "cueEn": "(Paul Mini Course 3) I can't wait anymore.",
+   "answerEs": "No puedo esperar más.",
+   "accepted": [
+    "No puedo esperar más.",
+    "Ya no puedo esperar."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc4-01",
+   "unit": "2-1",
+   "order": 13,
+   "cueEn": "(Paul Mini Course 4) Why can't you tell me now?",
+   "answerEs": "¿Por qué no puedes decirme ahora?",
+   "accepted": [
+    "¿Por qué no puedes decirme ahora?"
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc4-02",
+   "unit": "2-1",
+   "order": 14,
+   "cueEn": "(Paul Mini Course 4) You have to tell me the truth.",
+   "answerEs": "Tienes que decirme la verdad.",
+   "accepted": [
+    "Tienes que decirme la verdad."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc4-03",
+   "unit": "2-1",
+   "order": 15,
+   "cueEn": "(Paul Mini Course 4) I want to tell you something important.",
+   "answerEs": "Quiero decirte algo importante.",
+   "accepted": [
+    "Quiero decirte algo importante."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc4-04",
+   "unit": "2-1",
+   "order": 16,
+   "cueEn": "(Paul Mini Course 4) I can't call you now because I'm busy.",
+   "answerEs": "No puedo llamarte ahora porque estoy ocupado.",
+   "accepted": [
+    "No puedo llamarte ahora porque estoy ocupado.",
+    "No puedo llamarte ahora porque estoy ocupada."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc4-05",
+   "unit": "2-1",
+   "order": 17,
+   "cueEn": "(Paul Mini Course 4) I want to give you the book.",
+   "answerEs": "Quiero darte el libro.",
+   "accepted": [
+    "Quiero darte el libro.",
+    "Quiero darte el libro a ti."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc4-06",
+   "unit": "2-1",
+   "order": 18,
+   "cueEn": "(Paul Mini Course 4) You have to tell me what happened last night.",
+   "answerEs": "Tienes que decirme lo que pasó anoche.",
+   "accepted": [
+    "Tienes que decirme lo que pasó anoche.",
+    "Tienes que decirme qué pasó anoche."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc5-01",
+   "unit": "2-5",
+   "order": 13,
+   "cueEn": "(Paul Mini Course 5) I just explained the reason.",
+   "answerEs": "Acabo de explicar la razón.",
+   "accepted": [
+    "Acabo de explicar la razón.",
+    "Acabo de explicar el motivo."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc5-02",
+   "unit": "2-5",
+   "order": 14,
+   "cueEn": "(Paul Mini Course 5) I just found out the reason why he can't be here today.",
+   "answerEs": "Acabo de descubrir la razón por la que no puede estar aquí hoy.",
+   "accepted": [
+    "Acabo de descubrir la razón por la que no puede estar aquí hoy.",
+    "Acabo de averiguar la razón por la que no puede estar aquí hoy."
+   ],
+   "pauseSec": 7,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc5-03",
+   "unit": "2-5",
+   "order": 15,
+   "cueEn": "(Paul Mini Course 5) He just told me he can't do it today.",
+   "answerEs": "Acaba de decirme que no puede hacerlo hoy.",
+   "accepted": [
+    "Acaba de decirme que no puede hacerlo hoy."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc5-04",
+   "unit": "2-5",
+   "order": 16,
+   "cueEn": "(Paul Mini Course 5) She just told me she doesn't want to talk with you.",
+   "answerEs": "Acaba de decirme que no quiere hablar contigo.",
+   "accepted": [
+    "Acaba de decirme que no quiere hablar contigo."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc5-05",
+   "unit": "2-5",
+   "order": 17,
+   "cueEn": "(Paul Mini Course 5) I can't do it today because he just told me that I have to work.",
+   "answerEs": "No puedo hacerlo hoy porque acaba de decirme que tengo que trabajar.",
+   "accepted": [
+    "No puedo hacerlo hoy porque acaba de decirme que tengo que trabajar."
+   ],
+   "pauseSec": 7,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc5-06",
+   "unit": "2-5",
+   "order": 18,
+   "cueEn": "(Paul Mini Course 5) I just saw her at the party last night.",
+   "answerEs": "Acabo de verla en la fiesta anoche.",
+   "accepted": [
+    "Acabo de verla en la fiesta anoche."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc6-01",
+   "unit": "3-4",
+   "order": 13,
+   "cueEn": "(Paul Mini Course 6) Nobody wants to do it today.",
+   "answerEs": "Nadie quiere hacerlo hoy.",
+   "accepted": [
+    "Nadie quiere hacerlo hoy."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc6-02",
+   "unit": "3-4",
+   "order": 14,
+   "cueEn": "(Paul Mini Course 6) Everyone wants to see you.",
+   "answerEs": "Todo el mundo quiere verte.",
+   "accepted": [
+    "Todo el mundo quiere verte.",
+    "Todos quieren verte."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc6-03",
+   "unit": "3-4",
+   "order": 15,
+   "cueEn": "(Paul Mini Course 6) Someone can speak with you tomorrow.",
+   "answerEs": "Alguien puede hablar contigo mañana.",
+   "accepted": [
+    "Alguien puede hablar contigo mañana."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc6-04",
+   "unit": "3-4",
+   "order": 16,
+   "cueEn": "(Paul Mini Course 6) I don't know if I should wait here.",
+   "answerEs": "No sé si debería esperar aquí.",
+   "accepted": [
+    "No sé si debería esperar aquí."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc6-05",
+   "unit": "3-4",
+   "order": 17,
+   "cueEn": "(Paul Mini Course 6) I should be able to do it.",
+   "answerEs": "Debería poder hacerlo.",
+   "accepted": [
+    "Debería poder hacerlo."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc6-06",
+   "unit": "3-4",
+   "order": 18,
+   "cueEn": "(Paul Mini Course 6) No one should be here now.",
+   "answerEs": "Nadie debería estar aquí ahora.",
+   "accepted": [
+    "Nadie debería estar aquí ahora."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc7-01",
+   "unit": "1-3",
+   "order": 13,
+   "cueEn": "(Paul Mini Course 7) We can't go out tonight because we have to study.",
+   "answerEs": "No podemos salir esta noche porque tenemos que estudiar.",
+   "accepted": [
+    "No podemos salir esta noche porque tenemos que estudiar."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc7-02",
+   "unit": "1-3",
+   "order": 14,
+   "cueEn": "(Paul Mini Course 7) We want to speak with you.",
+   "answerEs": "Queremos hablar contigo.",
+   "accepted": [
+    "Queremos hablar contigo."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc7-03",
+   "unit": "1-3",
+   "order": 15,
+   "cueEn": "(Paul Mini Course 7) We want to know what happened last night.",
+   "answerEs": "Queremos saber lo que pasó anoche.",
+   "accepted": [
+    "Queremos saber lo que pasó anoche.",
+    "Queremos saber qué pasó anoche."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc7-04",
+   "unit": "1-3",
+   "order": 16,
+   "cueEn": "(Paul Mini Course 7) Everyone wants to know why we have to go there again tomorrow.",
+   "answerEs": "Todo el mundo quiere saber por qué tenemos que ir allí otra vez mañana.",
+   "accepted": [
+    "Todo el mundo quiere saber por qué tenemos que ir allí otra vez mañana."
+   ],
+   "pauseSec": 7,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc7-05",
+   "unit": "1-3",
+   "order": 17,
+   "cueEn": "(Paul Mini Course 7) Someone has to call her now because we can't do it tomorrow.",
+   "answerEs": "Alguien tiene que llamarla ahora porque no podemos hacerlo mañana.",
+   "accepted": [
+    "Alguien tiene que llamarla ahora porque no podemos hacerlo mañana."
+   ],
+   "pauseSec": 6,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc7-06",
+   "unit": "1-3",
+   "order": 18,
+   "cueEn": "(Paul Mini Course 7) It's not urgent, so we can do it tomorrow.",
+   "answerEs": "No es urgente, entonces podemos hacerlo mañana.",
+   "accepted": [
+    "No es urgente, entonces podemos hacerlo mañana.",
+    "No es urgente, así que podemos hacerlo mañana."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc8-01",
+   "unit": "2-2",
+   "order": 19,
+   "cueEn": "(Paul Mini Course 8) I feel like going out tonight.",
+   "answerEs": "Tengo ganas de salir esta noche.",
+   "accepted": [
+    "Tengo ganas de salir esta noche."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc8-02",
+   "unit": "2-2",
+   "order": 20,
+   "cueEn": "(Paul Mini Course 8) I don't feel like working today.",
+   "answerEs": "No tengo ganas de trabajar hoy.",
+   "accepted": [
+    "No tengo ganas de trabajar hoy."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc8-03",
+   "unit": "2-2",
+   "order": 21,
+   "cueEn": "(Paul Mini Course 8) I wonder where it is.",
+   "answerEs": "Me pregunto dónde está.",
+   "accepted": [
+    "Me pregunto dónde está."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc8-04",
+   "unit": "2-2",
+   "order": 22,
+   "cueEn": "(Paul Mini Course 8) They want to know where it is.",
+   "answerEs": "Quieren saber dónde está.",
+   "accepted": [
+    "Quieren saber dónde está."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc8-05",
+   "unit": "2-2",
+   "order": 23,
+   "cueEn": "(Paul Mini Course 8) They have to tell me the truth.",
+   "answerEs": "Tienen que decirme la verdad.",
+   "accepted": [
+    "Tienen que decirme la verdad."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc8-06",
+   "unit": "2-2",
+   "order": 24,
+   "cueEn": "(Paul Mini Course 8) I feel like going there today, but I don't know where it is, so I have to ask.",
+   "answerEs": "Tengo ganas de ir allí hoy, pero no sé dónde está, entonces tengo que preguntar.",
+   "accepted": [
+    "Tengo ganas de ir allí hoy, pero no sé dónde está, entonces tengo que preguntar.",
+    "Tengo ganas de ir allí hoy, pero no sé dónde está, así que tengo que preguntar."
+   ],
+   "pauseSec": 7,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc9-01",
+   "unit": "1-6",
+   "order": 19,
+   "cueEn": "(Paul Mini Course 9) I'm going to call him tomorrow because I need to know if he can do it for me.",
+   "answerEs": "Voy a llamarlo mañana porque necesito saber si puede hacerlo por mí.",
+   "accepted": [
+    "Voy a llamarlo mañana porque necesito saber si puede hacerlo por mí.",
+    "Voy a llamarle mañana porque necesito saber si puede hacerlo por mí.",
+    "Voy a llamarlo mañana porque necesito saber si puede hacerlo para mí."
+   ],
+   "pauseSec": 7,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc9-02",
+   "unit": "1-6",
+   "order": 20,
+   "cueEn": "(Paul Mini Course 9) I'm going to tell her that I can't be here tomorrow because I have to work.",
+   "answerEs": "Voy a decirle que no puedo estar aquí mañana porque tengo que trabajar.",
+   "accepted": [
+    "Voy a decirle que no puedo estar aquí mañana porque tengo que trabajar."
+   ],
+   "pauseSec": 7,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc9-03",
+   "unit": "1-6",
+   "order": 21,
+   "cueEn": "(Paul Mini Course 9) I don't know where it is, so I'm going to ask.",
+   "answerEs": "No sé dónde está, entonces voy a preguntar.",
+   "accepted": [
+    "No sé dónde está, entonces voy a preguntar.",
+    "No sé dónde está, así que voy a preguntar."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc9-04",
+   "unit": "1-6",
+   "order": 22,
+   "cueEn": "(Paul Mini Course 9) I'm going to try it again later.",
+   "answerEs": "Voy a intentarlo otra vez más tarde.",
+   "accepted": [
+    "Voy a intentarlo otra vez más tarde.",
+    "Voy a intentarlo de nuevo más tarde."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc9-05",
+   "unit": "1-6",
+   "order": 23,
+   "cueEn": "(Paul Mini Course 9) I don't know if I'm going to be able to do it.",
+   "answerEs": "No sé si voy a poder hacerlo.",
+   "accepted": [
+    "No sé si voy a poder hacerlo."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc9-06",
+   "unit": "1-6",
+   "order": 24,
+   "cueEn": "(Paul Mini Course 9) Can someone help me, please?",
+   "answerEs": "¿Alguien puede ayudarme, por favor?",
+   "accepted": [
+    "¿Alguien puede ayudarme, por favor?",
+    "¿Puede alguien ayudarme, por favor?"
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc10-01",
+   "unit": "1-6",
+   "order": 25,
+   "cueEn": "(Paul Mini Course 10) She's going to wait for me.",
+   "answerEs": "Va a esperarme.",
+   "accepted": [
+    "Va a esperarme.",
+    "Ella va a esperarme."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc10-02",
+   "unit": "1-6",
+   "order": 26,
+   "cueEn": "(Paul Mini Course 10) She's not going to buy it because it's too expensive.",
+   "answerEs": "No va a comprarlo porque es demasiado caro.",
+   "accepted": [
+    "No va a comprarlo porque es demasiado caro."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc10-03",
+   "unit": "1-6",
+   "order": 27,
+   "cueEn": "(Paul Mini Course 10) I don't know when it's going to arrive.",
+   "answerEs": "No sé cuándo va a llegar.",
+   "accepted": [
+    "No sé cuándo va a llegar."
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc10-04",
+   "unit": "1-6",
+   "order": 28,
+   "cueEn": "(Paul Mini Course 10) Nothing is going to happen.",
+   "answerEs": "Nada va a pasar.",
+   "accepted": [
+    "Nada va a pasar.",
+    "No va a pasar nada."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc10-05",
+   "unit": "1-6",
+   "order": 29,
+   "cueEn": "(Paul Mini Course 10) Can you tell me what it means, please?",
+   "answerEs": "¿Puedes decirme qué significa, por favor?",
+   "accepted": [
+    "¿Puedes decirme qué significa, por favor?"
+   ],
+   "pauseSec": 5,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mc10-06",
+   "unit": "1-6",
+   "order": 30,
+   "cueEn": "(Paul Mini Course 10) Someone is going to help me.",
+   "answerEs": "Alguien va a ayudarme.",
+   "accepted": [
+    "Alguien va a ayudarme."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mcess-01",
+   "unit": "0-3",
+   "order": 13,
+   "cueEn": "(Paul Essentials) She called me twice.",
+   "answerEs": "Me llamó dos veces.",
+   "accepted": [
+    "Me llamó dos veces."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
+  },
+  {
+   "id": "drill-paul-mcess-02",
+   "unit": "0-3",
+   "order": 14,
+   "cueEn": "(Paul Essentials) I only did it once.",
+   "answerEs": "Solo lo hice una vez.",
+   "accepted": [
+    "Solo lo hice una vez.",
+    "Sólo lo hice una vez."
+   ],
+   "pauseSec": 4,
+   "reaskOf": null,
+   "label": "Added"
   }
  ]
 }
