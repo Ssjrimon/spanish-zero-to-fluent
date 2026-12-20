@@ -22,7 +22,7 @@ export function chainTopic(c) {
 }
 
 export function chainOptionLabel(c, i) {
-  return (i + 1) + '. ' + unitLabel(c.unit) + ' — ' + chainTopic(c) + ' (' + c.steps.length + ' steps)';
+  return (i + 1) + '. ' + chainTopic(c) + ' — ' + unitLabel(c.unit) + ' (' + c.steps.length + ' steps)';
 }
 
 export async function render() {
