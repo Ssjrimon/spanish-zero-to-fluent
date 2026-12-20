@@ -1,1869 +1,2229 @@
 {
- "version": 1,
- "label": "Added",
- "description": "Mexican Spanish module: Mexican slang and expressions (everything is shown, with no register or vulgar labels), Mexico vs neutral differences, culture notes, and verified Mexican media by level. note = plain usage context where it helps.",
- "slang": [
-  {
-   "id": "mx-01-mande",
-   "es": "¿Mande?",
-   "en": "Pardon? / Yes? (polite reply when called)",
-   "example": {
-    "es": "¿Mande? No te escuché.",
-    "en": "Pardon? I did not hear you."
-   },
-   "note": "Very polite; the standard Mexican way to ask someone to repeat.",
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-02-bueno",
-   "es": "¿Bueno?",
-   "en": "Hello? (answering the phone)",
-   "example": {
-    "es": "¿Bueno? ¿Quién habla?",
-    "en": "Hello? Who is speaking?"
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-03-ahorita",
-   "es": "ahorita",
-   "en": "right now, in a bit, or maybe later",
-   "example": {
-    "es": "Ahorita lo hago.",
-    "en": "I will do it in a bit."
-   },
-   "note": "Depends on tone: ahorita mismo = right now.",
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-04-andale",
-   "es": "ándale",
-   "en": "come on, OK, that is it",
-   "example": {
-    "es": "¡Ándale, vámonos!",
-    "en": "Come on, let us go!"
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-05-orale",
-   "es": "órale",
-   "en": "OK, wow, come on (context)",
-   "example": {
-    "es": "¿Vamos al cine? Órale.",
-    "en": "Shall we go to the movies? OK."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-06-hijole",
-   "es": "¡Híjole!",
-   "en": "Oh no! / Wow! (surprise or trouble)",
-   "example": {
-    "es": "¡Híjole! Se me olvidó la cartera.",
-    "en": "Oh no! I forgot my wallet."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-07-que-onda",
-   "es": "¿Qué onda?",
-   "en": "What is up?",
-   "example": {
-    "es": "¿Qué onda? ¿Cómo estás?",
-    "en": "What is up? How are you?"
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-08-sale",
-   "es": "sale",
-   "en": "OK, deal, sounds good",
-   "example": {
-    "es": "Nos vemos a las ocho. Sale.",
-    "en": "See you at eight. Deal."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-09-va",
-   "es": "va",
-   "en": "OK, deal",
-   "example": {
-    "es": "¿Comemos tacos? Va.",
-    "en": "Shall we eat tacos? OK."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-10-chido",
-   "es": "chido",
-   "en": "cool, great",
-   "example": {
-    "es": "Tu casa está muy chida.",
-    "en": "Your house is really cool."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-11-padre",
-   "es": "padre",
-   "en": "cool, great",
-   "example": {
-    "es": "¡Qué padre!",
-    "en": "How cool!"
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-12-padrisimo",
-   "es": "padrísimo",
-   "en": "really cool, awesome",
-   "example": {
-    "es": "El concierto estuvo padrísimo.",
-    "en": "The concert was awesome."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-13-la-neta",
-   "es": "la neta",
-   "en": "the truth; honestly; the best",
-   "example": {
-    "es": "La neta, no sé.",
-    "en": "Honestly, I do not know."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-14-neta",
-   "es": "¿Neta?",
-   "en": "Really? Seriously?",
-   "example": {
-    "es": "¿Neta? No te creo.",
-    "en": "Really? I do not believe you."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-15-que-padre",
-   "es": "qué padre",
-   "en": "how cool",
-   "example": {
-    "es": "Qué padre que viniste.",
-    "en": "How cool that you came."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-16-platicar",
-   "es": "platicar",
-   "en": "to chat",
-   "example": {
-    "es": "Vamos a platicar un rato.",
-    "en": "Let us chat for a while."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-17-la-platica",
-   "es": "la plática",
-   "en": "the chat, the talk",
-   "example": {
-    "es": "Fue una plática muy buena.",
-    "en": "It was a very good talk."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-18-chamba",
-   "es": "chamba",
-   "en": "work, job",
-   "example": {
-    "es": "Tengo mucha chamba.",
-    "en": "I have a lot of work."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-19-chambear",
-   "es": "chambear",
-   "en": "to work",
-   "example": {
-    "es": "Mañana chambeo temprano.",
-    "en": "Tomorrow I work early."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-20-lana",
-   "es": "lana",
-   "en": "money",
-   "example": {
-    "es": "No tengo lana.",
-    "en": "I do not have money."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-21-varo",
-   "es": "varo",
-   "en": "money; a peso",
-   "example": {
-    "es": "Me debes cien varos.",
-    "en": "You owe me a hundred pesos."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-22-chela",
-   "es": "chela",
-   "en": "beer",
-   "example": {
-    "es": "¿Unas chelas?",
-    "en": "Some beers?"
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-23-cuate",
-   "es": "cuate",
-   "en": "buddy, friend",
-   "example": {
-    "es": "Es mi cuate de la escuela.",
-    "en": "He is my buddy from school."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-24-carnal",
-   "es": "carnal",
-   "en": "brother, close friend",
-   "example": {
-    "es": "¿Qué pasó, carnal?",
-    "en": "What is up, bro?"
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-25-compa",
-   "es": "compa",
-   "en": "buddy (from compadre)",
-   "example": {
-    "es": "Mi compa me ayudó.",
-    "en": "My buddy helped me."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-26-morro",
-   "es": "morro",
-   "en": "kid, young guy",
-   "example": {
-    "es": "Ese morro juega muy bien.",
-    "en": "That kid plays very well."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-27-chavo",
-   "es": "chavo",
-   "en": "young person, guy",
-   "example": {
-    "es": "Es un chavo muy amable.",
-    "en": "He is a very kind guy."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-28-fresa",
-   "es": "fresa",
-   "en": "posh, snobby (person)",
-   "example": {
-    "es": "Esa colonia es muy fresa.",
-    "en": "That neighborhood is very posh."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-29-naco",
-   "es": "naco",
-   "en": "tacky (can be offensive, classist)",
-   "example": {
-    "es": "No digas naco, es ofensivo.",
-    "en": "Do not say naco, it is offensive."
-   },
-   "note": "Classist insult, used about people or things seen as low-class.",
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-30-chafa",
-   "es": "chafa",
-   "en": "low quality, lame",
-   "example": {
-    "es": "Este celular es muy chafa.",
-    "en": "This phone is really cheap."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-31-gacho",
-   "es": "gacho",
-   "en": "bad, mean, ugly",
-   "example": {
-    "es": "Qué gacho lo que te hizo.",
-    "en": "What he did to you was so mean."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-32-codo",
-   "es": "codo",
-   "en": "stingy (literally elbow)",
-   "example": {
-    "es": "No seas codo, invita.",
-    "en": "Do not be stingy, treat us."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-33-aguas",
-   "es": "aguas",
-   "en": "watch out!",
-   "example": {
-    "es": "¡Aguas con el carro!",
-    "en": "Watch out for the car!"
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-34-echar-la-hueva",
-   "es": "echar la hueva",
-   "en": "to laze around",
-   "example": {
-    "es": "Hoy voy a echar la hueva.",
-    "en": "Today I am going to laze around."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-35-que-hueva",
-   "es": "qué hueva",
-   "en": "what a drag, I cannot be bothered",
-   "example": {
-    "es": "Qué hueva ir a trabajar.",
-    "en": "What a drag to go to work."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-36-crudo",
-   "es": "crudo",
-   "en": "hungover",
-   "example": {
-    "es": "Ando bien crudo.",
-    "en": "I am really hungover."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-37-la-cruda",
-   "es": "la cruda",
-   "en": "the hangover",
-   "example": {
-    "es": "Tengo una cruda horrible.",
-    "en": "I have a horrible hangover."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-38-pedo",
-   "es": "pedo",
-   "en": "drunk (adj.); problem (n.)",
-   "example": {
-    "es": "No hay pedo.",
-    "en": "No problem."
-   },
-   "note": "Very common among friends in Mexico.",
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-39-que-pedo",
-   "es": "¿Qué pedo?",
-   "en": "What is up? / What is the problem?",
-   "example": {
-    "es": "¿Qué pedo, güey?",
-    "en": "What is up, dude?"
-   },
-   "note": "Common among friends in Mexico.",
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-40-guey",
-   "es": "güey",
-   "en": "dude",
-   "example": {
-    "es": "Güey, ¿dónde estás?",
-    "en": "Dude, where are you?"
-   },
-   "note": "Extremely common among young people; rude with strangers or elders. Also spelled wey.",
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-41-no-manches",
-   "es": "no manches",
-   "en": "no way! (polite version)",
-   "example": {
-    "es": "¡No manches! ¿En serio?",
-    "en": "No way! Seriously?"
-   },
-   "note": "Safe substitute for no mames.",
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-42-no-mames",
-   "es": "no mames",
-   "en": "no way! you are kidding!",
-   "example": {
-    "es": "No mames, ¿ganaste?",
-    "en": "No way, you won?"
-   },
-   "note": "Common among friends; no manches is the milder version.",
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-43-chingon",
-   "es": "chingón",
-   "en": "awesome; very skilled",
-   "example": {
-    "es": "Es un músico bien chingón.",
-    "en": "He is an awesome musician."
-   },
-   "note": "From chingar; common among friends.",
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-44-chingar",
-   "es": "chingar",
-   "en": "to screw (up), to bother, to fuck",
-   "example": {
-    "es": "No me chingues.",
-    "en": "Do not mess with me."
-   },
-   "note": "One of the most common Mexican swear roots, with many derived expressions.",
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-45-pinche",
-   "es": "pinche",
-   "en": "damn, lousy (intensifier)",
-   "example": {
-    "es": "Este pinche tráfico.",
-    "en": "This damn traffic."
-   },
-   "note": "Intensifier, common in casual speech.",
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-46-a-toda-madre",
-   "es": "a toda madre",
-   "en": "awesome, excellent",
-   "example": {
-    "es": "La fiesta estuvo a toda madre.",
-    "en": "The party was awesome."
-   },
-   "note": "Positive, used among friends.",
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-47-que-poca-madre",
-   "es": "qué poca madre",
-   "en": "how shameless, how rude",
-   "example": {
-    "es": "Qué poca madre, no me pagó.",
-    "en": "How shameless, he did not pay me."
-   },
-   "note": "Common among friends.",
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-48-esta-canon",
-   "es": "está cañón",
-   "en": "it is tough, it is intense",
-   "example": {
-    "es": "Está cañón encontrar departamento.",
-    "en": "It is tough to find an apartment."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-49-de-volada",
-   "es": "de volada",
-   "en": "right away, super quick",
-   "example": {
-    "es": "Voy de volada a la tienda.",
-    "en": "I am going to the store real quick."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-50-al-chile",
-   "es": "al chile",
-   "en": "honestly, frankly",
-   "example": {
-    "es": "Al chile, no me gustó.",
-    "en": "Honestly, I did not like it."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-51-ni-modo",
-   "es": "ni modo",
-   "en": "oh well, it cannot be helped",
-   "example": {
-    "es": "Ya cerraron. Ni modo.",
-    "en": "They already closed. Oh well."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-52-a-poco",
-   "es": "¿A poco?",
-   "en": "Really? No way!",
-   "example": {
-    "es": "¿A poco ya terminaste?",
-    "en": "Really, you already finished?"
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-53-ay-wey",
-   "es": "¡Ay, wey!",
-   "en": "Oh man!",
-   "example": {
-    "es": "¡Ay, wey! Se me cayó.",
-    "en": "Oh man! I dropped it."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-54-esta-padre",
-   "es": "está padre",
-   "en": "it is cool",
-   "example": {
-    "es": "Está padre tu playera.",
-    "en": "Your T-shirt is cool."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-55-la-playera",
-   "es": "la playera",
-   "en": "the T-shirt",
-   "example": {
-    "es": "Me compré una playera.",
-    "en": "I bought a T-shirt."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-56-la-chamarra",
-   "es": "la chamarra",
-   "en": "the jacket",
-   "example": {
-    "es": "Lleva chamarra, hace frío.",
-    "en": "Bring a jacket, it is cold."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-57-el-camion",
-   "es": "el camión",
-   "en": "the city bus",
-   "example": {
-    "es": "Tomo el camión a las siete.",
-    "en": "I take the bus at seven."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-58-la-pesera",
-   "es": "la pesera",
-   "en": "the minibus (Mexico City)",
-   "example": {
-    "es": "La pesera pasa cada diez minutos.",
-    "en": "The minibus comes every ten minutes."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-59-el-antro",
-   "es": "el antro",
-   "en": "the nightclub",
-   "example": {
-    "es": "Vamos al antro el viernes.",
-    "en": "Let us go to the club on Friday."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-60-el-reventon",
-   "es": "el reventón",
-   "en": "the party (big)",
-   "example": {
-    "es": "El reventón empieza a las diez.",
-    "en": "The party starts at ten."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-61-la-tiendita",
-   "es": "la tiendita",
-   "en": "the corner shop",
-   "example": {
-    "es": "Voy a la tiendita por refrescos.",
-    "en": "I am going to the corner shop for sodas."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-62-el-refresco",
-   "es": "el refresco",
-   "en": "the soda",
-   "example": {
-    "es": "Un refresco de naranja, por favor.",
-    "en": "An orange soda, please."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-63-el-popote",
-   "es": "el popote",
-   "en": "the drinking straw",
-   "example": {
-    "es": "Sin popote, por favor.",
-    "en": "No straw, please."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-64-el-elote",
-   "es": "el elote",
-   "en": "corn on the cob",
-   "example": {
-    "es": "Un elote con chile y limón.",
-    "en": "A corn on the cob with chili and lime."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-65-el-antojito",
-   "es": "el antojito",
-   "en": "snack, street food",
-   "example": {
-    "es": "Los antojitos mexicanos son deliciosos.",
-    "en": "Mexican street snacks are delicious."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-66-botanear",
-   "es": "botanear",
-   "en": "to snack",
-   "example": {
-    "es": "Vamos a botanear algo.",
-    "en": "Let us snack on something."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-67-la-botana",
-   "es": "la botana",
-   "en": "snacks (with drinks)",
-   "example": {
-    "es": "Trae botana para la fiesta.",
-    "en": "Bring snacks for the party."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-68-el-guero",
-   "es": "el güero",
-   "en": "blond or light-skinned person (friendly nickname)",
-   "example": {
-    "es": "Pásale, güero.",
-    "en": "Come in, blondie."
-   },
-   "note": "Street vendors use it for any foreigner; usually friendly.",
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-69-pasale",
-   "es": "pásale",
-   "en": "come in, go ahead",
-   "example": {
-    "es": "Pásale, estás en tu casa.",
-    "en": "Come in, make yourself at home."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-70-que-tal",
-   "es": "¿Qué tal?",
-   "en": "How is it going?",
-   "example": {
-    "es": "¿Qué tal tu día?",
-    "en": "How is your day going?"
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-71-como-andas",
-   "es": "¿Cómo andas?",
-   "en": "How are you doing?",
-   "example": {
-    "es": "Hola, ¿cómo andas?",
-    "en": "Hi, how are you doing?"
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-72-un-buen",
-   "es": "un buen",
-   "en": "a lot",
-   "example": {
-    "es": "Había un buen de gente.",
-    "en": "There were a lot of people."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-73-bien",
-   "es": "bien",
-   "en": "really (intensifier)",
-   "example": {
-    "es": "Está bien rico.",
-    "en": "It is really tasty."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-74-mero",
-   "es": "mero",
-   "en": "exact, the very",
-   "example": {
-    "es": "Ya mero llegamos.",
-    "en": "We are almost there."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-75-ya-mero",
-   "es": "ya mero",
-   "en": "almost",
-   "example": {
-    "es": "Ya mero termino.",
-    "en": "I am almost done."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-76-aguas",
-   "es": "¡Aguas!",
-   "en": "Careful!",
-   "example": {
-    "es": "¡Aguas, el piso está mojado!",
-    "en": "Careful, the floor is wet!"
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-77-echar-aguas",
-   "es": "echar aguas",
-   "en": "to keep watch",
-   "example": {
-    "es": "Échame aguas, ahorita vengo.",
-    "en": "Keep an eye out for me, I will be right back."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-78-provecho",
-   "es": "¡Provecho!",
-   "en": "Enjoy your meal!",
-   "example": {
-    "es": "¡Provecho!",
-    "en": "Enjoy your meal!"
-   },
-   "note": "Said to people eating, even strangers in a restaurant.",
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-79-con-permiso",
-   "es": "con permiso",
-   "en": "excuse me (to pass or leave)",
-   "example": {
-    "es": "Con permiso, voy a pasar.",
-    "en": "Excuse me, I am going to pass."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-80-me-regala",
-   "es": "¿Me regala…?",
-   "en": "Could I have...? (polite request)",
-   "example": {
-    "es": "¿Me regala un vaso de agua?",
-    "en": "Could I have a glass of water?"
-   },
-   "note": "Regalar here does not mean free.",
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-81-esta-de-pelos",
-   "es": "está de pelos",
-   "en": "it is great",
-   "example": {
-    "es": "Tu idea está de pelos.",
-    "en": "Your idea is great."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  },
-  {
-   "id": "mx-82-nieve",
-   "es": "nieve",
-   "en": "ice cream / sorbet (Mexico)",
-   "example": {
-    "es": "Una nieve de limón.",
-    "en": "A lime sorbet."
-   },
-   "label": "Added",
-   "topic": [
-    "slang"
-   ]
-  }
- ],
- "differences": [
-  {
-   "id": "mxd-01",
-   "topic": "car",
-   "mexico": "el carro",
-   "other": "el coche (Spain), el auto (Southern Cone)",
-   "en": "car",
-   "label": "Added"
-  },
-  {
-   "id": "mxd-02",
-   "topic": "computer",
-   "mexico": "la computadora",
-   "other": "el ordenador (Spain)",
-   "en": "computer",
-   "label": "Added"
-  },
-  {
-   "id": "mxd-03",
-   "topic": "cell phone",
-   "mexico": "el celular",
-   "other": "el móvil (Spain)",
-   "en": "cell phone",
-   "label": "Added"
-  },
-  {
-   "id": "mxd-04",
-   "topic": "apartment",
-   "mexico": "el departamento",
-   "other": "el piso (Spain), el apartamento",
-   "en": "apartment",
-   "label": "Added"
-  },
-  {
-   "id": "mxd-05",
-   "topic": "to drive",
-   "mexico": "manejar",
-   "other": "conducir (Spain)",
-   "en": "to drive",
-   "label": "Added"
-  },
-  {
-   "id": "mxd-06",
-   "topic": "bus",
-   "mexico": "el camión",
-   "other": "el autobús, el bus",
-   "en": "bus",
-   "label": "Added"
-  },
-  {
-   "id": "mxd-07",
-   "topic": "juice",
-   "mexico": "el jugo",
-   "other": "el zumo (Spain)",
-   "en": "juice",
-   "label": "Added"
-  },
-  {
-   "id": "mxd-08",
-   "topic": "ticket",
-   "mexico": "el boleto",
-   "other": "el billete (Spain)",
-   "en": "ticket",
-   "label": "Added"
-  },
-  {
-   "id": "mxd-09",
-   "topic": "jacket",
-   "mexico": "la chamarra",
-   "other": "la chaqueta, la campera (Argentina)",
-   "en": "jacket",
-   "label": "Added"
-  },
-  {
-   "id": "mxd-10",
-   "topic": "glasses",
-   "mexico": "los lentes",
-   "other": "las gafas (Spain), los anteojos",
-   "en": "glasses",
-   "label": "Added"
-  },
-  {
-   "id": "mxd-11",
-   "topic": "straw",
-   "mexico": "el popote",
-   "other": "la pajita (Spain), el sorbete, la pajilla",
-   "en": "drinking straw",
-   "label": "Added"
-  },
-  {
-   "id": "mxd-12",
-   "topic": "cake",
-   "mexico": "el pastel",
-   "other": "la tarta (Spain), la torta (South America)",
-   "en": "cake",
-   "label": "Added"
-  },
-  {
-   "id": "mxd-13",
-   "topic": "pen",
-   "mexico": "la pluma",
-   "other": "el bolígrafo (Spain), el lapicero",
-   "en": "pen",
-   "label": "Added"
-  },
-  {
-   "id": "mxd-14",
-   "topic": "potato",
-   "mexico": "la papa",
-   "other": "la patata (Spain)",
-   "en": "potato",
-   "label": "Added"
-  },
-  {
-   "id": "mxd-15",
-   "topic": "avocado",
-   "mexico": "el aguacate",
-   "other": "la palta (South America)",
-   "en": "avocado",
-   "label": "Added"
-  },
-  {
-   "id": "mxd-16",
-   "topic": "to take (a bus)",
-   "mexico": "tomar el camión",
-   "other": "coger el autobús (Spain)",
-   "en": "to take the bus",
-   "note": "In Mexico coger means to have sex; Mexicans say tomar.",
-   "label": "Added"
-  },
-  {
-   "id": "mxd-17",
-   "topic": "you all",
-   "mexico": "ustedes",
-   "other": "vosotros (Spain, informal)",
-   "en": "you all",
-   "note": "Mexico never uses vosotros.",
-   "label": "Added"
-  },
-  {
-   "id": "mxd-18",
-   "topic": "to be angry",
-   "mexico": "estar enojado",
-   "other": "estar enfadado (Spain)",
-   "en": "to be angry",
-   "label": "Added"
-  },
-  {
-   "id": "mxd-19",
-   "topic": "kid",
-   "mexico": "el niño, el chavo, el morro",
-   "other": "el chaval (Spain), el pibe (Argentina)",
-   "en": "kid",
-   "label": "Added"
-  },
-  {
-   "id": "mxd-20",
-   "topic": "money (slang)",
-   "mexico": "la lana",
-   "other": "la pasta (Spain), la plata (South America)",
-   "en": "money",
-   "label": "Added"
-  },
-  {
-   "id": "mxd-21",
-   "topic": "cool",
-   "mexico": "padre, chido",
-   "other": "guay (Spain), bacán (Peru, Chile)",
-   "en": "cool",
-   "label": "Added"
-  },
-  {
-   "id": "mxd-22",
-   "topic": "right now",
-   "mexico": "ahorita",
-   "other": "ahora mismo",
-   "en": "right now",
-   "note": "Ahorita is often vague in Mexico.",
-   "label": "Added"
-  },
-  {
-   "id": "mxd-23",
-   "topic": "Pardon?",
-   "mexico": "¿Mande?",
-   "other": "¿Cómo?, ¿Perdón?",
-   "en": "Pardon?",
-   "label": "Added"
-  },
-  {
-   "id": "mxd-24",
-   "topic": "Hello? (phone)",
-   "mexico": "¿Bueno?",
-   "other": "¿Diga? (Spain), ¿Aló? (South America)",
-   "en": "Hello? on the phone",
-   "label": "Added"
-  },
-  {
-   "id": "mxd-25",
-   "topic": "pronunciation of s, z, c",
-   "mexico": "all like s",
-   "other": "th sound for z and ce/ci in central Spain",
-   "en": "pronunciation",
-   "label": "Added"
-  },
-  {
-   "id": "mxd-26",
-   "topic": "past tense for today",
-   "mexico": "preterite: Hoy comí tacos.",
-   "other": "perfect in Spain: Hoy he comido tacos.",
-   "en": "tense choice",
-   "note": "Mexico prefers the preterite even for things that happened today.",
-   "label": "Added"
-  }
- ],
- "culture": [
-  {
-   "id": "mxc-01",
-   "titleEn": "Politeness first",
-   "textEn": "Mexican Spanish is famously polite. Greet before asking anything: Buenos días, ¿me ayuda? is better than just a question. Add por favor, gracias and con permiso generously.",
-   "label": "Added"
-  },
-  {
-   "id": "mxc-02",
-   "titleEn": "Usted vs. tú",
-   "textEn": "Use usted with older people, officials, and in shops until invited to use tú. Young people use tú with each other right away.",
-   "label": "Added"
-  },
-  {
-   "id": "mxc-03",
-   "titleEn": "¿Mande? and ¡Provecho!",
-   "textEn": "Answer your name with ¿Mande? and wish people eating ¡Provecho!, even strangers in a restaurant.",
-   "label": "Added"
-  },
-  {
-   "id": "mxc-04",
-   "titleEn": "Diminutives",
-   "textEn": "Mexicans add -ito/-ita to soften: un momentito, un cafecito, ahorita. It sounds friendly, not childish.",
-   "label": "Added"
-  },
-  {
-   "id": "mxc-05",
-   "titleEn": "Ahorita time",
-   "textEn": "Ahorita can mean now, soon or never. Ask ¿ahorita ahorita? if you need it right now.",
-   "label": "Added"
-  },
-  {
-   "id": "mxc-06",
-   "titleEn": "Meals",
-   "textEn": "Breakfast can be big, the main meal (la comida) is around 2 to 4 PM, and dinner (la cena) is light and late.",
-   "label": "Added"
-  },
-  {
-   "id": "mxc-07",
-   "titleEn": "Día de Muertos",
-   "textEn": "On November 1 and 2 families build altars (ofrendas) with photos, marigolds and favorite foods to welcome the dead.",
-   "label": "Added"
-  },
-  {
-   "id": "mxc-08",
-   "titleEn": "Posadas and Christmas",
-   "textEn": "December 16 to 24 has posadas: processions, piñatas, ponche and tamales. Christmas Eve (Nochebuena) is the main celebration.",
-   "label": "Added"
-  },
-  {
-   "id": "mxc-09",
-   "titleEn": "Independence Day",
-   "textEn": "September 15 at night is el Grito, the cry of independence; September 16 is the holiday.",
-   "label": "Added"
-  },
-  {
-   "id": "mxc-10",
-   "titleEn": "Las mañanitas",
-   "textEn": "The birthday song. Expect it at midnight or early morning, sometimes with mariachi.",
-   "label": "Added"
-  },
-  {
-   "id": "mxc-11",
-   "titleEn": "Swearing",
-   "textEn": "Mexican slang is rich, and swear words like güey, no mames, pinche and chingón are part of everyday speech among friends.",
-   "label": "Added"
-  },
-  {
-   "id": "mxc-12",
-   "titleEn": "Tipping",
-   "textEn": "Leave about 10 to 15 percent in restaurants (la propina). Many people also tip gas station attendants and grocery baggers.",
-   "label": "Added"
-  }
- ],
- "media": [
-  {
-   "id": "mxm-01",
-   "level": "A0",
-   "type": "youtube-video",
-   "title": "Learn ALL the Basics in Spanish: Spanish Level 1",
-   "creator": "Butterfly Spanish",
-   "url": "https://www.youtube.com/watch?v=ylKWkYVNzuk",
-   "why": "A Mexican teacher explains first words and sounds slowly.",
-   "listeningId": "lis-butterfly-spanish-learn-all-the-basics-in-spanish-spanish",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-02",
-   "level": "A1",
-   "type": "youtube-channel",
-   "title": "Butterfly Spanish",
-   "creator": "Ana (Butterfly Spanish)",
-   "url": "https://www.youtube.com/@ButterflySpanish",
-   "why": "Clear lessons from a Mexican teacher; good pronunciation model.",
-   "listeningId": "lis-ana-butterfly-spanis-butterfly-spanish",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-03",
-   "level": "A1",
-   "type": "youtube-video",
-   "title": "12 sentences to introduce yourself in Spanish",
-   "creator": "Butterfly Spanish",
-   "url": "https://www.youtube.com/watch?v=5fJm-0XI1FQ",
-   "why": "Matches unit 0-2 and 1-2: name, origin, job.",
-   "listeningId": "lis-butterfly-spanish-12-sentences-to-introduce-yourself-in-sp",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-04",
-   "level": "A1",
-   "type": "youtube-video",
-   "title": "Things you see in Mexico City streets (Super Easy Spanish 8)",
-   "creator": "Easy Languages",
-   "url": "https://www.youtube.com/watch?v=bN6udn4saqk",
-   "why": "Very slow street vocabulary filmed in Mexico City, with subtitles.",
-   "listeningId": "lis-easy-languages-things-you-see-in-mexico-city-streets-su",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-05",
-   "level": "A1",
-   "type": "youtube-video",
-   "title": "50+ Simple Phrases for Your First Spanish Conversation (Super Easy Spanish 90)",
-   "creator": "Easy Spanish",
-   "url": "https://www.youtube.com/watch?v=BJr-6o-eYLc",
-   "why": "Real Mexican speakers say first-conversation phrases slowly.",
-   "listeningId": "lis-easy-spanish-50-simple-phrases-for-your-first-spanish",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-06",
-   "level": "A2",
-   "type": "youtube-channel",
-   "title": "Easy Spanish",
-   "creator": "Easy Spanish",
-   "url": "https://www.youtube.com/@EasySpanish",
-   "why": "Street interviews, mostly in Mexico, with Spanish and English subtitles.",
-   "listeningId": "lis-easy-spanish-easy-spanish",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-07",
-   "level": "A2",
-   "type": "youtube-video",
-   "title": "What Do Mexicans Have for Breakfast? (Easy Spanish 383)",
-   "creator": "Easy Spanish",
-   "url": "https://www.youtube.com/watch?v=LyjV6FSRcgQ",
-   "why": "Food vocabulary from real people in Mexico.",
-   "listeningId": "lis-easy-spanish-what-do-mexicans-have-for-breakfast-easy",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-08",
-   "level": "A2",
-   "type": "youtube-channel",
-   "title": "Spring Spanish",
-   "creator": "Spring Spanish",
-   "url": "https://www.youtube.com/@Springspanish",
-   "why": "Mexican hosts, conversation and grammar for beginners.",
-   "listeningId": "lis-spring-spanish-spring-spanish",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-09",
-   "level": "A2",
-   "type": "podcast",
-   "title": "Learn Spanish and Go",
-   "creator": "Spanish and Go",
-   "url": "https://podcasts.apple.com/us/podcast/learn-spanish-and-go/id1510277822",
-   "why": "A couple living in Mexico; slow conversations on culture and travel.",
-   "listeningId": "lis-spanish-and-go-learn-spanish-and-go",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-10",
-   "level": "A2",
-   "type": "podcast",
-   "title": "How to Spanish Podcast",
-   "creator": "How to Spanish",
-   "url": "https://podcasts.apple.com/us/podcast/how-to-spanish-podcast/id1458420685",
-   "why": "Two Mexican hosts speak slowly about everyday topics.",
-   "listeningId": "lis-how-to-spanish-how-to-spanish-podcast",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-11",
-   "level": "A2",
-   "type": "youtube-channel",
-   "title": "Why Not Spanish?",
-   "creator": "Why Not Spanish",
-   "url": "https://www.youtube.com/@WhyNotSpanish",
-   "why": "Mexican-American couple; Mexican slang and culture explained.",
-   "listeningId": "lis-why-not-spanish-why-not-spanish",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-12",
-   "level": "A2",
-   "type": "song",
-   "title": "¡Corre! (Video Oficial)",
-   "creator": "Jesse & Joy",
-   "url": "https://www.youtube.com/watch?v=P2hM9CLAMu4",
-   "why": "Tú commands; clear Mexican pop vocals.",
-   "listeningId": "lis-jesse-joy-corre-video-oficial",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-13",
-   "level": "A2",
-   "type": "song",
-   "title": "Eres (Video Oficial)",
-   "creator": "Café Tacvba",
-   "url": "https://www.youtube.com/watch?v=98Akpf1ph2o",
-   "why": "Repetitive lyrics built on eres (you are).",
-   "listeningId": "lis-cafe-tacvba-eres-video-oficial",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-14",
-   "level": "A2",
-   "type": "song",
-   "title": "Como La Flor",
-   "creator": "Selena y Los Dinos",
-   "url": "https://www.youtube.com/watch?v=JsUt2jsLM1k",
-   "why": "Clear vocals; Tejano classic; comparisons with como.",
-   "listeningId": "lis-selena-y-los-dinos-como-la-flor",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-15",
-   "level": "A2",
-   "type": "song",
-   "title": "Recuérdame (Arrullo), from Coco",
-   "creator": "Gael García Bernal, Lucy Hernández",
-   "url": "https://www.youtube.com/watch?v=rSWj__OmHis",
-   "why": "Slow lullaby with lyrics on screen; commands and the future.",
-   "listeningId": "lis-gael-garcia-bernal-l-recuerdame-arrullo-from-coco",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-16",
-   "level": "B1",
-   "type": "youtube-video",
-   "title": "What Mexicans Like and Dislike About Mexico City (Easy Spanish 145)",
-   "creator": "Easy Spanish",
-   "url": "https://www.youtube.com/watch?v=zyLoe3k_LaI",
-   "why": "Opinions at natural speed with subtitles.",
-   "listeningId": "lis-easy-spanish-what-mexicans-like-and-dislike-about-mex",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-17",
-   "level": "B1",
-   "type": "youtube-channel",
-   "title": "Mextalki: Learn Mexican Spanish",
-   "creator": "Mextalki",
-   "url": "https://www.youtube.com/@Mextalki",
-   "why": "Mexican expressions and slang explained by native speakers.",
-   "listeningId": "lis-mextalki-mextalki-learn-mexican-spanish",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-18",
-   "level": "B1",
-   "type": "podcast",
-   "title": "Cheleando con Mextalki",
-   "creator": "Diego M. & Efra P.",
-   "url": "https://podcasts.apple.com/us/podcast/cheleando-con-mextalki/id1537726215",
-   "why": "Casual Mexican conversation over a beer.",
-   "listeningId": "lis-diego-m-efra-p-cheleando-con-mextalki",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-19",
-   "level": "B1",
-   "type": "podcast",
-   "title": "Doorway to Mexico",
-   "creator": "Doorway to Mexico",
-   "url": "https://podcasts.apple.com/us/podcast/doorway-to-mexico-learn-spanish-with-intermediate/id1183404610",
-   "why": "Intermediate Mexican Spanish stories and culture.",
-   "listeningId": "lis-doorway-to-mexico-doorway-to-mexico",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-20",
-   "level": "B1",
-   "type": "song",
-   "title": "Hasta la Raíz",
-   "creator": "Natalia Lafourcade",
-   "url": "https://www.youtube.com/watch?v=IKmPci5VXz0",
-   "why": "Poetic but clear Mexican pop; preterite and present.",
-   "listeningId": "lis-natalia-lafourcade-hasta-la-raiz",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-21",
-   "level": "B1",
-   "type": "song",
-   "title": "Me Voy",
-   "creator": "Julieta Venegas",
-   "url": "https://www.youtube.com/watch?v=y8rBC6GCUjg",
-   "why": "Simple sentences about leaving; ir and reflexives.",
-   "listeningId": "lis-julieta-venegas-me-voy",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-22",
-   "level": "B1",
-   "type": "song",
-   "title": "Cómo Te Voy a Olvidar (Video Oficial)",
-   "creator": "Los Ángeles Azules",
-   "url": "https://www.youtube.com/watch?v=nxXvOEPsE0s",
-   "why": "Mexican cumbia; ir a + infinitive.",
-   "listeningId": "lis-los-angeles-azules-como-te-voy-a-olvidar-video-oficial",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-23",
-   "level": "B1",
-   "type": "song",
-   "title": "Rayando el Sol (Video Oficial)",
-   "creator": "Maná",
-   "url": "https://www.youtube.com/watch?v=8lbsQyMhMT8",
-   "why": "Classic Mexican rock ballad with clear diction.",
-   "listeningId": "lis-mana-rayando-el-sol-video-oficial",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-24",
-   "level": "B1",
-   "type": "song",
-   "title": "Volver, Volver (En Vivo)",
-   "creator": "Vicente Fernández",
-   "url": "https://www.youtube.com/watch?v=gZVKe_0n7tg",
-   "why": "Ranchera everyone in Mexico knows; sing along.",
-   "listeningId": "lis-vicente-fernandez-volver-volver-en-vivo",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-25",
-   "level": "B1",
-   "type": "show",
-   "title": "El Chavo del Ocho",
-   "creator": "Roberto Gómez Bolaños",
-   "url": "https://en.wikipedia.org/wiki/El_Chavo_del_Ocho",
-   "why": "Classic Mexican sitcom with simple, repetitive dialogue.",
-   "listeningId": "lis-roberto-gomez-bolano-el-chavo-del-ocho",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-26",
-   "level": "B1",
-   "type": "film",
-   "title": "Coco (2017)",
-   "creator": "Pixar",
-   "url": "https://en.wikipedia.org/wiki/Coco_(2017_film)",
-   "why": "Watch the Latin American Spanish dub; family vocabulary.",
-   "listeningId": "lis-pixar-coco-2017",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-27",
-   "level": "B1",
-   "type": "film",
-   "title": "No se aceptan devoluciones (Instructions Not Included)",
-   "creator": "Eugenio Derbez",
-   "url": "https://en.wikipedia.org/wiki/Instructions_Not_Included",
-   "why": "Mexican comedy with clear everyday dialogue.",
-   "listeningId": "lis-eugenio-derbez-no-se-aceptan-devoluciones-instructions",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-41",
-   "level": "B1",
-   "type": "show",
-   "title": "La Rosa de Guadalupe",
-   "creator": "Televisa",
-   "url": "https://en.wikipedia.org/wiki/La_Rosa_de_Guadalupe",
-   "why": "Melodramatic Mexican anthology series; slow, clear dialogue and a lot of slang explained by context.",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-42",
-   "level": "B1",
-   "type": "show",
-   "title": "Rebelde",
-   "creator": "Televisa",
-   "url": "https://en.wikipedia.org/wiki/Rebelde_(Mexican_TV_series)",
-   "why": "Mexican teen telenovela; school and family vocabulary.",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-45",
-   "level": "B1",
-   "type": "music",
-   "title": "Natalia Lafourcade",
-   "creator": "Natalia Lafourcade",
-   "url": "https://en.wikipedia.org/wiki/Natalia_Lafourcade",
-   "why": "Mexican singer whose albums revisit classic Latin American songs with clear diction.",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-28",
-   "level": "B2",
-   "type": "youtube-channel",
-   "title": "Luisito Comunica",
-   "creator": "Luisito Comunica",
-   "url": "https://www.youtube.com/luisitocomunica",
-   "why": "Hugely popular Mexican travel vlogger; fast, natural speech.",
-   "listeningId": "lis-luisito-comunica-luisito-comunica",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-29",
-   "level": "B2",
-   "type": "youtube-channel",
-   "title": "CuriosaMente",
-   "creator": "CuriosaMente",
-   "url": "https://www.youtube.com/@CuriosaMente",
-   "why": "Mexican science explainers with clear narration.",
-   "listeningId": "lis-curiosamente-curiosamente",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-30",
-   "level": "B2",
-   "type": "youtube-channel",
-   "title": "superholly",
-   "creator": "superholly",
-   "url": "https://www.youtube.com/@Superholly",
-   "why": "Mexican-American creator; Mexican slang and culture.",
-   "listeningId": "lis-superholly-superholly",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-31",
-   "level": "B2",
-   "type": "podcast",
-   "title": "No Hay Tos (Real Mexican Spanish)",
-   "creator": "Roberto Andrade & Héctor Libreros",
-   "url": "https://podcasts.apple.com/us/podcast/no-hay-tos-real-mexican-spanish/id1360162037",
-   "why": "Two Mexicans chatting at natural speed.",
-   "listeningId": "lis-roberto-andrade-hect-no-hay-tos-real-mexican-spanish",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-32",
-   "level": "B2",
-   "type": "song",
-   "title": "Amor Eterno (En el Palacio de Bellas Artes)",
-   "creator": "Juan Gabriel",
-   "url": "https://www.youtube.com/watch?v=RgKqxLAhRKE",
-   "why": "Iconic Mexican ballad; emotional vocabulary.",
-   "listeningId": "lis-juan-gabriel-amor-eterno-en-el-palacio-de-bellas-arte",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-33",
-   "level": "B2",
-   "type": "show",
-   "title": "Club de Cuervos",
-   "creator": "Gaz Alazraki",
-   "url": "https://en.wikipedia.org/wiki/Club_de_Cuervos",
-   "why": "Mexican comedy series about a soccer club; lots of slang.",
-   "listeningId": "lis-gaz-alazraki-club-de-cuervos",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-34",
-   "level": "B2",
-   "type": "show",
-   "title": "La casa de las flores",
-   "creator": "Manolo Caro",
-   "url": "https://en.wikipedia.org/wiki/La_casa_de_las_flores",
-   "why": "Mexican dark-comedy series; upper-class Mexico City speech.",
-   "listeningId": "lis-manolo-caro-la-casa-de-las-flores",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-35",
-   "level": "B2",
-   "type": "film",
-   "title": "Nosotros los Nobles",
-   "creator": "Gary Alazraki",
-   "url": "https://en.wikipedia.org/wiki/Nosotros_los_Nobles",
-   "why": "Mexican comedy; contrasts social registers.",
-   "listeningId": "lis-gary-alazraki-nosotros-los-nobles",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-43",
-   "level": "B2",
-   "type": "show",
-   "title": "Luis Miguel: The Series",
-   "creator": "Netflix / Gato Grande",
-   "url": "https://en.wikipedia.org/wiki/Luis_Miguel:_The_Series",
-   "why": "Biopic series of the Mexican singer; music and 1980s Mexico.",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-36",
-   "level": "C1",
-   "type": "podcast",
-   "title": "Leyendas Legendarias",
-   "creator": "Sonoro",
-   "url": "https://podcasts.apple.com/us/podcast/leyendas-legendarias/id1454073357",
-   "why": "Mexican true-crime comedy; fast and very colloquial (contains swearing).",
-   "listeningId": "lis-sonoro-leyendas-legendarias",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-37",
-   "level": "C1",
-   "type": "podcast",
-   "title": "Se Regalan Dudas",
-   "creator": "Dudas Media",
-   "url": "https://podcasts.apple.com/us/podcast/se-regalan-dudas/id1416903369",
-   "why": "Mexican hosts on life and relationships; natural speed.",
-   "listeningId": "lis-dudas-media-se-regalan-dudas",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-38",
-   "level": "C1",
-   "type": "song",
-   "title": "La Llorona",
-   "creator": "Chavela Vargas",
-   "url": "https://www.youtube.com/watch?v=5yxYh1DbaPA",
-   "why": "Traditional Mexican song; poetic, older language.",
-   "listeningId": "lis-chavela-vargas-la-llorona",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-39",
-   "level": "C1",
-   "type": "film",
-   "title": "Roma (2018)",
-   "creator": "Alfonso Cuarón",
-   "url": "https://en.wikipedia.org/wiki/Roma_(2018_film)",
-   "why": "Mexico City in the 1970s; natural dialogue with some Mixtec.",
-   "listeningId": "lis-alfonso-cuaron-roma-2018",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-40",
-   "level": "C1",
-   "type": "youtube-channel",
-   "title": "MILENIO",
-   "creator": "Milenio",
-   "url": "https://www.youtube.com/@Milenio",
-   "why": "Mexican TV news.",
-   "listeningId": "lis-milenio-milenio",
-   "label": "Added"
-  },
-  {
-   "id": "mxm-44",
-   "level": "C1",
-   "type": "film",
-   "title": "Amores perros",
-   "creator": "Alejandro González Iñárritu",
-   "url": "https://en.wikipedia.org/wiki/Amores_perros",
-   "why": "Mexico City film with very fast street Spanish (strong language).",
-   "label": "Added"
-  }
- ]
+  "version": 1,
+  "label": "Added",
+  "description": "Mexican Spanish module: Mexican slang and expressions (everything is shown, with no register or vulgar labels), Mexico vs neutral differences, culture notes, and verified Mexican media by level. note = plain usage context where it helps.",
+  "slang": [
+    {
+      "id": "mx-01-mande",
+      "es": "¿Mande?",
+      "en": "Pardon? / Yes? (polite reply when called)",
+      "example": {
+        "es": "¿Mande? No te escuché.",
+        "en": "Pardon? I did not hear you."
+      },
+      "note": "Very polite; the standard Mexican way to ask someone to repeat.",
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-02-bueno",
+      "es": "¿Bueno?",
+      "en": "Hello? (answering the phone)",
+      "example": {
+        "es": "¿Bueno? ¿Quién habla?",
+        "en": "Hello? Who is speaking?"
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-03-ahorita",
+      "es": "ahorita",
+      "en": "right now, in a bit, or maybe later",
+      "example": {
+        "es": "Ahorita lo hago.",
+        "en": "I will do it in a bit."
+      },
+      "note": "Depends on tone: ahorita mismo = right now.",
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-04-andale",
+      "es": "ándale",
+      "en": "come on, OK, that is it",
+      "example": {
+        "es": "¡Ándale, vámonos!",
+        "en": "Come on, let us go!"
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-05-orale",
+      "es": "órale",
+      "en": "OK, wow, come on (context)",
+      "example": {
+        "es": "¿Vamos al cine? Órale.",
+        "en": "Shall we go to the movies? OK."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-06-hijole",
+      "es": "¡Híjole!",
+      "en": "Oh no! / Wow! (surprise or trouble)",
+      "example": {
+        "es": "¡Híjole! Se me olvidó la cartera.",
+        "en": "Oh no! I forgot my wallet."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-07-que-onda",
+      "es": "¿Qué onda?",
+      "en": "What is up?",
+      "example": {
+        "es": "¿Qué onda? ¿Cómo estás?",
+        "en": "What is up? How are you?"
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-08-sale",
+      "es": "sale",
+      "en": "OK, deal, sounds good",
+      "example": {
+        "es": "Nos vemos a las ocho. Sale.",
+        "en": "See you at eight. Deal."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-09-va",
+      "es": "va",
+      "en": "OK, deal",
+      "example": {
+        "es": "¿Comemos tacos? Va.",
+        "en": "Shall we eat tacos? OK."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-10-chido",
+      "es": "chido",
+      "en": "cool, great",
+      "example": {
+        "es": "Tu casa está muy chida.",
+        "en": "Your house is really cool."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-11-padre",
+      "es": "padre",
+      "en": "cool, great",
+      "example": {
+        "es": "¡Qué padre!",
+        "en": "How cool!"
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-12-padrisimo",
+      "es": "padrísimo",
+      "en": "really cool, awesome",
+      "example": {
+        "es": "El concierto estuvo padrísimo.",
+        "en": "The concert was awesome."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-13-la-neta",
+      "es": "la neta",
+      "en": "the truth; honestly; the best",
+      "example": {
+        "es": "La neta, no sé.",
+        "en": "Honestly, I do not know."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-14-neta",
+      "es": "¿Neta?",
+      "en": "Really? Seriously?",
+      "example": {
+        "es": "¿Neta? No te creo.",
+        "en": "Really? I do not believe you."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-15-que-padre",
+      "es": "qué padre",
+      "en": "how cool",
+      "example": {
+        "es": "Qué padre que viniste.",
+        "en": "How cool that you came."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-16-platicar",
+      "es": "platicar",
+      "en": "to chat",
+      "example": {
+        "es": "Vamos a platicar un rato.",
+        "en": "Let us chat for a while."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-17-la-platica",
+      "es": "la plática",
+      "en": "the chat, the talk",
+      "example": {
+        "es": "Fue una plática muy buena.",
+        "en": "It was a very good talk."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-18-chamba",
+      "es": "chamba",
+      "en": "work, job",
+      "example": {
+        "es": "Tengo mucha chamba.",
+        "en": "I have a lot of work."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-19-chambear",
+      "es": "chambear",
+      "en": "to work",
+      "example": {
+        "es": "Mañana chambeo temprano.",
+        "en": "Tomorrow I work early."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-20-lana",
+      "es": "lana",
+      "en": "money",
+      "example": {
+        "es": "No tengo lana.",
+        "en": "I do not have money."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-21-varo",
+      "es": "varo",
+      "en": "money; a peso",
+      "example": {
+        "es": "Me debes cien varos.",
+        "en": "You owe me a hundred pesos."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-22-chela",
+      "es": "chela",
+      "en": "beer",
+      "example": {
+        "es": "¿Unas chelas?",
+        "en": "Some beers?"
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-23-cuate",
+      "es": "cuate",
+      "en": "buddy, friend",
+      "example": {
+        "es": "Es mi cuate de la escuela.",
+        "en": "He is my buddy from school."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-24-carnal",
+      "es": "carnal",
+      "en": "brother, close friend",
+      "example": {
+        "es": "¿Qué pasó, carnal?",
+        "en": "What is up, bro?"
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-25-compa",
+      "es": "compa",
+      "en": "buddy (from compadre)",
+      "example": {
+        "es": "Mi compa me ayudó.",
+        "en": "My buddy helped me."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-26-morro",
+      "es": "morro",
+      "en": "kid, young guy",
+      "example": {
+        "es": "Ese morro juega muy bien.",
+        "en": "That kid plays very well."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-27-chavo",
+      "es": "chavo",
+      "en": "young person, guy",
+      "example": {
+        "es": "Es un chavo muy amable.",
+        "en": "He is a very kind guy."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-28-fresa",
+      "es": "fresa",
+      "en": "posh, snobby (person)",
+      "example": {
+        "es": "Esa colonia es muy fresa.",
+        "en": "That neighborhood is very posh."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-29-naco",
+      "es": "naco",
+      "en": "tacky (can be offensive, classist)",
+      "example": {
+        "es": "No digas naco, es ofensivo.",
+        "en": "Do not say naco, it is offensive."
+      },
+      "note": "Classist insult, used about people or things seen as low-class.",
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-30-chafa",
+      "es": "chafa",
+      "en": "low quality, lame",
+      "example": {
+        "es": "Este celular es muy chafa.",
+        "en": "This phone is really cheap."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-31-gacho",
+      "es": "gacho",
+      "en": "bad, mean, ugly",
+      "example": {
+        "es": "Qué gacho lo que te hizo.",
+        "en": "What he did to you was so mean."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-32-codo",
+      "es": "codo",
+      "en": "stingy (literally elbow)",
+      "example": {
+        "es": "No seas codo, invita.",
+        "en": "Do not be stingy, treat us."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-33-aguas",
+      "es": "aguas",
+      "en": "watch out!",
+      "example": {
+        "es": "¡Aguas con el carro!",
+        "en": "Watch out for the car!"
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-34-echar-la-hueva",
+      "es": "echar la hueva",
+      "en": "to laze around",
+      "example": {
+        "es": "Hoy voy a echar la hueva.",
+        "en": "Today I am going to laze around."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-35-que-hueva",
+      "es": "qué hueva",
+      "en": "what a drag, I cannot be bothered",
+      "example": {
+        "es": "Qué hueva ir a trabajar.",
+        "en": "What a drag to go to work."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-36-crudo",
+      "es": "crudo",
+      "en": "hungover",
+      "example": {
+        "es": "Ando bien crudo.",
+        "en": "I am really hungover."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-37-la-cruda",
+      "es": "la cruda",
+      "en": "the hangover",
+      "example": {
+        "es": "Tengo una cruda horrible.",
+        "en": "I have a horrible hangover."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-38-pedo",
+      "es": "pedo",
+      "en": "drunk (adj.); problem (n.)",
+      "example": {
+        "es": "No hay pedo.",
+        "en": "No problem."
+      },
+      "note": "Very common among friends in Mexico.",
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-39-que-pedo",
+      "es": "¿Qué pedo?",
+      "en": "What is up? / What is the problem?",
+      "example": {
+        "es": "¿Qué pedo, güey?",
+        "en": "What is up, dude?"
+      },
+      "note": "Common among friends in Mexico.",
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-40-guey",
+      "es": "güey",
+      "en": "dude",
+      "example": {
+        "es": "Güey, ¿dónde estás?",
+        "en": "Dude, where are you?"
+      },
+      "note": "Extremely common among young people; rude with strangers or elders. Also spelled wey.",
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-41-no-manches",
+      "es": "no manches",
+      "en": "no way! (polite version)",
+      "example": {
+        "es": "¡No manches! ¿En serio?",
+        "en": "No way! Seriously?"
+      },
+      "note": "Safe substitute for no mames.",
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-42-no-mames",
+      "es": "no mames",
+      "en": "no way! you are kidding!",
+      "example": {
+        "es": "No mames, ¿ganaste?",
+        "en": "No way, you won?"
+      },
+      "note": "Common among friends; no manches is the milder version.",
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-43-chingon",
+      "es": "chingón",
+      "en": "awesome; very skilled",
+      "example": {
+        "es": "Es un músico bien chingón.",
+        "en": "He is an awesome musician."
+      },
+      "note": "From chingar; common among friends.",
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-44-chingar",
+      "es": "chingar",
+      "en": "to screw (up), to bother, to fuck",
+      "example": {
+        "es": "No me chingues.",
+        "en": "Do not mess with me."
+      },
+      "note": "One of the most common Mexican swear roots, with many derived expressions.",
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-45-pinche",
+      "es": "pinche",
+      "en": "damn, lousy (intensifier)",
+      "example": {
+        "es": "Este pinche tráfico.",
+        "en": "This damn traffic."
+      },
+      "note": "Intensifier, common in casual speech.",
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-46-a-toda-madre",
+      "es": "a toda madre",
+      "en": "awesome, excellent",
+      "example": {
+        "es": "La fiesta estuvo a toda madre.",
+        "en": "The party was awesome."
+      },
+      "note": "Positive, used among friends.",
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-47-que-poca-madre",
+      "es": "qué poca madre",
+      "en": "how shameless, how rude",
+      "example": {
+        "es": "Qué poca madre, no me pagó.",
+        "en": "How shameless, he did not pay me."
+      },
+      "note": "Common among friends.",
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-48-esta-canon",
+      "es": "está cañón",
+      "en": "it is tough, it is intense",
+      "example": {
+        "es": "Está cañón encontrar departamento.",
+        "en": "It is tough to find an apartment."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-49-de-volada",
+      "es": "de volada",
+      "en": "right away, super quick",
+      "example": {
+        "es": "Voy de volada a la tienda.",
+        "en": "I am going to the store real quick."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-50-al-chile",
+      "es": "al chile",
+      "en": "honestly, frankly",
+      "example": {
+        "es": "Al chile, no me gustó.",
+        "en": "Honestly, I did not like it."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-51-ni-modo",
+      "es": "ni modo",
+      "en": "oh well, it cannot be helped",
+      "example": {
+        "es": "Ya cerraron. Ni modo.",
+        "en": "They already closed. Oh well."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-52-a-poco",
+      "es": "¿A poco?",
+      "en": "Really? No way!",
+      "example": {
+        "es": "¿A poco ya terminaste?",
+        "en": "Really, you already finished?"
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-53-ay-wey",
+      "es": "¡Ay, wey!",
+      "en": "Oh man!",
+      "example": {
+        "es": "¡Ay, wey! Se me cayó.",
+        "en": "Oh man! I dropped it."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-54-esta-padre",
+      "es": "está padre",
+      "en": "it is cool",
+      "example": {
+        "es": "Está padre tu playera.",
+        "en": "Your T-shirt is cool."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-55-la-playera",
+      "es": "la playera",
+      "en": "the T-shirt",
+      "example": {
+        "es": "Me compré una playera.",
+        "en": "I bought a T-shirt."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-56-la-chamarra",
+      "es": "la chamarra",
+      "en": "the jacket",
+      "example": {
+        "es": "Lleva chamarra, hace frío.",
+        "en": "Bring a jacket, it is cold."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-57-el-camion",
+      "es": "el camión",
+      "en": "the city bus",
+      "example": {
+        "es": "Tomo el camión a las siete.",
+        "en": "I take the bus at seven."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-58-la-pesera",
+      "es": "la pesera",
+      "en": "the minibus (Mexico City)",
+      "example": {
+        "es": "La pesera pasa cada diez minutos.",
+        "en": "The minibus comes every ten minutes."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-59-el-antro",
+      "es": "el antro",
+      "en": "the nightclub",
+      "example": {
+        "es": "Vamos al antro el viernes.",
+        "en": "Let us go to the club on Friday."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-60-el-reventon",
+      "es": "el reventón",
+      "en": "the party (big)",
+      "example": {
+        "es": "El reventón empieza a las diez.",
+        "en": "The party starts at ten."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-61-la-tiendita",
+      "es": "la tiendita",
+      "en": "the corner shop",
+      "example": {
+        "es": "Voy a la tiendita por refrescos.",
+        "en": "I am going to the corner shop for sodas."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-62-el-refresco",
+      "es": "el refresco",
+      "en": "the soda",
+      "example": {
+        "es": "Un refresco de naranja, por favor.",
+        "en": "An orange soda, please."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-63-el-popote",
+      "es": "el popote",
+      "en": "the drinking straw",
+      "example": {
+        "es": "Sin popote, por favor.",
+        "en": "No straw, please."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-64-el-elote",
+      "es": "el elote",
+      "en": "corn on the cob",
+      "example": {
+        "es": "Un elote con chile y limón.",
+        "en": "A corn on the cob with chili and lime."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-65-el-antojito",
+      "es": "el antojito",
+      "en": "snack, street food",
+      "example": {
+        "es": "Los antojitos mexicanos son deliciosos.",
+        "en": "Mexican street snacks are delicious."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-66-botanear",
+      "es": "botanear",
+      "en": "to snack",
+      "example": {
+        "es": "Vamos a botanear algo.",
+        "en": "Let us snack on something."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-67-la-botana",
+      "es": "la botana",
+      "en": "snacks (with drinks)",
+      "example": {
+        "es": "Trae botana para la fiesta.",
+        "en": "Bring snacks for the party."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-68-el-guero",
+      "es": "el güero",
+      "en": "blond or light-skinned person (friendly nickname)",
+      "example": {
+        "es": "Pásale, güero.",
+        "en": "Come in, blondie."
+      },
+      "note": "Street vendors use it for any foreigner; usually friendly.",
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-69-pasale",
+      "es": "pásale",
+      "en": "come in, go ahead",
+      "example": {
+        "es": "Pásale, estás en tu casa.",
+        "en": "Come in, make yourself at home."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-70-que-tal",
+      "es": "¿Qué tal?",
+      "en": "How is it going?",
+      "example": {
+        "es": "¿Qué tal tu día?",
+        "en": "How is your day going?"
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-71-como-andas",
+      "es": "¿Cómo andas?",
+      "en": "How are you doing?",
+      "example": {
+        "es": "Hola, ¿cómo andas?",
+        "en": "Hi, how are you doing?"
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-72-un-buen",
+      "es": "un buen",
+      "en": "a lot",
+      "example": {
+        "es": "Había un buen de gente.",
+        "en": "There were a lot of people."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-73-bien",
+      "es": "bien",
+      "en": "really (intensifier)",
+      "example": {
+        "es": "Está bien rico.",
+        "en": "It is really tasty."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-74-mero",
+      "es": "mero",
+      "en": "exact, the very",
+      "example": {
+        "es": "Ya mero llegamos.",
+        "en": "We are almost there."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-75-ya-mero",
+      "es": "ya mero",
+      "en": "almost",
+      "example": {
+        "es": "Ya mero termino.",
+        "en": "I am almost done."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-76-aguas",
+      "es": "¡Aguas!",
+      "en": "Careful!",
+      "example": {
+        "es": "¡Aguas, el piso está mojado!",
+        "en": "Careful, the floor is wet!"
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-77-echar-aguas",
+      "es": "echar aguas",
+      "en": "to keep watch",
+      "example": {
+        "es": "Échame aguas, ahorita vengo.",
+        "en": "Keep an eye out for me, I will be right back."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-78-provecho",
+      "es": "¡Provecho!",
+      "en": "Enjoy your meal!",
+      "example": {
+        "es": "¡Provecho!",
+        "en": "Enjoy your meal!"
+      },
+      "note": "Said to people eating, even strangers in a restaurant.",
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-79-con-permiso",
+      "es": "con permiso",
+      "en": "excuse me (to pass or leave)",
+      "example": {
+        "es": "Con permiso, voy a pasar.",
+        "en": "Excuse me, I am going to pass."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-80-me-regala",
+      "es": "¿Me regala…?",
+      "en": "Could I have...? (polite request)",
+      "example": {
+        "es": "¿Me regala un vaso de agua?",
+        "en": "Could I have a glass of water?"
+      },
+      "note": "Regalar here does not mean free.",
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-81-esta-de-pelos",
+      "es": "está de pelos",
+      "en": "it is great",
+      "example": {
+        "es": "Tu idea está de pelos.",
+        "en": "Your idea is great."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-82-nieve",
+      "es": "nieve",
+      "en": "ice cream / sorbet (Mexico)",
+      "example": {
+        "es": "Una nieve de limón.",
+        "en": "A lime sorbet."
+      },
+      "label": "Added",
+      "topic": [
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-83-buen-provecho-provec",
+      "es": "¡Buen provecho! / ¡Provecho!",
+      "en": "Enjoy your meal!",
+      "example": {
+        "es": "¡Provecho! Se ve riquísimo.",
+        "en": "Enjoy your meal! It looks delicious."
+      },
+      "note": "Standard polite Mexican greeting to anyone eating, even strangers at nearby tables.",
+      "label": "Added",
+      "topic": [
+        "food",
+        "social"
+      ]
+    },
+    {
+      "id": "mx-84-que-se-te-antoja",
+      "es": "¿Qué se te antoja?",
+      "en": "What are you craving / What do you feel like?",
+      "example": {
+        "es": "¿Qué se te antoja cenar hoy? ¿Tacos o quesadillas?",
+        "en": "What do you feel like for dinner today? Tacos or quesadillas?"
+      },
+      "note": "Everyday Mexican way to ask what someone wants to eat or do.",
+      "label": "Added",
+      "topic": [
+        "food",
+        "social"
+      ]
+    },
+    {
+      "id": "mx-85-no-te-apures",
+      "es": "No te apures",
+      "en": "Don't worry / No rush",
+      "example": {
+        "es": "No te apures, yo te espero aquí.",
+        "en": "Don't worry, I'll wait for you here."
+      },
+      "note": "Warm Mexican way to respond to an apology or tell someone not to stress.",
+      "label": "Added",
+      "topic": [
+        "social"
+      ]
+    },
+    {
+      "id": "mx-86-una-probadita",
+      "es": "Una probadita",
+      "en": "A little taste / sample",
+      "example": {
+        "es": "¿Me da una probadita de la nieve de mango?",
+        "en": "Can I get a little taste of the mango sorbet?"
+      },
+      "note": "Used at paleterías, bakeries and markets across Mexico.",
+      "label": "Added",
+      "topic": [
+        "food",
+        "shopping"
+      ]
+    },
+    {
+      "id": "mx-87-de-agua-de-leche",
+      "es": "De agua / de leche",
+      "en": "Water-based / milk-based (paletas & aguas)",
+      "example": {
+        "es": "Quiero una paleta de fresa de leche y una de limón de agua.",
+        "en": "I want a milk-based strawberry popsicle and a water-based lime one."
+      },
+      "note": "How you order popsicles and aguas frescas in Mexico.",
+      "label": "Added",
+      "topic": [
+        "food"
+      ]
+    },
+    {
+      "id": "mx-88-hacer-el-mandado",
+      "es": "Hacer el mandado",
+      "en": "To do the grocery shopping / run errands",
+      "example": {
+        "es": "Voy al mercado a hacer el mandado.",
+        "en": "I'm going to the market to do the grocery shopping."
+      },
+      "note": "Everyday Mexican phrase for buying groceries.",
+      "label": "Added",
+      "topic": [
+        "shopping",
+        "home"
+      ]
+    },
+    {
+      "id": "mx-89-a-la-vuelta-de-la-es",
+      "es": "A la vuelta de la esquina",
+      "en": "Right around the corner",
+      "example": {
+        "es": "La panadería está a la vuelta de la esquina.",
+        "en": "The bakery is right around the corner."
+      },
+      "note": "Very common when asking for directions in Mexico.",
+      "label": "Added",
+      "topic": [
+        "travel",
+        "places"
+      ]
+    },
+    {
+      "id": "mx-90-echar-la-platica",
+      "es": "Echar la plática",
+      "en": "To chat / hang out and talk",
+      "example": {
+        "es": "Nos quedamos en la mesa echando la plática.",
+        "en": "We stayed at the table chatting."
+      },
+      "note": "Casual Mexican expression for having a relaxed conversation.",
+      "label": "Added",
+      "topic": [
+        "social"
+      ]
+    },
+    {
+      "id": "mx-91-todo-bien-sin-bronca",
+      "es": "Todo bien / Sin bronca",
+      "en": "All good / No problem at all",
+      "example": {
+        "es": "Perdón por llegar tarde. — Sin bronca, todo bien.",
+        "en": "Sorry for arriving late. — No problem at all, all good."
+      },
+      "note": "Casual Mexican reply to an apology.",
+      "label": "Added",
+      "topic": [
+        "social",
+        "slang"
+      ]
+    },
+    {
+      "id": "mx-92-dar-la-vuelta",
+      "es": "Dar la vuelta",
+      "en": "To go for a stroll / take a walk or drive",
+      "example": {
+        "es": "¿Vamos a dar la vuelta al parque?",
+        "en": "Shall we go take a stroll in the park?"
+      },
+      "note": "Common Mexican phrase for hanging out or walking around.",
+      "label": "Added",
+      "topic": [
+        "motion",
+        "social"
+      ]
+    }
+  ],
+  "differences": [
+    {
+      "id": "mxd-01",
+      "topic": "car",
+      "mexico": "el carro",
+      "other": "el coche (Spain), el auto (Southern Cone)",
+      "en": "car",
+      "label": "Added"
+    },
+    {
+      "id": "mxd-02",
+      "topic": "computer",
+      "mexico": "la computadora",
+      "other": "el ordenador (Spain)",
+      "en": "computer",
+      "label": "Added"
+    },
+    {
+      "id": "mxd-03",
+      "topic": "cell phone",
+      "mexico": "el celular",
+      "other": "el móvil (Spain)",
+      "en": "cell phone",
+      "label": "Added"
+    },
+    {
+      "id": "mxd-04",
+      "topic": "apartment",
+      "mexico": "el departamento",
+      "other": "el piso (Spain), el apartamento",
+      "en": "apartment",
+      "label": "Added"
+    },
+    {
+      "id": "mxd-05",
+      "topic": "to drive",
+      "mexico": "manejar",
+      "other": "conducir (Spain)",
+      "en": "to drive",
+      "label": "Added"
+    },
+    {
+      "id": "mxd-06",
+      "topic": "bus",
+      "mexico": "el camión",
+      "other": "el autobús, el bus",
+      "en": "bus",
+      "label": "Added"
+    },
+    {
+      "id": "mxd-07",
+      "topic": "juice",
+      "mexico": "el jugo",
+      "other": "el zumo (Spain)",
+      "en": "juice",
+      "label": "Added"
+    },
+    {
+      "id": "mxd-08",
+      "topic": "ticket",
+      "mexico": "el boleto",
+      "other": "el billete (Spain)",
+      "en": "ticket",
+      "label": "Added"
+    },
+    {
+      "id": "mxd-09",
+      "topic": "jacket",
+      "mexico": "la chamarra",
+      "other": "la chaqueta, la campera (Argentina)",
+      "en": "jacket",
+      "label": "Added"
+    },
+    {
+      "id": "mxd-10",
+      "topic": "glasses",
+      "mexico": "los lentes",
+      "other": "las gafas (Spain), los anteojos",
+      "en": "glasses",
+      "label": "Added"
+    },
+    {
+      "id": "mxd-11",
+      "topic": "straw",
+      "mexico": "el popote",
+      "other": "la pajita (Spain), el sorbete, la pajilla",
+      "en": "drinking straw",
+      "label": "Added"
+    },
+    {
+      "id": "mxd-12",
+      "topic": "cake",
+      "mexico": "el pastel",
+      "other": "la tarta (Spain), la torta (South America)",
+      "en": "cake",
+      "label": "Added"
+    },
+    {
+      "id": "mxd-13",
+      "topic": "pen",
+      "mexico": "la pluma",
+      "other": "el bolígrafo (Spain), el lapicero",
+      "en": "pen",
+      "label": "Added"
+    },
+    {
+      "id": "mxd-14",
+      "topic": "potato",
+      "mexico": "la papa",
+      "other": "la patata (Spain)",
+      "en": "potato",
+      "label": "Added"
+    },
+    {
+      "id": "mxd-15",
+      "topic": "avocado",
+      "mexico": "el aguacate",
+      "other": "la palta (South America)",
+      "en": "avocado",
+      "label": "Added"
+    },
+    {
+      "id": "mxd-16",
+      "topic": "to take (a bus)",
+      "mexico": "tomar el camión",
+      "other": "coger el autobús (Spain)",
+      "en": "to take the bus",
+      "note": "In Mexico coger means to have sex; Mexicans say tomar.",
+      "label": "Added"
+    },
+    {
+      "id": "mxd-17",
+      "topic": "you all",
+      "mexico": "ustedes",
+      "other": "vosotros (Spain, informal)",
+      "en": "you all",
+      "note": "Mexico never uses vosotros.",
+      "label": "Added"
+    },
+    {
+      "id": "mxd-18",
+      "topic": "to be angry",
+      "mexico": "estar enojado",
+      "other": "estar enfadado (Spain)",
+      "en": "to be angry",
+      "label": "Added"
+    },
+    {
+      "id": "mxd-19",
+      "topic": "kid",
+      "mexico": "el niño, el chavo, el morro",
+      "other": "el chaval (Spain), el pibe (Argentina)",
+      "en": "kid",
+      "label": "Added"
+    },
+    {
+      "id": "mxd-20",
+      "topic": "money (slang)",
+      "mexico": "la lana",
+      "other": "la pasta (Spain), la plata (South America)",
+      "en": "money",
+      "label": "Added"
+    },
+    {
+      "id": "mxd-21",
+      "topic": "cool",
+      "mexico": "padre, chido",
+      "other": "guay (Spain), bacán (Peru, Chile)",
+      "en": "cool",
+      "label": "Added"
+    },
+    {
+      "id": "mxd-22",
+      "topic": "right now",
+      "mexico": "ahorita",
+      "other": "ahora mismo",
+      "en": "right now",
+      "note": "Ahorita is often vague in Mexico.",
+      "label": "Added"
+    },
+    {
+      "id": "mxd-23",
+      "topic": "Pardon?",
+      "mexico": "¿Mande?",
+      "other": "¿Cómo?, ¿Perdón?",
+      "en": "Pardon?",
+      "label": "Added"
+    },
+    {
+      "id": "mxd-24",
+      "topic": "Hello? (phone)",
+      "mexico": "¿Bueno?",
+      "other": "¿Diga? (Spain), ¿Aló? (South America)",
+      "en": "Hello? on the phone",
+      "label": "Added"
+    },
+    {
+      "id": "mxd-25",
+      "topic": "pronunciation of s, z, c",
+      "mexico": "all like s",
+      "other": "th sound for z and ce/ci in central Spain",
+      "en": "pronunciation",
+      "label": "Added"
+    },
+    {
+      "id": "mxd-26",
+      "topic": "past tense for today",
+      "mexico": "preterite: Hoy comí tacos.",
+      "other": "perfect in Spain: Hoy he comido tacos.",
+      "en": "tense choice",
+      "note": "Mexico prefers the preterite even for things that happened today.",
+      "label": "Added"
+    },
+    {
+      "id": "mxd-27",
+      "topic": "red tomato",
+      "mexico": "el jitomate",
+      "other": "el tomate (Spain, most of Latin America)",
+      "en": "red tomato",
+      "note": "In central Mexico, tomate usually means green tomatillo and jitomate is red tomato.",
+      "label": "Added"
+    },
+    {
+      "id": "mxd-28",
+      "topic": "popsicle",
+      "mexico": "la paleta",
+      "other": "el polo (Spain), el helado de palito (Argentina)",
+      "en": "popsicle / ice pop",
+      "note": "Sold at paleterías in agua or leche flavors.",
+      "label": "Added"
+    },
+    {
+      "id": "mxd-29",
+      "topic": "sidewalk",
+      "mexico": "la banqueta",
+      "other": "la acera (Spain), la vereda (Argentina)",
+      "en": "sidewalk",
+      "note": "Everyday Mexican street-navigation word.",
+      "label": "Added"
+    },
+    {
+      "id": "mxd-30",
+      "topic": "city block",
+      "mexico": "la cuadra",
+      "other": "la manzana (Spain)",
+      "en": "city block",
+      "note": "Camina dos cuadras derecho = walk two blocks straight.",
+      "label": "Added"
+    },
+    {
+      "id": "mxd-31",
+      "topic": "beef",
+      "mexico": "la carne de res",
+      "other": "la ternera (Spain), la carne vacuna (Argentina)",
+      "en": "beef",
+      "note": "Standard term in Mexican supermarkets and butcher shops.",
+      "label": "Added"
+    },
+    {
+      "id": "mxd-32",
+      "topic": "bread roll",
+      "mexico": "el bolillo",
+      "other": "el panecillo / la barra (Spain), la marraqueta (Chile)",
+      "en": "crusty bread roll",
+      "note": "The classic Mexican roll used for tortas and molletes.",
+      "label": "Added"
+    },
+    {
+      "id": "mxd-33",
+      "topic": "stove",
+      "mexico": "la estufa",
+      "other": "la cocina / los fogones (Spain)",
+      "en": "stove",
+      "note": "In Mexico, la cocina is the room and la estufa is the stove.",
+      "label": "Added"
+    },
+    {
+      "id": "mxd-34",
+      "topic": "to mop",
+      "mexico": "trapear",
+      "other": "fregar el suelo (Spain), pasar el trapo (Argentina)",
+      "en": "to mop the floor",
+      "note": "Everyday Mexican chore verb.",
+      "label": "Added"
+    },
+    {
+      "id": "mxd-35",
+      "topic": "chives / green onion",
+      "mexico": "el cebollín",
+      "other": "el cebollino (Spain), la cebolla de verdeo (Argentina)",
+      "en": "chives / scallion",
+      "note": "From the 50 Essential Groceries in Mexican Spanish lesson.",
+      "label": "Added"
+    }
+  ],
+  "culture": [
+    {
+      "id": "mxc-01",
+      "titleEn": "Politeness first",
+      "textEn": "Mexican Spanish is famously polite. Greet before asking anything: Buenos días, ¿me ayuda? is better than just a question. Add por favor, gracias and con permiso generously.",
+      "label": "Added"
+    },
+    {
+      "id": "mxc-02",
+      "titleEn": "Usted vs. tú",
+      "textEn": "Use usted with older people, officials, and in shops until invited to use tú. Young people use tú with each other right away.",
+      "label": "Added"
+    },
+    {
+      "id": "mxc-03",
+      "titleEn": "¿Mande? and ¡Provecho!",
+      "textEn": "Answer your name with ¿Mande? and wish people eating ¡Provecho!, even strangers in a restaurant.",
+      "label": "Added"
+    },
+    {
+      "id": "mxc-04",
+      "titleEn": "Diminutives",
+      "textEn": "Mexicans add -ito/-ita to soften: un momentito, un cafecito, ahorita. It sounds friendly, not childish.",
+      "label": "Added"
+    },
+    {
+      "id": "mxc-05",
+      "titleEn": "Ahorita time",
+      "textEn": "Ahorita can mean now, soon or never. Ask ¿ahorita ahorita? if you need it right now.",
+      "label": "Added"
+    },
+    {
+      "id": "mxc-06",
+      "titleEn": "Meals",
+      "textEn": "Breakfast can be big, the main meal (la comida) is around 2 to 4 PM, and dinner (la cena) is light and late.",
+      "label": "Added"
+    },
+    {
+      "id": "mxc-07",
+      "titleEn": "Día de Muertos",
+      "textEn": "On November 1 and 2 families build altars (ofrendas) with photos, marigolds and favorite foods to welcome the dead.",
+      "label": "Added"
+    },
+    {
+      "id": "mxc-08",
+      "titleEn": "Posadas and Christmas",
+      "textEn": "December 16 to 24 has posadas: processions, piñatas, ponche and tamales. Christmas Eve (Nochebuena) is the main celebration.",
+      "label": "Added"
+    },
+    {
+      "id": "mxc-09",
+      "titleEn": "Independence Day",
+      "textEn": "September 15 at night is el Grito, the cry of independence; September 16 is the holiday.",
+      "label": "Added"
+    },
+    {
+      "id": "mxc-10",
+      "titleEn": "Las mañanitas",
+      "textEn": "The birthday song. Expect it at midnight or early morning, sometimes with mariachi.",
+      "label": "Added"
+    },
+    {
+      "id": "mxc-11",
+      "titleEn": "Swearing",
+      "textEn": "Mexican slang is rich, and swear words like güey, no mames, pinche and chingón are part of everyday speech among friends.",
+      "label": "Added"
+    },
+    {
+      "id": "mxc-12",
+      "titleEn": "Tipping",
+      "textEn": "Leave about 10 to 15 percent in restaurants (la propina). Many people also tip gas station attendants and grocery baggers.",
+      "label": "Added"
+    }
+  ],
+  "media": [
+    {
+      "id": "mxm-01",
+      "level": "A0",
+      "type": "youtube-video",
+      "title": "Learn ALL the Basics in Spanish: Spanish Level 1",
+      "creator": "Butterfly Spanish",
+      "url": "https://www.youtube.com/watch?v=ylKWkYVNzuk",
+      "why": "A Mexican teacher explains first words and sounds slowly.",
+      "listeningId": "lis-butterfly-spanish-learn-all-the-basics-in-spanish-spanish",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-02",
+      "level": "A1",
+      "type": "youtube-channel",
+      "title": "Butterfly Spanish",
+      "creator": "Ana (Butterfly Spanish)",
+      "url": "https://www.youtube.com/@ButterflySpanish",
+      "why": "Clear lessons from a Mexican teacher; good pronunciation model.",
+      "listeningId": "lis-ana-butterfly-spanis-butterfly-spanish",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-03",
+      "level": "A1",
+      "type": "youtube-video",
+      "title": "12 sentences to introduce yourself in Spanish",
+      "creator": "Butterfly Spanish",
+      "url": "https://www.youtube.com/watch?v=5fJm-0XI1FQ",
+      "why": "Matches unit 0-2 and 1-2: name, origin, job.",
+      "listeningId": "lis-butterfly-spanish-12-sentences-to-introduce-yourself-in-sp",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-04",
+      "level": "A1",
+      "type": "youtube-video",
+      "title": "Things you see in Mexico City streets (Super Easy Spanish 8)",
+      "creator": "Easy Languages",
+      "url": "https://www.youtube.com/watch?v=bN6udn4saqk",
+      "why": "Very slow street vocabulary filmed in Mexico City, with subtitles.",
+      "listeningId": "lis-easy-languages-things-you-see-in-mexico-city-streets-su",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-05",
+      "level": "A1",
+      "type": "youtube-video",
+      "title": "50+ Simple Phrases for Your First Spanish Conversation (Super Easy Spanish 90)",
+      "creator": "Easy Spanish",
+      "url": "https://www.youtube.com/watch?v=BJr-6o-eYLc",
+      "why": "Real Mexican speakers say first-conversation phrases slowly.",
+      "listeningId": "lis-easy-spanish-50-simple-phrases-for-your-first-spanish",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-06",
+      "level": "A2",
+      "type": "youtube-channel",
+      "title": "Easy Spanish",
+      "creator": "Easy Spanish",
+      "url": "https://www.youtube.com/@EasySpanish",
+      "why": "Street interviews, mostly in Mexico, with Spanish and English subtitles.",
+      "listeningId": "lis-easy-spanish-easy-spanish",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-07",
+      "level": "A2",
+      "type": "youtube-video",
+      "title": "What Do Mexicans Have for Breakfast? (Easy Spanish 383)",
+      "creator": "Easy Spanish",
+      "url": "https://www.youtube.com/watch?v=LyjV6FSRcgQ",
+      "why": "Food vocabulary from real people in Mexico.",
+      "listeningId": "lis-easy-spanish-what-do-mexicans-have-for-breakfast-easy",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-08",
+      "level": "A2",
+      "type": "youtube-channel",
+      "title": "Spring Spanish",
+      "creator": "Spring Spanish",
+      "url": "https://www.youtube.com/@Springspanish",
+      "why": "Mexican hosts, conversation and grammar for beginners.",
+      "listeningId": "lis-spring-spanish-spring-spanish",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-09",
+      "level": "A2",
+      "type": "podcast",
+      "title": "Learn Spanish and Go",
+      "creator": "Spanish and Go",
+      "url": "https://podcasts.apple.com/us/podcast/learn-spanish-and-go/id1510277822",
+      "why": "A couple living in Mexico; slow conversations on culture and travel.",
+      "listeningId": "lis-spanish-and-go-learn-spanish-and-go",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-10",
+      "level": "A2",
+      "type": "podcast",
+      "title": "How to Spanish Podcast",
+      "creator": "How to Spanish",
+      "url": "https://podcasts.apple.com/us/podcast/how-to-spanish-podcast/id1458420685",
+      "why": "Two Mexican hosts speak slowly about everyday topics.",
+      "listeningId": "lis-how-to-spanish-how-to-spanish-podcast",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-11",
+      "level": "A2",
+      "type": "youtube-channel",
+      "title": "Why Not Spanish?",
+      "creator": "Why Not Spanish",
+      "url": "https://www.youtube.com/@WhyNotSpanish",
+      "why": "Mexican-American couple; Mexican slang and culture explained.",
+      "listeningId": "lis-why-not-spanish-why-not-spanish",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-12",
+      "level": "A2",
+      "type": "song",
+      "title": "¡Corre! (Video Oficial)",
+      "creator": "Jesse & Joy",
+      "url": "https://www.youtube.com/watch?v=P2hM9CLAMu4",
+      "why": "Tú commands; clear Mexican pop vocals.",
+      "listeningId": "lis-jesse-joy-corre-video-oficial",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-13",
+      "level": "A2",
+      "type": "song",
+      "title": "Eres (Video Oficial)",
+      "creator": "Café Tacvba",
+      "url": "https://www.youtube.com/watch?v=98Akpf1ph2o",
+      "why": "Repetitive lyrics built on eres (you are).",
+      "listeningId": "lis-cafe-tacvba-eres-video-oficial",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-14",
+      "level": "A2",
+      "type": "song",
+      "title": "Como La Flor",
+      "creator": "Selena y Los Dinos",
+      "url": "https://www.youtube.com/watch?v=JsUt2jsLM1k",
+      "why": "Clear vocals; Tejano classic; comparisons with como.",
+      "listeningId": "lis-selena-y-los-dinos-como-la-flor",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-15",
+      "level": "A2",
+      "type": "song",
+      "title": "Recuérdame (Arrullo), from Coco",
+      "creator": "Gael García Bernal, Lucy Hernández",
+      "url": "https://www.youtube.com/watch?v=rSWj__OmHis",
+      "why": "Slow lullaby with lyrics on screen; commands and the future.",
+      "listeningId": "lis-gael-garcia-bernal-l-recuerdame-arrullo-from-coco",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-16",
+      "level": "B1",
+      "type": "youtube-video",
+      "title": "What Mexicans Like and Dislike About Mexico City (Easy Spanish 145)",
+      "creator": "Easy Spanish",
+      "url": "https://www.youtube.com/watch?v=zyLoe3k_LaI",
+      "why": "Opinions at natural speed with subtitles.",
+      "listeningId": "lis-easy-spanish-what-mexicans-like-and-dislike-about-mex",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-17",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Mextalki: Learn Mexican Spanish",
+      "creator": "Mextalki",
+      "url": "https://www.youtube.com/@Mextalki",
+      "why": "Mexican expressions and slang explained by native speakers.",
+      "listeningId": "lis-mextalki-mextalki-learn-mexican-spanish",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-18",
+      "level": "B1",
+      "type": "podcast",
+      "title": "Cheleando con Mextalki",
+      "creator": "Diego M. & Efra P.",
+      "url": "https://podcasts.apple.com/us/podcast/cheleando-con-mextalki/id1537726215",
+      "why": "Casual Mexican conversation over a beer.",
+      "listeningId": "lis-diego-m-efra-p-cheleando-con-mextalki",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-19",
+      "level": "B1",
+      "type": "podcast",
+      "title": "Doorway to Mexico",
+      "creator": "Doorway to Mexico",
+      "url": "https://podcasts.apple.com/us/podcast/doorway-to-mexico-learn-spanish-with-intermediate/id1183404610",
+      "why": "Intermediate Mexican Spanish stories and culture.",
+      "listeningId": "lis-doorway-to-mexico-doorway-to-mexico",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-20",
+      "level": "B1",
+      "type": "song",
+      "title": "Hasta la Raíz",
+      "creator": "Natalia Lafourcade",
+      "url": "https://www.youtube.com/watch?v=IKmPci5VXz0",
+      "why": "Poetic but clear Mexican pop; preterite and present.",
+      "listeningId": "lis-natalia-lafourcade-hasta-la-raiz",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-21",
+      "level": "B1",
+      "type": "song",
+      "title": "Me Voy",
+      "creator": "Julieta Venegas",
+      "url": "https://www.youtube.com/watch?v=y8rBC6GCUjg",
+      "why": "Simple sentences about leaving; ir and reflexives.",
+      "listeningId": "lis-julieta-venegas-me-voy",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-22",
+      "level": "B1",
+      "type": "song",
+      "title": "Cómo Te Voy a Olvidar (Video Oficial)",
+      "creator": "Los Ángeles Azules",
+      "url": "https://www.youtube.com/watch?v=nxXvOEPsE0s",
+      "why": "Mexican cumbia; ir a + infinitive.",
+      "listeningId": "lis-los-angeles-azules-como-te-voy-a-olvidar-video-oficial",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-23",
+      "level": "B1",
+      "type": "song",
+      "title": "Rayando el Sol (Video Oficial)",
+      "creator": "Maná",
+      "url": "https://www.youtube.com/watch?v=8lbsQyMhMT8",
+      "why": "Classic Mexican rock ballad with clear diction.",
+      "listeningId": "lis-mana-rayando-el-sol-video-oficial",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-24",
+      "level": "B1",
+      "type": "song",
+      "title": "Volver, Volver (En Vivo)",
+      "creator": "Vicente Fernández",
+      "url": "https://www.youtube.com/watch?v=gZVKe_0n7tg",
+      "why": "Ranchera everyone in Mexico knows; sing along.",
+      "listeningId": "lis-vicente-fernandez-volver-volver-en-vivo",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-25",
+      "level": "B1",
+      "type": "show",
+      "title": "El Chavo del Ocho",
+      "creator": "Roberto Gómez Bolaños",
+      "url": "https://en.wikipedia.org/wiki/El_Chavo_del_Ocho",
+      "why": "Classic Mexican sitcom with simple, repetitive dialogue.",
+      "listeningId": "lis-roberto-gomez-bolano-el-chavo-del-ocho",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-26",
+      "level": "B1",
+      "type": "film",
+      "title": "Coco (2017)",
+      "creator": "Pixar",
+      "url": "https://en.wikipedia.org/wiki/Coco_(2017_film)",
+      "why": "Watch the Latin American Spanish dub; family vocabulary.",
+      "listeningId": "lis-pixar-coco-2017",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-27",
+      "level": "B1",
+      "type": "film",
+      "title": "No se aceptan devoluciones (Instructions Not Included)",
+      "creator": "Eugenio Derbez",
+      "url": "https://en.wikipedia.org/wiki/Instructions_Not_Included",
+      "why": "Mexican comedy with clear everyday dialogue.",
+      "listeningId": "lis-eugenio-derbez-no-se-aceptan-devoluciones-instructions",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-41",
+      "level": "B1",
+      "type": "show",
+      "title": "La Rosa de Guadalupe",
+      "creator": "Televisa",
+      "url": "https://en.wikipedia.org/wiki/La_Rosa_de_Guadalupe",
+      "why": "Melodramatic Mexican anthology series; slow, clear dialogue and a lot of slang explained by context.",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-42",
+      "level": "B1",
+      "type": "show",
+      "title": "Rebelde",
+      "creator": "Televisa",
+      "url": "https://en.wikipedia.org/wiki/Rebelde_(Mexican_TV_series)",
+      "why": "Mexican teen telenovela; school and family vocabulary.",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-45",
+      "level": "B1",
+      "type": "music",
+      "title": "Natalia Lafourcade",
+      "creator": "Natalia Lafourcade",
+      "url": "https://en.wikipedia.org/wiki/Natalia_Lafourcade",
+      "why": "Mexican singer whose albums revisit classic Latin American songs with clear diction.",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-28",
+      "level": "B2",
+      "type": "youtube-channel",
+      "title": "Luisito Comunica",
+      "creator": "Luisito Comunica",
+      "url": "https://www.youtube.com/luisitocomunica",
+      "why": "Hugely popular Mexican travel vlogger; fast, natural speech.",
+      "listeningId": "lis-luisito-comunica-luisito-comunica",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-29",
+      "level": "B2",
+      "type": "youtube-channel",
+      "title": "CuriosaMente",
+      "creator": "CuriosaMente",
+      "url": "https://www.youtube.com/@CuriosaMente",
+      "why": "Mexican science explainers with clear narration.",
+      "listeningId": "lis-curiosamente-curiosamente",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-30",
+      "level": "B2",
+      "type": "youtube-channel",
+      "title": "superholly",
+      "creator": "superholly",
+      "url": "https://www.youtube.com/@Superholly",
+      "why": "Mexican-American creator; Mexican slang and culture.",
+      "listeningId": "lis-superholly-superholly",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-31",
+      "level": "B2",
+      "type": "podcast",
+      "title": "No Hay Tos (Real Mexican Spanish)",
+      "creator": "Roberto Andrade & Héctor Libreros",
+      "url": "https://podcasts.apple.com/us/podcast/no-hay-tos-real-mexican-spanish/id1360162037",
+      "why": "Two Mexicans chatting at natural speed.",
+      "listeningId": "lis-roberto-andrade-hect-no-hay-tos-real-mexican-spanish",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-32",
+      "level": "B2",
+      "type": "song",
+      "title": "Amor Eterno (En el Palacio de Bellas Artes)",
+      "creator": "Juan Gabriel",
+      "url": "https://www.youtube.com/watch?v=RgKqxLAhRKE",
+      "why": "Iconic Mexican ballad; emotional vocabulary.",
+      "listeningId": "lis-juan-gabriel-amor-eterno-en-el-palacio-de-bellas-arte",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-33",
+      "level": "B2",
+      "type": "show",
+      "title": "Club de Cuervos",
+      "creator": "Gaz Alazraki",
+      "url": "https://en.wikipedia.org/wiki/Club_de_Cuervos",
+      "why": "Mexican comedy series about a soccer club; lots of slang.",
+      "listeningId": "lis-gaz-alazraki-club-de-cuervos",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-34",
+      "level": "B2",
+      "type": "show",
+      "title": "La casa de las flores",
+      "creator": "Manolo Caro",
+      "url": "https://en.wikipedia.org/wiki/La_casa_de_las_flores",
+      "why": "Mexican dark-comedy series; upper-class Mexico City speech.",
+      "listeningId": "lis-manolo-caro-la-casa-de-las-flores",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-35",
+      "level": "B2",
+      "type": "film",
+      "title": "Nosotros los Nobles",
+      "creator": "Gary Alazraki",
+      "url": "https://en.wikipedia.org/wiki/Nosotros_los_Nobles",
+      "why": "Mexican comedy; contrasts social registers.",
+      "listeningId": "lis-gary-alazraki-nosotros-los-nobles",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-43",
+      "level": "B2",
+      "type": "show",
+      "title": "Luis Miguel: The Series",
+      "creator": "Netflix / Gato Grande",
+      "url": "https://en.wikipedia.org/wiki/Luis_Miguel:_The_Series",
+      "why": "Biopic series of the Mexican singer; music and 1980s Mexico.",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-36",
+      "level": "C1",
+      "type": "podcast",
+      "title": "Leyendas Legendarias",
+      "creator": "Sonoro",
+      "url": "https://podcasts.apple.com/us/podcast/leyendas-legendarias/id1454073357",
+      "why": "Mexican true-crime comedy; fast and very colloquial (contains swearing).",
+      "listeningId": "lis-sonoro-leyendas-legendarias",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-37",
+      "level": "C1",
+      "type": "podcast",
+      "title": "Se Regalan Dudas",
+      "creator": "Dudas Media",
+      "url": "https://podcasts.apple.com/us/podcast/se-regalan-dudas/id1416903369",
+      "why": "Mexican hosts on life and relationships; natural speed.",
+      "listeningId": "lis-dudas-media-se-regalan-dudas",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-38",
+      "level": "C1",
+      "type": "song",
+      "title": "La Llorona",
+      "creator": "Chavela Vargas",
+      "url": "https://www.youtube.com/watch?v=5yxYh1DbaPA",
+      "why": "Traditional Mexican song; poetic, older language.",
+      "listeningId": "lis-chavela-vargas-la-llorona",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-39",
+      "level": "C1",
+      "type": "film",
+      "title": "Roma (2018)",
+      "creator": "Alfonso Cuarón",
+      "url": "https://en.wikipedia.org/wiki/Roma_(2018_film)",
+      "why": "Mexico City in the 1970s; natural dialogue with some Mixtec.",
+      "listeningId": "lis-alfonso-cuaron-roma-2018",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-40",
+      "level": "C1",
+      "type": "youtube-channel",
+      "title": "MILENIO",
+      "creator": "Milenio",
+      "url": "https://www.youtube.com/@Milenio",
+      "why": "Mexican TV news.",
+      "listeningId": "lis-milenio-milenio",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-44",
+      "level": "C1",
+      "type": "film",
+      "title": "Amores perros",
+      "creator": "Alejandro González Iñárritu",
+      "url": "https://en.wikipedia.org/wiki/Amores_perros",
+      "why": "Mexico City film with very fast street Spanish (strong language).",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-46",
+      "level": "A1",
+      "type": "youtube-video",
+      "title": "Mexican Spanish with Just 20 Language Patterns: Learn While You Sleep",
+      "creator": "Lingo Dreams",
+      "url": "https://www.youtube.com/watch?v=xOpu2zHsidY",
+      "why": "From Simon’s “Lingo Dreams Mexican Spanish While You Sleep” playlist. Mexican Spanish listening for beginners; can be played while resting or sleeping.",
+      "listeningId": "lis-lingo-dreams-mexican-spanish-with-just-20-language-patter",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-47",
+      "level": "A2",
+      "type": "youtube-video",
+      "title": "Master Mexican Spanish with 30 Patterns – Learn Even While You Sleep!",
+      "creator": "Lingo Dreams",
+      "url": "https://www.youtube.com/watch?v=Xjh2TZvmi4o",
+      "why": "7h53m Mexican Spanish pattern marathon teaching 30 practical sentence patterns (Estoy buscando, ¿Me das?, Se me olvidó, etc.).",
+      "listeningId": "lis-lingo-dreams-master-mexican-spanish-with-30-patterns-learn-even-while-you-sle",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-48",
+      "level": "A0",
+      "type": "youtube-video",
+      "title": "Spanish Vocabulary Made Easy | 50 Essential Groceries in Mexican Spanish",
+      "creator": "Lingo Dreams",
+      "url": "https://www.youtube.com/watch?v=dxN9q0voU94",
+      "why": "21m chaptered visual vocabulary guide to 50 essential groceries in Mexican Spanish with a summary quiz.",
+      "listeningId": "lis-lingo-dreams-spanish-vocabulary-made-easy-50-essential-groceries-in-mexican-s",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-49",
+      "level": "A0",
+      "type": "youtube-video",
+      "title": "Learn Mexican Spanish While You Sleep | How to Say 50 Everyday Groceries",
+      "creator": "Lingo Dreams",
+      "url": "https://www.youtube.com/watch?v=U1bflVUuxiA",
+      "why": "5h07m Mexican Spanish sleep lesson covering 50 everyday groceries across 5 quiz sets plus 100 household items.",
+      "listeningId": "lis-lingo-dreams-learn-mexican-spanish-while-you-sleep-how-to-say-50-everyday-gro",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-50",
+      "level": "A1",
+      "type": "youtube-video",
+      "title": "Mexican Spanish Conversations for Beginners: Learn as You Sleep | Vacation in Mexico",
+      "creator": "Lingo Dreams",
+      "url": "https://www.youtube.com/watch?v=HajB7xSLniw",
+      "why": "8h06m Mexican Spanish vacation dialogues (trips to Cancún, hotels, sightseeing and travel talk).",
+      "listeningId": "lis-lingo-dreams-mexican-spanish-conversations-for-beginners-learn-as-you-sleep-v",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-51",
+      "level": "A1",
+      "type": "youtube-video",
+      "title": "Slow & Easy Mexican Spanish for Beginners: Asking for Directions",
+      "creator": "Lingo Dreams",
+      "url": "https://www.youtube.com/watch?v=wpueZnEncFo",
+      "why": "From Simon’s “Lingo Dreams Mexican Spanish While You Sleep” playlist. Mexican Spanish listening for beginners; can be played while resting or sleeping.",
+      "listeningId": "lis-lingo-dreams-slow-easy-mexican-spanish-for-beginners-aski",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-52",
+      "level": "A0",
+      "type": "youtube-video",
+      "title": "Slow & Easy Mexican Spanish for Beginners: Meeting People",
+      "creator": "Lingo Dreams",
+      "url": "https://www.youtube.com/watch?v=RazA1zUb9Q4",
+      "why": "19m slow & easy Mexican Spanish lesson on introducing yourself and meeting new people.",
+      "listeningId": "lis-lingo-dreams-slow-easy-mexican-spanish-for-beginners-meeting-people",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-53",
+      "level": "A1",
+      "type": "youtube-video",
+      "title": "Mexican Spanish Conversations for Beginners: Family & Relationships – Learn as You Sleep",
+      "creator": "Lingo Dreams",
+      "url": "https://www.youtube.com/watch?v=_KpPXF86NDw",
+      "why": "7h32m beginner Mexican Spanish conversations about family, pets, parks and everyday relationships.",
+      "listeningId": "lis-lingo-dreams-mexican-spanish-conversations-for-beginners-family-relationships",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-54",
+      "level": "A1",
+      "type": "youtube-video",
+      "title": "Speak Spanish: How to order ice cream and popsicles – Helados, paletas y más...",
+      "creator": "Butterfly Spanish",
+      "url": "https://www.youtube.com/watch?v=o3d0OHTHTNc",
+      "why": "10m Butterfly Spanish practical guide to ordering helados, nieves and paletas in Mexico (flavors, scoops, samples).",
+      "listeningId": "lis-butterfly-spanish-speak-spanish-how-to-order-ice-cream-and-popsicles-helados-palet",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-55",
+      "level": "A1",
+      "type": "youtube-video",
+      "title": "Spanish class for the kitchen!",
+      "creator": "Butterfly Spanish",
+      "url": "https://www.youtube.com/watch?v=MOhek4UptB0",
+      "why": "32m Butterfly Spanish kitchen class covering cooking verbs, utensils, flavors and recipe vocabulary in Mexican Spanish.",
+      "listeningId": "lis-butterfly-spanish-spanish-class-for-the-kitchen",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-56",
+      "level": "A1",
+      "type": "youtube-video",
+      "title": "Speak Spanish at the table! Easy Spanish Conversation",
+      "creator": "Butterfly Spanish",
+      "url": "https://www.youtube.com/watch?v=o34NBRl3I_g",
+      "why": "15m Butterfly Spanish conversation lesson on speaking Spanish naturally at the dinner table.",
+      "listeningId": "lis-butterfly-spanish-speak-spanish-at-the-table-easy-spanish-conversation",
+      "label": "Added"
+    },
+    {
+      "id": "mxm-57",
+      "level": "A2",
+      "type": "youtube-video",
+      "title": "Have a fluent Spanish conversation: Respond to apologies",
+      "creator": "Butterfly Spanish",
+      "url": "https://www.youtube.com/watch?v=ETx2BJgTgWA",
+      "why": "15m Butterfly Spanish conversation lesson on natural ways to respond when someone apologizes.",
+      "listeningId": "lis-butterfly-spanish-have-a-fluent-spanish-conversation-respond-to-apologies",
+      "label": "Added"
+    }
+  ]
 }
