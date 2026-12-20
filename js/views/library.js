@@ -26,6 +26,9 @@ export function render() {
     h('a', { class: 'card link-card', href: '#/practice-hub' },
       h('div', { class: 'row-between' }, h('h2', {}, 'Practice Hub'), h('span', { class: 'chip static' }, '13 activities')),
       h('p', { class: 'muted small' }, 'Drills, cloze, grammar, verbs, listening passages, dictation, shadowing, dialogues, stories, roleplays, placement & can-do.')),
+    h('a', { class: 'card link-card', href: '#/practice-hub/techniques' },
+      h('div', { class: 'row-between' }, h('h2', {}, 'Techniques'), h('span', { class: 'chip static' }, '20 techniques')),
+      h('p', { class: 'muted small' }, 'How to learn: methods from your YouTube playlists with steps, in-app practice links and video sources.')),
     search, h('div', { class: 'chip-label' }, 'Type'), typeRow, h('div', { class: 'chip-label' }, 'Level'), lvlRow, count, list);
 
   function chips(row, items, key, countFn) {

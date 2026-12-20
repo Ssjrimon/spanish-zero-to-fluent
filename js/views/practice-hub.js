@@ -38,6 +38,13 @@ const GROUPS = [
     ],
   },
   {
+    title: 'Learning techniques',
+    kicker: 'METHOD',
+    items: [
+      { href: '#/practice-hub/techniques', title: 'Techniques', count: '20 techniques', desc: 'Methods from your YouTube language-learning playlists, with how-to-apply steps, in-app practice links and video sources.' },
+    ],
+  },
+  {
     title: 'Level check',
     kicker: 'SELF-ASSESSMENT',
     items: [
@@ -50,7 +57,7 @@ const GROUPS = [
 export function render() {
   const el = h('div', { class: 'view practice-hub' },
     h('h1', {}, 'Practice Hub'),
-    h('p', { class: 'muted' }, 'All 13 practice activities and references, open at any time with zero locks.')
+    h('p', { class: 'muted' }, 'All 13 practice activities, references and learning techniques, open at any time with zero locks.')
   );
 
   const canDoCount = Object.keys(S.get().canDo || {}).length;

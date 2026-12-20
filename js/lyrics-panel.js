@@ -326,6 +326,15 @@ export function renderSongLyrics(item, openUrl) {
       });
 
       drawer.append(exSection);
+    } else {
+      drawer.append(h('div', { class: 'lyr-block lyr-empty' },
+        h('div', { class: 'lyr-block-head' }, h('span', { class: 'kicker' }, 'Lyrics excerpt')),
+        h('p', { class: 'muted small lyr-empty-note' }, lyr.lyricsUrl
+          ? (vocab.length
+            ? 'No excerpt saved yet. Open Full lyrics on Genius below, or check the title vocab.'
+            : 'No excerpt saved yet. Open Full lyrics on Genius below.')
+          : (vocab.length ? 'No excerpt saved yet. Check the title vocab below.' : 'No excerpt saved yet.'))
+      ));
     }
 
     if (vocab.length) {

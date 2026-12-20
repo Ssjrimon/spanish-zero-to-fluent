@@ -20,6 +20,7 @@ const defaults = () => ({
   canDo: {}, // can-do itemId -> true
   roleplayDone: {}, // roleplayId -> { [criterionIdx]: true }
   placementLast: null, // { cefr, label, startStage, startUnit, note, correct, total, mode, at }
+  techniques: {}, // techniqueId -> 'tried' | 'routine'
 });
 
 function normalize(raw) {
@@ -98,6 +99,13 @@ export function toggleRoleplayCriterion(rpId, idx) {
     if (!s.roleplayDone[rpId]) s.roleplayDone[rpId] = {};
     if (s.roleplayDone[rpId][idx]) delete s.roleplayDone[rpId][idx];
     else s.roleplayDone[rpId][idx] = true;
+  });
+}
+export function setTechniqueStatus(id, status) {
+  update((s) => {
+    if (!s.techniques) s.techniques = {};
+    if (status === 'tried' || status === 'routine') s.techniques[id] = status;
+    else delete s.techniques[id];
   });
 }
 export function savePlacement(result) {

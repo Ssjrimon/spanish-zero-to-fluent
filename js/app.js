@@ -17,6 +17,7 @@ const PAGE_LABELS = [
   [/^\/(cards|review)/, 'PB'],
   [/^\/speak/, 'VOICE'],
   [/^\/accents/, 'SIGNALS'],
+  [/^\/practice-hub\/techniques/, 'TECHNIQUES'],
   [/^\/practice-hub/, 'PRACTICE'],
   [/^\/(course|unit|practice|check)/, 'COURSE'],
   [/^\/(settings|about)/, 'SETTINGS'],
@@ -27,9 +28,9 @@ function paintDeco(path) {
   const deco = document.getElementById('theme-deco');
   if (!deco) return;
   deco.classList.toggle('on-home', lab === null);
-  const f = { LEXICON: 'RECON MAP // LEXICON', PB: 'RECON MAP // PB-07', VOICE: 'SECTOR ESP-01 // VOICE', SIGNALS: 'SECTOR ESP-01 // SIGNALS', PRACTICE: 'SECTOR ESP-01 // PRACTICE', COURSE: 'SECTOR ESP-01 // COURSE', SETTINGS: 'SECTOR ESP-01 // SETTINGS', FILE: 'SECTOR ESP-01' };
-  const m = { LEXICON: 'INTEL INDEX // LEXICON', PB: 'PHRASEBOOK // PB-07', VOICE: 'OPS BOARD // VOICE', SIGNALS: 'OPS BOARD // SIGNALS', PRACTICE: 'OPS BOARD // PRACTICE', COURSE: 'OPS BOARD // COURSE', SETTINGS: 'OPS BOARD // SETTINGS', FILE: 'OPS BOARD // ESP-01' };
-  const d = { LEXICON: 'LEXICON LOG', PB: 'PB-07', VOICE: 'VOICE LOG', SIGNALS: 'SIGNALS', PRACTICE: 'PRACTICE LOG', COURSE: 'COURSE FILE', SETTINGS: 'STATION LOG', FILE: 'NUMBERS STATION' };
+  const f = { LEXICON: 'RECON MAP // LEXICON', PB: 'RECON MAP // PB-07', VOICE: 'SECTOR ESP-01 // VOICE', SIGNALS: 'SECTOR ESP-01 // SIGNALS', TECHNIQUES: 'SECTOR ESP-01 // TECHNIQUES', PRACTICE: 'SECTOR ESP-01 // PRACTICE', COURSE: 'SECTOR ESP-01 // COURSE', SETTINGS: 'SECTOR ESP-01 // SETTINGS', FILE: 'SECTOR ESP-01' };
+  const m = { LEXICON: 'INTEL INDEX // LEXICON', PB: 'PHRASEBOOK // PB-07', VOICE: 'OPS BOARD // VOICE', SIGNALS: 'OPS BOARD // SIGNALS', TECHNIQUES: 'OPS BOARD // TECHNIQUES', PRACTICE: 'OPS BOARD // PRACTICE', COURSE: 'OPS BOARD // COURSE', SETTINGS: 'OPS BOARD // SETTINGS', FILE: 'OPS BOARD // ESP-01' };
+  const d = { LEXICON: 'LEXICON LOG', PB: 'PB-07', VOICE: 'VOICE LOG', SIGNALS: 'SIGNALS', TECHNIQUES: 'TECHNIQUES LOG', PRACTICE: 'PRACTICE LOG', COURSE: 'COURSE FILE', SETTINGS: 'STATION LOG', FILE: 'NUMBERS STATION' };
   deco.querySelectorAll('.deco-f .dl-page').forEach((e) => { e.textContent = f[lab] || ''; });
   deco.querySelectorAll('.deco-mix .dl-page').forEach((e) => { e.textContent = m[lab] || ''; });
   deco.querySelectorAll('.deco-d .dl-page').forEach((e) => { e.textContent = d[lab] || ''; });
@@ -70,6 +71,7 @@ route('/practice-hub/roleplays', view('hub-roleplays'));
 route('/practice-hub/roleplays/:id', view('hub-roleplays'));
 route('/practice-hub/placement', view('hub-placement'));
 route('/practice-hub/can-do', view('hub-cando'));
+route('/practice-hub/techniques', view('hub-techniques'));
 route('/cards/:id', view('cards'));
 route('/check/:n', view('check'));
 route('/review', view('review'));
