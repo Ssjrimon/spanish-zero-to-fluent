@@ -2365,15 +2365,43 @@
       "label": "Added",
       "genre": "Disco / Latin Pop",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "gozame",
-            "en": "enjoy me (gózame = goza + me)"
+            "es": "Bésame, ámame, cariño",
+            "en": "Kiss me, love me, darling"
           },
           {
-            "es": "ya",
-            "en": "already / now"
+            "es": "Házmelo ya, házmelo ya, cariño",
+            "en": "Do it to me now, do it to me now, darling"
+          },
+          {
+            "es": "Quiero sentirte gozar",
+            "en": "I want to feel you enjoying it / getting off"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "bésame",
+            "en": "kiss me",
+            "note": "tú command besa + me"
+          },
+          {
+            "es": "házmelo",
+            "en": "do it to me",
+            "note": "haz (command of hacer) + me + lo"
+          },
+          {
+            "es": "cariño",
+            "en": "darling / sweetheart"
+          },
+          {
+            "es": "gozar",
+            "en": "to enjoy deeply / feel pleasure"
+          },
+          {
+            "es": "sentirte",
+            "en": "to feel you",
+            "note": "sentir + te"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Susana%20Estrada%20Gozame%20Ya%21"
@@ -2398,15 +2426,43 @@
       "label": "Added",
       "genre": "Latin Pop / Folk",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Quiero zambullirme entre la hierba",
+            "en": "I want to dive into the grass"
+          },
+          {
+            "es": "Quiero sonreírme con mis 32 dientes",
+            "en": "I want to smile with all 32 of my teeth"
+          },
+          {
+            "es": "Late mi corazón",
+            "en": "My heart beats"
+          }
+        ],
         "vocab": [
+          {
+            "es": "zambullirme",
+            "en": "to dive in / plunge",
+            "note": "reflexive zambullirse"
+          },
+          {
+            "es": "la hierba",
+            "en": "the grass / herb"
+          },
+          {
+            "es": "sonreírme",
+            "en": "to smile",
+            "note": "sonreír + me"
+          },
           {
             "es": "dientes",
             "en": "teeth"
           },
           {
-            "es": "mis",
-            "en": "my"
+            "es": "late",
+            "en": "beats",
+            "note": "3rd-person present of latir"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Elia%20y%20Elizabeth%20Mis%2032%20Dientes"
@@ -2464,19 +2520,41 @@
       "label": "Added",
       "genre": "Latin Pop",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Perdí la forma romántica de ver la vida",
+            "en": "I lost the romantic way of seeing life"
+          },
+          {
+            "es": "El amor de mis amores eres tú",
+            "en": "The love of my loves is you"
+          },
+          {
+            "es": "Ya no te quiero tener",
+            "en": "I don't want to have you anymore"
+          }
+        ],
         "vocab": [
           {
-            "es": "amor",
-            "en": "love"
+            "es": "perdí",
+            "en": "I lost",
+            "note": "preterite of perder"
           },
           {
-            "es": "de",
-            "en": "of / about"
+            "es": "la forma",
+            "en": "the way / form"
           },
           {
-            "es": "amores",
-            "en": "loves"
+            "es": "ver la vida",
+            "en": "to see life"
+          },
+          {
+            "es": "el amor de mis amores",
+            "en": "the love of my life (lit. love of my loves)"
+          },
+          {
+            "es": "ya no",
+            "en": "no longer / not anymore"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Acid%20Coco%20El%20Amor%20De%20Mis%20Amores"
@@ -2501,11 +2579,41 @@
       "label": "Added",
       "genre": "Latin Pop / Folk",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "¿A dónde voy? ¿De quién soy?",
+            "en": "Where am I going? Who do I belong to?"
+          },
+          {
+            "es": "Si sé que eres el sol que entra por mi ventana",
+            "en": "If I know you're the sun that comes in through my window"
+          },
+          {
+            "es": "Que siempre a toda hora te tengo en mente",
+            "en": "That I always have you on my mind at all hours"
+          }
+        ],
         "vocab": [
           {
-            "es": "buscandonos",
-            "en": "looking for each other"
+            "es": "¿a dónde voy?",
+            "en": "where am I going?"
+          },
+          {
+            "es": "ventana",
+            "en": "window"
+          },
+          {
+            "es": "tener en mente",
+            "en": "to have in mind / think about"
+          },
+          {
+            "es": "a toda hora",
+            "en": "at all hours / constantly"
+          },
+          {
+            "es": "buscándonos",
+            "en": "looking for each other",
+            "note": "buscando + nos"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Elia%20y%20Elizabeth%20Buscandonos"
@@ -2530,19 +2638,42 @@
       "label": "Added",
       "genre": "Latin Pop / Dance Remix",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Soy una nube que la lleva el viento",
+            "en": "I'm a cloud carried by the wind"
+          },
+          {
+            "es": "Y voy flotando sobre el mar",
+            "en": "And I go floating over the sea"
+          },
+          {
+            "es": "Yo reía, yo soñaba",
+            "en": "I was laughing, I was dreaming"
+          }
+        ],
         "vocab": [
           {
-            "es": "soy",
-            "en": "I am"
+            "es": "una nube",
+            "en": "a cloud"
           },
           {
-            "es": "nube",
-            "en": "cloud"
+            "es": "el viento",
+            "en": "the wind"
           },
           {
-            "es": "una",
-            "en": "a"
+            "es": "flotando",
+            "en": "floating",
+            "note": "gerund of flotar"
+          },
+          {
+            "es": "sobre el mar",
+            "en": "over the sea"
+          },
+          {
+            "es": "soñaba",
+            "en": "I used to dream / was dreaming",
+            "note": "imperfect of soñar"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Elia%20y%20Elizabeth%20Soy%20Una%20Nube%20%28Celestal%20Dancing%20Mix%29"
@@ -2567,19 +2698,41 @@
       "label": "Added",
       "genre": "Latin Pop",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "El corazón no escucha a tu cabeza",
+            "en": "The heart doesn't listen to your head"
+          },
+          {
+            "es": "Pero ¿a dónde vas? ¿Me estás escuchando?",
+            "en": "But where are you going? Are you listening to me?"
+          },
+          {
+            "es": "¿Qué es lo que queda después de tantos años?",
+            "en": "What's left after so many years?"
+          }
+        ],
         "vocab": [
           {
-            "es": "ni",
-            "en": "not even"
+            "es": "cabeza",
+            "en": "head"
           },
           {
-            "es": "sola",
-            "en": "single / alone"
+            "es": "escuchando",
+            "en": "listening",
+            "note": "gerund of escuchar"
           },
           {
-            "es": "palabra",
-            "en": "word"
+            "es": "¿qué es lo que queda?",
+            "en": "what is left?"
+          },
+          {
+            "es": "después de",
+            "en": "after"
+          },
+          {
+            "es": "tantos años",
+            "en": "so many years"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Chusi%20Ni%20Una%20Sola%20Palabra"
@@ -2604,19 +2757,43 @@
       "label": "Added",
       "genre": "Latin Pop / Electronic",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Se está haciendo tarde y no paro de pensar",
+            "en": "It's getting late and I can't stop thinking"
+          },
+          {
+            "es": "Ya me imaginaba qué es lo que iba a pasar",
+            "en": "I already imagined what was going to happen"
+          },
+          {
+            "es": "Y yo me alegro cuando escucho tu voz",
+            "en": "And I feel happy when I hear your voice"
+          }
+        ],
         "vocab": [
           {
-            "es": "cora",
-            "en": "heart (short for corazón)"
+            "es": "se está haciendo tarde",
+            "en": "it's getting late",
+            "note": "hacerse + time/state"
           },
           {
-            "es": "de",
-            "en": "of / about"
+            "es": "no paro de",
+            "en": "I can't stop (+ infinitive)"
           },
           {
-            "es": "hielo",
-            "en": "ice"
+            "es": "iba a pasar",
+            "en": "was going to happen"
+          },
+          {
+            "es": "me alegro",
+            "en": "I'm glad / happy",
+            "note": "alegrarse"
+          },
+          {
+            "es": "cora de hielo",
+            "en": "heart of ice",
+            "note": "cora = short for corazón"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=R%C3%98Z%20CORA%20DE%20HIELO"
@@ -2670,19 +2847,42 @@
       "label": "Added",
       "genre": "Reggaetón / Latin Urban",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Ay papi, a mí me gusta que me toque",
+            "en": "Oh daddy, I like him touching me"
+          },
+          {
+            "es": "Tú fumando mari, ella con el tusi",
+            "en": "You smoking weed, her on pink cocaine (tusi)"
+          },
+          {
+            "es": "Háblame del cuarto y yo te hablo suci",
+            "en": "Talk to me about the bedroom and I'll talk dirty to you"
+          }
+        ],
         "vocab": [
           {
-            "es": "que",
-            "en": "that / what"
+            "es": "que me toque",
+            "en": "that he touches me",
+            "note": "present subjunctive of tocar"
           },
           {
-            "es": "toque",
-            "en": "touch (subjunctive of tocar)"
+            "es": "mari",
+            "en": "weed / marijuana"
           },
           {
-            "es": "me",
-            "en": "me"
+            "es": "tusi",
+            "en": "pink cocaine / 2C-B party drug mix"
+          },
+          {
+            "es": "háblame",
+            "en": "talk to me",
+            "note": "habla + me"
+          },
+          {
+            "es": "suci",
+            "en": "dirty (short for sucio/sucia)"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=LABARBIE%20Que%20Me%20Toque"
@@ -2707,19 +2907,42 @@
       "label": "Added",
       "genre": "Latin Pop / Dance Remix",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Ponte bajo el sol y quema tus heridas",
+            "en": "Stand under the sun and burn your wounds"
+          },
+          {
+            "es": "Con la luz del sol, todo termina",
+            "en": "With the light of the sun, everything ends"
+          },
+          {
+            "es": "Debes ser fuerte y resistir",
+            "en": "You must be strong and hold on"
+          }
+        ],
         "vocab": [
           {
             "es": "ponte",
-            "en": "put yourself (tú command of ponerse)"
+            "en": "put yourself / stand",
+            "note": "tú command of ponerse"
           },
           {
-            "es": "bajo",
-            "en": "under"
+            "es": "bajo el sol",
+            "en": "under the sun"
           },
           {
-            "es": "sol",
-            "en": "sun"
+            "es": "quema",
+            "en": "burn",
+            "note": "tú command of quemar"
+          },
+          {
+            "es": "heridas",
+            "en": "wounds / scars"
+          },
+          {
+            "es": "debes ser fuerte",
+            "en": "you must be strong"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Elia%20y%20Elizabeth%20Ponte%20Bajo%20El%20Sol%20%28Kartell%20Remix%29"
@@ -2744,8 +2967,40 @@
       "label": "Added",
       "genre": "Latin Pop / Dance",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Sigo recordando cuando tomaba tu mano",
+            "en": "I keep remembering when I used to hold your hand"
+          },
+          {
+            "es": "La vida se me está yendo pensando",
+            "en": "My life is slipping away thinking"
+          },
+          {
+            "es": "No puedo olvidarte",
+            "en": "I can't forget you"
+          }
+        ],
         "vocab": [
+          {
+            "es": "sigo recordando",
+            "en": "I keep remembering",
+            "note": "seguir + gerund"
+          },
+          {
+            "es": "tomaba tu mano",
+            "en": "I held your hand",
+            "note": "imperfect of tomar"
+          },
+          {
+            "es": "se me está yendo",
+            "en": "is slipping away from me",
+            "note": "irse + me"
+          },
+          {
+            "es": "olvidarte",
+            "en": "to forget you"
+          },
           {
             "es": "contigo",
             "en": "with you"
@@ -2773,15 +3028,41 @@
       "label": "Added",
       "genre": "Indie Pop",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "gustas",
-            "en": "you please (me gustas = I like you)"
+            "es": "Tú a mí me gustas, te lo tenía que decir",
+            "en": "I like you, I had to tell you"
           },
           {
-            "es": "me",
-            "en": "me"
+            "es": "Dame un minuto y te robo un sí",
+            "en": "Give me a minute and I'll steal a yes from you"
+          },
+          {
+            "es": "No tengo prisa por llegar",
+            "en": "I'm in no rush to arrive"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "me gustas",
+            "en": "I like you (lit. you please me)"
+          },
+          {
+            "es": "te lo tenía que decir",
+            "en": "I had to tell you (it)"
+          },
+          {
+            "es": "dame",
+            "en": "give me",
+            "note": "da + me"
+          },
+          {
+            "es": "te robo",
+            "en": "I steal from you"
+          },
+          {
+            "es": "no tengo prisa",
+            "en": "I'm in no rush / hurry"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Young%20Tender%20Me%20Gustas"
@@ -2806,19 +3087,37 @@
       "label": "Added",
       "genre": "Latin Pop",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "La casa no es más que un lugar al que poder regresar",
+            "en": "Home is nothing more than a place to be able to return to"
+          },
+          {
+            "es": "Necesitas que un poco de calor te obligue a volver",
+            "en": "You need a little warmth to make you come back"
+          }
+        ],
         "vocab": [
           {
-            "es": "vuela",
-            "en": "fly (command or él/ella form of volar)"
+            "es": "no es más que",
+            "en": "is nothing more than"
           },
           {
-            "es": "más",
-            "en": "more"
+            "es": "regresar",
+            "en": "to return / go back"
           },
           {
-            "es": "alto",
-            "en": "high"
+            "es": "un poco de calor",
+            "en": "a little warmth / heat"
+          },
+          {
+            "es": "te obligue",
+            "en": "forces / makes you",
+            "note": "subjunctive of obligar"
+          },
+          {
+            "es": "vuela más alto",
+            "en": "fly higher"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Zemmoa%20Vuela%20M%C3%A1s%20Alto"
@@ -2876,15 +3175,42 @@
       "label": "Added",
       "genre": "Indie Pop",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "auroras",
-            "en": "auroras"
+            "es": "Es año nuevo en mi corazón",
+            "en": "It's New Year's in my heart"
           },
           {
-            "es": "boreales",
-            "en": "northern (aurora boreal = northern lights)"
+            "es": "No importa si no brilla para siempre",
+            "en": "It doesn't matter if it doesn't shine forever"
+          },
+          {
+            "es": "Te aseguro lo estoy disfrutando",
+            "en": "I assure you I'm enjoying it"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "no importa",
+            "en": "it doesn't matter"
+          },
+          {
+            "es": "brilla",
+            "en": "shines",
+            "note": "present of brillar"
+          },
+          {
+            "es": "para siempre",
+            "en": "forever"
+          },
+          {
+            "es": "te aseguro",
+            "en": "I assure you / promise you"
+          },
+          {
+            "es": "disfrutando",
+            "en": "enjoying",
+            "note": "gerund of disfrutar"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=EESCA%20Auroras%20Boreales"
@@ -2909,19 +3235,41 @@
       "label": "Added",
       "genre": "Spanish Indie / Pop",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Pagué la cuenta y fui al baño",
+            "en": "I paid the bill and went to the bathroom"
+          },
+          {
+            "es": "Miré al espejo, un ser extraño",
+            "en": "I looked in the mirror, a strange being"
+          },
+          {
+            "es": "Toda la vida queriendo escapar",
+            "en": "My whole life wanting to escape"
+          }
+        ],
         "vocab": [
           {
-            "es": "quieres",
-            "en": "you want"
+            "es": "pagué la cuenta",
+            "en": "I paid the bill",
+            "note": "preterite of pagar"
+          },
+          {
+            "es": "el espejo",
+            "en": "the mirror"
+          },
+          {
+            "es": "un ser extraño",
+            "en": "a strange being / stranger"
+          },
+          {
+            "es": "queriendo escapar",
+            "en": "wanting to escape"
           },
           {
             "es": "autodestruirte",
-            "en": "to destroy yourself"
-          },
-          {
-            "es": "conmigo",
-            "en": "with me"
+            "en": "to self-destruct"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Barry%20B%20Quieres%20Autodestruirte%20Conmigo%3F"
@@ -2946,15 +3294,40 @@
       "label": "Added",
       "genre": "Spanish Pop",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "dejándolo",
-            "en": "letting it"
+            "es": "Hay algo en las malas temporadas",
+            "en": "There's something about rough patches"
           },
           {
-            "es": "pasar",
-            "en": "to pass / to happen"
+            "es": "Estoy viendo cómo pasan las semanas",
+            "en": "I'm watching the weeks go by"
+          },
+          {
+            "es": "Lo mismo que mentir es hacer que no ha pasado",
+            "en": "Pretending it didn't happen is the same as lying"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "malas temporadas",
+            "en": "bad spells / rough patches"
+          },
+          {
+            "es": "pasan las semanas",
+            "en": "the weeks go by"
+          },
+          {
+            "es": "mentir",
+            "en": "to lie"
+          },
+          {
+            "es": "dejándolo pasar",
+            "en": "letting it slide / letting it pass"
+          },
+          {
+            "es": "ajenos",
+            "en": "foreign / detached / belonging to someone else"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Samura%C3%AF%20Dej%C3%A1ndolo%20Pasar"
@@ -2979,8 +3352,44 @@
       "label": "Added",
       "genre": "Reggaetón",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [],
+        "excerpt": [
+          {
+            "es": "Líbranos de todo mal",
+            "en": "Deliver us from all evil"
+          },
+          {
+            "es": "Y ampáranos, Señora",
+            "en": "And protect us, Lady"
+          },
+          {
+            "es": "Diosa de mi caos",
+            "en": "Goddess of my chaos"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "líbranos",
+            "en": "deliver us / free us",
+            "note": "libra + nos"
+          },
+          {
+            "es": "todo mal",
+            "en": "all evil / harm"
+          },
+          {
+            "es": "ampáranos",
+            "en": "shelter / protect us",
+            "note": "ampara + nos"
+          },
+          {
+            "es": "diosa",
+            "en": "goddess"
+          },
+          {
+            "es": "caos",
+            "en": "chaos"
+          }
+        ],
         "lyricsUrl": "https://genius.com/search?q=Rauw%20Alejandro%20GuabanSexxx"
       }
     },
@@ -3003,11 +3412,44 @@
       "label": "Added",
       "genre": "Reggaetón / Perreo",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Tú ere' la morra más chimba del party",
+            "en": "You're the hottest / coolest girl at the party"
+          },
+          {
+            "es": "Ese culo está cabrón, parece de Cali",
+            "en": "That ass is badass / insane, looks like it's from Cali"
+          },
+          {
+            "es": "Lúcete y suéltate, te quiero detonándome",
+            "en": "Show off and let loose, I want you blowing my mind / going crazy on me"
+          }
+        ],
         "vocab": [
           {
-            "es": "lúcete",
-            "en": "show off / shine (tú command of lucirse)"
+            "es": "la morra",
+            "en": "the girl / chick",
+            "note": "Mexican slang"
+          },
+          {
+            "es": "chimba",
+            "en": "awesome / hot / sick",
+            "note": "Colombian slang"
+          },
+          {
+            "es": "culo",
+            "en": "ass"
+          },
+          {
+            "es": "está cabrón",
+            "en": "is badass / crazy good",
+            "note": "Mexican slang"
+          },
+          {
+            "es": "lúcete y suéltate",
+            "en": "show off and let loose",
+            "note": "commands of lucirse and soltarse"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Cachirula%20L%C3%BAcete"
@@ -3032,11 +3474,41 @@
       "label": "Added",
       "genre": "Latin Pop / Reggaetón",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Tú y yo, los dos juntito' frente al mar",
+            "en": "You and me, both of us close together facing the sea"
+          },
+          {
+            "es": "Sé por dónde quieres ir a parar",
+            "en": "I know where you're trying to go with this"
+          },
+          {
+            "es": "Si es que nos entendemos sin hablar",
+            "en": "We understand each other without even talking"
+          }
+        ],
         "vocab": [
           {
-            "es": "tiroteo",
-            "en": "shootout"
+            "es": "juntitos",
+            "en": "close together",
+            "note": "diminutive of juntos"
+          },
+          {
+            "es": "frente al mar",
+            "en": "facing the sea / by the ocean"
+          },
+          {
+            "es": "ir a parar",
+            "en": "to end up / be getting at"
+          },
+          {
+            "es": "nos entendemos",
+            "en": "we understand each other"
+          },
+          {
+            "es": "sin hablar",
+            "en": "without speaking"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Marc%20Segu%C3%AD%20Tiroteo%20%28Remix%29"
@@ -3061,11 +3533,42 @@
       "label": "Added",
       "genre": "Reggaetón",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Espectacular, bebé, espectacular",
+            "en": "Spectacular, baby, spectacular"
+          },
+          {
+            "es": "Muéveme ese culo que yo le vo'a gastar",
+            "en": "Shake that ass for me, I'm gonna spend money on you"
+          },
+          {
+            "es": "El corazón mudo, de amor no vamo' a hablar",
+            "en": "Heart on mute, we're not gonna talk about love"
+          }
+        ],
         "vocab": [
           {
-            "es": "espectacular",
-            "en": "spectacular"
+            "es": "muéveme",
+            "en": "move for me",
+            "note": "mueve + me"
+          },
+          {
+            "es": "ese culo",
+            "en": "that ass"
+          },
+          {
+            "es": "vo'a gastar",
+            "en": "I'm gonna spend",
+            "note": "slang contraction of voy a"
+          },
+          {
+            "es": "mudo",
+            "en": "mute / silent"
+          },
+          {
+            "es": "en el tubo",
+            "en": "on the pole (stripper pole)"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Sky%20Rompiendo%20Espectacular"
@@ -3090,11 +3593,42 @@
       "label": "Added",
       "genre": "Indie Pop",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Sé que odias las despedidas",
+            "en": "I know you hate goodbyes"
+          },
+          {
+            "es": "Lo noto en cómo me miras",
+            "en": "I notice it in the way you look at me"
+          },
+          {
+            "es": "No hace falta que lo digas",
+            "en": "You don't need to say it"
+          }
+        ],
         "vocab": [
           {
+            "es": "odias",
+            "en": "you hate",
+            "note": "present of odiar"
+          },
+          {
             "es": "despedidas",
-            "en": "goodbyes"
+            "en": "goodbyes / farewells"
+          },
+          {
+            "es": "lo noto",
+            "en": "I notice it / can tell"
+          },
+          {
+            "es": "no hace falta",
+            "en": "there's no need / it's not necessary"
+          },
+          {
+            "es": "que lo digas",
+            "en": "for you to say it",
+            "note": "subjunctive of decir"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Young%20Tender%20despedidas"
@@ -3119,15 +3653,42 @@
       "label": "Added",
       "genre": "Indie Pop",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "más",
-            "en": "more"
+            "es": "¿Ya me has olvidado o piensas en mí?",
+            "en": "Have you already forgotten me or do you think of me?"
           },
           {
-            "es": "cerca",
-            "en": "near / close"
+            "es": "Tu perfil yo me la paso mirando",
+            "en": "I spend all my time looking at your profile"
+          },
+          {
+            "es": "Quiero volverte a ver",
+            "en": "I want to see you again"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "me has olvidado",
+            "en": "you have forgotten me"
+          },
+          {
+            "es": "me la paso mirando",
+            "en": "I spend my time looking",
+            "note": "pasársela + gerund"
+          },
+          {
+            "es": "perfil",
+            "en": "profile (social media)"
+          },
+          {
+            "es": "volverte a ver",
+            "en": "to see you again",
+            "note": "volver a + infinitive"
+          },
+          {
+            "es": "más cerca",
+            "en": "closer"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Young%20Tender%20m%C3%A1s%20cerca"
@@ -3152,15 +3713,41 @@
       "label": "Added",
       "genre": "Indie Pop",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "bailar",
-            "en": "to dance"
+            "es": "Llegué tarde a la disco pensando estaría aburrido",
+            "en": "I arrived late to the club thinking it'd be boring"
           },
           {
-            "es": "contigo",
-            "en": "with you"
+            "es": "Harto de tomar lo mismo",
+            "en": "Sick of drinking the same thing"
+          },
+          {
+            "es": "Entonces te vi llegar",
+            "en": "Then I saw you walk in"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "llegué tarde",
+            "en": "I arrived late",
+            "note": "preterite of llegar"
+          },
+          {
+            "es": "aburrido",
+            "en": "boring / bored"
+          },
+          {
+            "es": "harto de",
+            "en": "fed up with / sick of"
+          },
+          {
+            "es": "tomar",
+            "en": "to drink (or take)"
+          },
+          {
+            "es": "te vi llegar",
+            "en": "I saw you arrive"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Young%20Tender%20bailar%20contigo"
@@ -3185,11 +3772,41 @@
       "label": "Added",
       "genre": "Regional Mexicano",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Le puse la luna al teléfono para no estar recibiendo llamadas",
+            "en": "I put my phone on Do Not Disturb (moon mode) so I wouldn't get calls"
+          },
+          {
+            "es": "Si estás conmigo, mi tiempo es para ti, no quiero pensar en pendejadas",
+            "en": "If you're with me, my time is for you, I don't want to think about bullshit"
+          },
+          {
+            "es": "Que no buscas algo serio, yo tampoco, bebé",
+            "en": "That you're not looking for anything serious, me neither, baby"
+          }
+        ],
         "vocab": [
           {
+            "es": "la luna al teléfono",
+            "en": "Do Not Disturb mode (moon icon on phone)"
+          },
+          {
+            "es": "pendejadas",
+            "en": "bullshit / stupid stuff",
+            "note": "Mexican slang"
+          },
+          {
+            "es": "algo serio",
+            "en": "something serious (relationship)"
+          },
+          {
+            "es": "yo tampoco",
+            "en": "me neither"
+          },
+          {
             "es": "relojito",
-            "en": "little watch"
+            "en": "little watch (diminutive of reloj)"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Luis%20R%20Conriquez%20Relojito%20Cartier"
@@ -3214,8 +3831,46 @@
       "label": "Added",
       "genre": "Reggaetón",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [],
+        "excerpt": [
+          {
+            "es": "Sé que el amor no 'taba en el contrato",
+            "en": "I know love wasn't in the contract"
+          },
+          {
+            "es": "Juré que no me iba a coger de ningún culito",
+            "en": "I swore I wasn't going to get attached to any hookup / fling"
+          },
+          {
+            "es": "Mis amigas me dicen que eres medio perrito",
+            "en": "My friends tell me you're kind of a dog / player"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "'taba",
+            "en": "was",
+            "note": "spoken contraction of estaba"
+          },
+          {
+            "es": "culito",
+            "en": "hookup / fling / piece of ass",
+            "note": "Colombian slang"
+          },
+          {
+            "es": "perrito",
+            "en": "player / dog (womanizer)",
+            "note": "Colombian slang"
+          },
+          {
+            "es": "bandido",
+            "en": "player / bad boy"
+          },
+          {
+            "es": "fresco",
+            "en": "chill / don't worry",
+            "note": "Colombian slang"
+          }
+        ],
         "lyricsUrl": "https://genius.com/search?q=KAROL%20G%20CAIRO"
       }
     },
@@ -3238,11 +3893,40 @@
       "label": "Added",
       "genre": "Reggaetón / Latin Pop",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Ojalá me piense de vez en cuando",
+            "en": "Hopefully he thinks of me from time to time"
+          },
+          {
+            "es": "Y aunque yo hago como si na', baby, qué amargura",
+            "en": "And even though I act like it's nothing, baby, what bitterness"
+          },
+          {
+            "es": "Por fuera me río, pero por adentro estoy rota",
+            "en": "On the outside I laugh, but on the inside I'm broken"
+          }
+        ],
         "vocab": [
           {
+            "es": "ojalá",
+            "en": "hopefully / I hope (+ subjunctive)"
+          },
+          {
+            "es": "de vez en cuando",
+            "en": "from time to time / once in a while"
+          },
+          {
             "es": "amargura",
-            "en": "bitterness"
+            "en": "bitterness / heartache"
+          },
+          {
+            "es": "vacilando",
+            "en": "messing around / vibing / flirting"
+          },
+          {
+            "es": "por fuera / por adentro",
+            "en": "on the outside / on the inside"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=KAROL%20G%20AMARGURA"
@@ -3267,8 +3951,44 @@
       "label": "Added",
       "genre": "Reggaetón / Latin Pop",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [],
+        "excerpt": [
+          {
+            "es": "Baby, ¿qué más? Hace rato que no sé na' de ti",
+            "en": "Baby, what's up? It's been a while since I heard from you"
+          },
+          {
+            "es": "'Taba con alguien, pero ya estoy free",
+            "en": "I was with someone, but now I'm single / free"
+          },
+          {
+            "es": "Puesta pa' revivir viejos tiempos",
+            "en": "Down to relive old times"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "¿qué más?",
+            "en": "what's up? / what's new?",
+            "note": "Colombian greeting"
+          },
+          {
+            "es": "hace rato",
+            "en": "a while ago / for a while"
+          },
+          {
+            "es": "no sé na' de ti",
+            "en": "I haven't heard anything from you"
+          },
+          {
+            "es": "puesta pa'",
+            "en": "down for / ready for",
+            "note": "pa' = para"
+          },
+          {
+            "es": "viejos tiempos",
+            "en": "old times"
+          }
+        ],
         "lyricsUrl": "https://genius.com/search?q=KAROL%20G%20PROVENZA"
       }
     },
@@ -3291,11 +4011,41 @@
       "label": "Added",
       "genre": "Reggaetón",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "La que te dijo que un vacío se llena con otra persona te miente",
+            "en": "Whoever told you a void gets filled with another person is lying to you"
+          },
+          {
+            "es": "Es como tapar una herida con maquillaje: no se ve, pero se siente",
+            "en": "It's like covering a wound with makeup: you can't see it, but you feel it"
+          },
+          {
+            "es": "Bebé, ¿qué fue? ¿No, pues, que muy traga'ito?",
+            "en": "Baby, what happened? Weren't you supposed to be so head-over-heels?"
+          }
+        ],
         "vocab": [
           {
-            "es": "tqg",
-            "en": "TQG = “te quedaste grande” (you fell short / I outgrew you)"
+            "es": "un vacío",
+            "en": "a void / emptiness"
+          },
+          {
+            "es": "tapar una herida",
+            "en": "to cover a wound"
+          },
+          {
+            "es": "maquillaje",
+            "en": "makeup"
+          },
+          {
+            "es": "traga'ito",
+            "en": "head-over-heels / whipped",
+            "note": "Colombian slang tragado"
+          },
+          {
+            "es": "tirando",
+            "en": "throwing shade / taking shots"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=KAROL%20G%20TQG"
@@ -3320,11 +4070,38 @@
       "label": "Added",
       "genre": "Latin Pop / Bolero",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "¿Qué haces diciéndole a la gente que tuvimos relación cuando eso no pasó?",
+            "en": "What are you doing telling people we had a relationship when that never happened?"
+          },
+          {
+            "es": "Se nota que te dolió que no te di atención",
+            "en": "It shows that it hurt you that I didn't give you attention"
+          }
+        ],
         "vocab": [
           {
-            "es": "cuando",
-            "en": "when"
+            "es": "diciéndole",
+            "en": "telling (him/her/them)",
+            "note": "diciendo + le"
+          },
+          {
+            "es": "la gente",
+            "en": "people"
+          },
+          {
+            "es": "se nota",
+            "en": "it's obvious / it shows"
+          },
+          {
+            "es": "te dolió",
+            "en": "it hurt you",
+            "note": "preterite of doler"
+          },
+          {
+            "es": "hasta cuándo",
+            "en": "until when / how much longer"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Kali%20Uchis%20Hasta%20Cuando"
@@ -3349,19 +4126,42 @@
       "label": "Added",
       "genre": "Regional Mexicano / Latin Pop",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "You should've seen the way she looked, igual que un ángel",
+            "en": "You should've seen the way she looked, just like an angel"
+          },
+          {
+            "es": "Le rompieron el cora, pero nunca se la perdió",
+            "en": "They broke her heart, but she never lost her way"
+          },
+          {
+            "es": "Todos quieren plata, otros quieren fama",
+            "en": "Everyone wants money, others want fame"
+          }
+        ],
         "vocab": [
           {
-            "es": "igual",
-            "en": "same (me da igual = I don’t care)"
+            "es": "igual que",
+            "en": "just like / the same as"
           },
           {
-            "es": "que",
-            "en": "that / what"
+            "es": "inalcanzable",
+            "en": "unreachable / out of reach"
           },
           {
-            "es": "un",
-            "en": "a"
+            "es": "le rompieron el cora",
+            "en": "they broke her heart",
+            "note": "cora = corazón"
+          },
+          {
+            "es": "plata",
+            "en": "money / cash",
+            "note": "lit. silver; common across Latin America"
+          },
+          {
+            "es": "fama",
+            "en": "fame"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Kali%20Uchis%20Igual%20Que%20Un%20%C3%81ngel"
@@ -3386,11 +4186,41 @@
       "label": "Added",
       "genre": "Latin Pop",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Recuerdo poco a poco tu mirada ante mis ojos",
+            "en": "Little by little I remember your gaze before my eyes"
+          },
+          {
+            "es": "Repetir nuestro pasado",
+            "en": "Repeating our past"
+          },
+          {
+            "es": "Esa locura que nos es tan natural",
+            "en": "That madness that comes so naturally to us"
+          }
+        ],
         "vocab": [
           {
-            "es": "amor",
-            "en": "love"
+            "es": "poco a poco",
+            "en": "little by little / gradually"
+          },
+          {
+            "es": "tu mirada",
+            "en": "your gaze / look"
+          },
+          {
+            "es": "nuestro pasado",
+            "en": "our past"
+          },
+          {
+            "es": "locura",
+            "en": "madness / craziness"
+          },
+          {
+            "es": "fuimos amor",
+            "en": "we were love",
+            "note": "preterite of ser"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Esteman%20Fuimos%20Amor"
@@ -3415,8 +4245,39 @@
       "label": "Added",
       "genre": "Perreo / Latin Urban",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Ayer me acordé de ti, pero me olvido mañana",
+            "en": "Yesterday I remembered you, but I'll forget tomorrow"
+          },
+          {
+            "es": "Ignorando que me llama",
+            "en": "Ignoring that he's calling me"
+          },
+          {
+            "es": "A veces pienso que este corazón me va a matar",
+            "en": "Sometimes I think this heart is going to kill me"
+          }
+        ],
         "vocab": [
+          {
+            "es": "me acordé de ti",
+            "en": "I remembered you",
+            "note": "acordarse de"
+          },
+          {
+            "es": "me olvido",
+            "en": "I forget",
+            "note": "olvidarse"
+          },
+          {
+            "es": "a veces",
+            "en": "sometimes"
+          },
+          {
+            "es": "me va a matar",
+            "en": "is going to kill me"
+          },
           {
             "es": "fantasmas",
             "en": "ghosts"
@@ -3444,15 +4305,42 @@
       "label": "Added",
       "genre": "Latin Pop",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "corazón",
-            "en": "heart"
+            "es": "Voy sin tiempo, no me miento",
+            "en": "I'm moving without a clock, I don't lie to myself"
           },
           {
-            "es": "mi",
-            "en": "my"
+            "es": "Ya no te siento y eso está bien",
+            "en": "I don't feel you anymore and that's okay"
+          },
+          {
+            "es": "Miro a los ojos a lo que quiero",
+            "en": "I look what I want straight in the eyes"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "no me miento",
+            "en": "I don't lie to myself",
+            "note": "mentirse"
+          },
+          {
+            "es": "ya no te siento",
+            "en": "I don't feel you anymore"
+          },
+          {
+            "es": "eso está bien",
+            "en": "that's okay / that's fine"
+          },
+          {
+            "es": "miro a los ojos",
+            "en": "I look in the eyes"
+          },
+          {
+            "es": "me fui de casa",
+            "en": "I left home",
+            "note": "preterite of irse"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=SIMONA%20AMARILLO%20MI%20CORAZ%C3%93N"
@@ -3477,11 +4365,42 @@
       "label": "Added",
       "genre": "Reggaetón",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Salió de su casa con la mente encendida",
+            "en": "She left her house with her mind fired up"
+          },
+          {
+            "es": "Hoy discutió con el otro, me la dejó servida",
+            "en": "Today she argued with the other guy, left her served right up for me"
+          },
+          {
+            "es": "Por la noche bellaqueo",
+            "en": "At night, dirty grinding / freaky clubbing"
+          }
+        ],
         "vocab": [
           {
-            "es": "bellakeo",
-            "en": "perreo / raunchy reggaetón dancing"
+            "es": "mente encendida",
+            "en": "mind fired up / turned on"
+          },
+          {
+            "es": "discutió",
+            "en": "argued",
+            "note": "preterite of discutir"
+          },
+          {
+            "es": "me la dejó servida",
+            "en": "handed her to me on a silver platter"
+          },
+          {
+            "es": "de una",
+            "en": "right away / immediately"
+          },
+          {
+            "es": "bellaqueo",
+            "en": "dirty dancing / grinding / horniness",
+            "note": "reggaeton slang"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Peso%20Pluma%20BELLAKEO"
@@ -3506,15 +4425,42 @@
       "label": "Added",
       "genre": "Norteño",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Palomita blanca de piquito de oro",
+            "en": "Little white dove with a little golden beak"
+          },
+          {
+            "es": "Dile que la quiero, dile que la adoro",
+            "en": "Tell her I love her, tell her I adore her"
+          },
+          {
+            "es": "Dile que sus besos me han enamorado",
+            "en": "Tell her that her kisses have made me fall in love"
+          }
+        ],
         "vocab": [
           {
             "es": "palomita",
-            "en": "little dove"
+            "en": "little dove",
+            "note": "diminutive of paloma"
           },
           {
-            "es": "blanca",
-            "en": "white"
+            "es": "piquito de oro",
+            "en": "little golden beak"
+          },
+          {
+            "es": "dile",
+            "en": "tell her / him",
+            "note": "di (command of decir) + le"
+          },
+          {
+            "es": "la adoro",
+            "en": "I adore her"
+          },
+          {
+            "es": "me han enamorado",
+            "en": "have made me fall in love"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Michael%20Salgado%20Palomita%20Blanca"
@@ -3539,11 +4485,41 @@
       "label": "Added",
       "genre": "Latin Urban",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Le miento, juego con sus sentimientos",
+            "en": "I lie to him, I play with his feelings"
+          },
+          {
+            "es": "Le gusta que se lo haga lento",
+            "en": "He likes me to do it to him slow"
+          },
+          {
+            "es": "Suave, pero un poco violento",
+            "en": "Soft, yet a little rough"
+          }
+        ],
         "vocab": [
+          {
+            "es": "le miento",
+            "en": "I lie to him/her"
+          },
+          {
+            "es": "sentimientos",
+            "en": "feelings"
+          },
+          {
+            "es": "que se lo haga",
+            "en": "for me to do it to him",
+            "note": "subjunctive of hacer"
+          },
           {
             "es": "lento",
             "en": "slow"
+          },
+          {
+            "es": "suave",
+            "en": "soft / smooth"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=SIMONA%20LENTO"
@@ -3568,15 +4544,42 @@
       "label": "Added",
       "genre": "Spanish Trap / Urban",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "lugar",
-            "en": "place"
+            "es": "Estar contigo era mi lugar seguro",
+            "en": "Being with you was my safe place"
           },
           {
-            "es": "seguro",
-            "en": "safe / secure"
+            "es": "Y es que alejarme me llevó a sitios oscuros",
+            "en": "Pulling away led me to dark places"
+          },
+          {
+            "es": "Olvidarte se me hace largo",
+            "en": "Forgetting you feels long / drags on for me"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "lugar seguro",
+            "en": "safe place"
+          },
+          {
+            "es": "alejarme",
+            "en": "to pull away / distance myself",
+            "note": "alejarse"
+          },
+          {
+            "es": "sitios oscuros",
+            "en": "dark places"
+          },
+          {
+            "es": "se me hace largo",
+            "en": "feels long to me",
+            "note": "hacerse + adjective"
+          },
+          {
+            "es": "me desgasta",
+            "en": "wears me down / drains me"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Rojuu%20Lugar%20Seguro%203.0"
@@ -3601,11 +4604,42 @@
       "label": "Added",
       "genre": "Singer-Songwriter / Folk",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Cuídate, que yo no puedo hacerlo",
+            "en": "Take care of yourself, because I can't do it"
+          },
+          {
+            "es": "Quédate, aunque el reloj se acerque al cero",
+            "en": "Stay, even if the clock gets close to zero"
+          },
+          {
+            "es": "Cuídate, aunque sea contra el viento",
+            "en": "Take care of yourself, even against the wind"
+          }
+        ],
         "vocab": [
           {
             "es": "cuídate",
-            "en": "take care of yourself"
+            "en": "take care of yourself",
+            "note": "tú command of cuidarse"
+          },
+          {
+            "es": "quédate",
+            "en": "stay",
+            "note": "tú command of quedarse"
+          },
+          {
+            "es": "aunque",
+            "en": "even though / even if"
+          },
+          {
+            "es": "el reloj",
+            "en": "the clock / watch"
+          },
+          {
+            "es": "contra el viento",
+            "en": "against the wind"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Valeria%20Castro%20cu%C3%ADdate"
@@ -3630,15 +4664,41 @@
       "label": "Added",
       "genre": "Latin",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "mexicanos",
-            "en": "Mexicans"
+            "es": "Bandera de México, legado de nuestros héroes",
+            "en": "Flag of Mexico, legacy of our heroes"
           },
           {
-            "es": "los",
-            "en": "the"
+            "es": "Símbolo de la unidad de nuestros padres y de nuestros hermanos",
+            "en": "Symbol of the unity of our parents and our brothers and sisters"
+          },
+          {
+            "es": "Te prometemos ser siempre fieles",
+            "en": "We promise you to always be faithful"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "bandera",
+            "en": "flag"
+          },
+          {
+            "es": "legado",
+            "en": "legacy"
+          },
+          {
+            "es": "unidad",
+            "en": "unity"
+          },
+          {
+            "es": "prometemos",
+            "en": "we promise",
+            "note": "present of prometer"
+          },
+          {
+            "es": "fieles",
+            "en": "faithful / loyal"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Sieck%20Los%20Mexicanos"
@@ -3663,15 +4723,41 @@
       "label": "Added",
       "genre": "Latin",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "orgullosamente",
-            "en": "proudly"
+            "es": "Te voy a resumir mi México, así que aguarda un segundo",
+            "en": "I'm going to sum up my Mexico for you, so hold on a second"
           },
           {
-            "es": "mexicano",
-            "en": "Mexican"
+            "es": "Aquí somos las tierras del maíz",
+            "en": "Here we are the lands of corn"
+          },
+          {
+            "es": "Y estamos orgullosos de nacer en este país",
+            "en": "And we're proud to be born in this country"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "resumir",
+            "en": "to summarize / sum up"
+          },
+          {
+            "es": "aguarda",
+            "en": "wait / hold on",
+            "note": "command of aguardar"
+          },
+          {
+            "es": "el maíz",
+            "en": "corn / maize"
+          },
+          {
+            "es": "orgullosos",
+            "en": "proud"
+          },
+          {
+            "es": "nacer",
+            "en": "to be born"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Sieck%20Orgullosamente%20Mexicano%2C%20Vol.%201"
@@ -3696,11 +4782,42 @@
       "label": "Added",
       "genre": "Rock / Rap Rock",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Yo ya estoy hasta la madre de que me pongan sombrero",
+            "en": "I'm already sick and tired (lit. up to the mother) of them slapping a sombrero on me"
+          },
+          {
+            "es": "No me llames frijolero",
+            "en": "Don't call me beaner"
+          },
+          {
+            "es": "Y aunque exista algún respeto, no metamos las narices",
+            "en": "And even if there's some respect, let's not stick our noses in"
+          }
+        ],
         "vocab": [
           {
+            "es": "estar hasta la madre",
+            "en": "to be sick and fucking tired of",
+            "note": "Mexican slang"
+          },
+          {
             "es": "frijolero",
-            "en": "beaner (ethnic slur used defiantly in the song)"
+            "en": "beaner (slur reclaimed in the song)"
+          },
+          {
+            "es": "no me llames",
+            "en": "don't call me",
+            "note": "negative tú command of llamar"
+          },
+          {
+            "es": "meter las narices",
+            "en": "to stick one's nose in / meddle"
+          },
+          {
+            "es": "deuda",
+            "en": "debt"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Molotov%20Frijolero"
@@ -3725,15 +4842,41 @@
       "label": "Added",
       "genre": "Latin Pop",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "labios",
-            "en": "lips"
+            "es": "Regálame tu corazón y déjame entrar a ese lugar",
+            "en": "Give me your heart and let me into that place"
           },
           {
-            "es": "rotos",
-            "en": "broken"
+            "es": "Entrégame tus labios rotos",
+            "en": "Give me your broken lips"
+          },
+          {
+            "es": "Los quiero besar, los quiero curar, los voy a cuidar",
+            "en": "I want to kiss them, I want to heal them, I'm going to take care of them"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "regálame",
+            "en": "gift me / give me",
+            "note": "regala + me"
+          },
+          {
+            "es": "déjame entrar",
+            "en": "let me in"
+          },
+          {
+            "es": "labios rotos",
+            "en": "broken / chapped lips"
+          },
+          {
+            "es": "curar",
+            "en": "to heal / cure"
+          },
+          {
+            "es": "cuidar",
+            "en": "to take care of"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Morat%20Labios%20Rotos"
@@ -3795,11 +4938,41 @@
       "label": "Added",
       "genre": "Latin Pop / Folk",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Morena de grandes ojos, qué lindo brillo tienen tus hombros",
+            "en": "Brunette with big eyes, what a pretty glow your shoulders have"
+          },
+          {
+            "es": "Quisiera llevarte al mar y nunca regresar a la ciudad",
+            "en": "I'd love to take you to the sea and never go back to the city"
+          },
+          {
+            "es": "Echados al sol",
+            "en": "Stretched out in the sun"
+          }
+        ],
         "vocab": [
           {
-            "es": "palmar",
-            "en": "palm grove"
+            "es": "morena",
+            "en": "brown-skinned / brunette woman"
+          },
+          {
+            "es": "hombros",
+            "en": "shoulders"
+          },
+          {
+            "es": "quisiera",
+            "en": "I would like / I wish",
+            "note": "imperfect subjunctive of querer"
+          },
+          {
+            "es": "llevarte al mar",
+            "en": "to take you to the sea"
+          },
+          {
+            "es": "echados al sol",
+            "en": "lying / stretched out in the sun"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Caloncho%20Palmar"
@@ -3824,15 +4997,40 @@
       "label": "Added",
       "genre": "Mexican Rock",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "dulce",
-            "en": "sweet"
+            "es": "Hoy bien pude estar acompañado",
+            "en": "Today I easily could have had company"
           },
           {
-            "es": "soledad",
-            "en": "loneliness / solitude"
+            "es": "Romper el hielo donde estaba encerrado",
+            "en": "Break the ice where I was locked away"
+          },
+          {
+            "es": "A todos veo y nadie me ve",
+            "en": "I see everyone and nobody sees me"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "acompañado",
+            "en": "accompanied / with someone"
+          },
+          {
+            "es": "romper el hielo",
+            "en": "to break the ice"
+          },
+          {
+            "es": "encerrado",
+            "en": "locked up / shut in"
+          },
+          {
+            "es": "nadie me ve",
+            "en": "nobody sees me"
+          },
+          {
+            "es": "dulce soledad",
+            "en": "sweet solitude / loneliness"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Enjambre%20Dulce%20Soledad"
@@ -3857,19 +5055,42 @@
       "label": "Added",
       "genre": "Latin American Folk",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Yo daré mi vida entera por sacarte de las penumbras",
+            "en": "I'll give my whole life to pull you out of the shadows"
+          },
+          {
+            "es": "Dame un poco más de tiempo",
+            "en": "Give me a little more time"
+          },
+          {
+            "es": "Que mi último aliento yo lo daré",
+            "en": "For I will give my last breath"
+          }
+        ],
         "vocab": [
           {
-            "es": "brisa",
-            "en": "breeze"
+            "es": "daré",
+            "en": "I will give",
+            "note": "future of dar"
           },
           {
-            "es": "con",
-            "en": "with"
+            "es": "penumbras",
+            "en": "shadows / twilight / gloom"
           },
           {
-            "es": "la",
-            "en": "the"
+            "es": "se derrumba",
+            "en": "collapses / crumbles",
+            "note": "derrumbarse"
+          },
+          {
+            "es": "último aliento",
+            "en": "last breath"
+          },
+          {
+            "es": "con la brisa",
+            "en": "with the breeze"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Foudeqush%20Con%20La%20Brisa"
@@ -3894,19 +5115,41 @@
       "label": "Added",
       "genre": "Latin Pop",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "corazon",
-            "en": "heart"
+            "es": "Me desperté pensando en tu corazón azul de fieltro",
+            "en": "I woke up thinking about your blue felt heart"
           },
           {
-            "es": "de",
-            "en": "of / about"
+            "es": "Todo lo que eres por dentro",
+            "en": "Everything you are on the inside"
+          },
+          {
+            "es": "Me dijo que si quieres bailar",
+            "en": "She asked me if you want to dance"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "me desperté",
+            "en": "I woke up",
+            "note": "preterite of despertarse"
+          },
+          {
+            "es": "pensando en",
+            "en": "thinking about"
           },
           {
             "es": "fieltro",
             "en": "felt (fabric)"
+          },
+          {
+            "es": "por dentro",
+            "en": "on the inside"
+          },
+          {
+            "es": "arcoíris",
+            "en": "rainbow"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=RAVO%20Corazon%20de%20Fieltro"
@@ -4030,11 +5273,41 @@
       "label": "Added",
       "genre": "R&B / Latin Pop",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "¿Quién lo diría? Que se podría hacer el amor por telepatía",
+            "en": "Who would've thought? That we could make love by telepathy"
+          },
+          {
+            "es": "La luna está llena, mi cama vacía",
+            "en": "The moon is full, my bed is empty"
+          },
+          {
+            "es": "Si te tuviera de frente, la mente te la volaría",
+            "en": "If I had you in front of me, I'd blow your mind"
+          }
+        ],
         "vocab": [
           {
-            "es": "telepatía",
-            "en": "telepathy"
+            "es": "¿quién lo diría?",
+            "en": "who would say / who would've thought?",
+            "note": "conditional of decir"
+          },
+          {
+            "es": "hacer el amor",
+            "en": "to make love"
+          },
+          {
+            "es": "luna llena",
+            "en": "full moon"
+          },
+          {
+            "es": "vacía",
+            "en": "empty"
+          },
+          {
+            "es": "volar la mente",
+            "en": "to blow someone's mind"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Kali%20Uchis%20telepat%C3%ADa"
@@ -4059,19 +5332,42 @@
       "label": "Added",
       "genre": "Latin Indie",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Cuando veo esos ojos, ahí es donde quiero vivir",
+            "en": "When I see those eyes, that's where I want to live"
+          },
+          {
+            "es": "Quiero ver esa sonrisa en mi cama al amanecer",
+            "en": "I want to see that smile in my bed at dawn"
+          },
+          {
+            "es": "No importa si estás presente",
+            "en": "It doesn't matter as long as you're here"
+          }
+        ],
         "vocab": [
           {
-            "es": "amor",
-            "en": "love"
+            "es": "ahí es donde",
+            "en": "that's where"
           },
           {
-            "es": "de",
-            "en": "of / about"
+            "es": "sonrisa",
+            "en": "smile"
           },
           {
-            "es": "siempre",
-            "en": "always"
+            "es": "al amanecer",
+            "en": "at dawn / at sunrise"
+          },
+          {
+            "es": "ahorita",
+            "en": "right now",
+            "note": "Mexican everyday staple"
+          },
+          {
+            "es": "me enamoré",
+            "en": "I fell in love",
+            "note": "preterite of enamorarse"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Cuco%20Amor%20de%20Siempre"
@@ -4096,19 +5392,42 @@
       "label": "Added",
       "genre": "Latin Indie Pop",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Te juro que yo no quise hacerlo",
+            "en": "I swear to you I didn't mean to do it"
+          },
+          {
+            "es": "El tiempo se fue y no pude detenerlo",
+            "en": "Time slipped away and I couldn't stop it"
+          },
+          {
+            "es": "Cuento los días para volver a vernos",
+            "en": "I count the days until we see each other again"
+          }
+        ],
         "vocab": [
           {
-            "es": "honey",
-            "en": "honey (English term of endearment)"
+            "es": "te juro",
+            "en": "I swear to you"
           },
           {
-            "es": "no",
-            "en": "no / not"
+            "es": "no quise",
+            "en": "I didn't want to / didn't mean to",
+            "note": "preterite of querer"
           },
           {
-            "es": "estás",
-            "en": "you are"
+            "es": "detenerlo",
+            "en": "to stop it"
+          },
+          {
+            "es": "cuento los días",
+            "en": "I count the days"
+          },
+          {
+            "es": "me daba cuenta",
+            "en": "I realized / noticed",
+            "note": "darse cuenta"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=BRATTY%20Honey%2C%20No%20Est%C3%A1s"
@@ -4133,23 +5452,42 @@
       "label": "Added",
       "genre": "Post-Punk / Darkwave",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Que me han dicho que este año ya no hay verano",
+            "en": "They told me there's no summer anymore this year"
+          },
+          {
+            "es": "Vaya desilusión",
+            "en": "What a letdown / disappointment"
+          },
+          {
+            "es": "Tenía un helado preparado para invitarte",
+            "en": "I had an ice cream ready to treat you to"
+          }
+        ],
         "vocab": [
           {
-            "es": "ya",
-            "en": "already / now"
-          },
-          {
-            "es": "no",
-            "en": "no / not"
-          },
-          {
-            "es": "hay",
-            "en": "there is / there are"
+            "es": "me han dicho",
+            "en": "they've told me",
+            "note": "present perfect of decir"
           },
           {
             "es": "verano",
             "en": "summer"
+          },
+          {
+            "es": "vaya desilusión",
+            "en": "what a disappointment",
+            "note": "vaya + noun = what a..."
+          },
+          {
+            "es": "helado",
+            "en": "ice cream"
+          },
+          {
+            "es": "invitarte",
+            "en": "to treat you / invite you"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Depresi%C3%B3n%20Sonora%20Ya%20No%20Hay%20Verano"
@@ -4174,19 +5512,43 @@
       "label": "Added",
       "genre": "Spanish Trap / Urban",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Hace tiempo que ya no me miras",
+            "en": "It's been a while since you last looked at me"
+          },
+          {
+            "es": "Voy perdiendo mi energía",
+            "en": "I'm losing my energy"
+          },
+          {
+            "es": "Y mi cama ya no huele a ti",
+            "en": "And my bed doesn't smell like you anymore"
+          }
+        ],
         "vocab": [
           {
-            "es": "memorias",
-            "en": "memories"
+            "es": "hace tiempo que",
+            "en": "it's been a long time since"
           },
           {
-            "es": "de",
-            "en": "of / about"
+            "es": "voy perdiendo",
+            "en": "I'm gradually losing",
+            "note": "ir + gerund"
           },
           {
-            "es": "plástico",
-            "en": "plastic"
+            "es": "huele a ti",
+            "en": "smells like you",
+            "note": "oler a"
+          },
+          {
+            "es": "no me tiras",
+            "en": "you don't hit me up / text me",
+            "note": "slang tirar = message"
+          },
+          {
+            "es": "memorias de plástico",
+            "en": "plastic memories"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Rojuu%20Memorias%20de%20Pl%C3%A1stico"
@@ -4211,15 +5573,40 @@
       "label": "Added",
       "genre": "Reggaetón / Latin Pop",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "luz",
-            "en": "light"
+            "es": "Yo sé cómo esto va a acabar, baby",
+            "en": "I know how this is going to end, baby"
           },
           {
-            "es": "la",
-            "en": "the"
+            "es": "Dime cuánto te va a tomar, así yo me voy preparando",
+            "en": "Tell me how long it's going to take you, so I can start getting ready"
+          },
+          {
+            "es": "Y tú, pensando en mí de repente",
+            "en": "And you, suddenly thinking of me"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "va a acabar",
+            "en": "is going to end"
+          },
+          {
+            "es": "cuánto te va a tomar",
+            "en": "how long it's going to take you"
+          },
+          {
+            "es": "me voy preparando",
+            "en": "I'm getting myself ready"
+          },
+          {
+            "es": "de repente",
+            "en": "suddenly / all of a sudden"
+          },
+          {
+            "es": "la luz",
+            "en": "the light"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Kali%20Uchis%20la%20luz%28F%C3%ADn%29"
@@ -4277,11 +5664,41 @@
       "label": "Added",
       "genre": "Latin Indie Pop (Acoustic)",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Piensas que ya te he olvidado, pero no sabes que en ti he pensado sin parar",
+            "en": "You think I've already forgotten you, but you don't know I've thought about you nonstop"
+          },
+          {
+            "es": "Quédate conmigo y lléname de promesas que no pueden ser",
+            "en": "Stay with me and fill me with promises that can't come true"
+          },
+          {
+            "es": "Dame una señal para hacerme revivir",
+            "en": "Give me a sign to bring me back to life"
+          }
+        ],
         "vocab": [
           {
-            "es": "quédate",
-            "en": "stay (tú command of quedarse)"
+            "es": "sin parar",
+            "en": "nonstop / without stopping"
+          },
+          {
+            "es": "quédate conmigo",
+            "en": "stay with me"
+          },
+          {
+            "es": "lléname",
+            "en": "fill me",
+            "note": "llena + me"
+          },
+          {
+            "es": "promesas",
+            "en": "promises"
+          },
+          {
+            "es": "una señal",
+            "en": "a sign / signal"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=BRATTY%20Qu%C3%A9date%20%28Ac%C3%BAstico%20/%20Bonus%20Track%29"
@@ -4306,15 +5723,41 @@
       "label": "Added",
       "genre": "Latin Rock",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "tristes",
-            "en": "sad"
+            "es": "Siento el dolor que tú causas en mí",
+            "en": "I feel the pain that you cause in me"
           },
           {
-            "es": "ojos",
-            "en": "eyes"
+            "es": "Solo escucha y déjate sentir",
+            "en": "Just listen and let yourself feel"
+          },
+          {
+            "es": "Sabes que nunca me vas a olvidar",
+            "en": "You know you're never going to forget me"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "el dolor",
+            "en": "the pain"
+          },
+          {
+            "es": "déjate sentir",
+            "en": "let yourself feel",
+            "note": "deja + te"
+          },
+          {
+            "es": "está por acabar",
+            "en": "is about to end"
+          },
+          {
+            "es": "ola",
+            "en": "wave"
+          },
+          {
+            "es": "tristes ojos",
+            "en": "sad eyes"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Ramona%20Tristes%20Ojos"
@@ -4339,11 +5782,44 @@
       "label": "Added",
       "genre": "Mexican Rock",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Cuando ya no me quieras, cuando tenga que irme",
+            "en": "When you don't love me anymore, when I have to leave"
+          },
+          {
+            "es": "No me tengas piedad",
+            "en": "Have no mercy on me"
+          },
+          {
+            "es": "No me finjas amar",
+            "en": "Don't pretend to love me"
+          }
+        ],
         "vocab": [
           {
+            "es": "cuando ya no me quieras",
+            "en": "when you no longer love me",
+            "note": "subjunctive after future cuando"
+          },
+          {
+            "es": "piedad",
+            "en": "mercy / pity"
+          },
+          {
+            "es": "lastimando",
+            "en": "hurting",
+            "note": "gerund of lastimar"
+          },
+          {
+            "es": "no me finjas",
+            "en": "don't pretend to me",
+            "note": "negative command of fingir"
+          },
+          {
             "es": "miénteme",
-            "en": "lie to me"
+            "en": "lie to me",
+            "note": "miente + me"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Camilo%20S%C3%A9ptimo%20Mi%C3%A9nteme"
@@ -4368,11 +5844,41 @@
       "label": "Added",
       "genre": "Cumbia",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Puso un baile cuando ella vivía en la sierra",
+            "en": "She threw a dance when she lived in the mountains"
+          },
+          {
+            "es": "Vengo a contarles la historia de las parejas",
+            "en": "I've come to tell you all the story of the couples"
+          },
+          {
+            "es": "Toditas tenían apodo, miren qué casualidad",
+            "en": "Every single one of them had a nickname, look what a coincidence"
+          }
+        ],
         "vocab": [
           {
-            "es": "josefina",
-            "en": "Josefina (name)"
+            "es": "la sierra",
+            "en": "the mountains / mountain range"
+          },
+          {
+            "es": "contarles",
+            "en": "to tell you all",
+            "note": "contar + les"
+          },
+          {
+            "es": "parejas",
+            "en": "couples / dance partners"
+          },
+          {
+            "es": "apodo",
+            "en": "nickname"
+          },
+          {
+            "es": "qué casualidad",
+            "en": "what a coincidence"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Aniceto%20Molina%20y%20Su%20Conjunto%20Josefina"
@@ -4397,15 +5903,42 @@
       "label": "Added",
       "genre": "Reggaetón",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Atención, chismosos",
+            "en": "Attention, gossips / nosy people"
+          },
+          {
+            "es": "He sido el incomprendido",
+            "en": "I've been the misunderstood one"
+          },
+          {
+            "es": "A mí nadie me ha querido tal como soy",
+            "en": "Nobody has ever loved me just the way I am"
+          }
+        ],
         "vocab": [
+          {
+            "es": "chismosos",
+            "en": "gossips / nosy people"
+          },
+          {
+            "es": "en romo",
+            "en": "drinking rum / getting drunk",
+            "note": "Caribbean slang"
+          },
+          {
+            "es": "dar banda",
+            "en": "to leave alone / ignore / brush off",
+            "note": "Dominican/PR slang"
+          },
           {
             "es": "incomprendido",
             "en": "misunderstood"
           },
           {
-            "es": "el",
-            "en": "the"
+            "es": "tal como soy",
+            "en": "just the way I am"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Farruko%20El%20Incomprendido"
@@ -4430,19 +5963,41 @@
       "label": "Added",
       "genre": "Reggaetón / Latin Pop",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "El viento soba tu cabello, me matan esos ojos bellos",
+            "en": "The wind strokes your hair, those gorgeous eyes kill me"
+          },
+          {
+            "es": "Me gusta tu olor, de tu piel el color, y cómo me haces sentir",
+            "en": "I like your scent, the color of your skin, and how you make me feel"
+          },
+          {
+            "es": "Me gusta tu boquita, ese labial rosita",
+            "en": "I like your little mouth, that pink lipstick"
+          }
+        ],
         "vocab": [
           {
-            "es": "todo",
-            "en": "everything / all"
+            "es": "soba",
+            "en": "strokes / rubs",
+            "note": "present of sobar"
           },
           {
-            "es": "de",
-            "en": "of / about"
+            "es": "cabello",
+            "en": "hair"
           },
           {
-            "es": "ti",
-            "en": "you"
+            "es": "tu olor",
+            "en": "your scent / smell"
+          },
+          {
+            "es": "piel",
+            "en": "skin"
+          },
+          {
+            "es": "labial rosita",
+            "en": "pink lipstick"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Rauw%20Alejandro%20Todo%20De%20Ti"
@@ -4500,8 +6055,45 @@
       "label": "Added",
       "genre": "Reggaetón / Dance Remix",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [],
+        "excerpt": [
+          {
+            "es": "No me importa lo que de mí se diga",
+            "en": "I don't care what people say about me"
+          },
+          {
+            "es": "Viva usted su vida, que yo vivo la mía",
+            "en": "You live your life, and I'll live mine"
+          },
+          {
+            "es": "Pepa y agua pa' la seca, to' el mundo en pastillas en la discoteca",
+            "en": "Pills and water for cottonmouth, everybody popping pills in the club"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "pepa / pastillas",
+            "en": "pills (party pills / ecstasy)",
+            "note": "Caribbean club slang"
+          },
+          {
+            "es": "la seca",
+            "en": "cottonmouth / dry mouth",
+            "note": "slang"
+          },
+          {
+            "es": "pa'trás no vira",
+            "en": "doesn't turn back",
+            "note": "virar = turn around"
+          },
+          {
+            "es": "disfruta el momento",
+            "en": "enjoy the moment"
+          },
+          {
+            "es": "discoteca",
+            "en": "nightclub"
+          }
+        ],
         "lyricsUrl": "https://genius.com/search?q=Farruko%20Pepas%20%28David%20Guetta%20Remix%29"
       }
     },
@@ -4524,11 +6116,42 @@
       "label": "Added",
       "genre": "Latin Pop / Folk",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Soy feliz con lo que tengo",
+            "en": "I'm happy with what I have"
+          },
+          {
+            "es": "La dicha está en el universo y amanecí pa' disfrutar",
+            "en": "Bliss is in the universe and I woke up ready to enjoy it"
+          },
+          {
+            "es": "Me gusta que me pegue el viento",
+            "en": "I like feeling the wind hit me"
+          }
+        ],
         "vocab": [
           {
-            "es": "optimista",
-            "en": "optimistic"
+            "es": "la dicha",
+            "en": "bliss / joy / good fortune"
+          },
+          {
+            "es": "amanecí",
+            "en": "I woke up at dawn",
+            "note": "preterite of amanecer"
+          },
+          {
+            "es": "me pone bien",
+            "en": "puts me in a good mood"
+          },
+          {
+            "es": "que me pegue el viento",
+            "en": "having the wind hit me",
+            "note": "subjunctive of pegar"
+          },
+          {
+            "es": "respirar",
+            "en": "to breathe"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Caloncho%20Optimista"
@@ -4553,15 +6176,41 @@
       "label": "Added",
       "genre": "Latin Pop / Folk",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Mírame, mírame, quiéreme, quiéreme, bésame, morenita",
+            "en": "Look at me, love me, kiss me, little brunette"
+          },
+          {
+            "es": "Que me estoy muriendo por esa boquita",
+            "en": "Because I'm dying for those sweet lips"
+          },
+          {
+            "es": "Tan jugosa y fresca, tan coloradita",
+            "en": "So juicy and fresh, so rosy-red"
+          }
+        ],
         "vocab": [
           {
-            "es": "bésame",
-            "en": "kiss me"
+            "es": "mírame / quiéreme",
+            "en": "look at me / love me",
+            "note": "tú commands + me"
           },
           {
             "es": "morenita",
-            "en": "brunette / dark-skinned girl (affectionate)"
+            "en": "sweet brunette / brown-skinned girl"
+          },
+          {
+            "es": "me estoy muriendo por",
+            "en": "I'm dying for"
+          },
+          {
+            "es": "jugosa y fresca",
+            "en": "juicy and fresh"
+          },
+          {
+            "es": "madurita",
+            "en": "ripe (diminutive of madura)"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Caloncho%20B%C3%A9same%20Morenita"
@@ -4586,11 +6235,41 @@
       "label": "Added",
       "genre": "Latin Pop / Folk",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Te haré cunita con mis manos, una hamaca de mi carne",
+            "en": "I'll make a little cradle for you with my hands, a hammock of my flesh"
+          },
+          {
+            "es": "Cuando el suelo está que arde",
+            "en": "When the ground is burning hot"
+          },
+          {
+            "es": "Te haré piecito pa' que saltes cuando te olvides las llaves",
+            "en": "I'll give you a boost with my hands so you can jump over when you forget your keys"
+          }
+        ],
         "vocab": [
           {
-            "es": "brillo",
-            "en": "shine / brightness"
+            "es": "cunita",
+            "en": "little cradle",
+            "note": "diminutive of cuna"
+          },
+          {
+            "es": "está que arde",
+            "en": "is burning hot / on fire"
+          },
+          {
+            "es": "hacer piecito",
+            "en": "to give someone a leg-up / boost"
+          },
+          {
+            "es": "las llaves",
+            "en": "the keys"
+          },
+          {
+            "es": "brillo mío",
+            "en": "my shine / my glow"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Caloncho%20Brillo%20Mio"
@@ -4615,11 +6294,40 @@
       "label": "Added",
       "genre": "Reggaetón",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Ando por ahí con los de siempre, un flow cabrón",
+            "en": "I'm cruising around with my day-ones, a badass flow"
+          },
+          {
+            "es": "Dando vuelta en un maquinón",
+            "en": "Spinning around in a beast of a car"
+          },
+          {
+            "es": "Pero ando en otra, baby, ya me fui",
+            "en": "But I'm on a different vibe now, baby, I'm already gone"
+          }
+        ],
         "vocab": [
           {
-            "es": "el",
-            "en": "the"
+            "es": "los de siempre",
+            "en": "my day-ones / the usual crew"
+          },
+          {
+            "es": "un flow cabrón",
+            "en": "a badass / sick flow"
+          },
+          {
+            "es": "maquinón",
+            "en": "a beast of a car / sick ride"
+          },
+          {
+            "es": "dando vuelta",
+            "en": "cruising / riding around"
+          },
+          {
+            "es": "ando en otra",
+            "en": "I'm on a different wavelength / over it"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=KAROL%20G%20EL%20MAKINON"
@@ -4644,11 +6352,40 @@
       "label": "Added",
       "genre": "Reggaetón (Remix)",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Como un laberinto aquí entraste y ahora no encuentras salida",
+            "en": "Like a maze you walked in here and now you can't find the way out"
+          },
+          {
+            "es": "Era mi reina, ahora e' mi diosa",
+            "en": "She was my queen, now she's my goddess"
+          },
+          {
+            "es": "Pelinegra y peligrosa",
+            "en": "Black-haired and dangerous"
+          }
+        ],
         "vocab": [
+          {
+            "es": "laberinto",
+            "en": "maze / labyrinth"
+          },
+          {
+            "es": "salida",
+            "en": "exit / way out"
+          },
+          {
+            "es": "a escondidas",
+            "en": "in secret / on the low"
+          },
           {
             "es": "diosa",
             "en": "goddess"
+          },
+          {
+            "es": "pelinegra y peligrosa",
+            "en": "black-haired and dangerous"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Myke%20Towers%20Diosa%20%28Remix%29"
@@ -4673,23 +6410,42 @@
       "label": "Added",
       "genre": "Reggaetón",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Me despierto y lo primero que hago es ver si me escribiste",
+            "en": "I wake up and the first thing I do is check if you texted me"
+          },
+          {
+            "es": "Anoche te dejé un mensaje, pero no lo leíste",
+            "en": "Last night I left you a message, but you didn't read it"
+          },
+          {
+            "es": "Y yo no aguanto otra noche sin ti",
+            "en": "And I can't stand another night without you"
+          }
+        ],
         "vocab": [
           {
-            "es": "otra",
-            "en": "another"
+            "es": "me despierto",
+            "en": "I wake up",
+            "note": "despertarse"
           },
           {
-            "es": "noche",
-            "en": "night"
+            "es": "lo primero que hago",
+            "en": "the first thing I do"
           },
           {
-            "es": "sin",
-            "en": "without"
+            "es": "anoche",
+            "en": "last night"
           },
           {
-            "es": "ti",
-            "en": "you"
+            "es": "no lo leíste",
+            "en": "you didn't read it",
+            "note": "preterite of leer"
+          },
+          {
+            "es": "no aguanto",
+            "en": "I can't stand / endure"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=J%20Balvin%20Otra%20Noche%20Sin%20Ti"
@@ -4714,15 +6470,40 @@
       "label": "Added",
       "genre": "Reggaetón / Latin Pop",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "que",
-            "en": "that / what"
+            "es": "Desde hace tiempo le puse punto final",
+            "en": "A long time ago I put a final period on it (ended it)"
           },
           {
-            "es": "pretendes",
-            "en": "you intend / you expect"
+            "es": "¿Qué pretendes tú llamándome a esta hora?",
+            "en": "What are you trying to pull calling me at this hour?"
+          },
+          {
+            "es": "Sabes qué hacer muy bien para envolverme",
+            "en": "You know very well what to do to reel me in"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "poner punto final",
+            "en": "to put a final end to something"
+          },
+          {
+            "es": "¿qué pretendes?",
+            "en": "what are you trying to pull / what's your angle?"
+          },
+          {
+            "es": "a esta hora",
+            "en": "at this hour"
+          },
+          {
+            "es": "envolverme",
+            "en": "to wrap me up / reel me in / sweet-talk me"
+          },
+          {
+            "es": "prestar atención",
+            "en": "to pay attention"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=J%20Balvin%20QUE%20PRETENDES"
@@ -4747,8 +6528,43 @@
       "label": "Added",
       "genre": "Reggaetón (Remix)",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [],
+        "excerpt": [
+          {
+            "es": "Tú me encantas más que el chocolate",
+            "en": "I'm crazy about you more than chocolate"
+          },
+          {
+            "es": "Sin ti me siento mal",
+            "en": "Without you I feel bad"
+          },
+          {
+            "es": "Sabes bien que te tengo ganas",
+            "en": "You know very well I want you bad"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "me encantas",
+            "en": "I adore you / I'm crazy about you"
+          },
+          {
+            "es": "'tás pasa'",
+            "en": "you're next-level / too much",
+            "note": "Colombian slang pasada"
+          },
+          {
+            "es": "por la mañana",
+            "en": "in the morning"
+          },
+          {
+            "es": "tener ganas a alguien",
+            "en": "to want someone sexually / crave someone"
+          },
+          {
+            "es": "me siento mal",
+            "en": "I feel bad"
+          }
+        ],
         "lyricsUrl": "https://genius.com/search?q=Lalo%20Ebratt%20Mocca%20%28Remix%29"
       }
     },
@@ -4771,19 +6587,42 @@
       "label": "Added",
       "genre": "Latin Pop",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Ya no duele como antes, la herida de tu amor sanó",
+            "en": "It doesn't hurt like before anymore, the wound of your love healed"
+          },
+          {
+            "es": "De una vez por todas, soy más fuerte sola",
+            "en": "Once and for all, I'm stronger on my own"
+          },
+          {
+            "es": "Pero ahora este pecho es antibalas",
+            "en": "But now this chest is bulletproof"
+          }
+        ],
         "vocab": [
           {
-            "es": "de",
-            "en": "of / about"
+            "es": "ya no duele",
+            "en": "it doesn't hurt anymore"
           },
           {
-            "es": "vez",
-            "en": "time (occasion)"
+            "es": "sanó",
+            "en": "healed",
+            "note": "preterite of sanar"
           },
           {
-            "es": "una",
-            "en": "a"
+            "es": "de una vez por todas",
+            "en": "once and for all"
+          },
+          {
+            "es": "no me arrepiento",
+            "en": "I don't regret",
+            "note": "arrepentirse"
+          },
+          {
+            "es": "antibalas",
+            "en": "bulletproof"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Selena%20Gomez%20De%20Una%20Vez"
@@ -4808,11 +6647,41 @@
       "label": "Added",
       "genre": "Latin Indie",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Aquí nunca hay soledad",
+            "en": "Here there is never loneliness"
+          },
+          {
+            "es": "Mil fantasmas gritan en calma",
+            "en": "A thousand ghosts scream in calm"
+          },
+          {
+            "es": "Mil fantasmas gritan en soledad",
+            "en": "A thousand ghosts scream in solitude"
+          }
+        ],
         "vocab": [
+          {
+            "es": "nunca hay",
+            "en": "there is never"
+          },
+          {
+            "es": "soledad",
+            "en": "loneliness / solitude"
+          },
+          {
+            "es": "mil",
+            "en": "a thousand"
+          },
           {
             "es": "fantasmas",
             "en": "ghosts"
+          },
+          {
+            "es": "gritan",
+            "en": "they scream / shout",
+            "note": "present of gritar"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Ambar%20Lucid%20Fantasmas"
@@ -4837,23 +6706,41 @@
       "label": "Added",
       "genre": "Latin Pop / Rock",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Hay historias que son de danzón y de arrabal",
+            "en": "There are stories of danzón and rough neighborhoods"
+          },
+          {
+            "es": "Hay placeres que embriagan y saben a traición",
+            "en": "There are pleasures that intoxicate and taste like betrayal"
+          },
+          {
+            "es": "Hay pecados que dejan marcado el corazón",
+            "en": "There are sins that leave the heart scarred"
+          }
+        ],
         "vocab": [
           {
-            "es": "historias",
-            "en": "stories"
-          },
-          {
-            "es": "de",
-            "en": "of / about"
-          },
-          {
-            "es": "danzón",
-            "en": "danzón (Cuban/Mexican ballroom dance)"
-          },
-          {
             "es": "arrabal",
-            "en": "outskirts / poor neighborhood"
+            "en": "outskirts / rough neighborhood / slum"
+          },
+          {
+            "es": "embriagan",
+            "en": "they intoxicate / get you drunk"
+          },
+          {
+            "es": "saben a traición",
+            "en": "they taste like betrayal",
+            "note": "saber a = taste like"
+          },
+          {
+            "es": "pecados",
+            "en": "sins"
+          },
+          {
+            "es": "lujuria",
+            "en": "lust"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Aleks%20Syntek%20Historias%20De%20Danz%C3%B3n%20Y%20De%20Arrabal"
@@ -4915,11 +6802,44 @@
       "label": "Added",
       "genre": "Spanish Pop Rock",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "¿Cómo quieres ser mi amiga si por ti daría la vida?",
+            "en": "How can you want to be my friend when I'd give my life for you?"
+          },
+          {
+            "es": "Si confundo tu sonrisa por camelo si me miras",
+            "en": "When I mistake your smile for flirting whenever you look at me"
+          },
+          {
+            "es": "Razón y piel, difícil mezcla, serio problema",
+            "en": "Reason and skin, a hard mix, a serious problem"
+          }
+        ],
         "vocab": [
           {
-            "es": "agua",
-            "en": "water"
+            "es": "daría la vida",
+            "en": "I would give my life",
+            "note": "conditional of dar"
+          },
+          {
+            "es": "confundo",
+            "en": "I confuse / mistake",
+            "note": "present of confundir"
+          },
+          {
+            "es": "camelo",
+            "en": "flirting / sweet-talk / bluff",
+            "note": "Spain slang"
+          },
+          {
+            "es": "difícil mezcla",
+            "en": "difficult mix"
+          },
+          {
+            "es": "me perdería",
+            "en": "I would lose myself",
+            "note": "conditional of perderse"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Jarabe%20De%20Palo%20Agua"
@@ -4944,15 +6864,41 @@
       "label": "Added",
       "genre": "Mexican Rock",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "vía",
-            "en": "way (Vía Láctea = Milky Way)"
+            "es": "Llevo tu voz en mi voz, grabada con aerosol",
+            "en": "I carry your voice in my voice, spray-painted on"
           },
           {
-            "es": "láctea",
-            "en": "milky"
+            "es": "Tu beso fantasma pegado en mi labio inferior",
+            "en": "Your ghost kiss stuck on my lower lip"
+          },
+          {
+            "es": "Llevo el prisma de tus ojos en mi casco de astronauta",
+            "en": "I carry the prism of your eyes in my astronaut helmet"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "llevo",
+            "en": "I carry / wear",
+            "note": "present of llevar"
+          },
+          {
+            "es": "grabada",
+            "en": "engraved / recorded"
+          },
+          {
+            "es": "pegado",
+            "en": "stuck / glued"
+          },
+          {
+            "es": "labio inferior",
+            "en": "lower lip"
+          },
+          {
+            "es": "desnudez",
+            "en": "nakedness / nudity"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Zo%C3%A9%20V%C3%ADa%20L%C3%A1ctea"
@@ -4977,8 +6923,44 @@
       "label": "Added",
       "genre": "Mexican Rock",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [],
+        "excerpt": [
+          {
+            "es": "Yo sé que mentí, yo sé que fallé",
+            "en": "I know I lied, I know I messed up"
+          },
+          {
+            "es": "Que te traicioné y que me alejé de ti",
+            "en": "That I betrayed you and pushed myself away from you"
+          },
+          {
+            "es": "Tú sabes que eres mi otra mitad, mi espíritu gemelo",
+            "en": "You know you're my other half, my twin spirit"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "mentí / fallé",
+            "en": "I lied / I failed",
+            "note": "preterite of mentir, fallar"
+          },
+          {
+            "es": "te traicioné",
+            "en": "I betrayed you",
+            "note": "preterite of traicionar"
+          },
+          {
+            "es": "falsedad",
+            "en": "falsehood / fakeness"
+          },
+          {
+            "es": "mi otra mitad",
+            "en": "my other half"
+          },
+          {
+            "es": "gemelo",
+            "en": "twin"
+          }
+        ],
         "lyricsUrl": "https://genius.com/search?q=Zo%C3%A9%20Paula"
       }
     },
@@ -5001,19 +6983,43 @@
       "label": "Added",
       "genre": "Mexican Rock",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Ya no me destruyas con tus mitomanías",
+            "en": "Don't destroy me anymore with your compulsive lies"
+          },
+          {
+            "es": "No rasques mis alas, que me duelen",
+            "en": "Don't scratch my wings, they hurt"
+          },
+          {
+            "es": "Sáquenme de aquí",
+            "en": "Get me out of here"
+          }
+        ],
         "vocab": [
           {
-            "es": "no",
-            "en": "no / not"
+            "es": "no me destruyas",
+            "en": "don't destroy me",
+            "note": "negative tú command of destruir"
           },
           {
-            "es": "destruyas",
-            "en": "destroy (negative command)"
+            "es": "mitomanías",
+            "en": "compulsive lies / mythomania"
           },
           {
-            "es": "me",
-            "en": "me"
+            "es": "alas",
+            "en": "wings"
+          },
+          {
+            "es": "recámaras",
+            "en": "bedrooms",
+            "note": "Mexican word for bedroom"
+          },
+          {
+            "es": "sáquenme de aquí",
+            "en": "get me out of here",
+            "note": "ustedes command saquen + me"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Zo%C3%A9%20No%20Me%20Destruyas"
@@ -5038,23 +7044,41 @@
       "label": "Added",
       "genre": "Latin Pop Rock",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Y que me traigan más botellas para quitarme este sabor de su sudor",
+            "en": "Bring me more bottles to wash away this taste of her sweat"
+          },
+          {
+            "es": "Y que me apunten en la cuenta toda la desgracia que dejó",
+            "en": "And put all the misery she left behind on my tab"
+          },
+          {
+            "es": "Qué importa, qué importa, que me va a matar la depresión",
+            "en": "Who cares, who cares, depression is going to kill me"
+          }
+        ],
         "vocab": [
           {
-            "es": "así",
-            "en": "like this / this way"
+            "es": "que me traigan",
+            "en": "have them bring me",
+            "note": "subjunctive of traer"
           },
           {
-            "es": "vida",
-            "en": "life"
+            "es": "sabor / sudor",
+            "en": "taste / sweat"
           },
           {
-            "es": "es",
-            "en": "is"
+            "es": "apuntar en la cuenta",
+            "en": "to put on the tab / bill"
           },
           {
-            "es": "la",
-            "en": "the"
+            "es": "desgracia",
+            "en": "misfortune / misery"
+          },
+          {
+            "es": "ese infeliz",
+            "en": "that bastard / miserable guy"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Elefante%20As%C3%AD%20Es%20la%20Vida"
@@ -5079,8 +7103,38 @@
       "label": "Added",
       "genre": "Latin Pop Rock",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Qué le vamos a hacer, si la vida es así",
+            "en": "What can you do, if that's just how life is"
+          },
+          {
+            "es": "Le aposté todo a tus besos y así todo lo perdí",
+            "en": "I bet everything on your kisses and just like that I lost it all"
+          },
+          {
+            "es": "No me pidas perdón, que ni tú te lo crees",
+            "en": "Don't ask me for forgiveness, not even you believe it"
+          }
+        ],
         "vocab": [
+          {
+            "es": "qué le vamos a hacer",
+            "en": "what can you do? / it is what it is"
+          },
+          {
+            "es": "le aposté todo",
+            "en": "I bet everything on it",
+            "note": "preterite of apostar"
+          },
+          {
+            "es": "no me pidas perdón",
+            "en": "don't ask me for forgiveness"
+          },
+          {
+            "es": "lágrimas",
+            "en": "tears"
+          },
           {
             "es": "mentirosa",
             "en": "liar (feminine)"
@@ -5108,19 +7162,42 @@
       "label": "Added",
       "genre": "Spanish Pop Rock",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Antes de tres lunas volvería por ti",
+            "en": "Before three moons I would come back for you"
+          },
+          {
+            "es": "Antes que me eches de menos",
+            "en": "Before you miss me"
+          },
+          {
+            "es": "A un minuto de ti, voy detrás de ti",
+            "en": "One minute away from you, I'm right behind you"
+          }
+        ],
         "vocab": [
           {
-            "es": "minuto",
-            "en": "minute"
+            "es": "volvería",
+            "en": "I would return",
+            "note": "conditional of volver"
           },
           {
-            "es": "de",
-            "en": "of / about"
+            "es": "echar de menos",
+            "en": "to miss someone",
+            "note": "Spain standard (Mexico: extrañar)"
           },
           {
-            "es": "ti",
-            "en": "you"
+            "es": "hundidas",
+            "en": "sunken / collapsed"
+          },
+          {
+            "es": "detrás de ti",
+            "en": "behind you / after you"
+          },
+          {
+            "es": "guantes de piel",
+            "en": "leather gloves"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Mikel%20Erentxun%20A%20un%20minuto%20de%20ti"
@@ -5145,11 +7222,41 @@
       "label": "Added",
       "genre": "Latin Rock",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "No me claves tus puñales por la espalda tan profundo",
+            "en": "Don't stab your daggers so deep into my back"
+          },
+          {
+            "es": "No me duelen, no me hacen mal",
+            "en": "They don't hurt me, they don't do me harm"
+          },
+          {
+            "es": "Me dejé nuestros abriles olvidados en el fondo del placard",
+            "en": "I left our Aprils forgotten in the back of the closet"
+          }
+        ],
         "vocab": [
           {
-            "es": "flaca",
-            "en": "skinny girl"
+            "es": "puñales",
+            "en": "daggers / knives"
+          },
+          {
+            "es": "por la espalda",
+            "en": "in the back"
+          },
+          {
+            "es": "no me hacen mal",
+            "en": "they don't harm me"
+          },
+          {
+            "es": "raíces",
+            "en": "roots"
+          },
+          {
+            "es": "placard",
+            "en": "closet / wardrobe",
+            "note": "Argentine Spanish"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Andr%C3%A9s%20Calamaro%20Flaca"
@@ -5174,19 +7281,41 @@
       "label": "Added",
       "genre": "Argentine Rock",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Caminaré entre las piedras hasta sentir el temblor en mis piernas",
+            "en": "I'll walk among the stones until I feel the tremor in my legs"
+          },
+          {
+            "es": "A veces tengo temor, a veces, vergüenza",
+            "en": "Sometimes I feel fear, sometimes shame"
+          },
+          {
+            "es": "Sigo aguardando el temblor en mi cuerpo",
+            "en": "I keep waiting for the tremor in my body"
+          }
+        ],
         "vocab": [
           {
-            "es": "cuando",
-            "en": "when"
+            "es": "caminaré",
+            "en": "I will walk",
+            "note": "future of caminar"
           },
           {
-            "es": "pase",
-            "en": "passes (subjunctive of pasar)"
+            "es": "piedras",
+            "en": "stones / rocks"
           },
           {
-            "es": "temblor",
-            "en": "earthquake / tremor"
+            "es": "el temblor",
+            "en": "the tremor / earthquake / shaking"
+          },
+          {
+            "es": "temor",
+            "en": "fear / dread"
+          },
+          {
+            "es": "vergüenza",
+            "en": "shame / embarrassment"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Soda%20Stereo%20Cuando%20Pase%20El%20Temblor%20%28Remasterizado%202007%29"
@@ -5211,11 +7340,42 @@
       "label": "Added",
       "genre": "Mexican Rock",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Entiendo que no puedo suplicarle una vez más",
+            "en": "I understand I can't beg her one more time"
+          },
+          {
+            "es": "Dame solo un beso que me alcance hasta morir",
+            "en": "Give me just one kiss that lasts me until I die"
+          },
+          {
+            "es": "Luna, no me abandones más",
+            "en": "Moon, don't abandon me anymore"
+          }
+        ],
         "vocab": [
           {
-            "es": "luna",
-            "en": "moon"
+            "es": "suplicarle",
+            "en": "to beg / plead with him or her"
+          },
+          {
+            "es": "se detiene",
+            "en": "stops / halts",
+            "note": "detenerse"
+          },
+          {
+            "es": "que me alcance",
+            "en": "that is enough for me / lasts me",
+            "note": "subjunctive of alcanzar"
+          },
+          {
+            "es": "un vicio",
+            "en": "a vice / addiction"
+          },
+          {
+            "es": "no me abandones",
+            "en": "don't abandon me"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Zo%C3%A9%20Luna"
@@ -5240,11 +7400,41 @@
       "label": "Added",
       "genre": "Latin Rock",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Haciendo fila bajo el sol, perdiendo todo el tiempo sin razón",
+            "en": "Standing in line under the sun, wasting all this time for no reason"
+          },
+          {
+            "es": "Pues cada cual tiene su precio aquí",
+            "en": "Because everyone has their price here"
+          },
+          {
+            "es": "Ya has pagado mucho por mí, mucho más de lo que pedí",
+            "en": "You've already paid a lot for me, much more than I asked for"
+          }
+        ],
         "vocab": [
           {
+            "es": "hacer fila",
+            "en": "to stand in line / queue"
+          },
+          {
+            "es": "sin razón",
+            "en": "for no reason"
+          },
+          {
+            "es": "cada cual",
+            "en": "each person / everyone"
+          },
+          {
+            "es": "precio",
+            "en": "price"
+          },
+          {
             "es": "miéntele",
-            "en": "lie to him/her"
+            "en": "lie to him/her",
+            "note": "miente + le"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Los%20B%C3%BAnkers%20Mi%C3%A9ntele"
@@ -5269,11 +7459,43 @@
       "label": "Added",
       "genre": "Mexican Rock",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Son las diez de la mañana, creo que no he dormido nada",
+            "en": "It's ten in the morning, I don't think I've slept at all"
+          },
+          {
+            "es": "Hace tiempo que no mido el tiempo",
+            "en": "It's been a while since I kept track of time"
+          },
+          {
+            "es": "Aléjate de mí, aléjate, por favor",
+            "en": "Stay away from me, get away, please"
+          }
+        ],
         "vocab": [
           {
-            "es": "a",
-            "en": "to"
+            "es": "son las diez",
+            "en": "it's ten o'clock"
+          },
+          {
+            "es": "no he dormido nada",
+            "en": "I haven't slept at all"
+          },
+          {
+            "es": "decírtelo",
+            "en": "to tell it to you",
+            "note": "decir + te + lo"
+          },
+          {
+            "es": "no mido",
+            "en": "I don't measure",
+            "note": "present of medir"
+          },
+          {
+            "es": "aléjate de mí",
+            "en": "get away from me",
+            "note": "command of alejarse"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Zo%C3%A9%2010%20A.M."
@@ -5298,15 +7520,40 @@
       "label": "Added",
       "genre": "Latin Rock / Pop",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "como",
-            "en": "like / as"
+            "es": "Y a mí me gustan como tú, rebeldes y obstinadas",
+            "en": "And I like them like you, rebellious and stubborn"
           },
           {
-            "es": "tú",
-            "en": "you"
+            "es": "Misteriosas como el mar",
+            "en": "Mysterious like the sea"
+          },
+          {
+            "es": "Me gusta cómo bailas, elegante, ultra sensual",
+            "en": "I like how you dance, elegant, ultra sensual"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "me gustan como tú",
+            "en": "I like people like you"
+          },
+          {
+            "es": "rebeldes",
+            "en": "rebellious"
+          },
+          {
+            "es": "obstinadas",
+            "en": "stubborn / headstrong"
+          },
+          {
+            "es": "nubes en los pies",
+            "en": "clouds on her feet"
+          },
+          {
+            "es": "cómo bailas",
+            "en": "how you dance"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Le%C3%B3n%20Larregui%20Como%20T%C3%BA%20%28Magic%20Music%20Box%29"
@@ -5331,15 +7578,43 @@
       "label": "Added",
       "genre": "Mexican Rock",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "vida",
-            "en": "life"
+            "es": "Que, al fin, te lo han contado, ¿no?",
+            "en": "So they finally told you, didn't they?"
           },
           {
-            "es": "mi",
-            "en": "my"
+            "es": "Bueno, ya conoces mis defectos",
+            "en": "Well, now you know my flaws"
+          },
+          {
+            "es": "No digas nada, te comprendo",
+            "en": "Don't say anything, I understand you"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "al fin",
+            "en": "finally / at last"
+          },
+          {
+            "es": "defectos",
+            "en": "flaws / defects"
+          },
+          {
+            "es": "anduve con",
+            "en": "I dated / hooked up with",
+            "note": "preterite of andar"
+          },
+          {
+            "es": "deshacer de mí",
+            "en": "to get rid of me",
+            "note": "deshacerse de"
+          },
+          {
+            "es": "temes",
+            "en": "you fear",
+            "note": "present of temer"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=DLD%20Mi%20Vida"
@@ -5364,8 +7639,38 @@
       "label": "Added",
       "genre": "Mexican Rock",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Te pido me perdones por mis desapariciones",
+            "en": "I ask you to forgive me for my disappearances"
+          },
+          {
+            "es": "El no verte por días no es lo que tú supones",
+            "en": "Not seeing you for days isn't what you assume"
+          },
+          {
+            "es": "La semana me parte en dos de viernes a domingo",
+            "en": "The week splits me in two from Friday to Sunday"
+          }
+        ],
         "vocab": [
+          {
+            "es": "te pido me perdones",
+            "en": "I ask you to forgive me",
+            "note": "subjunctive of perdonar"
+          },
+          {
+            "es": "supones",
+            "en": "you assume / suppose"
+          },
+          {
+            "es": "mi voluntad",
+            "en": "my will / my choice"
+          },
+          {
+            "es": "me parte en dos",
+            "en": "splits me in two"
+          },
           {
             "es": "visita",
             "en": "visit"
@@ -5393,15 +7698,41 @@
       "label": "Added",
       "genre": "Latin Rock",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "ven",
-            "en": "come (tú command of venir)"
+            "es": "Si no hay nadie a quien quieras hablar, por esta noche llámame",
+            "en": "If there's nobody you want to talk to, call me tonight"
           },
           {
-            "es": "aquí",
-            "en": "here"
+            "es": "No te quedes quieta ni un segundo",
+            "en": "Don't stand still for even a second"
+          },
+          {
+            "es": "No sabes cuánto te esperé",
+            "en": "You don't know how long I waited for you"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "llámame",
+            "en": "call me",
+            "note": "llama + me"
+          },
+          {
+            "es": "no te quedes quieta",
+            "en": "don't stay still"
+          },
+          {
+            "es": "tras mi puerta",
+            "en": "behind my door"
+          },
+          {
+            "es": "cuánto te esperé",
+            "en": "how much/long I waited for you"
+          },
+          {
+            "es": "borracho",
+            "en": "drunk"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Los%20B%C3%BAnkers%20Ven%20Aqu%C3%AD"
@@ -5426,15 +7757,40 @@
       "label": "Added",
       "genre": "Latin Rock",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "bailando",
-            "en": "dancing"
+            "es": "Ahora que estás aquí, ahogado en medio de la gente",
+            "en": "Now that you're here, drowning in the middle of the crowd"
           },
           {
-            "es": "solo",
-            "en": "alone"
+            "es": "Bailando solo en la oscuridad",
+            "en": "Dancing alone in the dark"
+          },
+          {
+            "es": "Te vas a acostumbrar a ver toda la vida pasar",
+            "en": "You're going to get used to watching your whole life pass by"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "ahogado",
+            "en": "drowned / suffocated"
+          },
+          {
+            "es": "en medio de",
+            "en": "in the middle of"
+          },
+          {
+            "es": "soportar",
+            "en": "to bear / put up with"
+          },
+          {
+            "es": "oscuridad",
+            "en": "darkness"
+          },
+          {
+            "es": "acostumbrarse",
+            "en": "to get used to"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Release%20Bailando%20Solo"
@@ -5459,15 +7815,40 @@
       "label": "Added",
       "genre": "Mexican Indie Rock",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "magia",
-            "en": "magic"
+            "es": "Ese trabajo te va a matar, no sé cómo lo puedes aguantar",
+            "en": "That job is going to kill you, I don't know how you can put up with it"
           },
           {
-            "es": "la",
-            "en": "the"
+            "es": "Se te va el tren y no va a regresar",
+            "en": "Your train is leaving you behind and it's not coming back"
+          },
+          {
+            "es": "Eso te pasa por hablar de más",
+            "en": "That's what you get for talking too much"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "aguantar",
+            "en": "to endure / put up with"
+          },
+          {
+            "es": "abre los ojos",
+            "en": "open your eyes"
+          },
+          {
+            "es": "se te va el tren",
+            "en": "you're missing the boat / your chance is slipping away"
+          },
+          {
+            "es": "eso te pasa por",
+            "en": "that's what you get for..."
+          },
+          {
+            "es": "hablar de más",
+            "en": "to talk too much / run your mouth"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Little%20Jesus%20La%20Magia"
@@ -5492,23 +7873,42 @@
       "label": "Added",
       "genre": "Mexican Rock",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Nos vimos en la obscuridad, en medio del salón",
+            "en": "We saw each other in the dark, in the middle of the hall"
+          },
+          {
+            "es": "Hacía tanto tiempo que no pedía perdón",
+            "en": "It had been so long since I asked for forgiveness"
+          },
+          {
+            "es": "¿Qué sabemos del amor?",
+            "en": "What do we know about love?"
+          }
+        ],
         "vocab": [
           {
-            "es": "mapa",
-            "en": "map"
+            "es": "nos vimos",
+            "en": "we saw each other / met up",
+            "note": "preterite of verse"
           },
           {
-            "es": "de",
-            "en": "of / about"
+            "es": "hacía tanto tiempo",
+            "en": "it had been so long"
           },
           {
-            "es": "tus",
-            "en": "your"
+            "es": "pedir perdón",
+            "en": "to apologize / ask for forgiveness"
           },
           {
-            "es": "ojos",
-            "en": "eyes"
+            "es": "cedí",
+            "en": "I gave in / yielded",
+            "note": "preterite of ceder"
+          },
+          {
+            "es": "el mapa de tus ojos",
+            "en": "the map of your eyes"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=DLD%20El%20Mapa%20de%20Tus%20Ojos"
@@ -5533,11 +7933,41 @@
       "label": "Added",
       "genre": "Mexican Rock",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Este no era lugar para descansar",
+            "en": "This wasn't a place to rest"
+          },
+          {
+            "es": "Este no era el momento para discutir",
+            "en": "This wasn't the moment to argue"
+          },
+          {
+            "es": "¿Y dónde está el arsénico, amor?",
+            "en": "And where is the arsenic, love?"
+          }
+        ],
         "vocab": [
           {
+            "es": "descansar",
+            "en": "to rest"
+          },
+          {
+            "es": "al principio",
+            "en": "at the beginning"
+          },
+          {
+            "es": "discutir",
+            "en": "to argue / debate"
+          },
+          {
+            "es": "debimos",
+            "en": "we should have / had to",
+            "note": "preterite of deber"
+          },
+          {
             "es": "arsénico",
-            "en": "arsenic"
+            "en": "arsenic (poison)"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=DLD%20Ars%C3%A9nico"
@@ -5562,15 +7992,40 @@
       "label": "Added",
       "genre": "Mexican Rock",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "manía",
-            "en": "mania / obsession"
+            "es": "Tú, quien en el umbral de años el corazón perdiste entre extraños",
+            "en": "You, who on the threshold of the years lost your heart among strangers"
           },
           {
-            "es": "cardiaca",
-            "en": "cardiac / heart"
+            "es": "Tú, quien no llora lágrimas sino inocentes ánimas",
+            "en": "You, who doesn't cry tears but innocent souls"
+          },
+          {
+            "es": "Hay sangre derramada en azulejo",
+            "en": "There is blood spilled on tile"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "umbral",
+            "en": "threshold / doorway"
+          },
+          {
+            "es": "extraños",
+            "en": "strangers"
+          },
+          {
+            "es": "sino",
+            "en": "but rather (after a negative)"
+          },
+          {
+            "es": "sangre derramada",
+            "en": "spilled blood"
+          },
+          {
+            "es": "azulejo",
+            "en": "ceramic tile"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Enjambre%20Man%C3%ADa%20Cardiaca"
@@ -5595,15 +8050,43 @@
       "label": "Added",
       "genre": "Mexican Rock",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "somos",
-            "en": "we are"
+            "es": "Un día más y no acaba el mundo",
+            "en": "One more day and the world doesn't end"
           },
           {
-            "es": "ajenos",
-            "en": "strangers (to each other)"
+            "es": "Lo emocional se me ha vuelto absurdo",
+            "en": "The emotional stuff has become absurd to me"
+          },
+          {
+            "es": "Volví a perder otro amanecer",
+            "en": "I missed another sunrise again"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "se me ha vuelto",
+            "en": "has become for me",
+            "note": "volverse"
+          },
+          {
+            "es": "dispensa",
+            "en": "excuse me / pardon",
+            "note": "Mexican polite/colloquial"
+          },
+          {
+            "es": "volví a perder",
+            "en": "I lost/missed again",
+            "note": "volver a + infinitive"
+          },
+          {
+            "es": "amanecer",
+            "en": "sunrise / dawn"
+          },
+          {
+            "es": "somos ajenos",
+            "en": "we are strangers / detached from each other"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Enjambre%20Somos%20Ajenos"
@@ -5628,8 +8111,38 @@
       "label": "Added",
       "genre": "Latin Pop / Reggaetón",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Hay algo entre tú y yo",
+            "en": "There's something between you and me"
+          },
+          {
+            "es": "Me enciendes la llama",
+            "en": "You light my flame / turn me on"
+          },
+          {
+            "es": "Te pones caliente sin playa, desacatada",
+            "en": "You get hot without a beach, going wild"
+          }
+        ],
         "vocab": [
+          {
+            "es": "entre tú y yo",
+            "en": "between you and me"
+          },
+          {
+            "es": "me enciendes la llama",
+            "en": "you light my fire / turn me on"
+          },
+          {
+            "es": "caliente",
+            "en": "hot / horny"
+          },
+          {
+            "es": "desacatá'",
+            "en": "wild / out of control / untamed",
+            "note": "Caribbean slang desacatada"
+          },
           {
             "es": "arcoíris",
             "en": "rainbow"
@@ -5657,11 +8170,42 @@
       "label": "Added",
       "genre": "Latin Pop / Reggaetón",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "No sale si está de día, quiere janguear, es su estilo de vida",
+            "en": "She doesn't go out in the daytime, she wants to party, it's her lifestyle"
+          },
+          {
+            "es": "No le gustan principiantes, que sean calle, pero elegantes",
+            "en": "She doesn't like rookies, they gotta be street, yet classy"
+          },
+          {
+            "es": "Perreamos hasta que tú ya no aguantes",
+            "en": "We grind / twerk until you can't take it anymore"
+          }
+        ],
         "vocab": [
           {
-            "es": "morado",
-            "en": "purple"
+            "es": "janguear",
+            "en": "to hang out / party",
+            "note": "PR/reggaeton Spanglish from 'hang'"
+          },
+          {
+            "es": "estilo de vida",
+            "en": "lifestyle"
+          },
+          {
+            "es": "principiantes",
+            "en": "beginners / rookies"
+          },
+          {
+            "es": "calle",
+            "en": "street-smart / hood"
+          },
+          {
+            "es": "perreamos",
+            "en": "we grind / twerk",
+            "note": "perrear"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=J%20Balvin%20Morado"
@@ -5686,8 +8230,37 @@
       "label": "Added",
       "genre": "Latin Pop / Reggaetón",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "¿A quién le mientes, si en tu soledad quieres verme otra vez?",
+            "en": "Who are you lying to, when in your loneliness you want to see me again?"
+          },
+          {
+            "es": "Me decido por ti, te decides por mí, a la misma hora",
+            "en": "I choose you, you choose me, at the exact same time"
+          },
+          {
+            "es": "Me dan ganas de ti, te dan ganas de mí",
+            "en": "I crave you, you crave me"
+          }
+        ],
         "vocab": [
+          {
+            "es": "¿a quién le mientes?",
+            "en": "who are you lying to?"
+          },
+          {
+            "es": "otra vez",
+            "en": "again / one more time"
+          },
+          {
+            "es": "a la misma hora",
+            "en": "at the same time / hour"
+          },
+          {
+            "es": "me dan ganas de ti",
+            "en": "I get cravings for you / I want you"
+          },
           {
             "es": "rojo",
             "en": "red"
@@ -5715,11 +8288,41 @@
       "label": "Added",
       "genre": "Latin Pop / Reggaetón",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Hay party en la terraza, no va a haber nadie en mi casa",
+            "en": "There's a party on the terrace, nobody's going to be home at my place"
+          },
+          {
+            "es": "Tomamo' en la misma taza",
+            "en": "We drink from the same cup"
+          },
+          {
+            "es": "Contigo me convierto en perro 'e raza",
+            "en": "With you I turn into a purebred dog"
+          }
+        ],
         "vocab": [
           {
-            "es": "verde",
-            "en": "green"
+            "es": "terraza",
+            "en": "terrace / rooftop patio"
+          },
+          {
+            "es": "no va a haber nadie",
+            "en": "there won't be anyone"
+          },
+          {
+            "es": "la misma taza",
+            "en": "the same cup / mug"
+          },
+          {
+            "es": "me convierto en",
+            "en": "I turn into",
+            "note": "convertirse en"
+          },
+          {
+            "es": "perro de raza",
+            "en": "purebred dog (slang: top-tier guy)"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=J%20Balvin%20Verde"
@@ -5744,15 +8347,41 @@
       "label": "Added",
       "genre": "Latin Rock",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "quiero",
-            "en": "I want"
+            "es": "Quiero ver tu risa todo el día, escuchar la melodía de tu voz",
+            "en": "I want to see your laugh all day, hear the melody of your voice"
           },
           {
-            "es": "ver",
-            "en": "to see"
+            "es": "Quisiera ser el brillo de tus ojos",
+            "en": "I wish I could be the sparkle in your eyes"
+          },
+          {
+            "es": "Te pido que me cures esta herida",
+            "en": "I ask you to heal this wound for me"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "tu risa",
+            "en": "your laugh / laughter"
+          },
+          {
+            "es": "el brillo",
+            "en": "the shine / sparkle"
+          },
+          {
+            "es": "el peine",
+            "en": "the comb"
+          },
+          {
+            "es": "la esquina",
+            "en": "the street corner"
+          },
+          {
+            "es": "que me cures",
+            "en": "that you heal me",
+            "note": "subjunctive of curar"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Caf%C3%A9%20Tacvba%20Quiero%20Ver"
@@ -5777,19 +8406,42 @@
       "label": "Added",
       "genre": "Latin Rock",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Cómo te extraño, mi amor, ¿por qué será?",
+            "en": "How I miss you, my love, why could that be?"
+          },
+          {
+            "es": "Me falta todo en la vida si no estás",
+            "en": "I'm missing everything in life if you're not here"
+          },
+          {
+            "es": "Te extraño tanto que voy a enloquecer",
+            "en": "I miss you so much I'm going to go crazy"
+          }
+        ],
         "vocab": [
           {
-            "es": "como",
-            "en": "like / as"
+            "es": "te extraño",
+            "en": "I miss you",
+            "note": "standard in Mexico & Latin America"
           },
           {
-            "es": "extraño",
-            "en": "I miss"
+            "es": "¿por qué será?",
+            "en": "why could it be? / I wonder why",
+            "note": "future of conjecture"
           },
           {
-            "es": "amor",
-            "en": "love"
+            "es": "me falta todo",
+            "en": "I'm missing everything"
+          },
+          {
+            "es": "enloquecer",
+            "en": "to go crazy / lose one's mind"
+          },
+          {
+            "es": "el destino",
+            "en": "destiny / fate"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Caf%C3%A9%20Tacvba%20Como%20te%20extra%C3%B1o%20mi%20amor"
@@ -5814,11 +8466,41 @@
       "label": "Added",
       "genre": "Latin Rock",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Esa mujer me está matando, me ha espinado el corazón",
+            "en": "That woman is killing me, she has pierced my heart with thorns"
+          },
+          {
+            "es": "Por más que trato de olvidarla, mi alma no da razón",
+            "en": "No matter how hard I try to forget her, my soul won't listen to reason"
+          },
+          {
+            "es": "Mi corazón aplastado, dolido y abandonado",
+            "en": "My crushed, aching, and abandoned heart"
+          }
+        ],
         "vocab": [
           {
-            "es": "corazon",
-            "en": "heart"
+            "es": "espinado",
+            "en": "pierced with thorns",
+            "note": "from espina = thorn"
+          },
+          {
+            "es": "por más que",
+            "en": "no matter how much"
+          },
+          {
+            "es": "trato de olvidarla",
+            "en": "I try to forget her"
+          },
+          {
+            "es": "aplastado",
+            "en": "crushed / squashed"
+          },
+          {
+            "es": "dolido",
+            "en": "hurt / aching"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Santana%20Corazon%20Espinado"
@@ -5843,19 +8525,43 @@
       "label": "Added",
       "genre": "Spanish Rock",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Cae la noche y amanece en París, en el día en que todo ocurrió",
+            "en": "Night falls and dawn breaks in Paris, on the day everything happened"
+          },
+          {
+            "es": "El lobo escapó aullando y es mordido por el mago del Siam",
+            "en": "The wolf escaped howling and is bitten by the wizard of Siam"
+          },
+          {
+            "es": "La luna llena sobre París",
+            "en": "The full moon over Paris"
+          }
+        ],
         "vocab": [
           {
-            "es": "lobo",
-            "en": "wolf"
+            "es": "cae la noche",
+            "en": "night falls"
           },
           {
-            "es": "hombre",
-            "en": "man"
+            "es": "ocurrió",
+            "en": "happened / occurred",
+            "note": "preterite of ocurrir"
           },
           {
-            "es": "parís",
-            "en": "Paris"
+            "es": "lobo-hombre",
+            "en": "wolf-man / werewolf"
+          },
+          {
+            "es": "aullando",
+            "en": "howling",
+            "note": "gerund of aullar"
+          },
+          {
+            "es": "mordido",
+            "en": "bitten",
+            "note": "participle of morder"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=La%20Union%20Lobo-hombre%20en%20Par%C3%ADs"
@@ -5880,8 +8586,38 @@
       "label": "Added",
       "genre": "Mexican Rock",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Me como las uñas, todo por tu culpa",
+            "en": "I bite my nails, all because of you"
+          },
+          {
+            "es": "Maldita la hora en que te vi a los ojos",
+            "en": "Damn the hour I looked into your eyes"
+          },
+          {
+            "es": "Dime otra vez que me quieres y que no te irás",
+            "en": "Tell me again that you love me and that you won't leave"
+          }
+        ],
         "vocab": [
+          {
+            "es": "comerse las uñas",
+            "en": "to bite one's nails (from nerves)"
+          },
+          {
+            "es": "por tu culpa",
+            "en": "because of you / your fault"
+          },
+          {
+            "es": "maldita la hora",
+            "en": "cursed / damn the hour"
+          },
+          {
+            "es": "no te irás",
+            "en": "you won't leave",
+            "note": "future of irse"
+          },
           {
             "es": "frágil",
             "en": "fragile"
@@ -5909,15 +8645,40 @@
       "label": "Added",
       "genre": "Argentine Rock",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "persiana",
-            "en": "blind / shutter"
+            "es": "Yo te prefiero fuera de foco, inalcanzable",
+            "en": "I prefer you out of focus, unreachable"
           },
           {
-            "es": "americana",
-            "en": "American"
+            "es": "Tus ropas caen lentamente",
+            "en": "Your clothes fall slowly"
+          },
+          {
+            "es": "Soy un espía, un espectador",
+            "en": "I'm a spy, a spectator"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "fuera de foco",
+            "en": "out of focus"
+          },
+          {
+            "es": "inalcanzable",
+            "en": "unreachable"
+          },
+          {
+            "es": "lentamente",
+            "en": "slowly"
+          },
+          {
+            "es": "espía",
+            "en": "spy"
+          },
+          {
+            "es": "persiana americana",
+            "en": "Venetian blinds"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Soda%20Stereo%20Persiana%20Americana%20%28Remasterizado%202007%29"
@@ -5942,23 +8703,44 @@
       "label": "Added",
       "genre": "Spanish Pop Rock",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Estoy llorando en mi habitación, todo se nubla a mi alrededor",
+            "en": "I'm crying in my room, everything clouds over around me"
+          },
+          {
+            "es": "Ella se fue con un niño pijo en un Ford Fiesta blanco",
+            "en": "She left with a preppy rich boy in a white Ford Fiesta"
+          },
+          {
+            "es": "Cuando se besan, lo paso fatal",
+            "en": "When they kiss, I have a terrible time"
+          }
+        ],
         "vocab": [
           {
+            "es": "a mi alrededor",
+            "en": "around me"
+          },
+          {
+            "es": "niño pijo",
+            "en": "preppy / snobby rich kid",
+            "note": "Spain slang (Mexico: fresa)"
+          },
+          {
+            "es": "lo paso fatal",
+            "en": "I feel awful / have a terrible time",
+            "note": "Spain idiom"
+          },
+          {
+            "es": "vengarme",
+            "en": "to get revenge",
+            "note": "vengarse"
+          },
+          {
             "es": "devuélveme",
-            "en": "give me back"
-          },
-          {
-            "es": "chica",
-            "en": "girl"
-          },
-          {
-            "es": "a",
-            "en": "to"
-          },
-          {
-            "es": "mi",
-            "en": "my"
+            "en": "give me back",
+            "note": "devuelve + me"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Hombres%20G%20Devu%C3%A9lveme%20a%20mi%20chica"
@@ -5983,15 +8765,42 @@
       "label": "Added",
       "genre": "Spanish Pop Rock",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "flaca",
-            "en": "skinny girl"
+            "es": "En la vida conocí mujer igual a la flaca",
+            "en": "Never in my life have I met a woman like the skinny girl"
           },
           {
-            "es": "la",
-            "en": "the"
+            "es": "Cien libras de piel y hueso, cuarenta kilos de salsa",
+            "en": "A hundred pounds of skin and bone, forty kilos of salsa"
+          },
+          {
+            "es": "Y en la cara dos soles que sin palabras hablan",
+            "en": "And on her face two suns that speak without words"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "la flaca",
+            "en": "the skinny girl / babe",
+            "note": "affectionate nickname"
+          },
+          {
+            "es": "conocí",
+            "en": "I met / knew",
+            "note": "preterite of conocer"
+          },
+          {
+            "es": "piel y hueso",
+            "en": "skin and bone"
+          },
+          {
+            "es": "en la cara",
+            "en": "on her face"
+          },
+          {
+            "es": "sin palabras",
+            "en": "without words"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Jarabe%20De%20Palo%20La%20flaca"
@@ -6016,27 +8825,42 @@
       "label": "Added",
       "genre": "Mexican Pop Punk",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Sé que quieres, yo también",
+            "en": "I know you want it, me too"
+          },
+          {
+            "es": "Te pongo a sudar y lo finges bien",
+            "en": "I make you sweat and you fake it well"
+          },
+          {
+            "es": "Si quieres prudencia, a nadie le diré",
+            "en": "If you want discretion, I won't tell anyone"
+          }
+        ],
         "vocab": [
           {
-            "es": "procedimientos",
-            "en": "procedures"
+            "es": "yo también",
+            "en": "me too"
           },
           {
-            "es": "para",
-            "en": "for / to"
+            "es": "sudar",
+            "en": "to sweat"
           },
           {
-            "es": "llegar",
-            "en": "to arrive / to reach"
+            "es": "lo finges",
+            "en": "you fake / pretend it",
+            "note": "present of fingir"
           },
           {
-            "es": "común",
-            "en": "common"
+            "es": "a nadie le diré",
+            "en": "I won't tell anyone",
+            "note": "future of decir"
           },
           {
-            "es": "acuerdo",
-            "en": "agreement"
+            "es": "común acuerdo",
+            "en": "mutual agreement"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=PXNDX%20Procedimientos%20Para%20Llegar%20A%20Un%20Com%C3%BAn%20Acuerdo"
@@ -6061,11 +8885,42 @@
       "label": "Added",
       "genre": "Reggaetón",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "El envidioso quiere verme mal",
+            "en": "The jealous hater wants to see me doing badly"
+          },
+          {
+            "es": "To' mis panas trajeron de cien pa' gastar",
+            "en": "All my homies brought hundreds to spend"
+          },
+          {
+            "es": "Yo siempre vivo arisco, nunca me vo'a dejar",
+            "en": "I always stay on guard, I'm never gonna let anyone mess with me"
+          }
+        ],
         "vocab": [
           {
             "es": "envidioso",
-            "en": "envious / jealous"
+            "en": "jealous / envious person / hater"
+          },
+          {
+            "es": "panas",
+            "en": "homies / close friends",
+            "note": "Caribbean/PR slang"
+          },
+          {
+            "es": "trajeron",
+            "en": "they brought",
+            "note": "preterite of traer"
+          },
+          {
+            "es": "arisco",
+            "en": "on guard / wary / standoffish"
+          },
+          {
+            "es": "no me vo'a dejar",
+            "en": "I'm not gonna let myself get pushed around"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Ozuna%20Envidioso"
@@ -6090,11 +8945,40 @@
       "label": "Added",
       "genre": "Reggaetón",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Te volví a probar, tu boca no pierde el sabor a caramelo",
+            "en": "I tasted you again, your mouth never loses its caramel flavor"
+          },
+          {
+            "es": "Nos dejamos llevar, tú ere' mi bandolera y yo soy tu bandolero",
+            "en": "We let ourselves get carried away, you're my outlaw and I'm your outlaw"
+          },
+          {
+            "es": "Esa boquita tan dulce sabor a caramelo",
+            "en": "That little mouth so sweet, caramel-flavored"
+          }
+        ],
         "vocab": [
           {
-            "es": "caramelo",
-            "en": "caramel / candy"
+            "es": "te volví a probar",
+            "en": "I tasted / tried you again"
+          },
+          {
+            "es": "sabor a caramelo",
+            "en": "caramel flavor"
+          },
+          {
+            "es": "nos dejamos llevar",
+            "en": "we let ourselves get carried away"
+          },
+          {
+            "es": "bandolera / bandolero",
+            "en": "outlaw / bandit / heartbreaker"
+          },
+          {
+            "es": "culpa",
+            "en": "guilt / blame"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Ozuna%20Caramelo"
@@ -6119,11 +9003,44 @@
       "label": "Added",
       "genre": "Reggaetón (Remix)",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Esta noche es de travesuras",
+            "en": "Tonight is for mischief / getting naughty"
+          },
+          {
+            "es": "Y el que la vea siempre se enchula",
+            "en": "And whoever sees her always falls hard for her"
+          },
+          {
+            "es": "Tú 'tás buscando, baby, que yo me pegue y que ese culo te apriete",
+            "en": "You're looking for me to get close and squeeze that ass"
+          }
+        ],
         "vocab": [
           {
             "es": "travesuras",
-            "en": "mischief / pranks"
+            "en": "mischief / naughty stuff"
+          },
+          {
+            "es": "está dura",
+            "en": "she's hot / fire / badass",
+            "note": "reggaeton slang"
+          },
+          {
+            "es": "se enchula",
+            "en": "falls head over heels / gets hooked",
+            "note": "PR slang enchularse"
+          },
+          {
+            "es": "que yo me pegue",
+            "en": "for me to press up close",
+            "note": "subjunctive of pegarse"
+          },
+          {
+            "es": "te apriete",
+            "en": "squeeze you",
+            "note": "subjunctive of apretar"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Nio%20Garcia%20Travesuras%20%28Remix%29"
@@ -6148,15 +9065,43 @@
       "label": "Added",
       "genre": "Latin Trap",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Baby, no te hagas, que yo sé que le metías hasta abajo cuando perriabas",
+            "en": "Baby, don't play innocent, I know you took it all the way down when you used to grind"
+          },
+          {
+            "es": "En un party de marquesina, posteá' en una esquina",
+            "en": "At a carport house party, posted up in a corner"
+          },
+          {
+            "es": "Retirá' dice ella",
+            "en": "'Retired,' she says"
+          }
+        ],
         "vocab": [
           {
-            "es": "cuando",
-            "en": "when"
+            "es": "no te hagas",
+            "en": "don't act innocent / don't play dumb"
+          },
+          {
+            "es": "hasta abajo",
+            "en": "all the way down (twerking/grinding)"
           },
           {
             "es": "perriabas",
-            "en": "you were perreando (dancing reggaetón)"
+            "en": "you used to grind / twerk",
+            "note": "imperfect of perrear"
+          },
+          {
+            "es": "party de marquesina",
+            "en": "carport / garage house party",
+            "note": "PR slang"
+          },
+          {
+            "es": "posteá'",
+            "en": "posted up / chilling",
+            "note": "PR Spanglish posteada"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Bad%20Bunny%20Cuando%20Perriabas"
@@ -6181,19 +9126,40 @@
       "label": "Added",
       "genre": "Latin Trap / Reggaetón",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "No me vuelvas a decir 'Bebé'",
+            "en": "Don't ever call me 'Baby' again"
+          },
+          {
+            "es": "Yo no soy tuyo ni de nadie, yo soy solo de mí",
+            "en": "I'm not yours or anyone's, I belong only to myself"
+          },
+          {
+            "es": "Ya tú lo sabes que yo no estoy ni un poquito pa' ti",
+            "en": "You already know I'm not even a little bit into you"
+          }
+        ],
         "vocab": [
           {
-            "es": "solo",
-            "en": "alone"
+            "es": "no me vuelvas a decir",
+            "en": "don't tell/call me again"
           },
           {
-            "es": "de",
-            "en": "of / about"
+            "es": "ni de nadie",
+            "en": "nor anyone's"
           },
           {
-            "es": "mí",
-            "en": "me"
+            "es": "solo de mí",
+            "en": "only mine / only my own"
+          },
+          {
+            "es": "ni un poquito",
+            "en": "not even a tiny bit"
+          },
+          {
+            "es": "lo nuestro",
+            "en": "what we had / our relationship"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Bad%20Bunny%20Solo%20de%20M%C3%AD"
@@ -6218,15 +9184,44 @@
       "label": "Added",
       "genre": "Latin Trap",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "ser",
-            "en": "to be"
+            "es": "Yo siempre quise ser bichote y ahora somos bichotes",
+            "en": "I always wanted to be a kingpin / big boss and now we're kingpins"
           },
           {
+            "es": "Mami quería que yo fuera un ingeniero",
+            "en": "Mom wanted me to be an engineer"
+          },
+          {
+            "es": "Papi quería un pelotero",
+            "en": "Dad wanted a baseball player"
+          }
+        ],
+        "vocab": [
+          {
             "es": "bichote",
-            "en": "big shot / drug boss (Puerto Rican slang)"
+            "en": "kingpin / drug boss / big shot",
+            "note": "PR slang from 'big shot'"
+          },
+          {
+            "es": "siempre quise",
+            "en": "I always wanted",
+            "note": "preterite of querer"
+          },
+          {
+            "es": "que yo fuera",
+            "en": "for me to be",
+            "note": "imperfect subjunctive of ser"
+          },
+          {
+            "es": "ingeniero",
+            "en": "engineer"
+          },
+          {
+            "es": "pelotero",
+            "en": "baseball player",
+            "note": "Caribbean Spanish"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Bad%20Bunny%20Ser%20Bichote"
@@ -6251,19 +9246,40 @@
       "label": "Added",
       "genre": "Latin Trap",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Diez en punto de la noche y salgo como de costumbre",
+            "en": "Ten o'clock sharp at night and I head out as usual"
+          },
+          {
+            "es": "Me diferencio de la muchedumbre",
+            "en": "I stand out from the crowd"
+          },
+          {
+            "es": "Están tirando al cel, ya me quieren ver, seguramente ya están locas por coger",
+            "en": "They're hitting up my phone, already wanna see me, surely they're crazy to fuck"
+          }
+        ],
         "vocab": [
           {
-            "es": "otra",
-            "en": "another"
+            "es": "diez en punto",
+            "en": "ten o'clock sharp"
           },
           {
-            "es": "noche",
-            "en": "night"
+            "es": "como de costumbre",
+            "en": "as usual"
           },
           {
-            "es": "miami",
-            "en": "Miami"
+            "es": "muchedumbre",
+            "en": "crowd / masses"
+          },
+          {
+            "es": "tirando al cel",
+            "en": "texting / hitting up my cell phone"
+          },
+          {
+            "es": "coger",
+            "en": "to fuck (Mexico/LatAm) / to take (Spain)"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Bad%20Bunny%20Otra%20Noche%20en%20Miami"
@@ -6288,11 +9304,43 @@
       "label": "Added",
       "genre": "Latin Trap",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Me ven y me preguntan, ¿por qué visto caro?",
+            "en": "They see me and ask me, why do I dress expensive?"
+          },
+          {
+            "es": "De lejos se nota que mi flow es caro, que con nadie me comparo",
+            "en": "From afar you can tell my flow is expensive, I don't compare myself to anyone"
+          },
+          {
+            "es": "Yo sé cuánto valgo, yo sé que soy caro",
+            "en": "I know what I'm worth, I know I'm expensive"
+          }
+        ],
         "vocab": [
           {
-            "es": "caro",
-            "en": "expensive"
+            "es": "visto caro",
+            "en": "I dress expensive",
+            "note": "present of vestir"
+          },
+          {
+            "es": "de lejos",
+            "en": "from afar / from a distance"
+          },
+          {
+            "es": "no me comparo",
+            "en": "I don't compare myself"
+          },
+          {
+            "es": "a nada le paro",
+            "en": "I don't pay attention to anything / I don't care",
+            "note": "PR slang parar bola"
+          },
+          {
+            "es": "cuánto valgo",
+            "en": "how much I'm worth",
+            "note": "present of valer"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Bad%20Bunny%20Caro"
@@ -6317,19 +9365,43 @@
       "label": "Added",
       "genre": "Latin Trap",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Dime, socio, ¿quién tú eres?",
+            "en": "Tell me, pal, who are you?"
+          },
+          {
+            "es": "Pa' frontearme a mí, ¿quién tú eres?",
+            "en": "To flex / talk shit to me, who are you?"
+          },
+          {
+            "es": "Habla claro, ¿quién tú eres? Huelebicho, ¿quién tú eres?",
+            "en": "Speak straight, who are you? Cocksucker / dickhead, who are you?"
+          }
+        ],
         "vocab": [
           {
-            "es": "quien",
-            "en": "who"
+            "es": "socio",
+            "en": "buddy / pal / partner"
           },
           {
-            "es": "eres",
-            "en": "you are"
+            "es": "frontear",
+            "en": "to flex / show off / talk tough",
+            "note": "PR slang from 'front'"
           },
           {
-            "es": "tu",
-            "en": "your"
+            "es": "habla claro",
+            "en": "speak straight / be real"
+          },
+          {
+            "es": "huelebicho",
+            "en": "cocksucker / dickhead",
+            "note": "PR insult (lit. dick-sniffer)"
+          },
+          {
+            "es": "¿quién tú eres?",
+            "en": "who are you?",
+            "note": "Caribbean pronoun placement"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Bad%20Bunny%20%C2%BFQuien%20Tu%20Eres%3F"
@@ -6354,15 +9426,42 @@
       "label": "Added",
       "genre": "Latin Trap",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "visto",
-            "en": "I dress (vestir)"
+            "es": "Yo visto así, no me vo'a cambiar",
+            "en": "I dress like this, I'm not gonna change"
           },
           {
-            "es": "así",
-            "en": "like this / this way"
+            "es": "Si no te gusta, no tienes que mirar",
+            "en": "If you don't like it, you don't have to look"
+          },
+          {
+            "es": "Me pongo lo que quiera, tú no lo vas a pagar",
+            "en": "I wear whatever I want, you're not the one paying for it"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "visto así",
+            "en": "I dress like this"
+          },
+          {
+            "es": "no me vo'a cambiar",
+            "en": "I'm not going to change"
+          },
+          {
+            "es": "me pongo",
+            "en": "I put on / wear",
+            "note": "ponerse"
+          },
+          {
+            "es": "lo que quiera",
+            "en": "whatever I want",
+            "note": "subjunctive of querer"
+          },
+          {
+            "es": "no me importa",
+            "en": "I don't care"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Bad%20Bunny%20YO%20VISTO%20AS%C3%8D"
@@ -6387,15 +9486,40 @@
       "label": "Added",
       "genre": "Reggaetón (Remix)",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "siente",
-            "en": "it feels"
+            "es": "Dime tú dónde nos vemos, que el tiempo está pasando",
+            "en": "Tell me where we're meeting up, because time is passing"
           },
           {
-            "es": "se",
-            "en": "itself / herself (reflexive)"
+            "es": "¿Cómo se siente cuando yo estoy adentro y tú estás al frente?",
+            "en": "How does it feel when I'm inside and you're right in front?"
+          },
+          {
+            "es": "O si no encima de mí, ¿cómo terminamo' así?",
+            "en": "Or else on top of me, how did we end up like this?"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "dónde nos vemos",
+            "en": "where we're meeting up"
+          },
+          {
+            "es": "¿cómo se siente?",
+            "en": "how does it feel?"
+          },
+          {
+            "es": "adentro",
+            "en": "inside"
+          },
+          {
+            "es": "encima de mí",
+            "en": "on top of me"
+          },
+          {
+            "es": "terminamos así",
+            "en": "we ended up like this"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Jhayco%20C%C3%93MO%20SE%20SIENTE%20%28Remix%29"
@@ -6420,15 +9544,43 @@
       "label": "Added",
       "genre": "Reggaetón",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "canción",
-            "en": "song"
+            "es": "Pensaba que te había olvidao, pero pusieron la canción",
+            "en": "I thought I had forgotten you, but they played the song"
           },
           {
-            "es": "la",
-            "en": "the"
+            "es": "Que cantamo' bien borrachos, que bailamo' bien borrachos",
+            "en": "That we sang super drunk, that we danced super drunk"
+          },
+          {
+            "es": "Nos besamo' bien borrachos los dos",
+            "en": "We kissed super drunk, the two of us"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "te había olvidao",
+            "en": "I had forgotten you",
+            "note": "pluperfect olvidado"
+          },
+          {
+            "es": "pusieron la canción",
+            "en": "they put on / played the song",
+            "note": "preterite of poner"
+          },
+          {
+            "es": "bien borrachos",
+            "en": "really drunk / wasted",
+            "note": "bien = very"
+          },
+          {
+            "es": "nos besamos",
+            "en": "we kissed each other"
+          },
+          {
+            "es": "los dos",
+            "en": "both of us"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=J%20Balvin%20LA%20CANCI%C3%93N"
@@ -6453,15 +9605,42 @@
       "label": "Added",
       "genre": "Reggaetón",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "santa",
-            "en": "saint (feminine)"
+            "es": "Tú no ere' una santa, ni yo soy un santo",
+            "en": "You're no saint, and I'm no saint either"
           },
           {
-            "es": "la",
-            "en": "the"
+            "es": "Nos conocimos pecando, ahora me estás buscando",
+            "en": "We met sinning, now you're looking for me"
+          },
+          {
+            "es": "Te vienes y me voy, te lo dije que esto era pa' jugar",
+            "en": "You cum and I leave, I told you this was just to play"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "santa / santo",
+            "en": "saint"
+          },
+          {
+            "es": "pecando",
+            "en": "sinning",
+            "note": "gerund of pecar"
+          },
+          {
+            "es": "te vienes",
+            "en": "you cum / finish",
+            "note": "venirse = orgasm"
+          },
+          {
+            "es": "pa' jugar",
+            "en": "to play / mess around"
+          },
+          {
+            "es": "enamorar",
+            "en": "to fall in love"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Bad%20Bunny%20La%20Santa"
@@ -6486,15 +9665,40 @@
       "label": "Added",
       "genre": "Latin Trap",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "difícil",
-            "en": "difficult"
+            "es": "Ella desaparece, pero aparece cuando le dan ganas",
+            "en": "She disappears, but shows up whenever she's in the mood"
           },
           {
-            "es": "la",
-            "en": "the"
+            "es": "Se hace la que no quiere, pero llama de madrugada",
+            "en": "She acts like she doesn't want it, but calls in the middle of the night"
+          },
+          {
+            "es": "Terminaste sin ropa otra vez, pidiendo que te tocara",
+            "en": "You ended up naked again, asking me to touch you"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "cuando le dan ganas",
+            "en": "whenever she feels like it / gets horny"
+          },
+          {
+            "es": "se hace la que",
+            "en": "she pretends / acts like"
+          },
+          {
+            "es": "de madrugada",
+            "en": "in the early hours / middle of the night"
+          },
+          {
+            "es": "sin ropa",
+            "en": "naked / with no clothes on"
+          },
+          {
+            "es": "la difícil",
+            "en": "the hard-to-get one"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Bad%20Bunny%20La%20Dif%C3%ADcil"
@@ -6519,15 +9723,42 @@
       "label": "Added",
       "genre": "Latin Trap / Reggaetón",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "estuviésemos",
-            "en": "we were (imperfect subjunctive of estar)"
+            "es": "No sé si tu boca está besando a otra en estos momentos",
+            "en": "I don't know if your mouth is kissing someone else right now"
           },
           {
-            "es": "juntos",
-            "en": "together"
+            "es": "Y no sé si tus ojos ya se olvidaron de mí",
+            "en": "And I don't know if your eyes have already forgotten me"
+          },
+          {
+            "es": "Y me pregunto qué hubiera pasado si estuviésemos juntos",
+            "en": "And I wonder what would have happened if we were together"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "en estos momentos",
+            "en": "right now / at this moment"
+          },
+          {
+            "es": "me pregunto",
+            "en": "I wonder / ask myself"
+          },
+          {
+            "es": "qué hubiera pasado",
+            "en": "what would have happened",
+            "note": "pluperfect subjunctive"
+          },
+          {
+            "es": "si estuviésemos juntos",
+            "en": "if we were together",
+            "note": "imperfect subjunctive of estar"
+          },
+          {
+            "es": "aún enamorados",
+            "en": "still in love"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Bad%20Bunny%20Si%20Estuvi%C3%A9semos%20Juntos"
@@ -6552,11 +9783,41 @@
       "label": "Added",
       "genre": "Latin Trap",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Vete, nadie te está aguantando y la puerta está abierta",
+            "en": "Leave, nobody's holding you back and the door is open"
+          },
+          {
+            "es": "No te preocupes por nosotros dos",
+            "en": "Don't worry about the two of us"
+          },
+          {
+            "es": "Nuestra historia ya está muerta",
+            "en": "Our story is already dead"
+          }
+        ],
         "vocab": [
           {
             "es": "vete",
-            "en": "go away"
+            "en": "leave / go away",
+            "note": "tú command of irse"
+          },
+          {
+            "es": "nadie te está aguantando",
+            "en": "nobody is holding you back"
+          },
+          {
+            "es": "la puerta está abierta",
+            "en": "the door is open"
+          },
+          {
+            "es": "no te preocupes",
+            "en": "don't worry"
+          },
+          {
+            "es": "ya está muerta",
+            "en": "is already dead"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Bad%20Bunny%20Vete"
@@ -6581,19 +9842,41 @@
       "label": "Added",
       "genre": "Latin Trap",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Tengo par de babies explotándome el cel",
+            "en": "I've got a couple of girls blowing up my phone"
+          },
+          {
+            "es": "Y yo pensando en ti, estoy a tu merced",
+            "en": "And here I am thinking about you, I'm at your mercy"
+          },
+          {
+            "es": "Tú siempre estás mojá' y yo que tengo sed",
+            "en": "You're always wet and I'm the one who's thirsty"
+          }
+        ],
         "vocab": [
           {
-            "es": "merced",
-            "en": "mercy (a tu merced = at your mercy)"
+            "es": "par de",
+            "en": "a couple of / a few"
           },
           {
-            "es": "a",
-            "en": "to"
+            "es": "explotándome el cel",
+            "en": "blowing up my cell phone"
           },
           {
-            "es": "tu",
-            "en": "your"
+            "es": "a tu merced",
+            "en": "at your mercy"
+          },
+          {
+            "es": "mojá'",
+            "en": "wet / aroused",
+            "note": "Caribbean pronunciation of mojada"
+          },
+          {
+            "es": "tengo sed",
+            "en": "I'm thirsty"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Bad%20Bunny%20A%20Tu%20Merced"
@@ -6618,15 +9901,38 @@
       "label": "Added",
       "genre": "Reggaetón / Pop",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "día",
-            "en": "day"
+            "es": "Yo no te quisiera olvidar",
+            "en": "I wouldn't want to forget you"
           },
           {
-            "es": "un",
-            "en": "a"
+            "es": "Pero contigo es todo o na'",
+            "en": "But with you it's all or nothing"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "quisiera",
+            "en": "I would like / want",
+            "note": "imperfect subjunctive of querer"
+          },
+          {
+            "es": "olvidar",
+            "en": "to forget"
+          },
+          {
+            "es": "contigo",
+            "en": "with you"
+          },
+          {
+            "es": "todo o na'",
+            "en": "all or nothing",
+            "note": "na' = nada"
+          },
+          {
+            "es": "un día",
+            "en": "one day"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=J%20Balvin%20Un%20D%C3%ADa%20%28One%20Day%29"
@@ -6651,15 +9957,43 @@
       "label": "Added",
       "genre": "Latin Trap",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "mudaste",
-            "en": "you moved (mudarse)"
+            "es": "Pasa el tiempo y no te veo, dime a dónde estás",
+            "en": "Time passes and I don't see you, tell me where you are"
           },
           {
-            "es": "te",
-            "en": "you (object)"
+            "es": "Que extraño el bellaqueo, las noches de perreo",
+            "en": "Because I miss the freaky nights, the nights of grinding"
+          },
+          {
+            "es": "Que ando mirando la foto de cuando chingamos",
+            "en": "I'm here looking at the photo from when we fucked"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "pasa el tiempo",
+            "en": "time goes by"
+          },
+          {
+            "es": "extraño",
+            "en": "I miss",
+            "note": "present of extrañar"
+          },
+          {
+            "es": "perreo",
+            "en": "grinding / twerking / reggaeton dancing"
+          },
+          {
+            "es": "chingamos",
+            "en": "we fucked",
+            "note": "preterite of chingar"
+          },
+          {
+            "es": "te mudaste",
+            "en": "you moved away",
+            "note": "preterite of mudarse"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Bad%20Bunny%20TE%20MUDASTE"
@@ -6684,8 +10018,45 @@
       "label": "Added",
       "genre": "Reggaetón",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [],
+        "excerpt": [
+          {
+            "es": "Baby, ya yo me enteré, se nota cuando me ves",
+            "en": "Baby, I already found out, it shows when you look at me"
+          },
+          {
+            "es": "Ahí, donde no has llegao, sabes que yo te llevaré",
+            "en": "There, where you haven't been yet, you know I'll take you"
+          },
+          {
+            "es": "¿Y de nosotros quién va a hablar, si no nos dejamos ver?",
+            "en": "And who's going to talk about us if we don't let ourselves be seen?"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "me enteré",
+            "en": "I found out / heard",
+            "note": "preterite of enterarse"
+          },
+          {
+            "es": "no has llegao",
+            "en": "you haven't reached / arrived",
+            "note": "llegado"
+          },
+          {
+            "es": "te llevaré",
+            "en": "I will take you",
+            "note": "future of llevar"
+          },
+          {
+            "es": "no nos dejamos ver",
+            "en": "we don't let ourselves be seen"
+          },
+          {
+            "es": "bien suelta",
+            "en": "totally loose / wild"
+          }
+        ],
         "lyricsUrl": "https://genius.com/search?q=Bad%20Bunny%20D%C3%81KITI"
       }
     },
@@ -6708,19 +10079,41 @@
       "label": "Added",
       "genre": "Reggaetón",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Yo sé que esto no volverá a pasar, pero si volviera a pasar, sé que sería tu debilidad",
+            "en": "I know this won't happen again, but if it happened again, I know I'd be your weakness"
+          },
+          {
+            "es": "Porque la noche de anoche fue algo que yo no puedo explicar",
+            "en": "Because last night was something I can't explain"
+          },
+          {
+            "es": "Eso era dando y dándole sin parar",
+            "en": "That was going at it nonstop"
+          }
+        ],
         "vocab": [
           {
-            "es": "noche",
-            "en": "night"
+            "es": "volverá a pasar",
+            "en": "will happen again",
+            "note": "future of volver a + inf."
           },
           {
-            "es": "de",
-            "en": "of / about"
+            "es": "debilidad",
+            "en": "weakness"
           },
           {
-            "es": "la",
-            "en": "the"
+            "es": "la noche de anoche",
+            "en": "last night"
+          },
+          {
+            "es": "explicar",
+            "en": "to explain"
+          },
+          {
+            "es": "dando y dándole",
+            "en": "going at it / fucking nonstop"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Bad%20Bunny%20LA%20NOCHE%20DE%20ANOCHE"
@@ -6745,11 +10138,40 @@
       "label": "Added",
       "genre": "Reggaetón",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Una noche más y copas de más, tú no me dejas en paz",
+            "en": "One more night and too many drinks, you won't leave me in peace"
+          },
+          {
+            "es": "De mi mente no te vas",
+            "en": "You won't leave my mind"
+          },
+          {
+            "es": "Pero cuando bebo me viene tu nombre, tu cara, tu risa y tu pelo",
+            "en": "But when I drink, your name, your face, your laugh, and your hair come to mind"
+          }
+        ],
         "vocab": [
           {
-            "es": "yonaguni",
-            "en": "Yonaguni (Japanese island)"
+            "es": "copas de más",
+            "en": "too many drinks"
+          },
+          {
+            "es": "no me dejas en paz",
+            "en": "you don't leave me alone / in peace"
+          },
+          {
+            "es": "de mi mente",
+            "en": "from my mind"
+          },
+          {
+            "es": "cuando bebo",
+            "en": "when I drink"
+          },
+          {
+            "es": "tu cara / tu pelo",
+            "en": "your face / your hair"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Bad%20Bunny%20Yonaguni"
@@ -6774,15 +10196,42 @@
       "label": "Added",
       "genre": "Latin Pop",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "vieras",
-            "en": "you saw (imperfect subjunctive of ver)"
+            "es": "Y si te cuento la historia de la mujer más hermosa",
+            "en": "And what if I tell you the story of the most beautiful woman"
           },
           {
-            "es": "la",
-            "en": "the"
+            "es": "Labios color rosa y espinas peligrosas",
+            "en": "Pink-colored lips and dangerous thorns"
+          },
+          {
+            "es": "Nos conocimos en una noche de bolero",
+            "en": "We met on a bolero night"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "te cuento la historia",
+            "en": "I tell you the story"
+          },
+          {
+            "es": "más hermosa",
+            "en": "most beautiful"
+          },
+          {
+            "es": "espinas peligrosas",
+            "en": "dangerous thorns"
+          },
+          {
+            "es": "nos conocimos",
+            "en": "we met",
+            "note": "preterite of conocerse"
+          },
+          {
+            "es": "si la vieras",
+            "en": "if you saw her",
+            "note": "imperfect subjunctive of ver"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Cometta%20Si%20La%20Vieras"
@@ -6807,15 +10256,41 @@
       "label": "Added",
       "genre": "Latin Pop",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "fuegos",
-            "en": "fires (fuegos artificiales = fireworks)"
+            "es": "Si pudiera escuchar lo que piensas",
+            "en": "If I could hear what you're thinking"
           },
           {
-            "es": "artificiales",
-            "en": "artificial"
+            "es": "Fuegos artificiales en silencio",
+            "en": "Fireworks in silence"
+          },
+          {
+            "es": "No puedo más, basta ya, ¿cuánto va a durar?",
+            "en": "I can't take it anymore, enough already, how long is it going to last?"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "si pudiera",
+            "en": "if I could",
+            "note": "imperfect subjunctive of poder"
+          },
+          {
+            "es": "fuegos artificiales",
+            "en": "fireworks"
+          },
+          {
+            "es": "no puedo más",
+            "en": "I can't take it anymore"
+          },
+          {
+            "es": "basta ya",
+            "en": "enough already!"
+          },
+          {
+            "es": "lo volvemos a intentar",
+            "en": "we try again"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Ire%20Fuegos%20Artificiales"
@@ -6869,15 +10344,41 @@
       "label": "Added",
       "genre": "Latin Pop",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "desde",
-            "en": "from"
+            "es": "Sigues como en suspensión, deja de temblar",
+            "en": "You're still kind of suspended, stop trembling"
           },
           {
-            "es": "dentro",
-            "en": "inside"
+            "es": "Fase de prueba constante y vuelta a empezar",
+            "en": "Constant trial phase and back to square one"
+          },
+          {
+            "es": "Tanta incertidumbre me empezaba a ahogar",
+            "en": "So much uncertainty was starting to drown me"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "deja de temblar",
+            "en": "stop shaking / trembling",
+            "note": "dejar de + infinitive"
+          },
+          {
+            "es": "rendija",
+            "en": "crack / slit / gap"
+          },
+          {
+            "es": "vuelta a empezar",
+            "en": "starting all over again"
+          },
+          {
+            "es": "incertidumbre",
+            "en": "uncertainty"
+          },
+          {
+            "es": "ahogar",
+            "en": "to drown / suffocate"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Yarea%20desde%20dentro"
@@ -6902,19 +10403,40 @@
       "label": "Added",
       "genre": "Latin Pop",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Cuando menos te lo esperas, dime lo que sientes",
+            "en": "When you least expect it, tell me what you feel"
+          },
+          {
+            "es": "Cuando llamas a mi puerta y ya no estás",
+            "en": "When you knock on my door and you're no longer there"
+          },
+          {
+            "es": "Quizá me habré explicado mal o eres tú que no me entiendes",
+            "en": "Maybe I explained myself poorly or it's you who doesn't understand me"
+          }
+        ],
         "vocab": [
           {
-            "es": "da",
-            "en": "gives"
+            "es": "cuando menos te lo esperas",
+            "en": "when you least expect it"
           },
           {
-            "es": "igual",
-            "en": "same (me da igual = I don’t care)"
+            "es": "llamas a mi puerta",
+            "en": "you knock on my door"
           },
           {
-            "es": "me",
-            "en": "me"
+            "es": "quizá",
+            "en": "maybe / perhaps"
+          },
+          {
+            "es": "me da igual",
+            "en": "I don't care / it's all the same to me"
+          },
+          {
+            "es": "no me entiendes",
+            "en": "you don't understand me"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=BLAYA%20Me%20Da%20Igual"
@@ -6939,15 +10461,40 @@
       "label": "Added",
       "genre": "Indie Pop",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "millón",
-            "en": "million"
+            "es": "Quiero amanecer junto a ti, en tus sábanas de miel, con mis manos en tu piel",
+            "en": "I want to wake up next to you, in your honey sheets, with my hands on your skin"
           },
           {
-            "es": "un",
-            "en": "a"
+            "es": "Nunca más verte sufrir, vamos juntos hasta el fin",
+            "en": "Never see you suffer again, let's go together until the end"
+          },
+          {
+            "es": "Quiero besarte entero, amor",
+            "en": "I want to kiss all of you, love"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "amanecer junto a ti",
+            "en": "to wake up at dawn next to you"
+          },
+          {
+            "es": "sábanas de miel",
+            "en": "sheets of honey"
+          },
+          {
+            "es": "verte sufrir",
+            "en": "to see you suffer"
+          },
+          {
+            "es": "hasta el fin",
+            "en": "until the end"
+          },
+          {
+            "es": "tomar el sol",
+            "en": "to sunbathe / soak up the sun"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=The%20Mar%C3%ADas%20Un%20Mill%C3%B3n"
@@ -6972,15 +10519,44 @@
       "label": "Added",
       "genre": "Latin Pop",
       "lyrics": {
-        "excerpt": [],
-        "vocab": [
+        "excerpt": [
           {
-            "es": "tiene",
-            "en": "has"
+            "es": "Estás intentando convencerme, no sé si esto me conviene",
+            "en": "You're trying to convince me, I don't know if this is good for me"
           },
           {
-            "es": "qué",
-            "en": "what"
+            "es": "Vale madre lo que diga",
+            "en": "I don't give a fuck what they say"
+          },
+          {
+            "es": "Si no sé frenar, ¿qué tiene? Si no sé bailar, ¿qué tiene?",
+            "en": "If I don't know how to hit the brakes, so what? If I can't dance, so what?"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "intentando",
+            "en": "trying",
+            "note": "gerund of intentar"
+          },
+          {
+            "es": "me conviene",
+            "en": "it suits me / is good for me",
+            "note": "convenir"
+          },
+          {
+            "es": "vale madre",
+            "en": "doesn't matter for shit / I don't give a fuck",
+            "note": "Mexican slang"
+          },
+          {
+            "es": "frenar",
+            "en": "to brake / slow down"
+          },
+          {
+            "es": "¿qué tiene?",
+            "en": "so what? / what's the big deal?",
+            "note": "Mexican idiom"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Ximena%20Sari%C3%B1ana%20%C2%BFQu%C3%A9%20Tiene%3F"
@@ -7005,8 +10581,39 @@
       "label": "Added",
       "genre": "Latin / Soundtrack",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Soy el fuego que arde tu piel",
+            "en": "I am the fire that burns your skin"
+          },
+          {
+            "es": "Soy el agua que mata tu sed",
+            "en": "I am the water that quenches your thirst"
+          },
+          {
+            "es": "Tú el aire que respiro yo y la luz de la luna en el mar",
+            "en": "You are the air I breathe and the moonlight on the sea"
+          }
+        ],
         "vocab": [
+          {
+            "es": "el fuego",
+            "en": "the fire"
+          },
+          {
+            "es": "arde",
+            "en": "burns",
+            "note": "present of arder"
+          },
+          {
+            "es": "mata tu sed",
+            "en": "quenches (lit. kills) your thirst"
+          },
+          {
+            "es": "respiro",
+            "en": "I breathe",
+            "note": "present of respirar"
+          },
           {
             "es": "tuyo",
             "en": "yours"
@@ -7034,11 +10641,41 @@
       "label": "Added",
       "genre": "Latin Pop",
       "lyrics": {
-        "excerpt": [],
+        "excerpt": [
+          {
+            "es": "Para mí esto es amor, pero sé que no quieres dolor",
+            "en": "For me this is love, but I know you don't want pain"
+          },
+          {
+            "es": "Tú y yo, no me hace falta más",
+            "en": "You and me, I don't need anything else"
+          },
+          {
+            "es": "Y vente pa' la cama y por la mañana no quiero verte irte sin mí",
+            "en": "Come to bed and in the morning I don't want to see you leave without me"
+          }
+        ],
         "vocab": [
           {
-            "es": "loca",
-            "en": "crazy (feminine)"
+            "es": "para mí",
+            "en": "for me / to me"
+          },
+          {
+            "es": "no me hace falta más",
+            "en": "I don't need anything else"
+          },
+          {
+            "es": "sin ti",
+            "en": "without you"
+          },
+          {
+            "es": "vente pa' la cama",
+            "en": "come on to bed",
+            "note": "ven + te"
+          },
+          {
+            "es": "irte sin mí",
+            "en": "to leave without me"
           }
         ],
         "lyricsUrl": "https://genius.com/search?q=Alvaro%20Soler%20Loca"
