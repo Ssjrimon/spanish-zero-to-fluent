@@ -7324,6 +7324,500 @@
       "pauseSec": 5,
       "reaskOf": null,
       "label": "Added"
+    },
+    {
+      "id": "drill-lt-01",
+      "unit": "0-1",
+      "order": 13,
+      "cueEn": "(Language Transfer) “preparation” (cognate)",
+      "answerEs": "preparación",
+      "accepted": [
+        "preparación",
+        "preparacion"
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-02",
+      "unit": "0-1",
+      "order": 14,
+      "cueEn": "(Language Transfer) “to prepare” (from preparación)",
+      "answerEs": "preparar",
+      "accepted": [
+        "preparar"
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-03",
+      "unit": "0-1",
+      "order": 15,
+      "cueEn": "(Language Transfer) “reality” (cognate)",
+      "answerEs": "realidad",
+      "accepted": [
+        "realidad"
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-04",
+      "unit": "0-1",
+      "order": 16,
+      "cueEn": "(Language Transfer) “famous” (cognate)",
+      "answerEs": "famoso",
+      "accepted": [
+        "famoso"
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-05",
+      "unit": "0-1",
+      "order": 17,
+      "cueEn": "(Language Transfer) “to celebrate” (cognate verb)",
+      "answerEs": "celebrar",
+      "accepted": [
+        "celebrar"
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-06",
+      "unit": "0-1",
+      "order": 18,
+      "cueEn": "(Language Transfer) I want to prepare the information.",
+      "answerEs": "Quiero preparar la información.",
+      "accepted": [
+        "Quiero preparar la información.",
+        "Quiero preparar la informacion."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-07",
+      "unit": "2-1",
+      "order": 19,
+      "cueEn": "(Language Transfer) I want it. (a masculine thing)",
+      "answerEs": "Lo quiero.",
+      "accepted": [
+        "Lo quiero."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-08",
+      "unit": "2-1",
+      "order": 20,
+      "cueEn": "(Language Transfer) I want to see it. (pronoun before the verb)",
+      "answerEs": "Lo quiero ver.",
+      "accepted": [
+        "Lo quiero ver."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-09",
+      "unit": "2-1",
+      "order": 21,
+      "cueEn": "(Language Transfer) I want to see it. (pronoun attached to the infinitive)",
+      "answerEs": "Quiero verlo.",
+      "accepted": [
+        "Quiero verlo."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-10",
+      "unit": "2-1",
+      "order": 22,
+      "cueEn": "(Language Transfer) Can you give it to me? (informal)",
+      "answerEs": "¿Me lo puedes dar?",
+      "accepted": [
+        "¿Me lo puedes dar?",
+        "¿Puedes dármelo?",
+        "Me lo puedes dar"
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-11",
+      "unit": "2-1",
+      "order": 23,
+      "cueEn": "(Language Transfer) Can you give it to me? (informal, pronouns attached)",
+      "answerEs": "¿Puedes dármelo?",
+      "accepted": [
+        "¿Puedes dármelo?",
+        "Puedes dármelo",
+        "¿Puedes darmelo?"
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-12",
+      "unit": "2-1",
+      "order": 24,
+      "cueEn": "(Language Transfer) I'm going to tell you later. (informal)",
+      "answerEs": "Voy a decirte más tarde.",
+      "accepted": [
+        "Voy a decirte más tarde.",
+        "Te voy a decir más tarde.",
+        "Voy a decirte mas tarde."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-13",
+      "unit": "3-1",
+      "order": 13,
+      "cueEn": "(Language Transfer) I spoke. (completed, point in time)",
+      "answerEs": "Hablé.",
+      "accepted": [
+        "Hablé.",
+        "Hable"
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-14",
+      "unit": "3-1",
+      "order": 14,
+      "cueEn": "(Language Transfer) I used to speak. / I was speaking. (ongoing line)",
+      "answerEs": "Hablaba.",
+      "accepted": [
+        "Hablaba."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-15",
+      "unit": "3-1",
+      "order": 15,
+      "cueEn": "(Language Transfer) I ate.",
+      "answerEs": "Comí.",
+      "accepted": [
+        "Comí.",
+        "Comi"
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-16",
+      "unit": "3-1",
+      "order": 16,
+      "cueEn": "(Language Transfer) I used to eat.",
+      "answerEs": "Comía.",
+      "accepted": [
+        "Comía.",
+        "Comia"
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-17",
+      "unit": "3-1",
+      "order": 17,
+      "cueEn": "(Language Transfer) Yesterday I spoke with my mom.",
+      "answerEs": "Ayer hablé con mi mamá.",
+      "accepted": [
+        "Ayer hablé con mi mamá.",
+        "Ayer hablé con mi mama.",
+        "Ayer hable con mi mama."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-18",
+      "unit": "3-1",
+      "order": 18,
+      "cueEn": "(Language Transfer) I was speaking with my mom when you arrived.",
+      "answerEs": "Hablaba con mi mamá cuando llegaste.",
+      "accepted": [
+        "Hablaba con mi mamá cuando llegaste.",
+        "Hablaba con mi mama cuando llegaste."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-19",
+      "unit": "4-1",
+      "order": 13,
+      "cueEn": "(Language Transfer) I will speak.",
+      "answerEs": "Hablaré.",
+      "accepted": [
+        "Hablaré.",
+        "Hablare"
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-20",
+      "unit": "4-1",
+      "order": 14,
+      "cueEn": "(Language Transfer) We will eat.",
+      "answerEs": "Comeremos.",
+      "accepted": [
+        "Comeremos."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-21",
+      "unit": "4-1",
+      "order": 15,
+      "cueEn": "(Language Transfer) I will have.",
+      "answerEs": "Tendré.",
+      "accepted": [
+        "Tendré.",
+        "Tendre"
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-22",
+      "unit": "4-1",
+      "order": 16,
+      "cueEn": "(Language Transfer) I would speak.",
+      "answerEs": "Hablaría.",
+      "accepted": [
+        "Hablaría.",
+        "Hablaria"
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-23",
+      "unit": "4-1",
+      "order": 17,
+      "cueEn": "(Language Transfer) I would have.",
+      "answerEs": "Tendría.",
+      "accepted": [
+        "Tendría.",
+        "Tendria"
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-24",
+      "unit": "4-1",
+      "order": 18,
+      "cueEn": "(Language Transfer) I would like to have more time.",
+      "answerEs": "Me gustaría tener más tiempo.",
+      "accepted": [
+        "Me gustaría tener más tiempo.",
+        "Me gustaria tener mas tiempo."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-25",
+      "unit": "5-2",
+      "order": 13,
+      "cueEn": "(Language Transfer) Speak! (formal command, usted)",
+      "answerEs": "¡Hable!",
+      "accepted": [
+        "¡Hable!",
+        "Hable"
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-26",
+      "unit": "5-2",
+      "order": 14,
+      "cueEn": "(Language Transfer) Eat! (formal command, usted)",
+      "answerEs": "¡Coma!",
+      "accepted": [
+        "¡Coma!",
+        "Coma"
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-27",
+      "unit": "5-2",
+      "order": 15,
+      "cueEn": "(Language Transfer) I want you to speak. (usted)",
+      "answerEs": "Quiero que hable.",
+      "accepted": [
+        "Quiero que hable."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-28",
+      "unit": "5-2",
+      "order": 16,
+      "cueEn": "(Language Transfer) I want you to come. (informal)",
+      "answerEs": "Quiero que vengas.",
+      "accepted": [
+        "Quiero que vengas."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-29",
+      "unit": "5-2",
+      "order": 17,
+      "cueEn": "(Language Transfer) I hope you can come tomorrow.",
+      "answerEs": "Espero que puedas venir mañana.",
+      "accepted": [
+        "Espero que puedas venir mañana.",
+        "Espero que puedas venir manana."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-30",
+      "unit": "5-2",
+      "order": 18,
+      "cueEn": "(Language Transfer) Do it wherever you want. (informal)",
+      "answerEs": "Hazlo donde quieras.",
+      "accepted": [
+        "Hazlo donde quieras."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-31",
+      "unit": "2-6",
+      "order": 13,
+      "cueEn": "(Language Transfer) I get up early.",
+      "answerEs": "Me levanto temprano.",
+      "accepted": [
+        "Me levanto temprano."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-32",
+      "unit": "2-6",
+      "order": 14,
+      "cueEn": "(Language Transfer) Spanish is spoken here.",
+      "answerEs": "Aquí se habla español.",
+      "accepted": [
+        "Aquí se habla español.",
+        "Aqui se habla espanol."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-33",
+      "unit": "2-6",
+      "order": 15,
+      "cueEn": "(Language Transfer) How do you say “table” in Spanish?",
+      "answerEs": "¿Cómo se dice «mesa» en español?",
+      "accepted": [
+        "¿Cómo se dice «mesa» en español?",
+        "¿Cómo se dice mesa en español?",
+        "¿Como se dice mesa en español?"
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-34",
+      "unit": "2-6",
+      "order": 16,
+      "cueEn": "(Language Transfer) I forgot it.",
+      "answerEs": "Se me olvidó.",
+      "accepted": [
+        "Se me olvidó.",
+        "Se me olvido."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-35",
+      "unit": "2-6",
+      "order": 17,
+      "cueEn": "(Language Transfer) I forgot the keys.",
+      "answerEs": "Se me olvidaron las llaves.",
+      "accepted": [
+        "Se me olvidaron las llaves."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-lt-36",
+      "unit": "2-6",
+      "order": 18,
+      "cueEn": "(Language Transfer) We got lost.",
+      "answerEs": "Nos perdimos.",
+      "accepted": [
+        "Nos perdimos."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
     }
   ]
 }

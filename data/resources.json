@@ -6606,5 +6606,695 @@
     "region": "Neutral",
     "href": "https://www.youtube.com/watch?v=BQ2FP0OIYI4",
     "use": "5h30m complete A1 Spanish beginner course from scratch by Español con Leo."
+  },
+  {
+    "id": "r359",
+    "type": "Tools",
+    "name": "Pimsleur – Spanish (Latin American)",
+    "by": "Pimsleur",
+    "level": "Zero to B1",
+    "region": "Latin American",
+    "href": "https://www.pimsleur.com/learn-spanish-latin-american/",
+    "use": "Audio course built on graduated interval recall: you hear a prompt, answer aloud in the pause before the native speaker, and key phrases come back at growing intervals. Speaking from lesson 1."
+  },
+  {
+    "id": "r360",
+    "type": "Tools",
+    "name": "SpanishPod101 (course site)",
+    "by": "Innovative Language",
+    "level": "Zero to B2",
+    "region": "Latin American",
+    "href": "https://www.spanishpod101.com/",
+    "use": "Structured audio and video lessons by level with lesson notes, plus Mexican Spanish tracks. The SpanishPod101 podcast feed is listed under Podcasts."
+  },
+  {
+    "id": "r361",
+    "type": "Tools",
+    "name": "Rosetta Stone – Spanish (Latin American)",
+    "by": "Rosetta Stone",
+    "level": "Zero to B1",
+    "region": "Latin American",
+    "href": "https://www.rosettastone.com/learn-spanish/",
+    "use": "Immersion course: Spanish is taught through image association, with no translation, plus speech-recognition pronunciation practice."
+  },
+  {
+    "id": "r362",
+    "type": "Tools",
+    "name": "Michel Thomas Method Spanish",
+    "by": "Michel Thomas / Hodder",
+    "level": "Zero to B1",
+    "region": "Neutral / Latin American",
+    "href": "https://www.michelthomas.com/landing-page/mtm-spanish/",
+    "use": "Audio thinking method: the teacher builds Spanish with a student in the recording, no memorization or homework; Foundation, Advanced and Mastery/Vocabulary levels."
+  },
+  {
+    "id": "r363",
+    "type": "Tools",
+    "name": "Assimil – Spanish (e-course, English base)",
+    "by": "Assimil",
+    "level": "A1 to B2",
+    "region": "Neutral",
+    "href": "https://www.assimil.com/en/e-courses/1874-e-methode-spanish-9782700564952.html",
+    "use": "100 lessons of parallel Spanish/English dialogues. First wave: listen and read passively. Second wave: go back and translate actively from English into Spanish."
+  },
+  {
+    "id": "r364",
+    "type": "Tools",
+    "name": "FSI Spanish Basic Course (Volume 1, audio + text)",
+    "by": "U.S. Foreign Service Institute",
+    "level": "A1 to B2",
+    "region": "Latin American",
+    "href": "https://archive.org/details/Fsi-SpanishBasicCourse-Volume1",
+    "use": "Free public-domain Foreign Service Institute course: substitution, transformation and response drills with audio. Heavy pattern practice, the classic diplomatic-service method."
+  },
+  {
+    "id": "r365",
+    "type": "Tools",
+    "name": "FSI Spanish Basic Course – Student Text",
+    "by": "U.S. Foreign Service Institute",
+    "level": "A1 to B2",
+    "region": "Latin American",
+    "href": "https://archive.org/details/Fsi-SpanishBasicCourse-StudentText",
+    "use": "Free public-domain student textbook for the FSI Spanish Basic Course, with dialogs and drills for each unit."
+  },
+  {
+    "id": "r366",
+    "type": "Tools",
+    "name": "DLI Spanish Basic Course",
+    "by": "U.S. Defense Language Institute",
+    "level": "A1 to C1",
+    "region": "Latin American",
+    "href": "https://www.fsi-language-courses.org/spanish/courses/dli-spanish-basic-course/",
+    "use": "Free Defense Language Institute Spanish course used to train U.S. military linguists: textbooks (lessons 1–35), workbook and keys, grammar notes, glossary and MP3 audio."
+  },
+  {
+    "id": "r367",
+    "type": "Tools",
+    "name": "Peace Corps Spanish Language Course",
+    "by": "U.S. Peace Corps",
+    "level": "A1 to B1",
+    "region": "Latin American",
+    "href": "https://www.fsi-language-courses.org/spanish/courses/peace-corps-spanish-language-course/",
+    "use": "Free public Peace Corps Spanish materials focused on everyday situations and community life in Latin America."
+  },
+  {
+    "id": "r368",
+    "type": "Tools",
+    "name": "FSI Language Courses – Spanish (FSI, DLI and Peace Corps index)",
+    "by": "FSI Language Courses",
+    "level": "All levels",
+    "region": "Latin American",
+    "href": "https://www.fsi-language-courses.org/spanish/",
+    "use": "Index of free Spanish courses from FSI, DLI (Basic, Modular, SOLT, SEAL) and Peace Corps."
+  },
+  {
+    "id": "r369",
+    "type": "Tools",
+    "name": "Language Transfer – Complete Spanish (official course page)",
+    "by": "Language Transfer",
+    "level": "Zero to B2",
+    "region": "Neutral / Latin American",
+    "href": "https://www.languagetransfer.org/complete-spanish",
+    "use": "Free 90-track audio course using the Thinking Method: the teacher asks a volunteer student to build each sentence, and you pause and build it yourself. Practice its patterns in Think It Out (chains think-lt-1 to think-lt-6) and Hands-free drills marked (Language Transfer)."
+  },
+  {
+    "id": "r370",
+    "type": "Tools",
+    "name": "Babbel – Learn Spanish",
+    "by": "Babbel",
+    "level": "Zero to B2",
+    "region": "Neutral",
+    "href": "https://www.babbel.com/learn-spanish",
+    "use": "App course with short interactive lessons built around real conversations, review manager and speech recognition."
+  },
+  {
+    "id": "r371",
+    "type": "Tools",
+    "name": "Busuu – Learn Spanish",
+    "by": "Busuu",
+    "level": "Zero to B2",
+    "region": "Neutral",
+    "href": "https://www.busuu.com/en/course/learn-spanish-online",
+    "use": "App course with CEFR-aligned lessons and community corrections of your writing and speaking by native speakers."
+  },
+  {
+    "id": "r372",
+    "type": "Tools",
+    "name": "LingQ – Learn Spanish",
+    "by": "LingQ",
+    "level": "A1 to C1",
+    "region": "All",
+    "href": "https://www.lingq.com/en/learn-spanish-online/",
+    "use": "Reading and listening platform: import texts, podcasts and videos, tap words to save them, and review vocabulary in context."
+  },
+  {
+    "id": "r373",
+    "type": "Tools",
+    "name": "Glossika",
+    "by": "Glossika",
+    "level": "A1 to B2",
+    "region": "Neutral",
+    "href": "https://www.glossika.com/",
+    "use": "Mass sentence method: listen to and repeat thousands of full sentences so patterns and prosody become automatic."
+  },
+  {
+    "id": "r374",
+    "type": "Tools",
+    "name": "Kwiziq Spanish",
+    "by": "Kwiziq",
+    "level": "A1 to C1",
+    "region": "Neutral",
+    "href": "https://spanish.kwiziq.com/",
+    "use": "Adaptive grammar practice mapped to CEFR levels, with a test that builds a personal study plan of weak points."
+  },
+  {
+    "id": "r375",
+    "type": "Tools",
+    "name": "BaseLang",
+    "by": "BaseLang",
+    "level": "Zero to C1",
+    "region": "Latin American",
+    "href": "https://baselang.com/",
+    "use": "Unlimited one-on-one Spanish classes with Latin American tutors over video, with a structured grammar curriculum."
+  },
+  {
+    "id": "r376",
+    "type": "Tools",
+    "name": "Preply – Spanish tutors",
+    "by": "Preply",
+    "level": "All levels",
+    "region": "All",
+    "href": "https://preply.com/en/online/spanish-tutors",
+    "use": "Marketplace of online Spanish tutors for conversation and structured lessons."
+  },
+  {
+    "id": "r377",
+    "type": "TV, film & YouTube",
+    "name": "Language Transfer – Complete Spanish (all 90 tracks, official playlist)",
+    "by": "Language Transfer",
+    "level": "Zero to B2",
+    "region": "Neutral / Latin American",
+    "href": "https://www.youtube.com/playlist?list=PLeA5t3dWTWvvwf5fw0Nl7mVk0OUjP1Ln2",
+    "use": "All 90 audio tracks of Complete Spanish on the official Language Transfer channel. Part 1 tracks 1–20 cognates and core verbs; Part 2 tracks 21–40 present and pronouns; Part 3 tracks 41–60 past tenses; Part 4 tracks 61–75 future, conditional and commands; Part 5 tracks 76–90 subjunctive and mastery."
+  },
+  {
+    "id": "r378",
+    "type": "TV, film & YouTube",
+    "name": "Language Transfer (YouTube channel)",
+    "by": "Language Transfer",
+    "level": "Zero to B2",
+    "region": "Neutral / Latin American",
+    "href": "https://www.youtube.com/@LanguageTransfer",
+    "use": "Official Language Transfer channel with Complete Spanish and the other free Thinking Method courses."
+  },
+  {
+    "id": "r379",
+    "type": "Podcasts",
+    "name": "Language Transfer – Complete Spanish (SoundCloud)",
+    "by": "Language Transfer",
+    "level": "Zero to B2",
+    "region": "Neutral / Latin American",
+    "href": "https://soundcloud.com/languagetransfer/sets/complete-spanish",
+    "use": "All 90 Complete Spanish tracks as free streaming audio, good for listening on the go."
+  },
+  {
+    "id": "r380",
+    "type": "TV, film & YouTube",
+    "name": "Alan por el mundo (YouTube)",
+    "by": "alanxelmundo",
+    "level": "B1 to C1",
+    "region": "Mexican",
+    "href": "https://www.youtube.com/@Alanxelmundo",
+    "use": "Mexican travel and lifestyle vlogger; relaxed, natural everyday speech."
+  },
+  {
+    "id": "r381",
+    "type": "TV, film & YouTube",
+    "name": "La Capital (YouTube)",
+    "by": "La Capital",
+    "level": "B1 to C1",
+    "region": "Mexican",
+    "href": "https://www.youtube.com/@lacapitalcocina",
+    "use": "Mexican food channel: street food, recipes and market visits with lots of food vocabulary."
+  },
+  {
+    "id": "r382",
+    "type": "TV, film & YouTube",
+    "name": "Jauja Cocina Mexicana (YouTube)",
+    "by": "Jauja Cocina Mexicana",
+    "level": "A2 to B2",
+    "region": "Mexican",
+    "href": "https://www.youtube.com/@JaujaCocinaMexicana",
+    "use": "Clear, step-by-step Mexican cooking videos; kitchen verbs, ingredients and quantities."
+  },
+  {
+    "id": "r383",
+    "type": "TV, film & YouTube",
+    "name": "Coreano Vlogs (YouTube)",
+    "by": "Coreano Vlogs",
+    "level": "B1 to C1",
+    "region": "Mexican",
+    "href": "https://www.youtube.com/@CoreanoVlogs",
+    "use": "Korean creator living in Mexico; Mexican culture, food and slang from an outsider’s view."
+  },
+  {
+    "id": "r384",
+    "type": "TV, film & YouTube",
+    "name": "Alex Tienda (YouTube)",
+    "by": "Alex Tienda",
+    "level": "B1 to C1",
+    "region": "Mexican",
+    "href": "https://www.youtube.com/@AlexTienda",
+    "use": "Mexican travel documentaries to unusual places; narrative speech and interviews."
+  },
+  {
+    "id": "r385",
+    "type": "TV, film & YouTube",
+    "name": "QuantumFracture (YouTube)",
+    "by": "QuantumFracture",
+    "level": "B2 to C1",
+    "region": "Spain",
+    "href": "https://www.youtube.com/@QuantumFracture",
+    "use": "Science explainers with animation; clear, fast explanatory Spanish."
+  },
+  {
+    "id": "r386",
+    "type": "TV, film & YouTube",
+    "name": "Date un Vlog (YouTube)",
+    "by": "Date un Vlog",
+    "level": "B2 to C1",
+    "region": "Spain",
+    "href": "https://www.youtube.com/@DateunVlog",
+    "use": "Physics and science vlogs; useful for academic and technical vocabulary."
+  },
+  {
+    "id": "r387",
+    "type": "TV, film & YouTube",
+    "name": "Roberto Mtz (YouTube)",
+    "by": "Roberto Mtz",
+    "level": "B1 to C1",
+    "region": "Mexican",
+    "href": "https://www.youtube.com/@RobertoMtzTV",
+    "use": "Mexican creator of documentaries and video essays on film, games and pop culture."
+  },
+  {
+    "id": "r388",
+    "type": "TV, film & YouTube",
+    "name": "Leyendas Legendarias (YouTube)",
+    "by": "Leyendas Legendarias",
+    "level": "B2 to C1",
+    "region": "Mexican",
+    "href": "https://www.youtube.com/@leyendaspodcast",
+    "use": "YouTube channel of the Mexican horror, crime and legend podcast; casual conversation between hosts."
+  },
+  {
+    "id": "r389",
+    "type": "TV, film & YouTube",
+    "name": "SpanishPod101 (YouTube channel)",
+    "by": "Innovative Language",
+    "level": "Zero to B2",
+    "region": "Latin American",
+    "href": "https://www.youtube.com/@spanishpod101",
+    "use": "Lesson videos, vocabulary lists and listening practice from SpanishPod101."
+  },
+  {
+    "id": "r390",
+    "type": "TV, film & YouTube",
+    "name": "Lingo Dreams (YouTube channel)",
+    "by": "Lingo Dreams",
+    "level": "Zero to B1",
+    "region": "Mexican",
+    "href": "https://www.youtube.com/@LingoDreams",
+    "use": "Channel behind the multi-hour Mexican Spanish “learn while you sleep” and pattern videos already in the Library."
+  },
+  {
+    "id": "r391",
+    "type": "Books & readers",
+    "name": "El monstruo de colores",
+    "by": "Anna Llenas",
+    "level": "Zero to A1",
+    "region": "Spain",
+    "href": "https://www.annallenas.com/ilustracion-editorial/el-monstruo-de-colores.html",
+    "use": "Picture book about a monster whose feelings are all mixed up; colors stand for emotions. Simple vocabulary for kids and absolute beginners."
+  },
+  {
+    "id": "r392",
+    "type": "Books & readers",
+    "name": "La oruga muy hambrienta (The Very Hungry Caterpillar, Spanish edition)",
+    "by": "Eric Carle",
+    "level": "Zero to A1",
+    "region": "Neutral",
+    "href": "https://en.wikipedia.org/wiki/The_Very_Hungry_Caterpillar",
+    "use": "Classic picture book in Spanish: days of the week, foods, numbers and counting. Look for the Spanish or bilingual edition."
+  },
+  {
+    "id": "r393",
+    "type": "Books & readers",
+    "name": "Donde viven los monstruos (Where the Wild Things Are, Spanish edition)",
+    "by": "Maurice Sendak",
+    "level": "Zero to A1",
+    "region": "Neutral",
+    "href": "https://es.wikipedia.org/wiki/Donde_viven_los_monstruos",
+    "use": "Classic picture book in Spanish with short, vivid sentences and past-tense narration."
+  },
+  {
+    "id": "r394",
+    "type": "Books & readers",
+    "name": "Cuentos de la selva",
+    "by": "Horacio Quiroga",
+    "level": "A2 to B1",
+    "region": "Latin American",
+    "href": "https://books.apple.com/us/book/cuentos-de-la-selva/id1216097090",
+    "use": "Jungle animal stories for children; short chapters, past tenses and nature vocabulary."
+  },
+  {
+    "id": "r395",
+    "type": "Books & readers",
+    "name": "Platero y yo",
+    "by": "Juan Ramón Jiménez",
+    "level": "B1 to B2",
+    "region": "Spain",
+    "href": "https://books.apple.com/us/book/platero-y-yo/id506210717",
+    "use": "Poetic short prose chapters about a donkey and his Andalusian village; gentle reading for older kids and adults."
+  },
+  {
+    "id": "r396",
+    "type": "Books & readers",
+    "name": "Diario del Wimpy Kid 1 – Un renacuajo (Diary of a Wimpy Kid, Latin American Spanish edition)",
+    "by": "Jeff Kinney",
+    "level": "A2 to B1",
+    "region": "Latin American",
+    "href": "https://books.apple.com/us/book/diario-del-wimpy-kid-1-un-renacuajo-diary-of-a-wimpy-kid/id6755381032",
+    "use": "Illustrated diary novel loved by kids and tweens; everyday school vocabulary and first-person narration. (The Spain edition is titled Diario de Greg.)"
+  },
+  {
+    "id": "r397",
+    "type": "Books & readers",
+    "name": "CONALITEG – Libros de texto gratuitos (Mexico)",
+    "by": "Comisión Nacional de Libros de Texto Gratuitos",
+    "level": "Zero to B2",
+    "region": "Mexican",
+    "href": "https://libros.conaliteg.gob.mx/",
+    "use": "Mexico’s free official school textbooks and storybooks, including primary grades 1–6; graded reading from the first letters up."
+  },
+  {
+    "id": "r398",
+    "type": "Books & readers",
+    "name": "AlbaLearning – Spanish audiobooks with parallel texts",
+    "by": "AlbaLearning",
+    "level": "A1 to C1",
+    "region": "Spain / Latin America",
+    "href": "https://www.albalearning.com/ListadoParalelos.aspx",
+    "use": "Free Spanish audiobooks and stories with side-by-side parallel texts (Spanish/English), including children’s tales and El Principito."
+  },
+  {
+    "id": "r399",
+    "type": "Books & readers",
+    "name": "AlbaLearning – El Principito (parallel text audio)",
+    "by": "Antoine de Saint-Exupéry",
+    "level": "A2 to B1",
+    "region": "Neutral",
+    "href": "https://www.albalearning.com/TextosParalelosObras.aspx?id=1320",
+    "use": "El Principito as free audio with Spanish/English/French parallel text, in 27 chapters."
+  },
+  {
+    "id": "r400",
+    "type": "Books & readers",
+    "name": "AlbaLearning – Horacio Quiroga (audiobooks)",
+    "by": "Horacio Quiroga",
+    "level": "A2 to B2",
+    "region": "Latin American",
+    "href": "https://www.albalearning.com/Autor.aspx?id=377",
+    "use": "Free audio of Quiroga’s stories, including tales for children."
+  },
+  {
+    "id": "r401",
+    "type": "Books & readers",
+    "name": "Mafalda",
+    "by": "Quino",
+    "level": "A2 to B2",
+    "region": "Argentine",
+    "href": "https://books.apple.com/us/book/todo-mafalda-edici%C3%B3n-definitiva/id1436913941",
+    "use": "Iconic Argentine comic strip about a curious girl questioning the adult world; short dialogue and humor."
+  },
+  {
+    "id": "r402",
+    "type": "Books & readers",
+    "name": "Condorito",
+    "by": "Pepo",
+    "level": "A2 to B1",
+    "region": "Chilean",
+    "href": "https://www.condorito.cl/",
+    "use": "Classic Latin American humor comic, hugely popular across the region; short jokes and everyday dialogue."
+  },
+  {
+    "id": "r403",
+    "type": "Books & readers",
+    "name": "El Eternauta",
+    "by": "Héctor Germán Oesterheld & Francisco Solano López",
+    "level": "B1 to B2",
+    "region": "Argentine",
+    "href": "https://books.apple.com/us/book/el-eternauta/id6444985240",
+    "use": "Legendary Argentine science-fiction graphic novel: a deadly snowfall over Buenos Aires. Speech-bubble dialogue."
+  },
+  {
+    "id": "r404",
+    "type": "Books & readers",
+    "name": "MANGA Plus by SHUEISHA (Español)",
+    "by": "Shueisha",
+    "level": "A2 to B2",
+    "region": "Neutral",
+    "href": "https://mangaplus.shueisha.co.jp/updates?lang=esp",
+    "use": "Official free manga in Spanish, including One Piece, Dragon Ball and Chainsaw Man; visual context makes dialogue easier."
+  },
+  {
+    "id": "r405",
+    "type": "Books & readers",
+    "name": "WEBTOON en Español",
+    "by": "WEBTOON",
+    "level": "A2 to B2",
+    "region": "Neutral",
+    "href": "https://www.webtoons.com/es/",
+    "use": "Free vertical-scroll webcomics in Spanish, many with everyday, conversational dialogue."
+  },
+  {
+    "id": "r406",
+    "type": "Books & readers",
+    "name": "Short Stories in Spanish for Beginners, Volume 2",
+    "by": "Olly Richards",
+    "level": "A2 to B1",
+    "region": "Neutral",
+    "href": "https://books.apple.com/us/book/short-stories-in-spanish-for-beginners-volume-2/id6443263827",
+    "use": "Eight more graded short stories with vocabulary lists and comprehension questions; continues Volume 1."
+  },
+  {
+    "id": "r407",
+    "type": "Books & readers",
+    "name": "Easy Spanish Step-by-Step",
+    "by": "Barbara Bregstein",
+    "level": "Zero to A2",
+    "region": "Neutral",
+    "href": "https://books.apple.com/us/book/easy-spanish-step-by-step/id529459383",
+    "use": "Beginner grammar course in small steps with exercises and answer key."
+  },
+  {
+    "id": "r408",
+    "type": "Books & readers",
+    "name": "Practice Makes Perfect: Complete Spanish All-in-One",
+    "by": "Gilda Nissenberg",
+    "level": "A1 to B2",
+    "region": "Neutral",
+    "href": "https://books.apple.com/us/book/practice-makes-perfect-complete-spanish-all-in-one/id629530418",
+    "use": "Grammar, verbs and vocabulary in one workbook, with hundreds of exercises."
+  },
+  {
+    "id": "r409",
+    "type": "Books & readers",
+    "name": "501 Spanish Verbs",
+    "by": "Christopher Kendris & Theodore Kendris",
+    "level": "All levels",
+    "region": "Neutral",
+    "href": "https://books.apple.com/us/book/501-spanish-verbs-tenth-edition/id6471981543",
+    "use": "Fully conjugated reference for 501 verbs in every tense, with example sentences."
+  },
+  {
+    "id": "r410",
+    "type": "Books & readers",
+    "name": "Harry Potter y la piedra filosofal",
+    "by": "J.K. Rowling (translation)",
+    "level": "B1 to B2",
+    "region": "Neutral",
+    "href": "https://books.apple.com/us/book/harry-potter-y-la-piedra-filosofal/id6451476464",
+    "use": "The first Harry Potter book in Spanish; a familiar story makes a great first novel."
+  },
+  {
+    "id": "r411",
+    "type": "Books & readers",
+    "name": "Los Juegos del Hambre",
+    "by": "Suzanne Collins (translation)",
+    "level": "B1 to B2",
+    "region": "Neutral",
+    "href": "https://books.apple.com/us/book/los-juegos-del-hambre-1-los-juegos-del-hambre/id1579477477",
+    "use": "The Hunger Games in Spanish; fast plot and present/past narration."
+  },
+  {
+    "id": "r412",
+    "type": "Books & readers",
+    "name": "El Alquimista",
+    "by": "Paulo Coelho (translation)",
+    "level": "B1",
+    "region": "Neutral",
+    "href": "https://books.apple.com/us/book/el-alquimista/id1362553701",
+    "use": "Simple, direct prose about a shepherd’s journey; popular with learners."
+  },
+  {
+    "id": "r413",
+    "type": "Books & readers",
+    "name": "La ciudad de las bestias",
+    "by": "Isabel Allende",
+    "level": "B1 to B2",
+    "region": "Latin American",
+    "href": "https://books.apple.com/us/book/la-ciudad-de-las-bestias-memorias-del-%C3%A1guila-y-del-jaguar-1/id775179979",
+    "use": "Young-adult adventure in the Amazon; first book of the Águila y Jaguar trilogy."
+  },
+  {
+    "id": "r414",
+    "type": "Books & readers",
+    "name": "El diario de Ana Frank",
+    "by": "Anne Frank (translation)",
+    "level": "A2 to B1",
+    "region": "Neutral",
+    "href": "https://books.apple.com/us/book/el-diario-de-ana-frank/id1229374947",
+    "use": "Anne Frank’s diary in Spanish; first-person, everyday language."
+  },
+  {
+    "id": "r415",
+    "type": "Books & readers",
+    "name": "El ladrón del rayo (Percy Jackson y los dioses del Olimpo 1)",
+    "by": "Rick Riordan (translation)",
+    "level": "B1",
+    "region": "Neutral",
+    "href": "https://books.apple.com/us/book/el-ladr%C3%B3n-del-rayo-percy-jackson-y-los-dioses-del-olimpo-1/id1488336104",
+    "use": "Percy Jackson and the Lightning Thief in Spanish; fun, modern first-person adventure."
+  },
+  {
+    "id": "r416",
+    "type": "Books & readers",
+    "name": "El llano en llamas",
+    "by": "Juan Rulfo",
+    "level": "B2 to C1",
+    "region": "Mexican",
+    "href": "https://books.apple.com/us/book/el-llano-en-llamas/id1466600373",
+    "use": "Rulfo’s short stories of rural Jalisco; Mexican countryside speech and dialogue."
+  },
+  {
+    "id": "r417",
+    "type": "Books & readers",
+    "name": "Aura",
+    "by": "Carlos Fuentes",
+    "level": "B2 to C1",
+    "region": "Mexican",
+    "href": "https://en.wikipedia.org/wiki/Aura_(novel)",
+    "use": "Short Mexican gothic novella written in the second person future tense; look for the Spanish edition."
+  },
+  {
+    "id": "r418",
+    "type": "Books & readers",
+    "name": "Crónica de una muerte anunciada",
+    "by": "Gabriel García Márquez",
+    "level": "B2",
+    "region": "Latin American",
+    "href": "https://books.apple.com/us/book/cr%C3%B3nica-de-una-muerte-anunciada/id961220516",
+    "use": "Short novel told like a journalistic reconstruction; a good first García Márquez."
+  },
+  {
+    "id": "r419",
+    "type": "Books & readers",
+    "name": "La sombra del viento",
+    "by": "Carlos Ruiz Zafón",
+    "level": "B2 to C1",
+    "region": "Spain",
+    "href": "https://books.apple.com/us/book/la-sombra-del-viento/id1552014120",
+    "use": "Mystery thriller set in post-war Barcelona about a boy and a forgotten book."
+  },
+  {
+    "id": "r420",
+    "type": "Books & readers",
+    "name": "La casa de los espíritus",
+    "by": "Isabel Allende",
+    "level": "B2 to C1",
+    "region": "Chilean",
+    "href": "https://books.apple.com/us/book/la-casa-de-los-esp%C3%ADritus/id778836544",
+    "use": "Family saga across generations with magical realism."
+  },
+  {
+    "id": "r421",
+    "type": "Books & readers",
+    "name": "Ficciones",
+    "by": "Jorge Luis Borges",
+    "level": "C1",
+    "region": "Argentine",
+    "href": "https://books.apple.com/us/book/ficciones/id6443194838",
+    "use": "Borges’s labyrinths, libraries and imaginary books in short stories."
+  },
+  {
+    "id": "r422",
+    "type": "Books & readers",
+    "name": "El túnel",
+    "by": "Ernesto Sabato",
+    "level": "B2 to C1",
+    "region": "Argentine",
+    "href": "https://books.apple.com/us/book/el-t%C3%BAnel/id474138637",
+    "use": "Short psychological novel narrated by a painter obsessed with a woman."
+  },
+  {
+    "id": "r423",
+    "type": "Books & readers",
+    "name": "Temporada de huracanes",
+    "by": "Fernanda Melchor",
+    "level": "C1",
+    "region": "Mexican",
+    "href": "https://books.apple.com/us/book/temporada-de-huracanes/id1214656252",
+    "use": "Contemporary Mexican novel about a murder in Veracruz, written in raw colloquial voices."
+  },
+  {
+    "id": "r424",
+    "type": "Books & readers",
+    "name": "Los detectives salvajes",
+    "by": "Roberto Bolaño",
+    "level": "C1",
+    "region": "Mexican",
+    "href": "https://books.apple.com/us/book/los-detectives-salvajes/id1139904849",
+    "use": "Novel of poets and wanderers moving through Mexico City and the world."
+  },
+  {
+    "id": "r425",
+    "type": "Books & readers",
+    "name": "Project Gutenberg – Spanish books",
+    "by": "Project Gutenberg",
+    "level": "A2 to C1",
+    "region": "All",
+    "href": "https://www.gutenberg.org/browse/languages/es",
+    "use": "Free public-domain ebooks in Spanish, including classics and children’s books."
+  },
+  {
+    "id": "r426",
+    "type": "Books & readers",
+    "name": "LibriVox – Spanish audiobooks",
+    "by": "LibriVox",
+    "level": "A2 to C1",
+    "region": "All",
+    "href": "https://librivox.org/search?primary_key=52&search_category=language&search_page=1&search_form=get_results",
+    "use": "Free public-domain audiobooks read by volunteers, filtered to Spanish."
+  },
+  {
+    "id": "r427",
+    "type": "Books & readers",
+    "name": "Biblioteca Virtual Miguel de Cervantes",
+    "by": "Biblioteca Virtual Miguel de Cervantes",
+    "level": "B1 to C1",
+    "region": "Spain / Latin America",
+    "href": "https://www.cervantesvirtual.com/",
+    "use": "Large free digital library of Spanish-language literature, including Latin American authors."
   }
 ]

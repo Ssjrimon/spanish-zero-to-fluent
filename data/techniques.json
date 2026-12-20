@@ -874,6 +874,170 @@
         }
       ],
       "evidence": "Descriptions and chapters: Mini Course 1 “Basic sentence structures”, “Needs and requirements”, “Desires and intentions”, “Obligations and time”; Mini Course 3 moves from “I” to he/she/it; Mini Course 4 adds “you”; Mini Course 5 acabar de; Mini Course 6 a new modal verb (debería) and nadie/alguien/todo el mundo; Mini Course 7 the “we” angle of can, want and have to; Mini Course 8 tengo ganas de, me pregunto and the “they” forms; Mini Course 9 voy a and “verb stacking”; Mini Course 10 va a. Auto-captions show Paul telling learners to pause and think out answers and to repeat lessons until they can ace them, and describing sentences built “with one block placed on top of the other”."
+    },
+    {
+      "id": "tech-language-transfer-thinking-method",
+      "title": "Language Transfer / Michel Thomas Thinking Method",
+      "category": "Thinking",
+      "summary": "Language Transfer’s Complete Spanish (90 free audio tracks) and the Michel Thomas Method teach by thinking, not memorizing. The teacher asks a student in the recording to build a sentence; you pause the audio, build it yourself piece by piece, then listen to the answer. There is no script and no homework. The course leans on what you already know from English: Latin cognates (-tion → -ción, -ty → -dad, -ous → -oso, -ation nouns → -ar verbs), then builds the present, pronouns, past tenses, future and conditional, commands and the subjunctive (“the mood tense”), including the “rule of the opposite vowel”.",
+      "howToApply": [
+        "Play Complete Spanish in order (tracks 1–90) from Library or Practice Hub → Listening. Pause every time the teacher asks the student to say something, answer aloud, then press play.",
+        "Treat each prompt as an exercise, not a test: take your time and build the sentence piece by piece.",
+        "Use cognate conversion to unlock vocabulary: información → informar, preparación → preparar, realidad, famoso.",
+        "Work through the six Language Transfer Think It Out chains (think-lt-1 to think-lt-6): cognates, pronoun placement and verb stacking, preterite vs imperfect, future and conditional, opposite-vowel commands and subjunctive, reflexive and se.",
+        "Review with Hands-free drills marked “(Language Transfer)” in units 0.1, 2.1, 2.6, 3.1, 4.1 and 5.2.",
+        "Pair it with Madrigal’s Magic Key to Spanish (Library → Books & readers), which uses the same cognate idea in print, and with the Michel Thomas Method Spanish audio course."
+      ],
+      "bestForLevel": "Zero to B2",
+      "sources": [
+        {
+          "title": "Complete Spanish – all 90 tracks",
+          "channel": "Language Transfer",
+          "url": "https://www.youtube.com/playlist?list=PLeA5t3dWTWvvwf5fw0Nl7mVk0OUjP1Ln2",
+          "playlist": "Language Transfer – Complete Spanish (official playlist)"
+        },
+        {
+          "title": "Complete Spanish, Track 1",
+          "channel": "Language Transfer",
+          "url": "https://www.youtube.com/watch?v=6OZbL91GXGI",
+          "playlist": "Language Transfer – Complete Spanish (official playlist)"
+        },
+        {
+          "title": "Language Transfer – Complete Spanish (official course page)",
+          "channel": "Language Transfer",
+          "url": "https://www.languagetransfer.org/complete-spanish"
+        },
+        {
+          "title": "Michel Thomas Method Spanish",
+          "channel": "Michel Thomas",
+          "url": "https://www.michelthomas.com/landing-page/mtm-spanish/"
+        }
+      ],
+      "evidence": "Track 1 introduction (auto-captions): the course is recorded with a volunteer student who has no script; listeners are told to pause the audio, complete the task themselves, then continue, and that these are “exercises and not tests” — take your time and build the answer “piece by piece”. Track 75 captions show the “mood tense” used to turn where into wherever (donde quieras) and the informal command haz."
+    },
+    {
+      "id": "tech-pimsleur-graduated-interval-recall",
+      "title": "Pimsleur: Graduated Interval Recall and Anticipation",
+      "category": "Memory",
+      "summary": "Pimsleur’s audio method makes you speak from day one. A prompt is given (often in English), there is a short pause for you to say the Spanish before the native speaker does (anticipation), and the same item is asked again at growing intervals — after a few seconds, then minutes, then later lessons (graduated interval recall) — so recall happens just as you are about to forget. The app’s Hands-free drills are built on this pattern.",
+      "howToApply": [
+        "Do one audio lesson a day and always answer aloud in the pause, before the speaker says the answer.",
+        "If you miss an answer, repeat the lesson rather than moving on.",
+        "Use Practice Hub → Hands-free drills: read the English cue, say the Spanish within the pause timer, then hear the answer. Items marked reaskOf bring earlier cues back at a spacing interval.",
+        "Use the Language Transfer drills and Spanish With Paul drills as extra recall sets.",
+        "Say answers out loud even when you are unsure; the effort of retrieval is the practice."
+      ],
+      "bestForLevel": "Zero to B1",
+      "sources": [
+        {
+          "title": "Pimsleur – Spanish (Latin American)",
+          "channel": "Pimsleur",
+          "url": "https://www.pimsleur.com/learn-spanish-latin-american/"
+        },
+        {
+          "title": "Pimsleur (YouTube channel)",
+          "channel": "Pimsleur",
+          "url": "https://www.youtube.com/@pimsleur"
+        }
+      ],
+      "evidence": "Course description and method: audio lessons prompt the learner to respond before hearing the native answer, and review items at spaced, increasing intervals (graduated interval recall). data/drills.json describes itself as “Hands-free Pimsleur-style drills”."
+    },
+    {
+      "id": "tech-assimil-passive-active-wave",
+      "title": "Assimil: Passive-to-Active Wave with Parallel Text",
+      "category": "Strategy",
+      "summary": "Assimil courses are built on parallel dialogues: Spanish on one side, your own language on the other, with recordings. In the first (“passive”) wave you listen, read and repeat each lesson to absorb the language. From around the middle of the course the second (“active”) wave begins: you go back to the early lessons and translate from your language into Spanish, turning recognition into production.",
+      "howToApply": [
+        "Passive wave: listen to the day’s dialogue, read the Spanish while following the translation, then repeat aloud. One short lesson a day.",
+        "Use the notes for grammar rather than memorizing tables.",
+        "Active wave (second half): return to lesson 1 and translate the English side into Spanish, checking against the original.",
+        "Practice the same two-way movement in the app: listen to Stories and Dialogues first, then use Think It Out and Hands-free drills to produce the Spanish from English prompts.",
+        "Read parallel texts on AlbaLearning (Library → Books & readers) for extra passive-wave reading."
+      ],
+      "bestForLevel": "A1 to B2",
+      "sources": [
+        {
+          "title": "Assimil – Spanish (e-course, English base)",
+          "channel": "Assimil",
+          "url": "https://www.assimil.com/en/e-courses/1874-e-methode-spanish-9782700564952.html"
+        },
+        {
+          "title": "AlbaLearning – parallel texts",
+          "channel": "AlbaLearning",
+          "url": "https://www.albalearning.com/ListadoParalelos.aspx"
+        }
+      ],
+      "evidence": "Assimil product description: the course is based on daily study of parallel dialogues and “is structured around two carefully designed and progressive phases”."
+    },
+    {
+      "id": "tech-glossika-mass-sentence-repetition",
+      "title": "Glossika: Mass Sentence Repetition",
+      "category": "Pronunciation & Speaking",
+      "summary": "Glossika trains speaking through high volume: you hear a large number of full sentences, repeat each one aloud, and let grammar patterns, word order and rhythm settle in through repetition instead of rules. Sentences are spaced and reviewed over time.",
+      "howToApply": [
+        "Do a daily batch of sentences: listen, repeat aloud, and match the speaker’s rhythm and intonation.",
+        "Keep going for volume; don’t stop to analyze every sentence.",
+        "Use Practice Hub → Shadowing and the repeat-and-shadowing videos (for example Lingo Dreams’ shadowing video) for the same listen-and-repeat loop.",
+        "Reuse sentences: change one word (person, time, place) and say the new sentence."
+      ],
+      "bestForLevel": "A1 to B2",
+      "sources": [
+        {
+          "title": "Glossika",
+          "channel": "Glossika",
+          "url": "https://www.glossika.com/"
+        }
+      ],
+      "evidence": "Glossika describes its method as listening to and speaking full sentences in high volume so that speaking becomes natural."
+    },
+    {
+      "id": "tech-extensive-reading-graded-readers-comics",
+      "title": "Extensive Reading: Graded Readers, Kids’ Books, Comics and Manga",
+      "category": "Reading",
+      "summary": "Extensive reading means reading a lot of easy, enjoyable material for meaning, without stopping for every unknown word. Graded readers, picture books, comics, manga and webtoons give visual context and short sentences, so you can read fluently early; later you move to young-adult novels and native fiction. Free libraries (CONALITEG, Project Gutenberg, AlbaLearning, LibriVox, Biblioteca Virtual Miguel de Cervantes) make it easy to keep a steady supply.",
+      "howToApply": [
+        "Pick books slightly below your level so you understand most of it; if you need to look up more than a few words per page, choose something easier.",
+        "Zero to A2: picture books (El monstruo de colores, La oruga muy hambrienta, Donde viven los monstruos), CONALITEG primary books, and graded readers such as Olly Richards’ Short Stories in Spanish.",
+        "A2 to B1: comics and manga — Mafalda, Condorito, MANGA Plus en Español, WEBTOON en Español — and Diario del Wimpy Kid.",
+        "B1 to B2: young-adult and crossover novels (Harry Potter y la piedra filosofal, El Alquimista, La ciudad de las bestias) and El Eternauta.",
+        "B2 to C1: Latin American and Mexican fiction (Crónica de una muerte anunciada, El llano en llamas, Aura, Temporada de huracanes).",
+        "Listen while you read with AlbaLearning parallel-text audio or LibriVox, and save new words to review later.",
+        "Read for pleasure and quantity: finish books you enjoy and drop ones you don’t."
+      ],
+      "bestForLevel": "Zero to C1",
+      "sources": [
+        {
+          "title": "Short Stories in Spanish for Beginners, Volume 2 (Olly Richards)",
+          "channel": "Olly Richards",
+          "url": "https://books.apple.com/us/book/short-stories-in-spanish-for-beginners-volume-2/id6443263827"
+        },
+        {
+          "title": "CONALITEG – Libros de texto gratuitos",
+          "channel": "CONALITEG",
+          "url": "https://libros.conaliteg.gob.mx/"
+        },
+        {
+          "title": "MANGA Plus by SHUEISHA (Español)",
+          "channel": "Shueisha",
+          "url": "https://mangaplus.shueisha.co.jp/updates?lang=esp"
+        },
+        {
+          "title": "WEBTOON en Español",
+          "channel": "WEBTOON",
+          "url": "https://www.webtoons.com/es/"
+        },
+        {
+          "title": "AlbaLearning – parallel texts",
+          "channel": "AlbaLearning",
+          "url": "https://www.albalearning.com/ListadoParalelos.aspx"
+        },
+        {
+          "title": "Project Gutenberg – Spanish books",
+          "channel": "Project Gutenberg",
+          "url": "https://www.gutenberg.org/browse/languages/es"
+        }
+      ],
+      "evidence": "Graded-reader series are written at controlled levels with vocabulary lists; comics and picture books add images that support meaning; free public libraries provide large amounts of levelled and native reading."
     }
   ]
 }

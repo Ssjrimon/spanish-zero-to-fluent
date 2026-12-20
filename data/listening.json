@@ -8248,6 +8248,742 @@
       "resourceId": "r278",
       "verified": true,
       "label": "Added"
+    },
+    {
+      "id": "lis-pimsleur-pimsleur-spanish-latin-american",
+      "level": "A1",
+      "type": "website",
+      "title": "Pimsleur – Spanish (Latin American)",
+      "creator": "Pimsleur",
+      "url": "https://www.pimsleur.com/learn-spanish-latin-american/",
+      "why": "Audio course built on graduated interval recall: you hear a prompt, answer aloud in the pause before the native speaker, and key phrases come back at growing intervals. Speaking from lesson 1.",
+      "mexican": false,
+      "resourceId": "r359",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-innovative-language-spanishpod101-course-site",
+      "level": "A0",
+      "type": "website",
+      "title": "SpanishPod101 (course site)",
+      "creator": "Innovative Language",
+      "url": "https://www.spanishpod101.com/",
+      "why": "Structured audio and video lessons by level with lesson notes, plus Mexican Spanish tracks. The SpanishPod101 podcast feed is listed under Podcasts.",
+      "mexican": false,
+      "resourceId": "r360",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-rosetta-stone-rosetta-stone-spanish-latin-american",
+      "level": "A1",
+      "type": "website",
+      "title": "Rosetta Stone – Spanish (Latin American)",
+      "creator": "Rosetta Stone",
+      "url": "https://www.rosettastone.com/learn-spanish/",
+      "why": "Immersion course: Spanish is taught through image association, with no translation, plus speech-recognition pronunciation practice.",
+      "mexican": false,
+      "resourceId": "r361",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-michel-thomas-hodder-michel-thomas-method-spanish",
+      "level": "A1",
+      "type": "website",
+      "title": "Michel Thomas Method Spanish",
+      "creator": "Michel Thomas / Hodder",
+      "url": "https://www.michelthomas.com/landing-page/mtm-spanish/",
+      "why": "Audio thinking method: the teacher builds Spanish with a student in the recording, no memorization or homework; Foundation, Advanced and Mastery/Vocabulary levels.",
+      "mexican": false,
+      "resourceId": "r362",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-assimil-assimil-spanish-e-course-english-base",
+      "level": "A1",
+      "type": "website",
+      "title": "Assimil – Spanish (e-course, English base)",
+      "creator": "Assimil",
+      "url": "https://www.assimil.com/en/e-courses/1874-e-methode-spanish-9782700564952.html",
+      "why": "100 lessons of parallel Spanish/English dialogues. First wave: listen and read passively. Second wave: go back and translate actively from English into Spanish.",
+      "mexican": false,
+      "resourceId": "r363",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-u-s-foreign-service-institute-fsi-spanish-basic-course-volume-1-audio-text",
+      "level": "A1",
+      "type": "website",
+      "title": "FSI Spanish Basic Course (Volume 1, audio + text)",
+      "creator": "U.S. Foreign Service Institute",
+      "url": "https://archive.org/details/Fsi-SpanishBasicCourse-Volume1",
+      "why": "Free public-domain Foreign Service Institute course: substitution, transformation and response drills with audio. Heavy pattern practice, the classic diplomatic-service method.",
+      "mexican": false,
+      "resourceId": "r364",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-u-s-foreign-service-institute-fsi-spanish-basic-course-student-text",
+      "level": "A1",
+      "type": "website",
+      "title": "FSI Spanish Basic Course – Student Text",
+      "creator": "U.S. Foreign Service Institute",
+      "url": "https://archive.org/details/Fsi-SpanishBasicCourse-StudentText",
+      "why": "Free public-domain student textbook for the FSI Spanish Basic Course, with dialogs and drills for each unit.",
+      "mexican": false,
+      "resourceId": "r365",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-u-s-defense-language-institute-dli-spanish-basic-course",
+      "level": "A1",
+      "type": "website",
+      "title": "DLI Spanish Basic Course",
+      "creator": "U.S. Defense Language Institute",
+      "url": "https://www.fsi-language-courses.org/spanish/courses/dli-spanish-basic-course/",
+      "why": "Free Defense Language Institute Spanish course used to train U.S. military linguists: textbooks (lessons 1–35), workbook and keys, grammar notes, glossary and MP3 audio.",
+      "mexican": false,
+      "resourceId": "r366",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-u-s-peace-corps-peace-corps-spanish-language-course",
+      "level": "A1",
+      "type": "website",
+      "title": "Peace Corps Spanish Language Course",
+      "creator": "U.S. Peace Corps",
+      "url": "https://www.fsi-language-courses.org/spanish/courses/peace-corps-spanish-language-course/",
+      "why": "Free public Peace Corps Spanish materials focused on everyday situations and community life in Latin America.",
+      "mexican": false,
+      "resourceId": "r367",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-fsi-language-courses-fsi-language-courses-spanish-fsi-dli-and-peace-corps-index",
+      "level": "A1",
+      "type": "website",
+      "title": "FSI Language Courses – Spanish (FSI, DLI and Peace Corps index)",
+      "creator": "FSI Language Courses",
+      "url": "https://www.fsi-language-courses.org/spanish/",
+      "why": "Index of free Spanish courses from FSI, DLI (Basic, Modular, SOLT, SEAL) and Peace Corps.",
+      "mexican": false,
+      "resourceId": "r368",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-language-transfer-language-transfer-complete-spanish-official-course-page",
+      "level": "A0",
+      "type": "website",
+      "title": "Language Transfer – Complete Spanish (official course page)",
+      "creator": "Language Transfer",
+      "url": "https://www.languagetransfer.org/complete-spanish",
+      "why": "Free 90-track audio course using the Thinking Method: the teacher asks a volunteer student to build each sentence, and you pause and build it yourself. Practice its patterns in Think It Out (chains think-lt-1 to think-lt-6) and Hands-free drills marked (Language Transfer).",
+      "mexican": false,
+      "resourceId": "r369",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-babbel-babbel-learn-spanish",
+      "level": "A0",
+      "type": "website",
+      "title": "Babbel – Learn Spanish",
+      "creator": "Babbel",
+      "url": "https://www.babbel.com/learn-spanish",
+      "why": "App course with short interactive lessons built around real conversations, review manager and speech recognition.",
+      "mexican": false,
+      "resourceId": "r370",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-busuu-busuu-learn-spanish",
+      "level": "A0",
+      "type": "website",
+      "title": "Busuu – Learn Spanish",
+      "creator": "Busuu",
+      "url": "https://www.busuu.com/en/course/learn-spanish-online",
+      "why": "App course with CEFR-aligned lessons and community corrections of your writing and speaking by native speakers.",
+      "mexican": false,
+      "resourceId": "r371",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-lingq-lingq-learn-spanish",
+      "level": "A1",
+      "type": "website",
+      "title": "LingQ – Learn Spanish",
+      "creator": "LingQ",
+      "url": "https://www.lingq.com/en/learn-spanish-online/",
+      "why": "Reading and listening platform: import texts, podcasts and videos, tap words to save them, and review vocabulary in context.",
+      "mexican": false,
+      "resourceId": "r372",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-glossika-glossika",
+      "level": "A1",
+      "type": "website",
+      "title": "Glossika",
+      "creator": "Glossika",
+      "url": "https://www.glossika.com/",
+      "why": "Mass sentence method: listen to and repeat thousands of full sentences so patterns and prosody become automatic.",
+      "mexican": false,
+      "resourceId": "r373",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-kwiziq-kwiziq-spanish",
+      "level": "A1",
+      "type": "website",
+      "title": "Kwiziq Spanish",
+      "creator": "Kwiziq",
+      "url": "https://spanish.kwiziq.com/",
+      "why": "Adaptive grammar practice mapped to CEFR levels, with a test that builds a personal study plan of weak points.",
+      "mexican": false,
+      "resourceId": "r374",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-baselang-baselang",
+      "level": "A1",
+      "type": "website",
+      "title": "BaseLang",
+      "creator": "BaseLang",
+      "url": "https://baselang.com/",
+      "why": "Unlimited one-on-one Spanish classes with Latin American tutors over video, with a structured grammar curriculum.",
+      "mexican": false,
+      "resourceId": "r375",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-preply-preply-spanish-tutors",
+      "level": "A1",
+      "type": "website",
+      "title": "Preply – Spanish tutors",
+      "creator": "Preply",
+      "url": "https://preply.com/en/online/spanish-tutors",
+      "why": "Marketplace of online Spanish tutors for conversation and structured lessons.",
+      "mexican": false,
+      "resourceId": "r376",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-language-transfer-language-transfer-complete-spanish-all-90-tracks-official-pl",
+      "level": "A0",
+      "type": "youtube-video",
+      "title": "Language Transfer – Complete Spanish (all 90 tracks, official playlist)",
+      "creator": "Language Transfer",
+      "url": "https://www.youtube.com/playlist?list=PLeA5t3dWTWvvwf5fw0Nl7mVk0OUjP1Ln2",
+      "why": "All 90 audio tracks of Complete Spanish on the official Language Transfer channel. Part 1 tracks 1–20 cognates and core verbs; Part 2 tracks 21–40 present and pronouns; Part 3 tracks 41–60 past tenses; Part 4 tracks 61–75 future, conditional and commands; Part 5 tracks 76–90 subjunctive and mastery. (YouTube playlist of all 90 audio tracks.)",
+      "mexican": false,
+      "resourceId": "r377",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-language-transfer-language-transfer",
+      "level": "A0",
+      "type": "youtube-channel",
+      "title": "Language Transfer",
+      "creator": "Language Transfer",
+      "url": "https://www.youtube.com/@LanguageTransfer",
+      "why": "Official Language Transfer channel with Complete Spanish and the other free Thinking Method courses.",
+      "mexican": false,
+      "resourceId": "r378",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-language-transfer-language-transfer-complete-spanish-soundcloud",
+      "level": "A0",
+      "type": "podcast",
+      "title": "Language Transfer – Complete Spanish (SoundCloud)",
+      "creator": "Language Transfer",
+      "url": "https://soundcloud.com/languagetransfer/sets/complete-spanish",
+      "why": "All 90 Complete Spanish tracks as free streaming audio, good for listening on the go.",
+      "mexican": false,
+      "resourceId": "r379",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-alanxelmundo-alan-por-el-mundo",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Alan por el mundo",
+      "creator": "alanxelmundo",
+      "url": "https://www.youtube.com/@Alanxelmundo",
+      "why": "Mexican travel and lifestyle vlogger; relaxed, natural everyday speech.",
+      "mexican": true,
+      "resourceId": "r380",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-la-capital-la-capital",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "La Capital",
+      "creator": "La Capital",
+      "url": "https://www.youtube.com/@lacapitalcocina",
+      "why": "Mexican food channel: street food, recipes and market visits with lots of food vocabulary.",
+      "mexican": true,
+      "resourceId": "r381",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-jauja-cocina-mexicana-jauja-cocina-mexicana",
+      "level": "A2",
+      "type": "youtube-channel",
+      "title": "Jauja Cocina Mexicana",
+      "creator": "Jauja Cocina Mexicana",
+      "url": "https://www.youtube.com/@JaujaCocinaMexicana",
+      "why": "Clear, step-by-step Mexican cooking videos; kitchen verbs, ingredients and quantities.",
+      "mexican": true,
+      "resourceId": "r382",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-coreano-vlogs-coreano-vlogs",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Coreano Vlogs",
+      "creator": "Coreano Vlogs",
+      "url": "https://www.youtube.com/@CoreanoVlogs",
+      "why": "Korean creator living in Mexico; Mexican culture, food and slang from an outsider’s view.",
+      "mexican": true,
+      "resourceId": "r383",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-alex-tienda-alex-tienda",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Alex Tienda",
+      "creator": "Alex Tienda",
+      "url": "https://www.youtube.com/@AlexTienda",
+      "why": "Mexican travel documentaries to unusual places; narrative speech and interviews.",
+      "mexican": true,
+      "resourceId": "r384",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-quantumfracture-quantumfracture",
+      "level": "B2",
+      "type": "youtube-channel",
+      "title": "QuantumFracture",
+      "creator": "QuantumFracture",
+      "url": "https://www.youtube.com/@QuantumFracture",
+      "why": "Science explainers with animation; clear, fast explanatory Spanish.",
+      "mexican": false,
+      "resourceId": "r385",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-date-un-vlog-date-un-vlog",
+      "level": "B2",
+      "type": "youtube-channel",
+      "title": "Date un Vlog",
+      "creator": "Date un Vlog",
+      "url": "https://www.youtube.com/@DateunVlog",
+      "why": "Physics and science vlogs; useful for academic and technical vocabulary.",
+      "mexican": false,
+      "resourceId": "r386",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-roberto-mtz-roberto-mtz",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Roberto Mtz",
+      "creator": "Roberto Mtz",
+      "url": "https://www.youtube.com/@RobertoMtzTV",
+      "why": "Mexican creator of documentaries and video essays on film, games and pop culture.",
+      "mexican": true,
+      "resourceId": "r387",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-leyendas-legendarias-leyendas-legendarias",
+      "level": "B2",
+      "type": "youtube-channel",
+      "title": "Leyendas Legendarias",
+      "creator": "Leyendas Legendarias",
+      "url": "https://www.youtube.com/@leyendaspodcast",
+      "why": "YouTube channel of the Mexican horror, crime and legend podcast; casual conversation between hosts.",
+      "mexican": true,
+      "resourceId": "r388",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-innovative-language-spanishpod101",
+      "level": "A0",
+      "type": "youtube-channel",
+      "title": "SpanishPod101",
+      "creator": "Innovative Language",
+      "url": "https://www.youtube.com/@spanishpod101",
+      "why": "Lesson videos, vocabulary lists and listening practice from SpanishPod101.",
+      "mexican": false,
+      "resourceId": "r389",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-lingo-dreams-lingo-dreams",
+      "level": "A1",
+      "type": "youtube-channel",
+      "title": "Lingo Dreams",
+      "creator": "Lingo Dreams",
+      "url": "https://www.youtube.com/@LingoDreams",
+      "why": "Channel behind the multi-hour Mexican Spanish “learn while you sleep” and pattern videos already in the Library.",
+      "mexican": true,
+      "resourceId": "r390",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-albalearning-albalearning-spanish-audiobooks-with-parallel-texts",
+      "level": "A1",
+      "type": "website",
+      "title": "AlbaLearning – Spanish audiobooks with parallel texts",
+      "creator": "AlbaLearning",
+      "url": "https://www.albalearning.com/ListadoParalelos.aspx",
+      "why": "Free Spanish audiobooks and stories with side-by-side parallel texts (Spanish/English), including children’s tales and El Principito.",
+      "mexican": false,
+      "resourceId": "r398",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-antoine-de-saint-exupery-albalearning-el-principito-parallel-text-audio",
+      "level": "A2",
+      "type": "website",
+      "title": "AlbaLearning – El Principito (parallel text audio)",
+      "creator": "Antoine de Saint-Exupéry",
+      "url": "https://www.albalearning.com/TextosParalelosObras.aspx?id=1320",
+      "why": "El Principito as free audio with Spanish/English/French parallel text, in 27 chapters.",
+      "mexican": false,
+      "resourceId": "r399",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-horacio-quiroga-albalearning-horacio-quiroga-audiobooks",
+      "level": "A2",
+      "type": "website",
+      "title": "AlbaLearning – Horacio Quiroga (audiobooks)",
+      "creator": "Horacio Quiroga",
+      "url": "https://www.albalearning.com/Autor.aspx?id=377",
+      "why": "Free audio of Quiroga’s stories, including tales for children.",
+      "mexican": false,
+      "resourceId": "r400",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-librivox-librivox-spanish-audiobooks",
+      "level": "A2",
+      "type": "website",
+      "title": "LibriVox – Spanish audiobooks",
+      "creator": "LibriVox",
+      "url": "https://librivox.org/search?primary_key=52&search_category=language&search_page=1&search_form=get_results",
+      "why": "Free public-domain audiobooks read by volunteers, filtered to Spanish.",
+      "mexican": false,
+      "resourceId": "r426",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-language-transfer-language-transfer-complete-spanish-track-1",
+      "level": "A0",
+      "type": "youtube-video",
+      "title": "Language Transfer – Complete Spanish, Track 1",
+      "creator": "Language Transfer",
+      "url": "https://www.youtube.com/watch?v=6OZbL91GXGI",
+      "why": "Part 1 start: cognates (-tion → -ción) and building first sentences. Milestone track from the official Complete Spanish playlist (90 tracks).",
+      "mexican": false,
+      "resourceId": "r377",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-language-transfer-language-transfer-complete-spanish-track-20",
+      "level": "A1",
+      "type": "youtube-video",
+      "title": "Language Transfer – Complete Spanish, Track 20",
+      "creator": "Language Transfer",
+      "url": "https://www.youtube.com/watch?v=VfMQwRTF86A",
+      "why": "End of Part 1: cognates and core verbs; present used with future context (más tarde, pronto) and voy a. Milestone track from the official Complete Spanish playlist (90 tracks).",
+      "mexican": false,
+      "resourceId": "r377",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-language-transfer-language-transfer-complete-spanish-track-21",
+      "level": "A1",
+      "type": "youtube-video",
+      "title": "Language Transfer – Complete Spanish, Track 21",
+      "creator": "Language Transfer",
+      "url": "https://www.youtube.com/watch?v=IidJvT1X6eo",
+      "why": "Start of Part 2: present tense and pronouns. Milestone track from the official Complete Spanish playlist (90 tracks).",
+      "mexican": false,
+      "resourceId": "r377",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-language-transfer-language-transfer-complete-spanish-track-40",
+      "level": "A1",
+      "type": "youtube-video",
+      "title": "Language Transfer – Complete Spanish, Track 40",
+      "creator": "Language Transfer",
+      "url": "https://www.youtube.com/watch?v=Y9cBGabBPak",
+      "why": "End of Part 2: present tense, pronouns and prepositions. Milestone track from the official Complete Spanish playlist (90 tracks).",
+      "mexican": false,
+      "resourceId": "r377",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-language-transfer-language-transfer-complete-spanish-track-41",
+      "level": "A2",
+      "type": "youtube-video",
+      "title": "Language Transfer – Complete Spanish, Track 41",
+      "creator": "Language Transfer",
+      "url": "https://www.youtube.com/watch?v=L9lTKPBarxA",
+      "why": "Start of Part 3: the past tenses. Milestone track from the official Complete Spanish playlist (90 tracks).",
+      "mexican": false,
+      "resourceId": "r377",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-language-transfer-language-transfer-complete-spanish-track-60",
+      "level": "A2",
+      "type": "youtube-video",
+      "title": "Language Transfer – Complete Spanish, Track 60",
+      "creator": "Language Transfer",
+      "url": "https://www.youtube.com/watch?v=rHwhJ7-H2CM",
+      "why": "End of Part 3: preterite forms and context. Milestone track from the official Complete Spanish playlist (90 tracks).",
+      "mexican": false,
+      "resourceId": "r377",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-language-transfer-language-transfer-complete-spanish-track-61",
+      "level": "A2",
+      "type": "youtube-video",
+      "title": "Language Transfer – Complete Spanish, Track 61",
+      "creator": "Language Transfer",
+      "url": "https://www.youtube.com/watch?v=417AEDlVhBc",
+      "why": "Start of Part 4: future, conditional and commands. Milestone track from the official Complete Spanish playlist (90 tracks).",
+      "mexican": false,
+      "resourceId": "r377",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-language-transfer-language-transfer-complete-spanish-track-75",
+      "level": "B1",
+      "type": "youtube-video",
+      "title": "Language Transfer – Complete Spanish, Track 75",
+      "creator": "Language Transfer",
+      "url": "https://www.youtube.com/watch?v=VnUkwDeJMt4",
+      "why": "End of Part 4: commands and the “mood tense” (subjunctive) for wherever/whatever. Milestone track from the official Complete Spanish playlist (90 tracks).",
+      "mexican": false,
+      "resourceId": "r377",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-language-transfer-language-transfer-complete-spanish-track-76",
+      "level": "B1",
+      "type": "youtube-video",
+      "title": "Language Transfer – Complete Spanish, Track 76",
+      "creator": "Language Transfer",
+      "url": "https://www.youtube.com/watch?v=WIlJ4dfXrgo",
+      "why": "Start of Part 5: subjunctive and mastery. Milestone track from the official Complete Spanish playlist (90 tracks).",
+      "mexican": false,
+      "resourceId": "r377",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-language-transfer-language-transfer-complete-spanish-track-90-end",
+      "level": "B1",
+      "type": "youtube-video",
+      "title": "Language Transfer – Complete Spanish, Track 90 (END)",
+      "creator": "Language Transfer",
+      "url": "https://www.youtube.com/watch?v=bLQ35y5ZCyU",
+      "why": "Track 90, the end of Complete Spanish. Milestone track from the official Complete Spanish playlist (90 tracks).",
+      "mexican": false,
+      "resourceId": "r377",
+      "verified": {
+        "checkedAt": "2026-12-20T05:57:44Z",
+        "status": 200
+      },
+      "label": "Added"
     }
   ],
   "passages": [

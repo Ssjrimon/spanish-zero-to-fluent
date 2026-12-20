@@ -2870,6 +2870,413 @@
    ],
    "finalSentenceEs": "¿Puedes decirme qué significa, por favor?",
    "label": "Added"
+  },
+  {
+   "id": "think-lt-1",
+   "unit": "0-1",
+   "steps": [
+    {
+     "id": "think-lt-1-01",
+     "promptEn": "Language Transfer: English words ending in -tion usually become Spanish words ending in -ción. How do you say “information”?",
+     "buildsOn": [],
+     "answerEs": "información",
+     "hint": "-tion → -ción; the stress falls on -ción."
+    },
+    {
+     "id": "think-lt-1-02",
+     "promptEn": "Now “preparation”.",
+     "buildsOn": [
+      "think-lt-1-01"
+     ],
+     "answerEs": "preparación",
+     "hint": "Same swap: preparation → preparación."
+    },
+    {
+     "id": "think-lt-1-03",
+     "promptEn": "Cognate verbs: most English -ation nouns give an -ar verb. From preparación, what is “to prepare”?",
+     "buildsOn": [
+      "think-lt-1-02"
+     ],
+     "answerEs": "preparar",
+     "hint": "Drop -ción and add -ar."
+    },
+    {
+     "id": "think-lt-1-04",
+     "promptEn": "And from información, “to inform”?",
+     "buildsOn": [
+      "think-lt-1-02"
+     ],
+     "answerEs": "informar",
+     "hint": "información → informar."
+    },
+    {
+     "id": "think-lt-1-05",
+     "promptEn": "Many English verbs ending in -ate are Spanish -ar verbs: “to celebrate”?",
+     "buildsOn": [],
+     "answerEs": "celebrar",
+     "hint": "celebrate → celebrar."
+    },
+    {
+     "id": "think-lt-1-06",
+     "promptEn": "Words ending in -ty often end in -dad: “reality”?",
+     "buildsOn": [],
+     "answerEs": "realidad",
+     "hint": "-ty → -dad."
+    },
+    {
+     "id": "think-lt-1-07",
+     "promptEn": "Words ending in -ous often end in -oso: “famous”?",
+     "buildsOn": [],
+     "answerEs": "famoso",
+     "hint": "-ous → -oso."
+    },
+    {
+     "id": "think-lt-1-08",
+     "promptEn": "Use your new verb: “I want to prepare the information.”",
+     "buildsOn": [
+      "think-lt-1-03",
+      "think-lt-1-01"
+     ],
+     "answerEs": "Quiero preparar la información.",
+     "hint": "quiero + infinitive; la información."
+    }
+   ],
+   "finalSentenceEs": "Quiero preparar la información.",
+   "label": "Added"
+  },
+  {
+   "id": "think-lt-2",
+   "unit": "2-1",
+   "steps": [
+    {
+     "id": "think-lt-2-01",
+     "promptEn": "Language Transfer: object pronouns go before the conjugated verb. “I want it” (it = a masculine thing)?",
+     "buildsOn": [],
+     "answerEs": "Lo quiero.",
+     "hint": "lo = it (masculine), placed before quiero."
+    },
+    {
+     "id": "think-lt-2-02",
+     "promptEn": "“I want to see it”: with a second verb in the infinitive, the pronoun can go before the first verb…",
+     "buildsOn": [
+      "think-lt-2-01"
+     ],
+     "answerEs": "Lo quiero ver.",
+     "hint": "lo + quiero + ver."
+    },
+    {
+     "id": "think-lt-2-03",
+     "promptEn": "…or it can be attached to the end of the infinitive. Say the same sentence that way.",
+     "buildsOn": [
+      "think-lt-2-02"
+     ],
+     "answerEs": "Quiero verlo.",
+     "hint": "ver + lo = verlo."
+    },
+    {
+     "id": "think-lt-2-04",
+     "promptEn": "“Can you give it to me?” (informal you) — me goes before lo.",
+     "buildsOn": [
+      "think-lt-2-02"
+     ],
+     "answerEs": "¿Me lo puedes dar?",
+     "hint": "me + lo + puedes dar."
+    },
+    {
+     "id": "think-lt-2-05",
+     "promptEn": "Same meaning, pronouns attached to the infinitive.",
+     "buildsOn": [
+      "think-lt-2-04"
+     ],
+     "answerEs": "¿Puedes dármelo?",
+     "hint": "dar + me + lo = dármelo (accent keeps the stress)."
+    },
+    {
+     "id": "think-lt-2-06",
+     "promptEn": "“I'm going to tell you” (informal), pronoun first.",
+     "buildsOn": [],
+     "answerEs": "Te voy a decir.",
+     "hint": "te + voy a decir."
+    },
+    {
+     "id": "think-lt-2-07",
+     "promptEn": "Same sentence, pronoun attached.",
+     "buildsOn": [
+      "think-lt-2-06"
+     ],
+     "answerEs": "Voy a decirte.",
+     "hint": "decir + te = decirte."
+    },
+    {
+     "id": "think-lt-2-08",
+     "promptEn": "Build it up: “I'm going to tell you later.”",
+     "buildsOn": [
+      "think-lt-2-07"
+     ],
+     "answerEs": "Voy a decirte más tarde.",
+     "hint": "más tarde = later."
+    }
+   ],
+   "finalSentenceEs": "Voy a decirte más tarde.",
+   "label": "Added"
+  },
+  {
+   "id": "think-lt-3",
+   "unit": "3-1",
+   "steps": [
+    {
+     "id": "think-lt-3-01",
+     "promptEn": "Language Transfer: the preterite is a point in time, a completed action. “I spoke”?",
+     "buildsOn": [],
+     "answerEs": "Hablé.",
+     "hint": "-ar preterite yo ending: -é."
+    },
+    {
+     "id": "think-lt-3-02",
+     "promptEn": "“I ate”?",
+     "buildsOn": [],
+     "answerEs": "Comí.",
+     "hint": "-er/-ir preterite yo ending: -í."
+    },
+    {
+     "id": "think-lt-3-03",
+     "promptEn": "The imperfect is an ongoing line: “used to / was doing”. -ar verbs take -aba. “I used to speak” / “I was speaking”?",
+     "buildsOn": [
+      "think-lt-3-01"
+     ],
+     "answerEs": "Hablaba.",
+     "hint": "habl- + -aba."
+    },
+    {
+     "id": "think-lt-3-04",
+     "promptEn": "-er/-ir verbs take -ía in the imperfect. “I used to eat”?",
+     "buildsOn": [
+      "think-lt-3-02"
+     ],
+     "answerEs": "Comía.",
+     "hint": "com- + -ía."
+    },
+    {
+     "id": "think-lt-3-05",
+     "promptEn": "Point in time: “Yesterday I spoke with my mom.”",
+     "buildsOn": [
+      "think-lt-3-01"
+     ],
+     "answerEs": "Ayer hablé con mi mamá.",
+     "hint": "ayer marks a completed point → preterite."
+    },
+    {
+     "id": "think-lt-3-06",
+     "promptEn": "Ongoing line: “When I was a kid, I used to speak Spanish with my grandmother.”",
+     "buildsOn": [
+      "think-lt-3-03"
+     ],
+     "answerEs": "Cuando era niño, hablaba español con mi abuela.",
+     "hint": "used to → imperfect."
+    },
+    {
+     "id": "think-lt-3-07",
+     "promptEn": "Put both together: “I was speaking with my mom when you arrived.”",
+     "buildsOn": [
+      "think-lt-3-03",
+      "think-lt-3-06"
+     ],
+     "answerEs": "Hablaba con mi mamá cuando llegaste.",
+     "hint": "background line = imperfect; interruption = preterite."
+    }
+   ],
+   "finalSentenceEs": "Hablaba con mi mamá cuando llegaste.",
+   "label": "Added"
+  },
+  {
+   "id": "think-lt-4",
+   "unit": "4-1",
+   "steps": [
+    {
+     "id": "think-lt-4-01",
+     "promptEn": "Language Transfer: the future adds endings to the whole infinitive. “I will speak”?",
+     "buildsOn": [],
+     "answerEs": "Hablaré.",
+     "hint": "hablar + é."
+    },
+    {
+     "id": "think-lt-4-02",
+     "promptEn": "“We will eat”?",
+     "buildsOn": [],
+     "answerEs": "Comeremos.",
+     "hint": "comer + emos."
+    },
+    {
+     "id": "think-lt-4-03",
+     "promptEn": "Some verbs change the infinitive stem: tener → tendr-. “I will have”?",
+     "buildsOn": [],
+     "answerEs": "Tendré.",
+     "hint": "tendr + é."
+    },
+    {
+     "id": "think-lt-4-04",
+     "promptEn": "The conditional uses the same stems with -ía endings: “I would speak”?",
+     "buildsOn": [
+      "think-lt-4-01"
+     ],
+     "answerEs": "Hablaría.",
+     "hint": "hablar + ía."
+    },
+    {
+     "id": "think-lt-4-05",
+     "promptEn": "“I would have”?",
+     "buildsOn": [
+      "think-lt-4-03"
+     ],
+     "answerEs": "Tendría.",
+     "hint": "tendr + ía."
+    },
+    {
+     "id": "think-lt-4-06",
+     "promptEn": "“I would like to have more time.”",
+     "buildsOn": [
+      "think-lt-4-05"
+     ],
+     "answerEs": "Me gustaría tener más tiempo.",
+     "hint": "me gustaría + infinitive."
+    },
+    {
+     "id": "think-lt-4-07",
+     "promptEn": "“Tomorrow I will speak with her, but today I would like to rest.”",
+     "buildsOn": [
+      "think-lt-4-01",
+      "think-lt-4-06"
+     ],
+     "answerEs": "Mañana hablaré con ella, pero hoy me gustaría descansar.",
+     "hint": "future for tomorrow; conditional for would like."
+    }
+   ],
+   "finalSentenceEs": "Mañana hablaré con ella, pero hoy me gustaría descansar.",
+   "label": "Added"
+  },
+  {
+   "id": "think-lt-5",
+   "unit": "5-2",
+   "steps": [
+    {
+     "id": "think-lt-5-01",
+     "promptEn": "Language Transfer's “rule of the opposite vowel”: -ar verbs switch to e. Formal command: “Speak!” (usted)",
+     "buildsOn": [],
+     "answerEs": "¡Hable!",
+     "hint": "hablar → hable."
+    },
+    {
+     "id": "think-lt-5-02",
+     "promptEn": "-er/-ir verbs switch to a. Formal command: “Eat!” (usted)",
+     "buildsOn": [],
+     "answerEs": "¡Coma!",
+     "hint": "comer → coma."
+    },
+    {
+     "id": "think-lt-5-03",
+     "promptEn": "“Write it!” (usted), pronoun before the command.",
+     "buildsOn": [],
+     "answerEs": "¡Escríbalo!",
+     "hint": "escriba + lo; accent keeps the stress."
+    },
+    {
+     "id": "think-lt-5-04",
+     "promptEn": "The present subjunctive uses the same opposite-vowel forms. “I want you to speak” (usted)?",
+     "buildsOn": [
+      "think-lt-5-01"
+     ],
+     "answerEs": "Quiero que hable.",
+     "hint": "quiero que + subjunctive."
+    },
+    {
+     "id": "think-lt-5-05",
+     "promptEn": "“I want you to come” (informal you)?",
+     "buildsOn": [],
+     "answerEs": "Quiero que vengas.",
+     "hint": "venir → vengas."
+    },
+    {
+     "id": "think-lt-5-06",
+     "promptEn": "“I hope you can come tomorrow.”",
+     "buildsOn": [
+      "think-lt-5-05"
+     ],
+     "answerEs": "Espero que puedas venir mañana.",
+     "hint": "espero que + subjunctive."
+    },
+    {
+     "id": "think-lt-5-07",
+     "promptEn": "“Do it wherever you want” (informal): wherever = donde + subjunctive.",
+     "buildsOn": [],
+     "answerEs": "Hazlo donde quieras.",
+     "hint": "hazlo = do it; donde quieras = wherever you want."
+    }
+   ],
+   "finalSentenceEs": "Hazlo donde quieras.",
+   "label": "Added"
+  },
+  {
+   "id": "think-lt-6",
+   "unit": "2-6",
+   "steps": [
+    {
+     "id": "think-lt-6-01",
+     "promptEn": "Language Transfer: reflexive verbs. “To get up” (literally to get oneself up)?",
+     "buildsOn": [],
+     "answerEs": "levantarse",
+     "hint": "levantar + se."
+    },
+    {
+     "id": "think-lt-6-02",
+     "promptEn": "“I get up early.”",
+     "buildsOn": [
+      "think-lt-6-01"
+     ],
+     "answerEs": "Me levanto temprano.",
+     "hint": "me + levanto."
+    },
+    {
+     "id": "think-lt-6-03",
+     "promptEn": "Passive/impersonal se: “Spanish is spoken here” = “se speaks Spanish here”.",
+     "buildsOn": [],
+     "answerEs": "Aquí se habla español.",
+     "hint": "se + third-person verb."
+    },
+    {
+     "id": "think-lt-6-04",
+     "promptEn": "“How do you say ‘table’ in Spanish?”",
+     "buildsOn": [
+      "think-lt-6-03"
+     ],
+     "answerEs": "¿Cómo se dice «mesa» en español?",
+     "hint": "¿Cómo se dice…?"
+    },
+    {
+     "id": "think-lt-6-05",
+     "promptEn": "Accidental se: “I forgot it” is “it forgot itself on me”.",
+     "buildsOn": [],
+     "answerEs": "Se me olvidó.",
+     "hint": "se + me + olvidó."
+    },
+    {
+     "id": "think-lt-6-06",
+     "promptEn": "“I forgot the keys.”",
+     "buildsOn": [
+      "think-lt-6-05"
+     ],
+     "answerEs": "Se me olvidaron las llaves.",
+     "hint": "plural keys → olvidaron."
+    },
+    {
+     "id": "think-lt-6-07",
+     "promptEn": "“We got lost.”",
+     "buildsOn": [],
+     "answerEs": "Nos perdimos.",
+     "hint": "perderse: nos perdimos."
+    }
+   ],
+   "finalSentenceEs": "Nos perdimos.",
+   "label": "Added"
   }
  ]
 }
