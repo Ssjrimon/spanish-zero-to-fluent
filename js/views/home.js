@@ -1,5 +1,6 @@
 import { h, progressBar, pct, today, addDays, icon, ICONS } from '../util.js';
 import { course } from '../data.js';
+import { hubActivityLabel } from '../hub-data.js';
 import * as S from '../store.js';
 import { nextTask, nextMexican, overall, isDone, checkPassed } from '../progress.js';
 import { reviewQueue } from '../srs.js';
@@ -64,8 +65,8 @@ export function render() {
     h('a', { class: 'link-row', href: '#/course' }, 'Open the course map →')));
 
   el.append(h('a', { class: 'card link-card', href: '#/practice-hub' },
-    h('div', { class: 'row-between' }, h('h2', {}, 'Practice Hub'), h('span', { class: 'chip static' }, '13 activities')),
-    h('p', { class: 'muted small' }, 'Drills, cloze, grammar, verb tables, dictation, shadowing, dialogues, stories, roleplays, listening, placement and can-do.')));
+    h('div', { class: 'row-between' }, h('h2', {}, 'Practice Hub'), h('span', { class: 'chip static', 'data-count': 'activities' }, hubActivityLabel())),
+    h('p', { class: 'muted small' }, 'Drills, cloze, grammar, verb tables, dictation, shadowing, dialogues, stories, roleplays, listening, placement, can-do and techniques.')));
 
   const s1 = checkPassed(1);
   el.append(h('a', { class: 'card link-card', href: '#/accents' }, h('div', { class: 'row-between' }, h('h2', {}, emo('🌎 '), 'Accents'), h('span', { class: 'chip static' }, s1 ? 'Ready for you' : 'Best after Stage 1')),

@@ -396,3 +396,23 @@ mark { background: #fde68a; color: #422006; padding: 0 3px; border-radius: 4px; 
   .tech-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
   .tech-summary, .hub-techniques .search { max-width: 100%; }
 }
+
+/* UI updates: inline YouTube player + local pasted lyrics + Think It Out picker */
+.res-actions-main { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; min-width: 0; }
+.yt-play.on { outline: 2px solid var(--accent); outline-offset: 1px; }
+.yt-inline { margin-top: 10px; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--surface); min-width: 0; max-width: 100%; }
+.yt-inline[hidden] { display: none; }
+.yt-inline-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 6px 8px 6px 12px; }
+.yt-inline-title { font-size: .85rem; font-weight: 650; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.yt-frame { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #000; }
+.yt-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+.yt-note { margin: 0; padding: 6px 12px 8px; }
+.lyr-paste { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.lyr-paste-input { width: 100%; box-sizing: border-box; min-height: 140px; resize: vertical; font: inherit; line-height: 1.5; padding: 10px 12px; border-radius: 10px; border: 2px solid var(--line); background: var(--surface); color: var(--text); }
+.lyr-paste-lines { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.lyr-paste-line .lyr-es { line-height: 1.9; overflow-wrap: anywhere; }
+.lyr-paste-gap { height: .6em; }
+.lyr-paste-actions { flex-wrap: wrap; }
+.think-picker { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.think-picker .select { max-width: 100%; }
+.think-meta-topic { min-width: 0; overflow-wrap: anywhere; }

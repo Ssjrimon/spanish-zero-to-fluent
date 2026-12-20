@@ -100,3 +100,7 @@ export function stageChipRow(stages, active, onSelect) {
     }, stageLabel(st)))
   );
 }
+
+/** Practice Hub activity count: every card on the Practice Hub page (13 activities + Techniques). */
+export const HUB_ACTIVITY_COUNT = 14;
+export const hubActivityLabel = (n = HUB_ACTIVITY_COUNT) => n + ' activities';

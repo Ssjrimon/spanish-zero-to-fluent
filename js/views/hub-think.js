@@ -4,6 +4,27 @@ import { checkAnswer } from '../match.js';
 import * as S from '../store.js';
 import { loadHubJson, hubHeader, STAGES, stageChipRow, unitStage, unitLabel, audioBtn, slowAudioBtn, accentBar } from '../hub-data.js';
 
+const clip = (t, n) => (t.length > n ? t.slice(0, n - 1).trimEnd() + '…' : t);
+
+/** Chain title/topic for the picker, so chains sharing a unit are distinguishable before opening. */
+export function chainTopic(c) {
+  if (c.title) return c.title;
+  if (c.topic) return c.topic;
+  const first = (c.steps && c.steps[0] && c.steps[0].promptEn) || '';
+  let m = first.match(/^Spanish With Paul Mini Course (\d+)/);
+  if (m) return 'Spanish With Paul · Mini Course ' + m[1];
+  if (/^Language Transfer/.test(first) || /^think-lt-/.test(c.id)) {
+    const n = (c.id.match(/(\d+)$/) || [])[1];
+    const rule = first.replace(/^Language Transfer(?:['’]s)?[:\s]*/, '').replace(/[“”"]/g, '').split(/\.\s|\?/)[0].replace(/[.:]$/, '').trim();
+    return 'Language Transfer' + (n ? ' ' + n : '') + (rule ? ' · ' + clip(rule, 48) : '');
+  }
+  return 'Course chain';
+}
+
+export function chainOptionLabel(c, i) {
+  return (i + 1) + '. ' + unitLabel(c.unit) + ' — ' + chainTopic(c) + ' (' + c.steps.length + ' steps)';
+}
+
 export async function render() {
   const data = await loadHubJson('think-it-out');
   const chains = data.chains || [];
@@ -13,6 +34,8 @@ export async function render() {
   const state = { stage: 'all', chainId: chains[0]?.id || null, stepIdx: 0, revealed: false };
   const stageSlot = h('div');
   const chainSel = h('select', { class: 'select', 'aria-label': 'Select chain' });
+  const chainPick = h('div', { class: 'think-picker' }, h('label', { class: 'chip-label', for: 'think-chain-select' }, 'Chain'), chainSel);
+  chainSel.id = 'think-chain-select';
   const body = h('div');
 
   function filteredChains() {
@@ -33,7 +56,7 @@ export async function render() {
     const list = filteredChains();
     if (!list.some((c) => c.id === state.chainId)) state.chainId = list[0]?.id || null;
     clear(chainSel);
-    list.forEach((c) => chainSel.append(h('option', { value: c.id, selected: c.id === state.chainId }, `${unitLabel(c.unit)} (${c.steps.length} steps)`)));
+    list.forEach((c, i) => chainSel.append(h('option', { value: c.id, selected: c.id === state.chainId }, chainOptionLabel(c, i))));
   }
 
   chainSel.onchange = () => {
@@ -59,7 +82,7 @@ export async function render() {
       const nextChain = list[ci + 1];
       body.append(
         h('section', { class: 'card result' },
-          h('div', { class: 'kicker' }, 'CHAIN COMPLETE · ' + unitLabel(chain.unit)),
+          h('div', { class: 'kicker' }, 'CHAIN COMPLETE · ' + unitLabel(chain.unit) + ' · ' + chainTopic(chain)),
           h('h2', {}, 'Final sentence'),
           h('div', { class: 'hub-answer-es es' }, chain.finalSentenceEs),
           h('div', { class: 'row-actions center-actions' },
@@ -78,7 +101,7 @@ export async function render() {
 
     const step = chain.steps[state.stepIdx];
     const meta = h('div', { class: 'row-between small muted hub-meta' },
-      h('span', {}, `${unitLabel(chain.unit)} · Step ${state.stepIdx + 1} of ${total}`),
+      h('span', { class: 'think-meta-topic' }, `${unitLabel(chain.unit)} · ${chainTopic(chain)} · Step ${state.stepIdx + 1} of ${total}`),
       h('a', { href: `#/unit/${chain.unit}`, class: 'small' }, 'Open unit →')
     );
     const prog = progressBar(state.stepIdx, total, 'Chain progress');
@@ -156,7 +179,7 @@ export async function render() {
     append(body, [meta, prog, card, prevWrap]);
   }
 
-  el.append(h('div', { class: 'hub-filters' }, stageSlot, chainSel), body);
+  el.append(h('div', { class: 'hub-filters' }, stageSlot, chainPick), body);
   rebuildFilters();
   paint();
   return el;

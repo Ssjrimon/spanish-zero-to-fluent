@@ -230,6 +230,7 @@ export async function render() {
               h('div', { class: 'muted small' }, r.creator),
               h('p', { class: 'res-use' }, r.why),
               lyr.actionsEl,
+              lyr.playerEl,
               lyr.drawerEl
             )
           );
