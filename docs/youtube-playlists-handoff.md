@@ -54,7 +54,10 @@ Only `data/` and `docs/` changed. No UI files (`js/`, `css/`, `index.html`, `sw.
 ## Known scan gaps (from the partial browser audit)
 Updated 2026-12-31 after re-reading the public playlists with `yt-dlp --flat-playlist`.
 
-- **Music playlist (2,849 videos): about 250 middle tracks were not scanned. Still unfilled.** The playlist ID is not in the audit file or this handoff. The ID stored for the YouTube playlist named “Music” in Simon’s local RiMusic backup (`PLCIki-whsqTs`) was tried with `yt-dlp --flat-playlist -J` on both youtube.com and music.youtube.com, and YouTube answered “The playlist does not exist.” That is the response for a private or removed playlist. No sign-in was attempted, so no middle-of-playlist tracks were added. The backup itself was not used as a source.
+- **Music playlist: filled from Simon’s local RiMusic backup on 2026-12-31.** The YouTube playlist itself is still private, but all **2,864 tracks** stored for “Music” in `/workspace/RiMusic_backup_final.db` were checked, including the previously unscanned middle section.
+  - 151 tracks were already in `data/` (145 by YouTube video ID, 6 by artist + title); 51 were repeated versions within the playlist.
+  - 2,638 tracks were skipped because they are not Spanish-language songs, are instrumental, or could not be identified as Spanish. Language was checked mainly against lrclib.net lyrics.
+  - **24 Spanish-language songs added** to both `data/resources.json` and `data/listening.json`. Every added video was verified with YouTube oEmbed. Each has a short lrclib.net excerpt (maximum 3 lines) and 5 vocabulary items.
 - **Spanish With Liliana “Spanish for Beginners”: filled.** Playlist `PLzl0_wy5PN3gJuHZeDZBfbPznAMuCyhbB` now has 269 videos (the audit said 268). The first 100 match the audit exactly. The other 169 (positions 101–269) were not in `data/` by video ID. All 169 returned YouTube oEmbed 200, channel “Spanish With Liliana”. They were added to `data/listening.json` as `type: "youtube-video"` (169 entries). `data/resources.json` still represents this playlist with the single course entry `r268`; its `use` note now says all 269 lessons are captured and points to listening.
 - **Dreaming Spanish Podcast: filled for every public episode.** Playlist `PLlpPf-YgbU7HDyS2Ic86G7tc1I0Tpr2Ty` now has 81 entries (the audit said 79). The 77 audited episodes are all in it. Of the 4 not in the audit, 2 are public and were confirmed with yt-dlp metadata (language `es`, channel Dreaming Spanish; oEmbed returns 401 because embedding is disabled, same as the other Dreaming Spanish videos): “If You Start Spanish Today, How Good Could You Be In One Year?” (`HKD3M2aQzWY`) and “Things That Are Normal in Movies (But Weird in Real Life)” (`RpVIreakEw8`). Both were added to `data/listening.json` as `type: "podcast"`. The other 2 (`wWLa29K8Mus`, `vBEK26iYnjg`) are private videos (oEmbed 403, yt-dlp “Private video”), so they cannot be added without access.
 
@@ -65,3 +68,32 @@ Each technique has `id`, `title`, `category`, `summary`, `howToApply` (steps tie
 1. **No UI work is required for the new songs, courses, playlists, lessons, podcast episodes and technique videos.** They use existing schemas and types, so they show up in Library (Music and the other type chips) and Practice Hub → Listening right away.
 2. **`data/techniques.json` is new and is not loaded by any view yet.** If you want to show it, add a “Techniques” tab/view, or a section in Library or Practice Hub. Then bump the `sw.js` cache version (`node tools/update-sw.mjs`) and add `./data/techniques.json` to the precache list. Until then the file is simply unused.
 3. The new songs have an empty `lyrics.excerpt`. The drawer already handles that, but a short “Full lyrics on Genius” hint could replace the empty excerpt area if you want.
+
+## Spanish songs imported from the RiMusic backup
+
+| Library ID | Listening ID | Song | lrclib ID |
+|---|---|---|---|
+| r666 | lis-hillkidd-sola-house-alone-remix | Hillkidd, Mi Compa el Chino – Sola (House Alone Remix) | 30661016 |
+| r667 | lis-latin-mafia-pero-me-estoy-acabando | LATIN MAFIA – pero me estoy acabando | 17433455 |
+| r668 | lis-malcriada-momento | Malcriada, Prayers – MOMENTO | 36380812 |
+| r669 | lis-french-police-french-tips | French Police – FRENCH TIPS | 32950795 |
+| r670 | lis-young-tender-junior-h-24-7 | Young Tender – Junior H (24/7) | 23505918 |
+| r671 | lis-young-tender-bluetooth | Young Tender – Bluetooth | 23505806 |
+| r672 | lis-simona-plush-hadren-142-bpm | SIMONA & Hadren – PLUSH HADREN 142 BPM | 24038819 |
+| r673 | lis-simona-shut-up | SIMONA, Lee Eye, Blackthoven – SHUT UP | 12488930 |
+| r674 | lis-simona-plush | SIMONA – PLUSH | 31153905 |
+| r675 | lis-simona-shampoo-gazzi-126-bpm | SIMONA, GAZZI – SHAMPOO GAZZI 126 BPM | 13967274 |
+| r676 | lis-oh-dulceari-hello-kitty-remix-feat-odd-mami | OH!DULCEARi – Hello Kitty [Remix] (feat. ODD MAMI) | 37871868 |
+| r677 | lis-ca7riel-mcfly | CA7RIEL – McFly | 8528667 |
+| r678 | lis-tricker-kick-back-salsa-ver | Tricker – KICK BACK (Salsa Ver.) | 7720433 |
+| r679 | lis-bizarrap-shakira-bzrp-music-sessions-vol-53-66 | Bizarrap, Shakira – Shakira: Bzrp Music Sessions, Vol. 53/66 | 31532138 |
+| r680 | lis-cuco-sitting-in-the-corner-feat-kacey-musgraves | Cuco, Adriel Favela – Sitting In The Corner (feat. Kacey Musgraves) | 21359980 |
+| r681 | lis-young-tender-no-me-hables-de-amor | Young Tender – No Me Hables de Amor | 17379690 |
+| r682 | lis-anitta-downtown | Anitta, J Balvin – Downtown | 7590861 |
+| r683 | lis-anitta-envolver | Anitta – Envolver | 8384451 |
+| r684 | lis-zoe-dead | Zoé – Dead | 5067213 |
+| r685 | lis-plastilina-mosh-pinche-stereo-band | Plastilina Mosh – Pinche Stereo Band | 5482530 |
+| r686 | lis-bad-bunny-200-mph-ft-diplo-feat-diplo | Bad Bunny – 200 MPH FT Diplo (feat. Diplo) | 3677591 |
+| r687 | lis-myke-towers-diosa | Myke Towers – Diosa | 3514129 |
+| r688 | lis-dillon-francis-we-the-funk-feat-fuego | Dillon Francis – We The Funk (feat. Fuego) | 2404632 |
+| r689 | lis-ratatat-wildcat-e-vax-remix | Ratatat – Wildcat (E*vax Remix) | 272046 |

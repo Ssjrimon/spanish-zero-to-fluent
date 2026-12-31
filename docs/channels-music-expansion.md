@@ -391,3 +391,18 @@ Corrections to existing entries from 0786463 based on `docs/verification-report.
 - r490 Edo Caroe (YouTube): no new uploads since June 2026 — back catalog.
 - r484 VisualPolitik (YouTube): Spanish-language channel registered on YouTube in Estonia.
 - r538 Clave Especial – SIETE: removed the unverified chart claim ('Spotify Mexico #11 (new entry)') from the Library and Listening entries and replaced it with 'Recent release (Dec 2026)'. The song was not found on the checked Spotify weekly charts; [Rolling Stone en Español](https://es.rollingstone.com/clave-especial-despide-el-ano-con-siete-una-cancion-que-invoca-al-exito-en-2027/) reported the release on December 23, 2026.
+
+## Replacement channels for US-registered channels
+
+The channels from 0786463 that YouTube lists as US-registered remain in the app as extras. To restore the target of 100 channels from other Spanish-speaking countries, eight channels from the second import count as replacements. Each is active, Spanish-language, suitable for ages 15+, and has its country confirmed on its YouTube About page.
+
+- r578 [Cracks](https://www.youtube.com/@Cracks) — Mexico
+- r582 [TheGrefg](https://www.youtube.com/@TheGrefg) — Spain
+- r590 [Locos X el Asado](https://www.youtube.com/@LocosXelAsadoOficial) — Argentina
+- r597 [Calle y Poché](https://www.youtube.com/@CallePoche) — Colombia
+- r602 [Teletrece](https://www.youtube.com/@T13_cl) — Chile
+- r606 [RPP Noticias](https://www.youtube.com/@RPPNoticias) — Peru
+- r610 [Impacto Venezuela](https://www.youtube.com/@ImpactoVenezuela) — Venezuela
+- r613 [Teleamazonas Ecuador](https://www.youtube.com/@TeleamazonasEcuadorOficial) — Ecuador
+
+The remaining channels from the second import are also outside the US and are additional entries.
