@@ -12621,6 +12621,4938 @@
         "status": 200
       },
       "label": "Added"
+    },
+    {
+      "id": "lis-werever2morro-werever2morro",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Werever2morro",
+      "creator": "Werever2morro",
+      "url": "https://www.youtube.com/@werevertumorro",
+      "why": "Mexican comedy sketches, challenges and vlogs; fast casual speech full of slang. Mexico · Comedy.",
+      "mexican": true,
+      "resourceId": "r428",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Werever2morro"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-yuya-yuya",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Yuya",
+      "creator": "Yuya",
+      "url": "https://www.youtube.com/@Yuya",
+      "why": "Lifestyle, beauty and personal vlogs from one of Mexico's best-known creators. Mexico · Vlogs.",
+      "mexican": true,
+      "resourceId": "r429",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Yuya"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-juanpa-zurita-juanpa-zurita",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Juanpa Zurita",
+      "creator": "Juanpa Zurita",
+      "url": "https://www.youtube.com/@juanpazurita",
+      "why": "Mexican vlogs, travel and interviews; youthful, conversational Spanish. Mexico · Vlogs.",
+      "mexican": true,
+      "resourceId": "r430",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Juanpa Zurita"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-lospolinesios-lospolinesios",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "LosPolinesios",
+      "creator": "LosPolinesios",
+      "url": "https://www.youtube.com/@LosPolinesios",
+      "why": "Sibling trio's vlogs, challenges and travel; informal Mexican Spanish. Mexico · Vlogs.",
+      "mexican": true,
+      "resourceId": "r431",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "LosPolinesios"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-kimberly-loaiza-kimberly-loaiza",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Kimberly Loaiza",
+      "creator": "Kimberly Loaiza",
+      "url": "https://www.youtube.com/@KimberlyLoaiza",
+      "why": "Family and lifestyle vlogs; very popular with Mexican teens and young adults. Mexico · Vlogs.",
+      "mexican": true,
+      "resourceId": "r432",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Kimberly Loaiza"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-franco-escamilla-franco-escamilla",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Franco Escamilla",
+      "creator": "Franco Escamilla",
+      "url": "https://www.youtube.com/@francoescamilla",
+      "why": "Stand-up comedy specials and interviews; rich in Mexican humor and slang. Mexico · Comedy.",
+      "mexican": true,
+      "resourceId": "r433",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Franco Escamilla"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-escorpion-dorado-el-chido-escorpion-dorado-el-chido",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Escorpión Dorado el Chido",
+      "creator": "Escorpión Dorado el Chido",
+      "url": "https://www.youtube.com/@escorpiondorado",
+      "why": "Comedy interviews with celebrities and people on the street; irreverent Mexican slang. Mexico · Street interviews.",
+      "mexican": true,
+      "resourceId": "r434",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Escorpión Dorado el Chido"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-doble-g-doble-g",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Doble G",
+      "creator": "Doble G",
+      "url": "https://www.youtube.com/@GUSGRI",
+      "why": "Gusgri's street interviews and social experiments across Mexico. Mexico · Street interviews.",
+      "mexican": true,
+      "resourceId": "r435",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Doble G"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-untalfredo-untalfredo",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "UNTALFREDO",
+      "creator": "UNTALFREDO",
+      "url": "https://www.youtube.com/@untalfredo",
+      "why": "Street interviews and wedding/party vlogs; colloquial Mexican Spanish. Mexico · Street interviews.",
+      "mexican": true,
+      "resourceId": "r436",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "UNTALFREDO"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-slobotzky-slobotzky",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Slobotzky",
+      "creator": "Slobotzky",
+      "url": "https://www.youtube.com/@Slobotzky",
+      "why": "Comedy, sketches and podcast clips from the La Cotorrisa co-host. Mexico · Comedy.",
+      "mexican": true,
+      "resourceId": "r437",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Slobotzky"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-quepario-quepario",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "QueParió!",
+      "creator": "QueParió!",
+      "url": "https://www.youtube.com/@QuePario",
+      "why": "Mexican sketch-comedy group; short humorous scenes with everyday dialogue. Mexico · Comedy.",
+      "mexican": true,
+      "resourceId": "r438",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "QueParió!"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-backdoor-backdoor",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Backdoor",
+      "creator": "Backdoor",
+      "url": "https://www.youtube.com/@backdoor",
+      "why": "Mexican comedy sketches and parodies of daily life. Mexico · Comedy.",
+      "mexican": true,
+      "resourceId": "r439",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Backdoor"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-luisitorey-luisitorey",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "luisitorey",
+      "creator": "luisitorey",
+      "url": "https://www.youtube.com/@luisitorey",
+      "why": "Comedy sketches, music parodies and commentary. Mexico · Comedy.",
+      "mexican": true,
+      "resourceId": "r440",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "luisitorey"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-campechaneando-campechaneando",
+      "level": "B2",
+      "type": "youtube-channel",
+      "title": "Campechaneando",
+      "creator": "Campechaneando",
+      "url": "https://www.youtube.com/@Campechaneando",
+      "why": "Independent Mexican news commentary and political analysis. Mexico · News.",
+      "mexican": true,
+      "resourceId": "r441",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Campechaneando"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-el-fedelobo-el-fedelobo",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "El Fedelobo",
+      "creator": "El Fedelobo",
+      "url": "https://www.youtube.com/@elfedelobo",
+      "why": "Gaming videos, reviews and comedy from a veteran Mexican YouTuber. Mexico · Gaming.",
+      "mexican": true,
+      "resourceId": "r442",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "El Fedelobo"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-ari-gameplays-ari-gameplays",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Ari Gameplays",
+      "creator": "Ari Gameplays",
+      "url": "https://www.youtube.com/@arigameplays",
+      "why": "Gaming streams and vlogs; popular Mexican streamer. Mexico · Gaming.",
+      "mexican": true,
+      "resourceId": "r443",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Ari Gameplays"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-rivers-rivers",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Rivers",
+      "creator": "Rivers",
+      "url": "https://www.youtube.com/@Rivers_gg",
+      "why": "Gaming, streaming clips and sports entertainment. Mexico · Gaming.",
+      "mexican": true,
+      "resourceId": "r444",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Rivers"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-farid-dieck-farid-dieck",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Farid Dieck",
+      "creator": "Farid Dieck",
+      "url": "https://www.youtube.com/@FaridDieckOficial",
+      "why": "Film analysis and psychology explainers; clear narrative Spanish. Mexico · Film & psychology.",
+      "mexican": true,
+      "resourceId": "r445",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Farid Dieck"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-diego-ruzzarin-diego-ruzzarin",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Diego Ruzzarin",
+      "creator": "Diego Ruzzarin",
+      "url": "https://www.youtube.com/@DiegoRuzzarin",
+      "why": "Philosophy, economics and long-form interviews. Mexico · Podcasts & interviews.",
+      "mexican": true,
+      "resourceId": "r446",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Diego Ruzzarin"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-bully-magnets-bully-magnets",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Bully Magnets",
+      "creator": "Bully Magnets",
+      "url": "https://www.youtube.com/@BullyMagnets",
+      "why": "Mexican history explainers with humor; good for past tenses and culture. Mexico · History.",
+      "mexican": true,
+      "resourceId": "r447",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Bully Magnets"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-de-mi-rancho-a-tu-cocina-de-mi-rancho-a-tu-cocina",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "De mi Rancho a Tu Cocina",
+      "creator": "De mi Rancho a Tu Cocina",
+      "url": "https://www.youtube.com/@DemiRanchoaTuCocina",
+      "why": "Traditional Mexican home cooking from a ranch family; recipe vocabulary. Mexico · Cooking.",
+      "mexican": true,
+      "resourceId": "r448",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "De mi Rancho a Tu Cocina"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-vicky-receta-facil-vicky-receta-facil",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "VICKY RECETA FACIL",
+      "creator": "VICKY RECETA FACIL",
+      "url": "https://www.youtube.com/@VICKYRECETAFACIL",
+      "why": "Easy Mexican recipes explained step by step. Mexico · Cooking.",
+      "mexican": true,
+      "resourceId": "r449",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "VICKY RECETA FACIL"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-kiwilimon-kiwilimon",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "kiwilimón",
+      "creator": "kiwilimón",
+      "url": "https://www.youtube.com/@kiwilimon",
+      "why": "Mexican recipe videos; clear instructions and food vocabulary. Mexico · Cooking.",
+      "mexican": true,
+      "resourceId": "r450",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "kiwilimón"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-yordi-rosado-yordi-rosado",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Yordi Rosado",
+      "creator": "Yordi Rosado",
+      "url": "https://www.youtube.com/@YordiRosado",
+      "why": "Celebrity interviews and conversations from the Mexican TV host. Mexico · Podcasts & interviews.",
+      "mexican": true,
+      "resourceId": "r451",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Yordi Rosado"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-penitencia-penitencia",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Penitencia",
+      "creator": "Penitencia",
+      "url": "https://www.youtube.com/@Penitencia_mx",
+      "why": "Prison interviews with inmates by Saskia Niño de Rivera; heavy topics, natural speech. Mexico · True crime.",
+      "mexican": true,
+      "resourceId": "r452",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Penitencia"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-juansguarnizo-juansguarnizo",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "JuanSGuarnizo",
+      "creator": "JuanSGuarnizo",
+      "url": "https://www.youtube.com/@JuanSGuarnizo",
+      "why": "Gaming, streaming clips and reactions from a top Colombian streamer. Colombia · Gaming.",
+      "mexican": false,
+      "resourceId": "r453",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "JuanSGuarnizo"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-mrstiven-tc-mrstiven-tc",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "MrStiven Tc",
+      "creator": "MrStiven Tc",
+      "url": "https://www.youtube.com/@MrStivenTc",
+      "why": "Gaming and entertainment videos popular in Colombia. Colombia · Gaming.",
+      "mexican": false,
+      "resourceId": "r454",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "MrStiven Tc"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-kika-nieto-kika-nieto",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Kika Nieto",
+      "creator": "Kika Nieto",
+      "url": "https://www.youtube.com/@KikaNieto",
+      "why": "Lifestyle vlogs and challenges; Colombian Spanish. Colombia · Vlogs.",
+      "mexican": false,
+      "resourceId": "r455",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Kika Nieto"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-juanpis-gonzalez-juanpis-gonzalez",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Juanpis González",
+      "creator": "Juanpis González",
+      "url": "https://www.youtube.com/@JuanpisGonzalez",
+      "why": "Satirical interviews with the Juanpis González character. Colombia · Comedy.",
+      "mexican": false,
+      "resourceId": "r456",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Juanpis González"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-lokillo-florez-lokillo-florez",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Lokillo Florez",
+      "creator": "Lokillo Florez",
+      "url": "https://www.youtube.com/@LokilloFlorez",
+      "why": "Stand-up and freestyle comedy; Colombian humor. Colombia · Comedy.",
+      "mexican": false,
+      "resourceId": "r457",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Lokillo Florez"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-la-pulla-la-pulla",
+      "level": "B2",
+      "type": "youtube-channel",
+      "title": "La Pulla",
+      "creator": "La Pulla",
+      "url": "https://www.youtube.com/@LaPulla",
+      "why": "Opinion videos explaining Colombian politics and social issues. Colombia · News.",
+      "mexican": false,
+      "resourceId": "r458",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "La Pulla"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-noticias-caracol-noticias-caracol",
+      "level": "B2",
+      "type": "youtube-channel",
+      "title": "Noticias Caracol",
+      "creator": "Noticias Caracol",
+      "url": "https://www.youtube.com/@noticiascaracol",
+      "why": "Colombian TV news reports; clear broadcast Spanish. Colombia · News.",
+      "mexican": false,
+      "resourceId": "r459",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Noticias Caracol"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-el-tiempo-el-tiempo",
+      "level": "B2",
+      "type": "youtube-channel",
+      "title": "EL TIEMPO",
+      "creator": "EL TIEMPO",
+      "url": "https://www.youtube.com/@ElTiempo",
+      "why": "News videos from the Colombian newspaper El Tiempo. Colombia · News.",
+      "mexican": false,
+      "resourceId": "r460",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "EL TIEMPO"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-pautips-pautips",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Pautips",
+      "creator": "Pautips",
+      "url": "https://www.youtube.com/@Pautips",
+      "why": "Lifestyle, travel and personal vlogs. Colombia · Vlogs.",
+      "mexican": false,
+      "resourceId": "r461",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Pautips"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-platzi-platzi",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Platzi",
+      "creator": "Platzi",
+      "url": "https://www.youtube.com/@Platzi",
+      "why": "Tech and career education classes; clear explanatory Spanish. Colombia · Education.",
+      "mexican": false,
+      "resourceId": "r462",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Platzi"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-coscu-coscu",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Coscu",
+      "creator": "Coscu",
+      "url": "https://www.youtube.com/@Coscu",
+      "why": "Streaming, reactions and gaming from a pioneering Argentine streamer. Argentina · Gaming.",
+      "mexican": false,
+      "resourceId": "r463",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Coscu"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-spreen-spreen",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Spreen",
+      "creator": "Spreen",
+      "url": "https://www.youtube.com/@Spreen",
+      "why": "Gaming and challenge videos; Rioplatense Spanish with voseo. Argentina · Gaming.",
+      "mexican": false,
+      "resourceId": "r464",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Spreen"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-luzu-tv-luzu-tv",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "LUZU TV",
+      "creator": "LUZU TV",
+      "url": "https://www.youtube.com/@luzutv",
+      "why": "Argentine streaming shows, interviews and entertainment. Argentina · Streaming & podcasts.",
+      "mexican": false,
+      "resourceId": "r465",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "LUZU TV"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-paren-la-mano-paren-la-mano",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Paren la mano",
+      "creator": "Paren la mano",
+      "url": "https://www.youtube.com/@Parenlamano",
+      "why": "Comedy panel show and conversations; Argentine humor. Argentina · Comedy.",
+      "mexican": false,
+      "resourceId": "r466",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Paren la mano"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-paulina-cocina-paulina-cocina",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Paulina Cocina",
+      "creator": "Paulina Cocina",
+      "url": "https://www.youtube.com/@paulinacocina",
+      "why": "Easy recipes with humor; Argentine cooking vocabulary. Argentina · Cooking.",
+      "mexican": false,
+      "resourceId": "r467",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Paulina Cocina"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-un-mundo-inmenso-un-mundo-inmenso",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Un Mundo Inmenso",
+      "creator": "Un Mundo Inmenso",
+      "url": "https://www.youtube.com/@UnMundoInmenso",
+      "why": "Geography and world explainers; clear narrative Spanish. Argentina · Geography.",
+      "mexican": false,
+      "resourceId": "r468",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Un Mundo Inmenso"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-todo-noticias-todo-noticias",
+      "level": "B2",
+      "type": "youtube-channel",
+      "title": "Todo Noticias",
+      "creator": "Todo Noticias",
+      "url": "https://www.youtube.com/@todonoticias",
+      "why": "Argentine 24-hour news channel. Argentina · News.",
+      "mexican": false,
+      "resourceId": "r469",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Todo Noticias"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-infobae-infobae",
+      "level": "B2",
+      "type": "youtube-channel",
+      "title": "Infobae",
+      "creator": "Infobae",
+      "url": "https://www.youtube.com/@Infobae",
+      "why": "News videos and interviews from the Argentine outlet. Argentina · News.",
+      "mexican": false,
+      "resourceId": "r470",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Infobae"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-tyc-sports-tyc-sports",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "TyC Sports",
+      "creator": "TyC Sports",
+      "url": "https://www.youtube.com/@tycsports",
+      "why": "Argentine sports news, soccer highlights and interviews. Argentina · Sports.",
+      "mexican": false,
+      "resourceId": "r471",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "TyC Sports"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-suprapixel-suprapixel",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "SupraPixel",
+      "creator": "SupraPixel",
+      "url": "https://www.youtube.com/@SupraPixel",
+      "why": "Tech reviews and explainers. Argentina · Tech.",
+      "mexican": false,
+      "resourceId": "r472",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "SupraPixel"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-auronplay-auronplay",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "AuronPlay",
+      "creator": "AuronPlay",
+      "url": "https://www.youtube.com/@AuronPlay",
+      "why": "Comedy, reactions and commentary; fast peninsular Spanish. Spain · Comedy.",
+      "mexican": false,
+      "resourceId": "r473",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "AuronPlay"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-elrubiusomg-elrubiusomg",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "elrubiusOMG",
+      "creator": "elrubiusOMG",
+      "url": "https://www.youtube.com/@elrubiusOMG",
+      "why": "Gaming and comedy videos from one of Spain's biggest YouTubers. Spain · Gaming.",
+      "mexican": false,
+      "resourceId": "r474",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "elrubiusOMG"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-ibai-ibai",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Ibai",
+      "creator": "Ibai",
+      "url": "https://www.youtube.com/@IbaiLlanos",
+      "why": "Streams, interviews and event coverage (La Velada); casual Spanish from Spain. Spain · Streaming & sports.",
+      "mexican": false,
+      "resourceId": "r475",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Ibai"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-the-wild-project-the-wild-project",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "The Wild Project",
+      "creator": "The Wild Project",
+      "url": "https://www.youtube.com/@TheWildProject",
+      "why": "Long-form interviews with scientists, athletes and public figures. Spain · Podcasts & interviews.",
+      "mexican": false,
+      "resourceId": "r476",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "The Wild Project"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-vegetta777-vegetta777",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "VEGETTA777",
+      "creator": "VEGETTA777",
+      "url": "https://www.youtube.com/@vegetta777",
+      "why": "Gaming videos and series; clear, energetic Spanish. Spain · Gaming.",
+      "mexican": false,
+      "resourceId": "r477",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "VEGETTA777"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-willyrex-willyrex",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Willyrex",
+      "creator": "Willyrex",
+      "url": "https://www.youtube.com/@Willyrex",
+      "why": "Gaming videos and collaborations. Spain · Gaming.",
+      "mexican": false,
+      "resourceId": "r478",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Willyrex"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-djmariio-djmariio",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "DjMaRiiO",
+      "creator": "DjMaRiiO",
+      "url": "https://www.youtube.com/@DjMaRiiO",
+      "why": "Soccer gaming, challenges and football content. Spain · Sports.",
+      "mexican": false,
+      "resourceId": "r479",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "DjMaRiiO"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-jaime-altozano-jaime-altozano",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Jaime Altozano",
+      "creator": "Jaime Altozano",
+      "url": "https://www.youtube.com/@JaimeAltozano",
+      "why": "Music theory and analysis explained clearly. Spain · Music education.",
+      "mexican": false,
+      "resourceId": "r480",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Jaime Altozano"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-linguriosa-linguriosa",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Linguriosa",
+      "creator": "Linguriosa",
+      "url": "https://www.youtube.com/@Linguriosa",
+      "why": "Linguistics and Spanish-language curiosities; great meta-learning for Spanish students. Spain · Language & linguistics.",
+      "mexican": false,
+      "resourceId": "r481",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Linguriosa"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-academia-play-academia-play",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Academia Play",
+      "creator": "Academia Play",
+      "url": "https://www.youtube.com/@academiaplay",
+      "why": "Animated history explainers. Spain · History.",
+      "mexican": false,
+      "resourceId": "r482",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Academia Play"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-cdeciencia-cdeciencia",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "CdeCiencia",
+      "creator": "CdeCiencia",
+      "url": "https://www.youtube.com/@CdeCiencia",
+      "why": "Science explainers on physics, space and technology. Spain · Science.",
+      "mexican": false,
+      "resourceId": "r483",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "CdeCiencia"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-visualpolitik-visualpolitik",
+      "level": "B2",
+      "type": "youtube-channel",
+      "title": "VisualPolitik",
+      "creator": "VisualPolitik",
+      "url": "https://www.youtube.com/@VisualPolitik",
+      "why": "International politics and economics explainers. Spain · News.",
+      "mexican": false,
+      "resourceId": "r484",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "VisualPolitik"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-anna-recetasfaciles-anna-recetasfaciles",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Anna recetasfaciles",
+      "creator": "Anna recetasfaciles",
+      "url": "https://www.youtube.com/@Annarecetasfaciles",
+      "why": "Easy recipes from Spain; step-by-step cooking vocabulary. Spain · Cooking.",
+      "mexican": false,
+      "resourceId": "r485",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Anna recetasfaciles"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-la-hiperactina-la-hiperactina",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "La Hiperactina",
+      "creator": "La Hiperactina",
+      "url": "https://www.youtube.com/@Lahiperactina",
+      "why": "Biomedicine and health explainers. Spain · Science.",
+      "mexican": false,
+      "resourceId": "r486",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "La Hiperactina"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-holasoygerman-holasoygerman",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "HolaSoyGerman.",
+      "creator": "HolaSoyGerman.",
+      "url": "https://www.youtube.com/@HolaSoyGerman",
+      "why": "Classic Chilean comedy vlogs about everyday life. Chile · Comedy.",
+      "mexican": false,
+      "resourceId": "r487",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "HolaSoyGerman."
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-juegagerman-juegagerman",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "JuegaGerman",
+      "creator": "JuegaGerman",
+      "url": "https://www.youtube.com/@JuegaGerman",
+      "why": "Gaming, reactions and vlogs from Germán Garmendia. Chile · Gaming.",
+      "mexican": false,
+      "resourceId": "r488",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "JuegaGerman"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-miguel-portaxd-miguel-portaxd",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Miguel PortaxD",
+      "creator": "Miguel PortaxD",
+      "url": "https://www.youtube.com/@MiguelPortaXD",
+      "why": "Comedy sketches and challenges. Chile · Comedy.",
+      "mexican": false,
+      "resourceId": "r489",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Miguel PortaxD"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-edo-caroe-edo-caroe",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Edo Caroe",
+      "creator": "Edo Caroe",
+      "url": "https://www.youtube.com/@EdoCaroe",
+      "why": "Chilean stand-up comedy. Chile · Comedy.",
+      "mexican": false,
+      "resourceId": "r490",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Edo Caroe"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-cnn-chile-cnn-chile",
+      "level": "B2",
+      "type": "youtube-channel",
+      "title": "CNN Chile",
+      "creator": "CNN Chile",
+      "url": "https://www.youtube.com/@cnnchile",
+      "why": "Chilean news broadcasts and interviews. Chile · News.",
+      "mexican": false,
+      "resourceId": "r491",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "CNN Chile"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-tomas-va-a-morir-tomas-va-a-morir",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Tomas Va a Morir",
+      "creator": "Tomas Va a Morir",
+      "url": "https://www.youtube.com/@TomasVaaMorir",
+      "why": "Chilean comedy podcast conversations. Chile · Podcasts & interviews.",
+      "mexican": false,
+      "resourceId": "r492",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Tomas Va a Morir"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-hablando-huevadas-hablando-huevadas",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Hablando Huevadas",
+      "creator": "Hablando Huevadas",
+      "url": "https://www.youtube.com/@HablandoHuevadasOficial",
+      "why": "Peruvian stand-up and comedy show; lots of Peruvian slang. Peru · Comedy.",
+      "mexican": false,
+      "resourceId": "r493",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Hablando Huevadas"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-whatdafaqshow-whatdafaqshow",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "whatdafaqshow",
+      "creator": "whatdafaqshow",
+      "url": "https://www.youtube.com/@WHATDAFAQSHOW",
+      "why": "Comedy, opinions and pop-culture videos. Peru · Comedy.",
+      "mexican": false,
+      "resourceId": "r494",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "whatdafaqshow"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-el-diario-de-curwen-el-diario-de-curwen",
+      "level": "B2",
+      "type": "youtube-channel",
+      "title": "El diario de Curwen",
+      "creator": "El diario de Curwen",
+      "url": "https://www.youtube.com/@curwen",
+      "why": "Political commentary and street interviews from Peru. Peru · News.",
+      "mexican": false,
+      "resourceId": "r495",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "El diario de Curwen"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-latina-noticias-latina-noticias",
+      "level": "B2",
+      "type": "youtube-channel",
+      "title": "Latina Noticias",
+      "creator": "Latina Noticias",
+      "url": "https://www.youtube.com/@latinanoticias",
+      "why": "Peruvian TV news reports. Peru · News.",
+      "mexican": false,
+      "resourceId": "r496",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Latina Noticias"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-hermanos-balp-hermanos-balp",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Hermanos Balp",
+      "creator": "Hermanos Balp",
+      "url": "https://www.youtube.com/@Hermanosbalp",
+      "why": "Family and comedy vlogs popular in Peru. Peru · Vlogs.",
+      "mexican": false,
+      "resourceId": "r497",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Hermanos Balp"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-drossrotzank-drossrotzank",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "DrossRotzank",
+      "creator": "DrossRotzank",
+      "url": "https://www.youtube.com/@DrossRotzank",
+      "why": "Horror stories, mysteries and top lists narrated by Dross. Venezuela · Horror & mysteries.",
+      "mexican": false,
+      "resourceId": "r498",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "DrossRotzank"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-la-divaza-la-divaza",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "LA DIVAZA",
+      "creator": "LA DIVAZA",
+      "url": "https://www.youtube.com/@ladivaza",
+      "why": "Comedy vlogs and opinions. Venezuela · Vlogs.",
+      "mexican": false,
+      "resourceId": "r499",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "LA DIVAZA"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-te-lo-resumo-te-lo-resumo",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Te lo resumo",
+      "creator": "Te lo resumo",
+      "url": "https://www.youtube.com/@Teloresumoasinomas",
+      "why": "Movie and series summaries with humor. Venezuela · Film.",
+      "mexican": false,
+      "resourceId": "r500",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Te lo resumo"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-el-pitazo-el-pitazo",
+      "level": "B2",
+      "type": "youtube-channel",
+      "title": "El Pitazo",
+      "creator": "El Pitazo",
+      "url": "https://www.youtube.com/@ElPitazo",
+      "why": "Independent Venezuelan news reports. Venezuela · News.",
+      "mexican": false,
+      "resourceId": "r501",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "El Pitazo"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-chente-ydrach-chente-ydrach",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Chente Ydrach",
+      "creator": "Chente Ydrach",
+      "url": "https://www.youtube.com/@ChenteYdrach",
+      "why": "Puerto Rican interviews and conversations; Caribbean Spanish. Puerto Rico · Podcasts & interviews.",
+      "mexican": false,
+      "resourceId": "r502",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Chente Ydrach"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-moluscotv-moluscotv",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "MoluscoTV",
+      "creator": "MoluscoTV",
+      "url": "https://www.youtube.com/@MoluscoTV",
+      "why": "Urban music interviews and entertainment news. Puerto Rico · Podcasts & interviews.",
+      "mexican": false,
+      "resourceId": "r503",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "MoluscoTV"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-jay-fonseca-jay-fonseca",
+      "level": "B2",
+      "type": "youtube-channel",
+      "title": "Jay Fonseca",
+      "creator": "Jay Fonseca",
+      "url": "https://www.youtube.com/@JayFonsecapr",
+      "why": "Puerto Rican news analysis and commentary. Puerto Rico · News.",
+      "mexican": false,
+      "resourceId": "r504",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Jay Fonseca"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-alofokeradioshow-alofokeradioshow",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Alofokeradioshow",
+      "creator": "Alofokeradioshow",
+      "url": "https://www.youtube.com/@Alofokeradioshow",
+      "why": "Dominican urban interviews, entertainment and reality shows. Dominican Republic · Podcasts & interviews.",
+      "mexican": false,
+      "resourceId": "r505",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Alofokeradioshow"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-el-dotol-nastra-el-dotol-nastra",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "El Dotol Nastra",
+      "creator": "El Dotol Nastra",
+      "url": "https://www.youtube.com/@ElDotolNastra",
+      "why": "Interviews and entertainment from the Dominican Republic. Dominican Republic · Podcasts & interviews.",
+      "mexican": false,
+      "resourceId": "r506",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "El Dotol Nastra"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-capricornio-tv-capricornio-tv",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Capricornio TV",
+      "creator": "Capricornio TV",
+      "url": "https://www.youtube.com/@CapricornioTV",
+      "why": "Dominican entertainment news and interviews. Dominican Republic · Entertainment.",
+      "mexican": false,
+      "resourceId": "r507",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Capricornio TV"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-cubanos-por-el-mundo-cubanos-por-el-mundo",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Cubanos por el Mundo",
+      "creator": "Cubanos por el Mundo",
+      "url": "https://www.youtube.com/@Cubanosporelmundo",
+      "why": "Vlogs about daily life in Cuba and Cubans abroad. Cuba · Vlogs.",
+      "mexican": false,
+      "resourceId": "r508",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Cubanos por el Mundo"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-alain-paparazzi-cubano-alain-paparazzi-cubano",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "ALAIN PAPARAZZI CUBANO",
+      "creator": "ALAIN PAPARAZZI CUBANO",
+      "url": "https://www.youtube.com/@ALAINPAPARAZZICUBANO",
+      "why": "Street interviews and reports from Cuba. Cuba · Street interviews.",
+      "mexican": false,
+      "resourceId": "r509",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "ALAIN PAPARAZZI CUBANO"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-cibercuba-cibercuba",
+      "level": "B2",
+      "type": "youtube-channel",
+      "title": "CiberCuba",
+      "creator": "CiberCuba",
+      "url": "https://www.youtube.com/@CiberCuba",
+      "why": "Cuban news and street reports. Cuba · News.",
+      "mexican": false,
+      "resourceId": "r510",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "CiberCuba"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-enchufetv-enchufetv",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "enchufetv",
+      "creator": "enchufetv",
+      "url": "https://www.youtube.com/@enchufetv",
+      "why": "Ecuadorian sketch comedy; short scenes with everyday dialogue. Ecuador · Comedy.",
+      "mexican": false,
+      "resourceId": "r511",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "enchufetv"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-ecuavisa-ecuavisa",
+      "level": "B2",
+      "type": "youtube-channel",
+      "title": "Ecuavisa",
+      "creator": "Ecuavisa",
+      "url": "https://www.youtube.com/@Ecuavisa",
+      "why": "Ecuadorian TV news. Ecuador · News.",
+      "mexican": false,
+      "resourceId": "r512",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Ecuavisa"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-kike-jav-kike-jav",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Kike Jav",
+      "creator": "Kike Jav",
+      "url": "https://www.youtube.com/@KikeJav",
+      "why": "Comedy vlogs and challenges. Ecuador · Vlogs.",
+      "mexican": false,
+      "resourceId": "r513",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Kike Jav"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-urugoddos-urugoddos",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "urugoddos",
+      "creator": "urugoddos",
+      "url": "https://www.youtube.com/@urugoddos",
+      "why": "Gaming videos from a Uruguayan creator. Uruguay · Gaming.",
+      "mexican": false,
+      "resourceId": "r514",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "urugoddos"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-dataespresso-dataespresso",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "DataEspresso",
+      "creator": "DataEspresso",
+      "url": "https://www.youtube.com/@DataEspresso",
+      "why": "Data, economics and explainers. Uruguay · Education.",
+      "mexican": false,
+      "resourceId": "r515",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "DataEspresso"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-no-te-va-gustar-no-te-va-gustar",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "No Te Va Gustar",
+      "creator": "No Te Va Gustar",
+      "url": "https://www.youtube.com/@NoTeVaGustarOficial",
+      "why": "Official channel of the Uruguayan rock band. Uruguay · Music.",
+      "mexican": false,
+      "resourceId": "r516",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "No Te Va Gustar"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-fernanfloo-fernanfloo",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Fernanfloo",
+      "creator": "Fernanfloo",
+      "url": "https://www.youtube.com/@Fernanfloo",
+      "why": "Gaming and comedy videos from El Salvador's biggest YouTuber. El Salvador · Gaming.",
+      "mexican": false,
+      "resourceId": "r517",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Fernanfloo"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-alfredo-larin-alfredo-larin",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Alfredo Larin",
+      "creator": "Alfredo Larin",
+      "url": "https://www.youtube.com/@alfredolarin",
+      "why": "Comedy sketches and challenges. El Salvador · Comedy.",
+      "mexican": false,
+      "resourceId": "r518",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Alfredo Larin"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-biologia-desde-cero-biologia-desde-cero",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Biología desde cero",
+      "creator": "Biología desde cero",
+      "url": "https://www.youtube.com/@BiologiaDesdeCero",
+      "why": "Biology lessons and science explainers. Guatemala · Science.",
+      "mexican": false,
+      "resourceId": "r519",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Biología desde cero"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-natalan-natalan",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Natalan",
+      "creator": "Natalan",
+      "url": "https://www.youtube.com/@Natalan",
+      "why": "Gaming videos and streams. Guatemala · Gaming.",
+      "mexican": false,
+      "resourceId": "r520",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Natalan"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-araya-vlogs-araya-vlogs",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "Araya Vlogs",
+      "creator": "Araya Vlogs",
+      "url": "https://www.youtube.com/@ArayaVlogs",
+      "why": "Travel vlogs from Costa Rica and abroad. Costa Rica · Travel.",
+      "mexican": false,
+      "resourceId": "r521",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Araya Vlogs"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-la-nacion-costa-rica-la-nacion-costa-rica",
+      "level": "B2",
+      "type": "youtube-channel",
+      "title": "La Nación Costa Rica",
+      "creator": "La Nación Costa Rica",
+      "url": "https://www.youtube.com/@lanacioncr",
+      "why": "Costa Rican news videos. Costa Rica · News.",
+      "mexican": false,
+      "resourceId": "r522",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "La Nación Costa Rica"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-el-papayin-el-papayin",
+      "level": "B1",
+      "type": "youtube-channel",
+      "title": "El Papayin",
+      "creator": "El Papayin",
+      "url": "https://www.youtube.com/@Elpapayin",
+      "why": "Honduran comedy and entertainment videos. Honduras · Comedy.",
+      "mexican": false,
+      "resourceId": "r523",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "El Papayin"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-100-noticias-nicaragua-100-noticias-nicaragua",
+      "level": "B2",
+      "type": "youtube-channel",
+      "title": "100 NOTICIAS NICARAGUA",
+      "creator": "100 NOTICIAS NICARAGUA",
+      "url": "https://www.youtube.com/@100NOTICIASNICARAGUA",
+      "why": "Nicaraguan news reports. Nicaragua · News.",
+      "mexican": false,
+      "resourceId": "r524",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "100 NOTICIAS NICARAGUA"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-atb-atb",
+      "level": "B2",
+      "type": "youtube-channel",
+      "title": "ATB",
+      "creator": "ATB",
+      "url": "https://www.youtube.com/@atb",
+      "why": "Bolivian TV news. Bolivia · News.",
+      "mexican": false,
+      "resourceId": "r525",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "ATB"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-snt-paraguay-snt-paraguay",
+      "level": "B2",
+      "type": "youtube-channel",
+      "title": "SNT Paraguay",
+      "creator": "SNT Paraguay",
+      "url": "https://www.youtube.com/@SNTParaguay",
+      "why": "Paraguayan TV news and programs. Paraguay · News.",
+      "mexican": false,
+      "resourceId": "r526",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "SNT Paraguay"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-nex-panama-nex-panama",
+      "level": "B2",
+      "type": "youtube-channel",
+      "title": "NEX Panamá",
+      "creator": "NEX Panamá",
+      "url": "https://www.youtube.com/@NexPanama",
+      "why": "Panamanian news and programs. Panama · News.",
+      "mexican": false,
+      "resourceId": "r527",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "NEX Panamá"
+      },
+      "label": "Added"
+    },
+    {
+      "id": "lis-neton-vega-olimpo",
+      "level": "B2",
+      "type": "song",
+      "title": "Olimpo",
+      "creator": "Neton Vega & Fuerza Regida",
+      "url": "https://www.youtube.com/watch?v=37kT408ETtg",
+      "why": "Corridos Tumbados by Neton Vega & Fuerza Regida. Spotify Mexico #1 (Dec 2026) · Billboard Hot Latin #5. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": true,
+      "resourceId": "r528",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Neton Vega, Fuerza Regida - Olimpo (Video Oficial)",
+        "channel": "Neton Vega"
+      },
+      "label": "Added",
+      "genre": "Corridos Tumbados",
+      "viralTag": "Spotify Mexico #1 (Dec 2026) · Billboard Hot Latin #5",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "¿Qué pasa? Llegó el jefazo",
+            "en": "What's up? The big boss has arrived"
+          },
+          {
+            "es": "Al amor yo le digo zafo",
+            "en": "To love I say I'm out"
+          },
+          {
+            "es": "Pero, la neta, contigo me caso",
+            "en": "But, honestly, I'd marry you"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "el jefazo",
+            "en": "the big boss",
+            "note": "Augmentative of jefe"
+          },
+          {
+            "es": "zafo",
+            "en": "I'm out / count me out",
+            "note": "Mexican slang: quedarse zafo = to stay out of something"
+          },
+          {
+            "es": "la neta",
+            "en": "the truth / honestly",
+            "note": "Very common Mexican slang"
+          },
+          {
+            "es": "ando invicto",
+            "en": "I'm undefeated",
+            "note": "Invicto = unbeaten"
+          },
+          {
+            "es": "rola",
+            "en": "song",
+            "note": "Mexican slang for canción"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Neton%20Vega%20%26%20Fuerza%20Regida%20Olimpo"
+      }
+    },
+    {
+      "id": "lis-rey-quinto-atravesao",
+      "level": "B2",
+      "type": "song",
+      "title": "ATRAVESAO",
+      "creator": "Rey Quinto & Peso Pluma",
+      "url": "https://www.youtube.com/watch?v=oaJ2VndfY40",
+      "why": "Corridos Tumbados by Rey Quinto & Peso Pluma. Spotify Mexico #2 · Billboard Hot Latin #9. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": true,
+      "resourceId": "r529",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Rey Quinto, Peso Pluma - ATRAVESAO (Visualizer)",
+        "channel": "Rey Quinto "
+      },
+      "label": "Added",
+      "genre": "Corridos Tumbados",
+      "viralTag": "Spotify Mexico #2 · Billboard Hot Latin #9",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Andaba en una hielera y escuchando corridos",
+            "en": "I was riding in a cooler truck listening to corridos"
+          },
+          {
+            "es": "Que está soltera, dijo, y engaña a su marido",
+            "en": "She said she's single, and she cheats on her husband"
+          },
+          {
+            "es": "Que ando bien loco, bien atravesado",
+            "en": "That I'm really crazy, really worked up"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "hielera",
+            "en": "cooler / ice chest",
+            "note": "Also slang for a truck or holding cell"
+          },
+          {
+            "es": "atravesado",
+            "en": "worked up / in a reckless mood",
+            "note": "Literal: crossed; here a defiant, worked-up state"
+          },
+          {
+            "es": "encularse",
+            "en": "to fall hard for someone / get hung up on someone",
+            "note": "Mexican slang from culo"
+          },
+          {
+            "es": "tu jefa",
+            "en": "your mom",
+            "note": "Mexican slang: jefa = mother"
+          },
+          {
+            "es": "cantón",
+            "en": "house / home",
+            "note": "Mexican slang"
+          },
+          {
+            "es": "cabrón",
+            "en": "badass / bastard",
+            "note": "Insult or admiring slang depending on tone"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Rey%20Quinto%20%26%20Peso%20Pluma%20ATRAVESAO"
+      }
+    },
+    {
+      "id": "lis-fuerza-regida-suzuki",
+      "level": "B2",
+      "type": "song",
+      "title": "Suzuki",
+      "creator": "Fuerza Regida",
+      "url": "https://www.youtube.com/watch?v=eHeZ354hKsE",
+      "why": "Corridos Tumbados by Fuerza Regida. Spotify Mexico #3 · Billboard Hot Latin #4. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": true,
+      "resourceId": "r530",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "FUERZA REGIDA - SUZUKI (FROM GTAVI: THE ALBUM) [OFFICIAL VIDEO]",
+        "channel": "FUERZA REGIDA"
+      },
+      "label": "Added",
+      "genre": "Corridos Tumbados",
+      "viralTag": "Spotify Mexico #3 · Billboard Hot Latin #4",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Vamo haciendo un alboroto-to-to",
+            "en": "Let's make a ruckus"
+          },
+          {
+            "es": "Sabemos que estamo loco-co-co'",
+            "en": "We know we're crazy"
+          },
+          {
+            "es": "Mami, te vo'a hablar bonito, pero también te hablo claro",
+            "en": "Baby, I'm gonna talk sweet to you, but I'll also talk straight"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "alboroto",
+            "en": "ruckus / commotion",
+            "note": "hacer un alboroto = to make a scene"
+          },
+          {
+            "es": "hablar claro",
+            "en": "to talk straight / be upfront"
+          },
+          {
+            "es": "vo'a (voy a)",
+            "en": "I'm gonna",
+            "note": "Spoken contraction"
+          },
+          {
+            "es": "estamo (estamos)",
+            "en": "we are",
+            "note": "Dropped final -s, common in sung Mexican Spanish"
+          },
+          {
+            "es": "recio",
+            "en": "hard / intensely",
+            "note": "Vamos recio = we go hard"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Fuerza%20Regida%20Suzuki"
+      }
+    },
+    {
+      "id": "lis-fuerza-regida-es-de-tejas",
+      "level": "B1",
+      "type": "song",
+      "title": "Es de Tejas",
+      "creator": "Fuerza Regida",
+      "url": "https://www.youtube.com/watch?v=S-1h19BATPw",
+      "why": "Corridos Tumbados / Sad Sierreño by Fuerza Regida. Spotify Mexico #4 · Billboard Hot Latin #20. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": true,
+      "resourceId": "r531",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Fuerza Regida - Es De Tejas (Video Oficial)",
+        "channel": "Parientiza Records"
+      },
+      "label": "Added",
+      "genre": "Corridos Tumbados / Sad Sierreño",
+      "viralTag": "Spotify Mexico #4 · Billboard Hot Latin #20",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Y yo que pensaba que conmigo era feliz",
+            "en": "And I thought she was happy with me"
+          },
+          {
+            "es": "Y que me doy cuenta que sigue pensando en él",
+            "en": "And then I realize she's still thinking about him"
+          },
+          {
+            "es": "Es de Texas, desde lejos se le ve",
+            "en": "He's from Texas, you can tell from far away"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "darse cuenta",
+            "en": "to realize"
+          },
+          {
+            "es": "pendejo",
+            "en": "idiot / dumbass",
+            "note": "Common Mexican insult"
+          },
+          {
+            "es": "empedarse",
+            "en": "to get wasted",
+            "note": "Mexican slang"
+          },
+          {
+            "es": "güey",
+            "en": "dude",
+            "note": "Mexican; also spelled wey"
+          },
+          {
+            "es": "¿qué le hacemos?",
+            "en": "what can we do about it?"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Fuerza%20Regida%20Es%20de%20Tejas"
+      }
+    },
+    {
+      "id": "lis-natanael-cano-dmx-olivia-la-flaka-2",
+      "level": "B2",
+      "type": "song",
+      "title": "DMX (Olivia La Flaka 2)",
+      "creator": "Natanael Cano, Tito Double P, Victor Mendivil & Ovi",
+      "url": "https://www.youtube.com/watch?v=YtQfjSscRZA",
+      "why": "Corridos Tumbados by Natanael Cano, Tito Double P, Victor Mendivil & Ovi. Spotify Mexico #5 · Billboard Hot Latin #11. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": true,
+      "resourceId": "r532",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Natanael Cano x Tito Double P x Victor Mendivil x Ovi - DMX (OLIVIA LA FLAKA 2) [Official Video]",
+        "channel": "Natanael Cano"
+      },
+      "label": "Added",
+      "genre": "Corridos Tumbados",
+      "viralTag": "Spotify Mexico #5 · Billboard Hot Latin #11",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Al de la guitarrita, lo dejaron sin visa",
+            "en": "The guy with the little guitar got left without a visa"
+          },
+          {
+            "es": "Pero papeles sigo haciendo y ustedes dan risa",
+            "en": "But I keep making paperwork and you guys are laughable"
+          },
+          {
+            "es": "Número en listas, portada de revistas",
+            "en": "Numbered on the charts, magazine covers"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "dar risa",
+            "en": "to be laughable / ridiculous",
+            "note": "Literal: to give laughter"
+          },
+          {
+            "es": "clasista",
+            "en": "classist / snobby"
+          },
+          {
+            "es": "fantoche",
+            "en": "show-off / poser"
+          },
+          {
+            "es": "sazón",
+            "en": "seasoning / flavor",
+            "note": "buen sazón = great cooking"
+          },
+          {
+            "es": "plebes",
+            "en": "guys / kids",
+            "note": "Northern Mexican slang"
+          },
+          {
+            "es": "váyanse a la verga",
+            "en": "fuck off",
+            "note": "Strong Mexican insult"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Natanael%20Cano%2C%20Tito%20Double%20P%2C%20Victor%20Mendivil%20%26%20Ovi%20DMX%20(Olivia%20La%20Flaka%202)"
+      }
+    },
+    {
+      "id": "lis-omar-camacho-king-of-watches",
+      "level": "B2",
+      "type": "song",
+      "title": "King of Watches",
+      "creator": "Omar Camacho",
+      "url": "https://www.youtube.com/watch?v=QWozpmrelmg",
+      "why": "Corridos Bélicos by Omar Camacho. Spotify Mexico #6 · Billboard Hot Latin #8. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": true,
+      "resourceId": "r533",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Omar Camacho - King Of Watches (Video Oficial)",
+        "channel": "Rico o muerto music"
+      },
+      "label": "Added",
+      "genre": "Corridos Bélicos",
+      "viralTag": "Spotify Mexico #6 · Billboard Hot Latin #8",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Como Tony Stark",
+            "en": "Like Tony Stark"
+          },
+          {
+            "es": "Entre grandes empresarios ya me han visto figurar",
+            "en": "Among big businessmen they've already seen me stand out"
+          },
+          {
+            "es": "Lo que yo hago es arte, los hago brillar",
+            "en": "What I do is art, I make them shine"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "muñeca",
+            "en": "wrist",
+            "note": "Also means doll"
+          },
+          {
+            "es": "relojito",
+            "en": "little watch",
+            "note": "Diminutive of reloj"
+          },
+          {
+            "es": "la feria",
+            "en": "money / cash",
+            "note": "Mexican slang"
+          },
+          {
+            "es": "chavalo",
+            "en": "kid / young guy",
+            "note": "Mexican slang"
+          },
+          {
+            "es": "rifarse",
+            "en": "to give it your all / handle it alone",
+            "note": "Mexican slang"
+          },
+          {
+            "es": "compa / compadre",
+            "en": "buddy / friend"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Omar%20Camacho%20King%20of%20Watches"
+      }
+    },
+    {
+      "id": "lis-fuerza-regida-la-noche-perfecta",
+      "level": "B1",
+      "type": "song",
+      "title": "La Noche Perfecta",
+      "creator": "Fuerza Regida & Neton Vega",
+      "url": "https://www.youtube.com/watch?v=yBLebDvxH_U",
+      "why": "Corridos Románticos by Fuerza Regida & Neton Vega. Spotify Mexico #9 · Billboard Hot Latin #10. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": true,
+      "resourceId": "r534",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "FUERZA REGIDA X NETON VEGA - LA NOCHE PERFECTA (LIVE SESSION)",
+        "channel": "FUERZA REGIDA"
+      },
+      "label": "Added",
+      "genre": "Corridos Románticos",
+      "viralTag": "Spotify Mexico #9 · Billboard Hot Latin #10",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Llegamos los dos",
+            "en": "The two of us arrived"
+          },
+          {
+            "es": "Buscando un hotel",
+            "en": "Looking for a hotel"
+          },
+          {
+            "es": "Sabía que sería",
+            "en": "I knew it would be"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "la noche perfecta",
+            "en": "the perfect night"
+          },
+          {
+            "es": "ramo de rosas",
+            "en": "bouquet of roses"
+          },
+          {
+            "es": "sábanas",
+            "en": "bed sheets"
+          },
+          {
+            "es": "servicio de cuarto",
+            "en": "room service"
+          },
+          {
+            "es": "entregarse",
+            "en": "to give oneself (to someone)"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Fuerza%20Regida%20%26%20Neton%20Vega%20La%20Noche%20Perfecta"
+      }
+    },
+    {
+      "id": "lis-los-dos-de-tamaulipas-ayudame",
+      "level": "B1",
+      "type": "song",
+      "title": "Ayúdame",
+      "creator": "Los Dos de Tamaulipas",
+      "url": "https://www.youtube.com/watch?v=tkqrF2uZdKc",
+      "why": "Norteño / Sierreño by Los Dos de Tamaulipas. Billboard Hot Latin #3 · Spotify Mexico #13. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": true,
+      "resourceId": "r535",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Los Dos De Tamaulipas - Ayúdame (Video Oficial) [y que hago con las ganas que tengo de besarte]",
+        "channel": "AfinArte Music"
+      },
+      "label": "Added",
+      "genre": "Norteño / Sierreño",
+      "viralTag": "Billboard Hot Latin #3 · Spotify Mexico #13",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Y es que olvidarte me cuesta trabajo",
+            "en": "Because forgetting you is hard for me"
+          },
+          {
+            "es": "Hasta el psicólogo ya se aburrió",
+            "en": "Even the psychologist already got bored"
+          },
+          {
+            "es": "De escuchar siempre la misma canción",
+            "en": "Of always hearing the same song"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "me cuesta trabajo",
+            "en": "it's hard for me / it takes effort"
+          },
+          {
+            "es": "segunda parte",
+            "en": "second part / sequel",
+            "note": "aquí no hay segunda parte = there's no second chance"
+          },
+          {
+            "es": "valer madre",
+            "en": "to be worth nothing / be ruined",
+            "note": "Strong Mexican slang"
+          },
+          {
+            "es": "bien pedo",
+            "en": "really drunk",
+            "note": "Mexican slang"
+          },
+          {
+            "es": "mándame a la chingada",
+            "en": "tell me to go to hell",
+            "note": "Strong Mexican insult"
+          },
+          {
+            "es": "mija",
+            "en": "my dear / girl",
+            "note": "mi + hija"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Los%20Dos%20de%20Tamaulipas%20Ay%C3%BAdame"
+      }
+    },
+    {
+      "id": "lis-neton-vega-riki",
+      "level": "B2",
+      "type": "song",
+      "title": "RIKI",
+      "creator": "Neton Vega",
+      "url": "https://www.youtube.com/watch?v=tPaSYnNKMas",
+      "why": "Corridos Tumbados by Neton Vega. Spotify Mexico #12 · Billboard Hot Latin #22. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": true,
+      "resourceId": "r536",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Neton Vega - RIKI (Video Oficial)",
+        "channel": "Neton Vega"
+      },
+      "label": "Added",
+      "genre": "Corridos Tumbados",
+      "viralTag": "Spotify Mexico #12 · Billboard Hot Latin #22",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Ranfla nueva, 2026",
+            "en": "New ride, 2026"
+          },
+          {
+            "es": "La que llegó, llegó, y la que no, se fue",
+            "en": "The one who came, came, and the one who didn't, left"
+          },
+          {
+            "es": "¿Que te quiero? Quién sabe, ¿que te extraño? Tal vez",
+            "en": "Do I love you? Who knows. Do I miss you? Maybe"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "ranfla",
+            "en": "car / ride",
+            "note": "Mexican slang"
+          },
+          {
+            "es": "agüitarse",
+            "en": "to get sad / bummed",
+            "note": "Mexican slang"
+          },
+          {
+            "es": "ubicar",
+            "en": "to place / recognize someone",
+            "note": "casi no la ubico = I barely know who she is"
+          },
+          {
+            "es": "así nomás",
+            "en": "just like that"
+          },
+          {
+            "es": "extrañar",
+            "en": "to miss (someone)"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Neton%20Vega%20RIKI"
+      }
+    },
+    {
+      "id": "lis-barbas-donde-estas",
+      "level": "B2",
+      "type": "song",
+      "title": "Dónde Estás",
+      "creator": "Barbas & Omar Camacho",
+      "url": "https://www.youtube.com/watch?v=3sI3LKkA50A",
+      "why": "Corridos Tumbados by Barbas & Omar Camacho. Billboard Hot Latin #7 · Spotify Mexico #26. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": true,
+      "resourceId": "r537",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Omar Camacho & Barbas - Dónde estás",
+        "channel": "LatinHype"
+      },
+      "label": "Added",
+      "genre": "Corridos Tumbados",
+      "viralTag": "Billboard Hot Latin #7 · Spotify Mexico #26",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "¿Dónde estás, mi amor?",
+            "en": "Where are you, my love?"
+          },
+          {
+            "es": "Ando en la ciudad del sol pa ponerte en dos más dos",
+            "en": "I'm in the city of the sun to make things clear to you"
+          },
+          {
+            "es": "Fúmale, todo va bien, ahora me siento mejor",
+            "en": "Smoke up, everything's fine, now I feel better"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "poner en dos más dos",
+            "en": "to make things clear / spell it out",
+            "note": "Literal: put in two plus two"
+          },
+          {
+            "es": "un chingo",
+            "en": "a lot / a ton",
+            "note": "Mexican vulgar slang"
+          },
+          {
+            "es": "neta",
+            "en": "really / honestly",
+            "note": "Mexican slang"
+          },
+          {
+            "es": "psicosis",
+            "en": "psychosis",
+            "note": "Used jokingly for obsession"
+          },
+          {
+            "es": "diosa",
+            "en": "goddess"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Barbas%20%26%20Omar%20Camacho%20D%C3%B3nde%20Est%C3%A1s"
+      }
+    },
+    {
+      "id": "lis-clave-especial-siete",
+      "level": "B1",
+      "type": "song",
+      "title": "SIETE",
+      "creator": "Clave Especial",
+      "url": "https://www.youtube.com/watch?v=aS5KnnQosKY",
+      "why": "Corridos Bélicos by Clave Especial. Spotify Mexico #11 (new entry). Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": true,
+      "resourceId": "r538",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Clave Especial - SIETE [Video Oficial]",
+        "channel": "CLAVE ESPECIAL"
+      },
+      "label": "Added",
+      "genre": "Corridos Bélicos",
+      "viralTag": "Spotify Mexico #11 (new entry)",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Dicen que fue suerte",
+            "en": "They say it was luck"
+          },
+          {
+            "es": "Yo digo que fueron huevos, pero siempre habla la gente",
+            "en": "I say it took balls, but people always talk"
+          },
+          {
+            "es": "No me quieran vender caro ni por fino lo corriente",
+            "en": "Don't try to sell me cheap stuff as fine at a high price"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "huevos",
+            "en": "balls / guts",
+            "note": "tener huevos = to have guts (vulgar)"
+          },
+          {
+            "es": "corriente",
+            "en": "cheap / low-quality",
+            "note": "Opposite of fino"
+          },
+          {
+            "es": "de poco a poquito",
+            "en": "little by little"
+          },
+          {
+            "es": "de morro",
+            "en": "as a kid",
+            "note": "Mexican slang: morro = kid"
+          },
+          {
+            "es": "lealtad",
+            "en": "loyalty"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Clave%20Especial%20SIETE"
+      }
+    },
+    {
+      "id": "lis-victor-mendivil-fes",
+      "level": "B2",
+      "type": "song",
+      "title": "FES",
+      "creator": "Víctor Mendivil & Omar Camacho",
+      "url": "https://www.youtube.com/watch?v=DCMAsQALabQ",
+      "why": "Corridos Tumbados by Víctor Mendivil & Omar Camacho. Spotify Mexico #19 · Billboard Hot Latin #26. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": true,
+      "resourceId": "r539",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Victor Mendivil, Omar Camacho - FES (Visualizer)",
+        "channel": "Rico o muerto music"
+      },
+      "label": "Added",
+      "genre": "Corridos Tumbados",
+      "viralTag": "Spotify Mexico #19 · Billboard Hot Latin #26",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Saben cuál es",
+            "en": "They know which one it is"
+          },
+          {
+            "es": "La camiseta de la FES me la puse hace cinco años",
+            "en": "I put on the FES jersey five years ago"
+          },
+          {
+            "es": "Arriba la FES",
+            "en": "Up with the FES"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "camiseta",
+            "en": "jersey / T-shirt"
+          },
+          {
+            "es": "tatuar",
+            "en": "to tattoo"
+          },
+          {
+            "es": "fajar (la camisa)",
+            "en": "to tuck in (the shirt)"
+          },
+          {
+            "es": "cotorrear",
+            "en": "to chat / hang out",
+            "note": "Mexican slang"
+          },
+          {
+            "es": "putazos",
+            "en": "punches / beatings",
+            "note": "Vulgar"
+          },
+          {
+            "es": "hacer pancho",
+            "en": "to make a fuss",
+            "note": "Mexican slang"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=V%C3%ADctor%20Mendivil%20%26%20Omar%20Camacho%20FES"
+      }
+    },
+    {
+      "id": "lis-oscar-maydon-tu-boda",
+      "level": "B1",
+      "type": "song",
+      "title": "Tu Boda",
+      "creator": "Oscar Maydon & Fuerza Regida",
+      "url": "https://www.youtube.com/watch?v=_ymicn0_GYc",
+      "why": "Corridos Tumbados / Sad Sierreño by Oscar Maydon & Fuerza Regida. Spotify Mexico #27 · Spotify Colombia #13. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": true,
+      "resourceId": "r540",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Oscar Maydon x Fuerza Regida - Tu Boda [Official Video]",
+        "channel": "Rancho Humilde"
+      },
+      "label": "Added",
+      "genre": "Corridos Tumbados / Sad Sierreño",
+      "viralTag": "Spotify Mexico #27 · Spotify Colombia #13",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Siento un vacío muy frío por dentro, mi amor",
+            "en": "I feel a very cold emptiness inside, my love"
+          },
+          {
+            "es": "Cuando te fuiste, te robaste mi corazón",
+            "en": "When you left, you stole my heart"
+          },
+          {
+            "es": "Me quedé loco de tanto pensar y pensar",
+            "en": "I went crazy from thinking and thinking so much"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "vacío",
+            "en": "emptiness"
+          },
+          {
+            "es": "vengarse",
+            "en": "to take revenge"
+          },
+          {
+            "es": "altar",
+            "en": "altar"
+          },
+          {
+            "es": "velo",
+            "en": "veil"
+          },
+          {
+            "es": "corazón roto",
+            "en": "broken heart"
+          },
+          {
+            "es": "resignarse",
+            "en": "to resign oneself"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Oscar%20Maydon%20%26%20Fuerza%20Regida%20Tu%20Boda"
+      }
+    },
+    {
+      "id": "lis-grupo-frontera-coqueta",
+      "level": "B1",
+      "type": "song",
+      "title": "COQUETA",
+      "creator": "Grupo Frontera & Fuerza Regida",
+      "url": "https://www.youtube.com/watch?v=nNUiVCKu_9Y",
+      "why": "Cumbia / Regional Mexicano by Grupo Frontera & Fuerza Regida. Spotify Mexico #44 · Spotify Peru #5. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": true,
+      "resourceId": "r541",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Grupo Frontera, Fuerza Regida - COQUETA (Letra Oficial)",
+        "channel": "FUERZA REGIDA"
+      },
+      "label": "Added",
+      "genre": "Cumbia / Regional Mexicano",
+      "viralTag": "Spotify Mexico #44 · Spotify Peru #5",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Baby, bésame",
+            "en": "Baby, kiss me"
+          },
+          {
+            "es": "Quiero que vuelvas a mis brazos pa sentirnos eternos",
+            "en": "I want you back in my arms so we feel eternal"
+          },
+          {
+            "es": "Como la última vez",
+            "en": "Like the last time"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "coqueta",
+            "en": "flirt / flirty girl"
+          },
+          {
+            "es": "la neta",
+            "en": "the truth",
+            "note": "Mexican slang"
+          },
+          {
+            "es": "qué onda",
+            "en": "what's up / what's the deal",
+            "note": "Mexican"
+          },
+          {
+            "es": "nomás",
+            "en": "only / just",
+            "note": "Mexican"
+          },
+          {
+            "es": "clavarse",
+            "en": "to get hooked / fall for",
+            "note": "Mexican slang"
+          },
+          {
+            "es": "porfa",
+            "en": "please",
+            "note": "Short for por favor"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Grupo%20Frontera%20%26%20Fuerza%20Regida%20COQUETA"
+      }
+    },
+    {
+      "id": "lis-grupo-firme-el-beneficio-de-la-duda",
+      "level": "B1",
+      "type": "song",
+      "title": "El Beneficio de la Duda",
+      "creator": "Grupo Firme",
+      "url": "https://www.youtube.com/watch?v=iIgsCYgo5P4",
+      "why": "Banda / Regional Mexicano by Grupo Firme. Spotify Colombia #10 · Spotify Mexico #52. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": true,
+      "resourceId": "r542",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Grupo Firme - El Beneficio De La Duda (Video Oficial)",
+        "channel": "Grupo Firme"
+      },
+      "label": "Added",
+      "genre": "Banda / Regional Mexicano",
+      "viralTag": "Spotify Colombia #10 · Spotify Mexico #52",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Sé que ahora lo último que quieres",
+            "en": "I know that right now the last thing you want"
+          },
+          {
+            "es": "Es saber cómo me encuentro",
+            "en": "Is to know how I'm doing"
+          },
+          {
+            "es": "Pero por si acaso llegas",
+            "en": "But just in case you happen"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "el beneficio de la duda",
+            "en": "the benefit of the doubt"
+          },
+          {
+            "es": "por si acaso",
+            "en": "just in case"
+          },
+          {
+            "es": "darle vuelta a la hoja",
+            "en": "to turn the page / move on"
+          },
+          {
+            "es": "malinterpretar",
+            "en": "to misunderstand"
+          },
+          {
+            "es": "arreglarse",
+            "en": "to make up / sort things out"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Grupo%20Firme%20El%20Beneficio%20de%20la%20Duda"
+      }
+    },
+    {
+      "id": "lis-eden-munoz-la-magia-de-conectar",
+      "level": "B1",
+      "type": "song",
+      "title": "La Magia de Conectar",
+      "creator": "Eden Muñoz",
+      "url": "https://www.youtube.com/watch?v=v96NmVBbqGY",
+      "why": "Regional Mexicano / Balada by Eden Muñoz. Billboard Hot Latin #31. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": true,
+      "resourceId": "r543",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Eden Muñoz - La Magia de Conectar (Video Oficial)",
+        "channel": "edenmunozVEVO"
+      },
+      "label": "Added",
+      "genre": "Regional Mexicano / Balada",
+      "viralTag": "Billboard Hot Latin #31",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Yo no buscaba a nadie cuando te vi",
+            "en": "I wasn't looking for anyone when I saw you"
+          },
+          {
+            "es": "Algo me dijo: \"Acércate, es para ti\"",
+            "en": "Something told me: \"Go closer, it's for you\""
+          },
+          {
+            "es": "Supe al instante que era señal de Dios",
+            "en": "I knew instantly it was a sign from God"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "acercarse",
+            "en": "to come closer"
+          },
+          {
+            "es": "señal",
+            "en": "sign"
+          },
+          {
+            "es": "coincidir",
+            "en": "to coincide / meet by chance"
+          },
+          {
+            "es": "fingir",
+            "en": "to pretend"
+          },
+          {
+            "es": "bendecir",
+            "en": "to bless"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Eden%20Mu%C3%B1oz%20La%20Magia%20de%20Conectar"
+      }
+    },
+    {
+      "id": "lis-carin-leon-desde-que-te-tengo",
+      "level": "B1",
+      "type": "song",
+      "title": "Desde Que Te Tengo",
+      "creator": "Carín León",
+      "url": "https://www.youtube.com/watch?v=pb6r1hQLLo8",
+      "why": "Regional Mexicano / Balada by Carín León. Billboard Hot Latin #16. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": true,
+      "resourceId": "r544",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Carín León - Desde Que te Tengo [Lyric Video]",
+        "channel": "Carin Leon"
+      },
+      "label": "Added",
+      "genre": "Regional Mexicano / Balada",
+      "viralTag": "Billboard Hot Latin #16",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "De repente tú te me cruzaste",
+            "en": "Suddenly you crossed my path"
+          },
+          {
+            "es": "Y yo andaba volando entre las nubes",
+            "en": "And I was flying among the clouds"
+          },
+          {
+            "es": "Tantos años desde que llegué a este mundo",
+            "en": "So many years since I came into this world"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "cruzarse",
+            "en": "to cross paths"
+          },
+          {
+            "es": "andar volando entre las nubes",
+            "en": "to have one's head in the clouds"
+          },
+          {
+            "es": "lo que me resta de vida",
+            "en": "the rest of my life"
+          },
+          {
+            "es": "cicatrices",
+            "en": "scars"
+          },
+          {
+            "es": "lleno",
+            "en": "full / fulfilled"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Car%C3%ADn%20Le%C3%B3n%20Desde%20Que%20Te%20Tengo"
+      }
+    },
+    {
+      "id": "lis-chuyin-pues-ya-ni-pedo",
+      "level": "B2",
+      "type": "song",
+      "title": "Pues Ya Ni Pedo",
+      "creator": "Chuyin & Fuerza Regida",
+      "url": "https://www.youtube.com/watch?v=zorhAzSClkk",
+      "why": "Corridos Tumbados by Chuyin & Fuerza Regida. Billboard Hot Latin #17. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": true,
+      "resourceId": "r545",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "PUES YA NI PEDO FT FUERZA REGIDA (VISUALIZER)",
+        "channel": "El Chuyin"
+      },
+      "label": "Added",
+      "genre": "Corridos Tumbados",
+      "viralTag": "Billboard Hot Latin #17",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Baby, ya vete que por ti no voy a dejar mis panas",
+            "en": "Baby, just go, because I'm not leaving my buddies for you"
+          },
+          {
+            "es": "Menos la bolsa ni la desvelada",
+            "en": "Much less the money or the sleepless nights"
+          },
+          {
+            "es": "Así es mi vida, mija, ¿qué esperabas?",
+            "en": "That's my life, girl, what did you expect?"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "ya ni pedo",
+            "en": "oh well / whatever",
+            "note": "Mexican slang, rude"
+          },
+          {
+            "es": "panas",
+            "en": "buddies",
+            "note": "Also used in Venezuela/Caribbean"
+          },
+          {
+            "es": "desvelada",
+            "en": "sleepless night / staying up late"
+          },
+          {
+            "es": "hacer feria",
+            "en": "to make money",
+            "note": "Mexican slang"
+          },
+          {
+            "es": "vete a la chingada",
+            "en": "go to hell",
+            "note": "Strong Mexican insult"
+          },
+          {
+            "es": "cantón",
+            "en": "house",
+            "note": "Mexican slang"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Chuyin%20%26%20Fuerza%20Regida%20Pues%20Ya%20Ni%20Pedo"
+      }
+    },
+    {
+      "id": "lis-kane-rodriguez-filoso",
+      "level": "B2",
+      "type": "song",
+      "title": "FILOSO",
+      "creator": "Kane Rodríguez & Luis R Conriquez",
+      "url": "https://www.youtube.com/watch?v=zUNgld-b5wk",
+      "why": "Corridos Bélicos by Kane Rodríguez & Luis R Conriquez. Billboard Hot Latin #18. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": true,
+      "resourceId": "r546",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Kane Rodriguez, Luis R Conriquez - FILOSO (Official Music Video)",
+        "channel": "Kane Rodriguez"
+      },
+      "label": "Added",
+      "genre": "Corridos Bélicos",
+      "viralTag": "Billboard Hot Latin #18",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Dólar doblado en la cartera",
+            "en": "Folded dollar in the wallet"
+          },
+          {
+            "es": "Rolas del Chaka me aceleran",
+            "en": "Chaka's songs speed me up"
+          },
+          {
+            "es": "Esta vida no es de cualquiera",
+            "en": "This life isn't for just anyone"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "filoso",
+            "en": "sharp",
+            "note": "From filo = edge"
+          },
+          {
+            "es": "cartera",
+            "en": "wallet"
+          },
+          {
+            "es": "rola",
+            "en": "song",
+            "note": "Mexican slang"
+          },
+          {
+            "es": "serenata",
+            "en": "serenade"
+          },
+          {
+            "es": "desmadre",
+            "en": "chaos / wild mess",
+            "note": "Mexican slang"
+          },
+          {
+            "es": "clavarse",
+            "en": "to get hooked",
+            "note": "Mexican slang"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Kane%20Rodr%C3%ADguez%20%26%20Luis%20R%20Conriquez%20FILOSO"
+      }
+    },
+    {
+      "id": "lis-junior-h-demencia",
+      "level": "B1",
+      "type": "song",
+      "title": "DEMENCIA",
+      "creator": "Junior H & Gael Valenzuela",
+      "url": "https://www.youtube.com/watch?v=kLEckdGx0yA",
+      "why": "Corridos Tumbados / Sad Boyz by Junior H & Gael Valenzuela. Spotify Mexico #15. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": true,
+      "resourceId": "r547",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Junior H x Gael Valenzuela - DEMENCIA [Official Visualizer]",
+        "channel": "Rancho Humilde"
+      },
+      "label": "Added",
+      "genre": "Corridos Tumbados / Sad Boyz",
+      "viralTag": "Spotify Mexico #15",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Finjo demencia pa no saber",
+            "en": "I play dumb so I don't know"
+          },
+          {
+            "es": "Todas las mentiras que me echaste",
+            "en": "All the lies you told me"
+          },
+          {
+            "es": "Y aunque intentaras querer volver",
+            "en": "And even if you tried to want to come back"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "fingir demencia",
+            "en": "to play dumb / pretend not to know"
+          },
+          {
+            "es": "echar mentiras",
+            "en": "to tell lies",
+            "note": "Mexican usage"
+          },
+          {
+            "es": "culpable",
+            "en": "guilty"
+          },
+          {
+            "es": "olvidarte",
+            "en": "to forget you"
+          },
+          {
+            "es": "aprovechar",
+            "en": "to take advantage / make use of",
+            "note": "desaprovechar = to waste"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Junior%20H%20%26%20Gael%20Valenzuela%20DEMENCIA"
+      }
+    },
+    {
+      "id": "lis-anuel-aa-vuelve",
+      "level": "B2",
+      "type": "song",
+      "title": "Vuelve",
+      "creator": "Anuel AA",
+      "url": "https://www.youtube.com/watch?v=3juuih0WdH8",
+      "why": "Reggaetón / Trap Latino by Anuel AA. Spotify #1 in Colombia, Argentina, Peru · Spotify Chile #3. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": false,
+      "resourceId": "r548",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Anuel AA - Vuelve (Video Oficial)",
+        "channel": "Anuel AA"
+      },
+      "label": "Added",
+      "genre": "Reggaetón / Trap Latino",
+      "viralTag": "Spotify #1 in Colombia, Argentina, Peru · Spotify Chile #3",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Mami, vuelve, ¿o se acabó mi suerte, eh?",
+            "en": "Baby, come back, or did my luck run out, huh?"
+          },
+          {
+            "es": "Quiero verte y en cuatro ponerte, eh",
+            "en": "I want to see you and put you on all fours, eh"
+          },
+          {
+            "es": "Si todo se murió, ¿dónde quedé yo?",
+            "en": "If everything died, where did that leave me?"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "endrogado (endrogado)",
+            "en": "high / drugged",
+            "note": "Puerto Rican form of drogado"
+          },
+          {
+            "es": "por si las dudas",
+            "en": "just in case"
+          },
+          {
+            "es": "federales",
+            "en": "federal agents / feds"
+          },
+          {
+            "es": "la guagua",
+            "en": "the bus",
+            "note": "Caribbean: guagua = bus"
+          },
+          {
+            "es": "real hasta la muerte",
+            "en": "real until death",
+            "note": "Anuel's signature phrase"
+          },
+          {
+            "es": "cabrona",
+            "en": "bitch / badass woman",
+            "note": "Vulgar, tone-dependent"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Anuel%20AA%20Vuelve"
+      }
+    },
+    {
+      "id": "lis-anuel-aa-neblina",
+      "level": "B2",
+      "type": "song",
+      "title": "Neblina",
+      "creator": "Anuel AA & Ovy On The Drums",
+      "url": "https://www.youtube.com/watch?v=r39o2_VWbNY",
+      "why": "Reggaetón / Trap Latino by Anuel AA & Ovy On The Drums. Spotify Chile #1 · Spotify Argentina #2. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": false,
+      "resourceId": "r549",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Anuel AA - NEBLINA (Video Oficial) 🌬️❄️ | R.H.L.M 2",
+        "channel": "Anuel AA"
+      },
+      "label": "Added",
+      "genre": "Reggaetón / Trap Latino",
+      "viralTag": "Spotify Chile #1 · Spotify Argentina #2",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "No sé qué puta me pasa, ma",
+            "en": "I don't know what the fuck is going on with me, babe"
+          },
+          {
+            "es": "Que cuando te tengo cerca",
+            "en": "That when I have you close"
+          },
+          {
+            "es": "Las horas se ponen lenta'",
+            "en": "The hours get slow"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "neblina",
+            "en": "fog / mist"
+          },
+          {
+            "es": "banderas rojas",
+            "en": "red flags"
+          },
+          {
+            "es": "vicio",
+            "en": "vice / addiction"
+          },
+          {
+            "es": "pana",
+            "en": "buddy",
+            "note": "Caribbean"
+          },
+          {
+            "es": "bellaquita",
+            "en": "horny / naughty girl",
+            "note": "Caribbean slang"
+          },
+          {
+            "es": "polvo",
+            "en": "fuck / a shag",
+            "note": "Sexual slang; literal: dust"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Anuel%20AA%20%26%20Ovy%20On%20The%20Drums%20Neblina"
+      }
+    },
+    {
+      "id": "lis-feid-paradixe",
+      "level": "B2",
+      "type": "song",
+      "title": "PARADIXE",
+      "creator": "Feid, El Americano 4KT & Pirlo",
+      "url": "https://www.youtube.com/watch?v=La4g9CSXvus",
+      "why": "Reggaetón by Feid, El Americano 4KT & Pirlo. Spotify Colombia #3. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": false,
+      "resourceId": "r550",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Feid, El Americano 4KT, Pirlo - PARADIXE",
+        "channel": "Feid"
+      },
+      "label": "Added",
+      "genre": "Reggaetón",
+      "viralTag": "Spotify Colombia #3",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Conteste, que la estoy llamando",
+            "en": "Answer, I'm calling you"
+          },
+          {
+            "es": "Pensando vos dónde estás",
+            "en": "Thinking about where you are"
+          },
+          {
+            "es": "En PR o en Medallo, a donde sea",
+            "en": "In PR or in Medellín, wherever"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "Medallo",
+            "en": "Medellín",
+            "note": "Colombian nickname"
+          },
+          {
+            "es": "perreo / perrear",
+            "en": "reggaeton grinding / to grind"
+          },
+          {
+            "es": "parcero",
+            "en": "buddy",
+            "note": "Colombian"
+          },
+          {
+            "es": "bellaca",
+            "en": "horny / naughty",
+            "note": "Caribbean/Colombian slang"
+          },
+          {
+            "es": "piquito",
+            "en": "little kiss / peck"
+          },
+          {
+            "es": "estar en la nota",
+            "en": "to be vibing / high",
+            "note": "Colombian slang"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Feid%2C%20El%20Americano%204KT%20%26%20Pirlo%20PARADIXE"
+      }
+    },
+    {
+      "id": "lis-blessd-capcana-cocoa",
+      "level": "B2",
+      "type": "song",
+      "title": "CAPCANA COCOA",
+      "creator": "Blessd & Anuel AA",
+      "url": "https://www.youtube.com/watch?v=rHpAXvqDzYY",
+      "why": "Reggaetón by Blessd & Anuel AA. Spotify Colombia #4. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": false,
+      "resourceId": "r551",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "BLESSD ❌ ANUEL AA | CAPCANA COCOA (Video Oficial)",
+        "channel": "SIEMPRE BLESSD 💙"
+      },
+      "label": "Added",
+      "genre": "Reggaetón",
+      "viralTag": "Spotify Colombia #4",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Solos tú y yo",
+            "en": "Just you and I"
+          },
+          {
+            "es": "Ya se fue el sol",
+            "en": "The sun is already gone"
+          },
+          {
+            "es": "Bajándonos del yatecito pa'l Rolls-Royce",
+            "en": "Getting off the little yacht into the Rolls-Royce"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "yatecito",
+            "en": "little yacht",
+            "note": "Diminutive"
+          },
+          {
+            "es": "nunca pasa de moda",
+            "en": "never goes out of style"
+          },
+          {
+            "es": "bellaquita",
+            "en": "horny / naughty",
+            "note": "Caribbean slang"
+          },
+          {
+            "es": "en pelota",
+            "en": "naked",
+            "note": "Colombian slang"
+          },
+          {
+            "es": "chutear",
+            "en": "to kick out / dump",
+            "note": "Colombian slang"
+          },
+          {
+            "es": "paisita",
+            "en": "fellow Colombian (from Antioquia)"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Blessd%20%26%20Anuel%20AA%20CAPCANA%20COCOA"
+      }
+    },
+    {
+      "id": "lis-ryan-castro-modita-antigua",
+      "level": "B2",
+      "type": "song",
+      "title": "Modita Antigua",
+      "creator": "Ryan Castro & SOG",
+      "url": "https://www.youtube.com/watch?v=W069xaYzf2o",
+      "why": "Reggaetón / Colombian Urbano by Ryan Castro & SOG. Spotify Colombia #7. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": false,
+      "resourceId": "r552",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Ryan Castro \"Richy\" & SOG - MODITA ANTIGUA (Video Oficial)",
+        "channel": "Ryan Castro"
+      },
+      "label": "Added",
+      "genre": "Reggaetón / Colombian Urbano",
+      "viralTag": "Spotify Colombia #7",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Por fin comenzó diciembre",
+            "en": "December finally started"
+          },
+          {
+            "es": "Mi mes favorito, ya huele a alcohol",
+            "en": "My favorite month, it already smells like booze"
+          },
+          {
+            "es": "Todo el año fui soltero",
+            "en": "All year I was single"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "modita antigua",
+            "en": "old-school way",
+            "note": "Diminutive of moda"
+          },
+          {
+            "es": "chimba",
+            "en": "cool / awesome",
+            "note": "Colombian slang; also vulgar in some uses"
+          },
+          {
+            "es": "moza",
+            "en": "mistress / side girl",
+            "note": "Colombian"
+          },
+          {
+            "es": "pelao",
+            "en": "broke / skint",
+            "note": "Colombian slang; also kid"
+          },
+          {
+            "es": "finca",
+            "en": "country house / farm"
+          },
+          {
+            "es": "bandeja paisa",
+            "en": "paisa platter",
+            "note": "Traditional Antioquian dish"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Ryan%20Castro%20%26%20SOG%20Modita%20Antigua"
+      }
+    },
+    {
+      "id": "lis-myke-towers-te-imagino",
+      "level": "B2",
+      "type": "song",
+      "title": "Te Imagino",
+      "creator": "Myke Towers",
+      "url": "https://www.youtube.com/watch?v=5j8fIDh1V0A",
+      "why": "Reggaetón by Myke Towers. Spotify #2 in Spain · top 10 in Colombia, Argentina, Chile. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": false,
+      "resourceId": "r553",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Myke Towers - TE IMAGINO (Official Music Video)",
+        "channel": "Myke Towers"
+      },
+      "label": "Added",
+      "genre": "Reggaetón",
+      "viralTag": "Spotify #2 in Spain · top 10 in Colombia, Argentina, Chile",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Tú te imaginas, chica, tú y yo",
+            "en": "Can you imagine, girl, you and me"
+          },
+          {
+            "es": "En el deportivo con los aros 22",
+            "en": "In the sports car with the 22-inch rims"
+          },
+          {
+            "es": "La brisa acaricia tu pelo",
+            "en": "The breeze caresses your hair"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "imaginarse",
+            "en": "to imagine"
+          },
+          {
+            "es": "deportivo",
+            "en": "sports car"
+          },
+          {
+            "es": "aros",
+            "en": "rims / hoops"
+          },
+          {
+            "es": "arrepentirse",
+            "en": "to regret",
+            "note": "no te vas a arrepentir = you won't regret it"
+          },
+          {
+            "es": "bellaquear",
+            "en": "to get freaky / grind",
+            "note": "Caribbean slang"
+          },
+          {
+            "es": "compaginar",
+            "en": "to match / get along well"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Myke%20Towers%20Te%20Imagino"
+      }
+    },
+    {
+      "id": "lis-omar-courtz-por-si-manana-no-estoy",
+      "level": "B2",
+      "type": "song",
+      "title": "Por Si Mañana No Estoy",
+      "creator": "Omar Courtz",
+      "url": "https://www.youtube.com/watch?v=2Xywcx7bJX8",
+      "why": "Reggaetón / Trap Latino by Omar Courtz. Spotify Colombia #19 · Spotify Peru #9. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": false,
+      "resourceId": "r554",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "(((ousi))) Omar Courtz - POR SI MAÑANA NO ESTOY (Video Oficial) PSMNE WORLD TOUR",
+        "channel": "Omar Courtz"
+      },
+      "label": "Added",
+      "genre": "Reggaetón / Trap Latino",
+      "viralTag": "Spotify Colombia #19 · Spotify Peru #9",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Baby por las noches yo te extraño",
+            "en": "Baby, at night I miss you"
+          },
+          {
+            "es": "Baby por las noches es que te pienso",
+            "en": "Baby, it's at night that I think of you"
+          },
+          {
+            "es": "Como es que ahora somos dos extraños",
+            "en": "How is it that now we're two strangers"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "extrañar",
+            "en": "to miss"
+          },
+          {
+            "es": "extraño",
+            "en": "stranger",
+            "note": "Same root as extrañar"
+          },
+          {
+            "es": "guagua",
+            "en": "bus / ride",
+            "note": "Caribbean"
+          },
+          {
+            "es": "pichar",
+            "en": "to skip (class)",
+            "note": "Puerto Rican slang"
+          },
+          {
+            "es": "cicatrices",
+            "en": "scars"
+          },
+          {
+            "es": "pai / pai'",
+            "en": "dad",
+            "note": "Puerto Rican for padre"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Omar%20Courtz%20Por%20Si%20Ma%C3%B1ana%20No%20Estoy"
+      }
+    },
+    {
+      "id": "lis-hades66-lnmldm",
+      "level": "B2",
+      "type": "song",
+      "title": "LNMLDM",
+      "creator": "Hades66",
+      "url": "https://www.youtube.com/watch?v=hdpP_cEts5c",
+      "why": "Trap Latino by Hades66. Spotify Colombia #6 · Billboard Hot Latin #27. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": false,
+      "resourceId": "r555",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "LNMLDM - Hades66 (Official Video)",
+        "channel": "Hades 66"
+      },
+      "label": "Added",
+      "genre": "Trap Latino",
+      "viralTag": "Spotify Colombia #6 · Billboard Hot Latin #27",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Y yo llegué a tu casa temblando de miedo",
+            "en": "And I arrived at your house trembling with fear"
+          },
+          {
+            "es": "Y te pedí el perdón que yo nunca concedo",
+            "en": "And I asked you for the forgiveness I never grant"
+          },
+          {
+            "es": "Te confesé que no conseguí reemplazarte",
+            "en": "I confessed that I couldn't replace you"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "temblar",
+            "en": "to tremble"
+          },
+          {
+            "es": "conceder",
+            "en": "to grant"
+          },
+          {
+            "es": "reemplazar",
+            "en": "to replace"
+          },
+          {
+            "es": "alcoba",
+            "en": "bedroom"
+          },
+          {
+            "es": "ahogarse",
+            "en": "to drown"
+          },
+          {
+            "es": "vaso de cristal",
+            "en": "glass (drinking glass)"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Hades66%20LNMLDM"
+      }
+    },
+    {
+      "id": "lis-karol-g-ahi",
+      "level": "B1",
+      "type": "song",
+      "title": "Ahí",
+      "creator": "KAROL G & Drake",
+      "url": "https://www.youtube.com/watch?v=RVPcSYx8ksw",
+      "why": "Reggaetón by KAROL G & Drake. Billboard Hot Latin #12. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": false,
+      "resourceId": "r556",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "KAROL G ft. Drake - Ahí (Official Video) ",
+        "channel": "KAROLG"
+      },
+      "label": "Added",
+      "genre": "Reggaetón",
+      "viralTag": "Billboard Hot Latin #12",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Bebé, yo te quiero, pero por ahora",
+            "en": "Babe, I love you, but for now"
+          },
+          {
+            "es": "No estoy disponible, tengo roto el cora",
+            "en": "I'm not available, my heart is broken"
+          },
+          {
+            "es": "Porque me lo hirieron, y aún no mejora",
+            "en": "Because they hurt it, and it still isn't healing"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "cora (corazón)",
+            "en": "heart",
+            "note": "Shortened slang"
+          },
+          {
+            "es": "por ahora",
+            "en": "for now"
+          },
+          {
+            "es": "disponible",
+            "en": "available"
+          },
+          {
+            "es": "perjudicar",
+            "en": "to harm / hurt someone's chances"
+          },
+          {
+            "es": "un ratico",
+            "en": "a little while",
+            "note": "Colombian diminutive of rato"
+          },
+          {
+            "es": "los pico'",
+            "en": "kisses",
+            "note": "Colombian: pico = kiss"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=KAROL%20G%20%26%20Drake%20Ah%C3%AD"
+      }
+    },
+    {
+      "id": "lis-daddy-yankee-botz",
+      "level": "B1",
+      "type": "song",
+      "title": "BOTZ",
+      "creator": "Daddy Yankee",
+      "url": "https://www.youtube.com/watch?v=ZfdwnCz-kiA",
+      "why": "Reggaetón by Daddy Yankee. Billboard Hot Latin #19. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": false,
+      "resourceId": "r557",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "DADDY YANKEE-  BOTZ (Bésame OTra veZ) Official Video",
+        "channel": "Daddy Yankee"
+      },
+      "label": "Added",
+      "genre": "Reggaetón",
+      "viralTag": "Billboard Hot Latin #19",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Bésame otra vez, quiero saber",
+            "en": "Kiss me again, I want to know"
+          },
+          {
+            "es": "Si tu siente' lo mismo que yo siento",
+            "en": "If you feel the same as I feel"
+          },
+          {
+            "es": "Dos corazones, un solo sentimiento",
+            "en": "Two hearts, one single feeling"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "bésame otra vez",
+            "en": "kiss me again"
+          },
+          {
+            "es": "sentimiento",
+            "en": "feeling"
+          },
+          {
+            "es": "destino",
+            "en": "destiny"
+          },
+          {
+            "es": "casualidad",
+            "en": "coincidence"
+          },
+          {
+            "es": "acércame esa boca",
+            "en": "bring that mouth closer to me"
+          },
+          {
+            "es": "compa'",
+            "en": "buddies",
+            "note": "Short for compadres"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Daddy%20Yankee%20BOTZ"
+      }
+    },
+    {
+      "id": "lis-myke-towers-tremendo-desastre",
+      "level": "B2",
+      "type": "song",
+      "title": "Tremendo Desastre",
+      "creator": "Myke Towers & Rauw Alejandro",
+      "url": "https://www.youtube.com/watch?v=N6AzI_oU6LE",
+      "why": "Reggaetón by Myke Towers & Rauw Alejandro. Billboard Hot Latin #21. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": false,
+      "resourceId": "r558",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Myke Towers & Rauw Alejandro - TREMENDO DESASTRE (Official Music Video)",
+        "channel": "Myke Towers"
+      },
+      "label": "Added",
+      "genre": "Reggaetón",
+      "viralTag": "Billboard Hot Latin #21",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "No estamos en la cama, pero tú imagina",
+            "en": "We're not in bed, but imagine"
+          },
+          {
+            "es": "El tremendo desastre que se formaría",
+            "en": "The huge mess that would happen"
+          },
+          {
+            "es": "Llevamos toa la noche bailando, y que te toque te está gustando",
+            "en": "We've been dancing all night, and you're liking it when I touch you"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "tremendo desastre",
+            "en": "huge mess / disaster"
+          },
+          {
+            "es": "perrear",
+            "en": "to grind (reggaeton dancing)"
+          },
+          {
+            "es": "bellaquear",
+            "en": "to get freaky",
+            "note": "Caribbean slang"
+          },
+          {
+            "es": "toa (toda)",
+            "en": "all",
+            "note": "Dropped -d- in Caribbean speech"
+          },
+          {
+            "es": "señal",
+            "en": "signal"
+          },
+          {
+            "es": "adueñarse",
+            "en": "to take possession"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Myke%20Towers%20%26%20Rauw%20Alejandro%20Tremendo%20Desastre"
+      }
+    },
+    {
+      "id": "lis-ricardo-arjona-amor-factura",
+      "level": "B1",
+      "type": "song",
+      "title": "Amor Factura",
+      "creator": "Ricardo Arjona & Grupo Firme",
+      "url": "https://www.youtube.com/watch?v=WDgiZpKJBHQ",
+      "why": "Balada / Regional Mexicano by Ricardo Arjona & Grupo Firme. Billboard Hot Latin #29. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": true,
+      "resourceId": "r559",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Ricardo Arjona y Grupo Firme - Amor Factura (Video Oficial)  ⁨@ArjonaOficial @GrupoFirmeOficial",
+        "channel": "Ricardo Arjona"
+      },
+      "label": "Added",
+      "genre": "Balada / Regional Mexicano",
+      "viralTag": "Billboard Hot Latin #29",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "El año siempre empieza con enero",
+            "en": "The year always begins with January"
+          },
+          {
+            "es": "Mentir con ser sincero",
+            "en": "Lying with being sincere"
+          },
+          {
+            "es": "Y la vida con el llanto",
+            "en": "And life with crying"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "factura",
+            "en": "bill / invoice"
+          },
+          {
+            "es": "cuotas",
+            "en": "installments / payments"
+          },
+          {
+            "es": "cheque en blanco",
+            "en": "blank check"
+          },
+          {
+            "es": "ternura",
+            "en": "tenderness"
+          },
+          {
+            "es": "maleta",
+            "en": "suitcase"
+          },
+          {
+            "es": "saldo",
+            "en": "balance (bank)"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Ricardo%20Arjona%20%26%20Grupo%20Firme%20Amor%20Factura"
+      }
+    },
+    {
+      "id": "lis-bulin-47-dame-hombro",
+      "level": "B2",
+      "type": "song",
+      "title": "Dame Hombro",
+      "creator": "Bulin 47 & Kevin Wai",
+      "url": "https://www.youtube.com/watch?v=VUIgT-E4IS0",
+      "why": "Dembow by Bulin 47 & Kevin Wai. Billboard Hot Latin #15 · Spotify Spain #38. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": false,
+      "resourceId": "r560",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Bulin 47 X Kevin Wai - Dame Hombro (Video Oficial)",
+        "channel": "Bulin 47 Oficial"
+      },
+      "label": "Added",
+      "genre": "Dembow",
+      "viralTag": "Billboard Hot Latin #15 · Spotify Spain #38",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Dímelo, Bulin, que yo vine concentrado",
+            "en": "Tell me, Bulin, I came focused"
+          },
+          {
+            "es": "Llegó Kevin Wai, que le mete relajado",
+            "en": "Kevin Wai arrived, he goes at it relaxed"
+          },
+          {
+            "es": "Dime qué lo que, que se metieron los raperos",
+            "en": "Tell me what's up, the rappers came in"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "dame hombro",
+            "en": "give me shoulder / back me up",
+            "note": "Dance move and support phrase in dembow"
+          },
+          {
+            "es": "qué lo que",
+            "en": "what's up",
+            "note": "Dominican slang"
+          },
+          {
+            "es": "pana",
+            "en": "buddy",
+            "note": "Caribbean"
+          },
+          {
+            "es": "paquete",
+            "en": "lie / scam",
+            "note": "Dominican: andar en paquete = to be shady"
+          },
+          {
+            "es": "algarete",
+            "en": "loose / wild / out of control",
+            "note": "Caribbean slang"
+          },
+          {
+            "es": "tíguere",
+            "en": "street-smart guy",
+            "note": "Dominican slang"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Bulin%2047%20%26%20Kevin%20Wai%20Dame%20Hombro"
+      }
+    },
+    {
+      "id": "lis-jay-wheeler-de-lejitos-remix",
+      "level": "B2",
+      "type": "song",
+      "title": "De Lejitos (Remix)",
+      "creator": "Jay Wheeler & Omar Courtz",
+      "url": "https://www.youtube.com/watch?v=xCkf2L7gFnI",
+      "why": "Reggaetón by Jay Wheeler & Omar Courtz. Spotify Argentina #7 · Spotify Spain #14. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": false,
+      "resourceId": "r561",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Jay Wheeler, Omar Courtz - De Lejitos (Remix) (Video Oficial)",
+        "channel": "JayWheelerVEVO"
+      },
+      "label": "Added",
+      "genre": "Reggaetón",
+      "viralTag": "Spotify Argentina #7 · Spotify Spain #14",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Baby, tú y yo no tuvimos timing",
+            "en": "Baby, you and I didn't have timing"
+          },
+          {
+            "es": "Te lo metía, pero yo tenía baby",
+            "en": "I was fucking you, but I had a girl"
+          },
+          {
+            "es": "Te enteraste y llevaba un rato typing",
+            "en": "You found out and had been typing for a while"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "de lejitos",
+            "en": "from a distance",
+            "note": "Diminutive of lejos"
+          },
+          {
+            "es": "gato",
+            "en": "guy / dude",
+            "note": "Caribbean slang; literal: cat"
+          },
+          {
+            "es": "dejar en visto",
+            "en": "to leave on read"
+          },
+          {
+            "es": "encojonarse",
+            "en": "to get pissed off",
+            "note": "Caribbean vulgar slang"
+          },
+          {
+            "es": "chillo",
+            "en": "side piece / lover",
+            "note": "Puerto Rican slang"
+          },
+          {
+            "es": "comoquiera",
+            "en": "anyway / still"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Jay%20Wheeler%20%26%20Omar%20Courtz%20De%20Lejitos%20(Remix)"
+      }
+    },
+    {
+      "id": "lis-quevedo-la-graciosa",
+      "level": "B1",
+      "type": "song",
+      "title": "La Graciosa",
+      "creator": "Quevedo & Elvis Crespo",
+      "url": "https://www.youtube.com/watch?v=LZPLBSRnxSY",
+      "why": "Latin Pop / Merengue by Quevedo & Elvis Crespo. Spotify Spain #4. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": false,
+      "resourceId": "r562",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "LA GRACIOSA - Quevedo ft. Elvis Crespo (Official Video) | EL BAIFO",
+        "channel": "Quevedo"
+      },
+      "label": "Added",
+      "genre": "Latin Pop / Merengue",
+      "viralTag": "Spotify Spain #4",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Dime quién fue ese loquito",
+            "en": "Tell me who was that crazy guy"
+          },
+          {
+            "es": "Que te dejó rota y el corazón en pedacitos",
+            "en": "Who left you broken and your heart in little pieces"
+          },
+          {
+            "es": "Por culpa de ese maldito tú no me das un chance",
+            "en": "Because of that damn guy you won't give me a chance"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "pillar",
+            "en": "to catch / find",
+            "note": "Common in Spain"
+          },
+          {
+            "es": "en pedacitos",
+            "en": "in little pieces"
+          },
+          {
+            "es": "chance",
+            "en": "chance",
+            "note": "Borrowed word used across Latin America and Spain"
+          },
+          {
+            "es": "nerviosa",
+            "en": "nervous"
+          },
+          {
+            "es": "sazonar",
+            "en": "to season / spice up"
+          },
+          {
+            "es": "qué bonito coño",
+            "en": "how fucking beautiful",
+            "note": "Coño is a common Spanish intensifier, vulgar"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Quevedo%20%26%20Elvis%20Crespo%20La%20Graciosa"
+      }
+    },
+    {
+      "id": "lis-aitana-superestrella",
+      "level": "B1",
+      "type": "song",
+      "title": "SUPERESTRELLA",
+      "creator": "Aitana",
+      "url": "https://www.youtube.com/watch?v=vz_vU53JvvI",
+      "why": "Latin Pop by Aitana. Spotify Argentina #21 · Spotify Mexico #41. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": false,
+      "resourceId": "r563",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Aitana - SUPERESTRELLA",
+        "channel": "AitanaVEVO"
+      },
+      "label": "Added",
+      "genre": "Latin Pop",
+      "viralTag": "Spotify Argentina #21 · Spotify Mexico #41",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Me ve entrando en la disco y se me queda mirando",
+            "en": "He sees me coming into the club and keeps staring at me"
+          },
+          {
+            "es": "Creo que me ha conocido, será uno más de tantos",
+            "en": "I think he recognized me, he's probably one of many"
+          },
+          {
+            "es": "Quizás eres mi próximo error",
+            "en": "Maybe you're my next mistake"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "superestrella",
+            "en": "superstar"
+          },
+          {
+            "es": "de reojo",
+            "en": "out of the corner of one's eye"
+          },
+          {
+            "es": "quedarse mirando",
+            "en": "to keep staring"
+          },
+          {
+            "es": "rumores",
+            "en": "rumors"
+          },
+          {
+            "es": "barra",
+            "en": "bar (counter)"
+          },
+          {
+            "es": "de tantos",
+            "en": "of so many"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Aitana%20SUPERESTRELLA"
+      }
+    },
+    {
+      "id": "lis-romeo-santos-dardos",
+      "level": "B1",
+      "type": "song",
+      "title": "Dardos",
+      "creator": "Romeo Santos & Prince Royce",
+      "url": "https://www.youtube.com/watch?v=7KrNh9YaeDg",
+      "why": "Bachata by Romeo Santos & Prince Royce. Spotify Spain #42 · Spotify Peru #29 (Imitadora). Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": false,
+      "resourceId": "r564",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Romeo Santos, Prince Royce - Dardos (Official Video)",
+        "channel": "RomeoSantosVEVO"
+      },
+      "label": "Added",
+      "genre": "Bachata",
+      "viralTag": "Spotify Spain #42 · Spotify Peru #29 (Imitadora)",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Por poquito te olvido de verdad, ya había dejado la bebida",
+            "en": "I almost really forgot you, I had already quit drinking"
+          },
+          {
+            "es": "La señal que continúa mi mala racha, tus llamadas perdidas",
+            "en": "The sign that my bad streak continues, your missed calls"
+          },
+          {
+            "es": "Quisiera creer que yo te puedo ignorar, que no importas tanto",
+            "en": "I'd like to believe I can ignore you, that you don't matter that much"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "dardo",
+            "en": "dart"
+          },
+          {
+            "es": "mala racha",
+            "en": "bad streak"
+          },
+          {
+            "es": "llamadas perdidas / llamada perdida",
+            "en": "missed calls"
+          },
+          {
+            "es": "por poquito",
+            "en": "almost / nearly"
+          },
+          {
+            "es": "caramelo envenenado",
+            "en": "poisoned candy"
+          },
+          {
+            "es": "mal de amores",
+            "en": "lovesickness"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Romeo%20Santos%20%26%20Prince%20Royce%20Dardos"
+      }
+    },
+    {
+      "id": "lis-emilia-bodypainting",
+      "level": "B2",
+      "type": "song",
+      "title": "BODYPAINTING",
+      "creator": "Emilia",
+      "url": "https://www.youtube.com/watch?v=Whne2kfTjCk",
+      "why": "Latin Pop / Urbano by Emilia. Spotify Argentina #38. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": false,
+      "resourceId": "r565",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Emilia - BODYPAINTING (Official Video)",
+        "channel": "EmiliaMusicVEVO"
+      },
+      "label": "Added",
+      "genre": "Latin Pop / Urbano",
+      "viralTag": "Spotify Argentina #38",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Ay, boy, me pones nerviosa",
+            "en": "Oh, boy, you make me nervous"
+          },
+          {
+            "es": "Aún no me has tocado y ya siento las mariposas",
+            "en": "You haven't touched me yet and I already feel butterflies"
+          },
+          {
+            "es": "Apúrate, que el tiempo se agota",
+            "en": "Hurry up, time is running out"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "mariposas",
+            "en": "butterflies",
+            "note": "sentir mariposas = to feel butterflies"
+          },
+          {
+            "es": "apurarse",
+            "en": "to hurry"
+          },
+          {
+            "es": "agotarse",
+            "en": "to run out"
+          },
+          {
+            "es": "al oído",
+            "en": "in one's ear"
+          },
+          {
+            "es": "tatuaje",
+            "en": "tattoo"
+          },
+          {
+            "es": "caliente",
+            "en": "hot (temperature or aroused)"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Emilia%20BODYPAINTING"
+      }
+    },
+    {
+      "id": "lis-lauta-punaladas",
+      "level": "B1",
+      "type": "song",
+      "title": "Puñaladas",
+      "creator": "Lauta & Amigo de Artistas",
+      "url": "https://www.youtube.com/watch?v=cXmk0d3ic7g",
+      "why": "Cumbia Argentina / Cuarteto by Lauta & Amigo de Artistas. Spotify Argentina #14. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": false,
+      "resourceId": "r566",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "LAUTA x AMIGO DE ARTISTAS| Puñaladas [Official Video]",
+        "channel": "LAUTA "
+      },
+      "label": "Added",
+      "genre": "Cumbia Argentina / Cuarteto",
+      "viralTag": "Spotify Argentina #14",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Esa cara de ternura sé que esconde una atrevida",
+            "en": "That tender face, I know, hides a daring girl"
+          },
+          {
+            "es": "Solo quiero dedicarte lo que me queda de vida",
+            "en": "I only want to devote what's left of my life to you"
+          },
+          {
+            "es": "Quiero darte altas noches y decirte \"buenos días\"",
+            "en": "I want to give you great nights and say \"good morning\" to you"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "puñalada",
+            "en": "stab",
+            "note": "doler como puñaladas = to hurt like stabs"
+          },
+          {
+            "es": "vos sos",
+            "en": "you are",
+            "note": "Rioplatense voseo"
+          },
+          {
+            "es": "piba",
+            "en": "girl",
+            "note": "Argentine slang"
+          },
+          {
+            "es": "atrevida",
+            "en": "daring / bold"
+          },
+          {
+            "es": "un toque",
+            "en": "a bit",
+            "note": "Argentine"
+          },
+          {
+            "es": "lugar favorito",
+            "en": "favorite place"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Lauta%20%26%20Amigo%20de%20Artistas%20Pu%C3%B1aladas"
+      }
+    },
+    {
+      "id": "lis-airbag-por-mil-noches",
+      "level": "B1",
+      "type": "song",
+      "title": "Por Mil Noches",
+      "creator": "Airbag",
+      "url": "https://www.youtube.com/watch?v=kdfkr1WEzIc",
+      "why": "Rock en Español by Airbag. Spotify Argentina #44. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": false,
+      "resourceId": "r567",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Por Mil Noches - AIRBAG -  Video oficial",
+        "channel": "AIRBAG"
+      },
+      "label": "Added",
+      "genre": "Rock en Español",
+      "viralTag": "Spotify Argentina #44",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Yo sé que algunas veces",
+            "en": "I know that sometimes"
+          },
+          {
+            "es": "Me equivoco demasiado",
+            "en": "I make too many mistakes"
+          },
+          {
+            "es": "Yo sé que estás cansada",
+            "en": "I know you're tired"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "equivocarse",
+            "en": "to be wrong / make mistakes"
+          },
+          {
+            "es": "arrepentido",
+            "en": "sorry / regretful"
+          },
+          {
+            "es": "nostalgia",
+            "en": "nostalgia"
+          },
+          {
+            "es": "de costado",
+            "en": "sideways / from the side"
+          },
+          {
+            "es": "atado",
+            "en": "tied"
+          },
+          {
+            "es": "al oído",
+            "en": "in the ear"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Airbag%20Por%20Mil%20Noches"
+      }
+    },
+    {
+      "id": "lis-alleh-carita-linda",
+      "level": "B1",
+      "type": "song",
+      "title": "carita linda ;)",
+      "creator": "Alleh",
+      "url": "https://www.youtube.com/watch?v=ypvA6lf1VcU",
+      "why": "Latin Pop / Urbano by Alleh. Spotify Spain #37. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": false,
+      "resourceId": "r568",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Alleh- carita linda ;)",
+        "channel": "Alleh"
+      },
+      "label": "Added",
+      "genre": "Latin Pop / Urbano",
+      "viralTag": "Spotify Spain #37",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Hoy no me acuesto temprano",
+            "en": "Today I'm not going to bed early"
+          },
+          {
+            "es": "En ti vo'a gastar to mis \"te amo\"",
+            "en": "On you I'm gonna spend all my \"I love you\"s"
+          },
+          {
+            "es": "No me importa el final que tengamos",
+            "en": "I don't care what ending we have"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "carita linda",
+            "en": "pretty little face",
+            "note": "Diminutive of cara"
+          },
+          {
+            "es": "acostarse",
+            "en": "to go to bed"
+          },
+          {
+            "es": "gastar",
+            "en": "to spend"
+          },
+          {
+            "es": "vaina",
+            "en": "thing / stuff",
+            "note": "Venezuelan/Caribbean slang"
+          },
+          {
+            "es": "a solas",
+            "en": "alone / in private"
+          },
+          {
+            "es": "descontrolar",
+            "en": "to make lose control"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Alleh%20carita%20linda%20%3B)"
+      }
+    },
+    {
+      "id": "lis-ozuna-malas-ideas",
+      "level": "B2",
+      "type": "song",
+      "title": "Malas Ideas",
+      "creator": "Ozuna & De La Rose",
+      "url": "https://www.youtube.com/watch?v=Upwv_9hJbAs",
+      "why": "Reggaetón by Ozuna & De La Rose. Spotify Argentina #19 · Billboard Hot Latin #47. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": false,
+      "resourceId": "r569",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Ozuna x De La Rose - Malas Ideas  (Video Oficial)",
+        "channel": "Ozuna"
+      },
+      "label": "Added",
+      "genre": "Reggaetón",
+      "viralTag": "Spotify Argentina #19 · Billboard Hot Latin #47",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Me dices si en la cama nos matamo",
+            "en": "Tell me if in bed we kill each other"
+          },
+          {
+            "es": "Se siente sola, tá cansada de aguantar",
+            "en": "She feels alone, she's tired of putting up with it"
+          },
+          {
+            "es": "Quiere ponerse bonita, fotos nuevas pa postear",
+            "en": "She wants to get pretty, new photos to post"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "aguantar",
+            "en": "to put up with / endure"
+          },
+          {
+            "es": "bellaquear",
+            "en": "to get freaky",
+            "note": "Caribbean slang"
+          },
+          {
+            "es": "janguear",
+            "en": "to hang out",
+            "note": "Caribbean, from English hang out"
+          },
+          {
+            "es": "¿pa qué puñeta...?",
+            "en": "why the fuck...?",
+            "note": "Puerto Rican vulgar"
+          },
+          {
+            "es": "cora",
+            "en": "heart",
+            "note": "Short for corazón"
+          },
+          {
+            "es": "estar a fuego",
+            "en": "to be on fire / really into it"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Ozuna%20%26%20De%20La%20Rose%20Malas%20Ideas"
+      }
+    },
+    {
+      "id": "lis-feid-romansexx-del-ruido",
+      "level": "B2",
+      "type": "song",
+      "title": "Romansexx del Ruido",
+      "creator": "Feid & Álvaro Díaz",
+      "url": "https://www.youtube.com/watch?v=Xv_u3hec2Bg",
+      "why": "Reggaetón by Feid & Álvaro Díaz. Billboard Hot Latin #36 · Spotify Colombia #31. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": false,
+      "resourceId": "r570",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Feid, Alvaro Diaz - Noise Romance (Official Video)",
+        "channel": "FeidVEVO"
+      },
+      "label": "Added",
+      "genre": "Reggaetón",
+      "viralTag": "Billboard Hot Latin #36 · Spotify Colombia #31",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Dime qué hacemos entonces",
+            "en": "Tell me what we do then"
+          },
+          {
+            "es": "Tas en la tuya, dice que ni me conoce",
+            "en": "You're in your own world, she says she doesn't even know me"
+          },
+          {
+            "es": "Yo por mi lao sigo pensando en toa' las pose'",
+            "en": "On my side I keep thinking about all the poses"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "estar en la tuya",
+            "en": "to be in your own world / doing your thing"
+          },
+          {
+            "es": "lao (lado)",
+            "en": "side"
+          },
+          {
+            "es": "bellaquita",
+            "en": "horny / naughty",
+            "note": "Caribbean slang"
+          },
+          {
+            "es": "visaje",
+            "en": "showing off / fuss",
+            "note": "Colombian slang"
+          },
+          {
+            "es": "gyal",
+            "en": "girl",
+            "note": "Dancehall slang"
+          },
+          {
+            "es": "chimba",
+            "en": "awesome / hot",
+            "note": "Colombian slang"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Feid%20%26%20%C3%81lvaro%20D%C3%ADaz%20Romansexx%20del%20Ruido"
+      }
+    },
+    {
+      "id": "lis-dalvin-la-melodia-alma-rota",
+      "level": "B1",
+      "type": "song",
+      "title": "Alma Rota",
+      "creator": "Dalvin La Melodía & El Blachy",
+      "url": "https://www.youtube.com/watch?v=tmM4V-Rn39A",
+      "why": "Bachata by Dalvin La Melodía & El Blachy. Billboard Hot Latin #38. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": false,
+      "resourceId": "r571",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Dalvin La Melodia, El Blachy - Alma Rota (Video Oficial)",
+        "channel": "DalvinLaMelodiaVEVO"
+      },
+      "label": "Added",
+      "genre": "Bachata",
+      "viralTag": "Billboard Hot Latin #38",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Voy por la calle con el alma rota",
+            "en": "I walk down the street with a broken soul"
+          },
+          {
+            "es": "Dime si acaso es que no lo notas",
+            "en": "Tell me if maybe you don't notice it"
+          },
+          {
+            "es": "Tú, mi lucero, mi reina y mi diosa",
+            "en": "You, my star, my queen and my goddess"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "alma rota",
+            "en": "broken soul"
+          },
+          {
+            "es": "lucero",
+            "en": "bright star"
+          },
+          {
+            "es": "títere",
+            "en": "puppet"
+          },
+          {
+            "es": "lejanía",
+            "en": "distance"
+          },
+          {
+            "es": "torturar",
+            "en": "to torture"
+          },
+          {
+            "es": "romantiqueo",
+            "en": "romantic style",
+            "note": "Bachata substyle"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Dalvin%20La%20Melod%C3%ADa%20%26%20El%20Blachy%20Alma%20Rota"
+      }
+    },
+    {
+      "id": "lis-el-bogueto-cuando-no-era-cantante-remix",
+      "level": "B2",
+      "type": "song",
+      "title": "Cuando No Era Cantante (Remix)",
+      "creator": "El Bogueto, Anuel AA, Fuerza Regida & Yung Beef",
+      "url": "https://www.youtube.com/watch?v=NVLgkXylEuQ",
+      "why": "Reggaetón Mexa by El Bogueto, Anuel AA, Fuerza Regida & Yung Beef. Spotify Mexico #23 · Spotify Peru #4 (remix). Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": true,
+      "resourceId": "r572",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "El Bogueto ❌ Anuel AA ❌ Yung Beef ❌ Fuerza Regida - Cuando No Era Cantante Remix , Official video",
+        "channel": "El Bogueto"
+      },
+      "label": "Added",
+      "genre": "Reggaetón Mexa",
+      "viralTag": "Spotify Mexico #23 · Spotify Peru #4 (remix)",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Como antes, baby, vamos a hacerlo como antes",
+            "en": "Like before, baby, let's do it like before"
+          },
+          {
+            "es": "Como cuando no era cantante",
+            "en": "Like when I wasn't a singer"
+          },
+          {
+            "es": "Mami, extraño tu olor, necesito tu calor",
+            "en": "Baby, I miss your smell, I need your warmth"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "gánster",
+            "en": "gangster"
+          },
+          {
+            "es": "joseo",
+            "en": "hustling / street work",
+            "note": "Mexican slang"
+          },
+          {
+            "es": "perreo",
+            "en": "reggaeton grinding"
+          },
+          {
+            "es": "cora",
+            "en": "heart",
+            "note": "Short for corazón"
+          },
+          {
+            "es": "implantes",
+            "en": "implants"
+          },
+          {
+            "es": "bandido",
+            "en": "bandit / bad boy"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=El%20Bogueto%2C%20Anuel%20AA%2C%20Fuerza%20Regida%20%26%20Yung%20Beef%20Cuando%20No%20Era%20Cantante%20(Remix)"
+      }
+    },
+    {
+      "id": "lis-lenin-ramirez-todo-lo-fue",
+      "level": "B1",
+      "type": "song",
+      "title": "Todo Lo Fue",
+      "creator": "Lenin Ramírez",
+      "url": "https://www.youtube.com/watch?v=kwwdY1bp-Ck",
+      "why": "Banda / Regional Mexicano by Lenin Ramírez. Spotify Mexico #34 · Spotify Colombia #17. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": true,
+      "resourceId": "r573",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Todo Lo Fue - (Video Oficial) - Lenin Ramirez - DEL Records 2026",
+        "channel": "DEL Records"
+      },
+      "label": "Added",
+      "genre": "Banda / Regional Mexicano",
+      "viralTag": "Spotify Mexico #34 · Spotify Colombia #17",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Todo lo fue",
+            "en": "She was everything"
+          },
+          {
+            "es": "Sin ser realmente nada",
+            "en": "Without really being anything"
+          },
+          {
+            "es": "Pues se entregó y me entregué",
+            "en": "Because she gave herself and I gave myself"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "entregarse",
+            "en": "to give oneself"
+          },
+          {
+            "es": "prohibido",
+            "en": "forbidden"
+          },
+          {
+            "es": "anhelar",
+            "en": "to long for",
+            "note": "anhe lado → anhelado = longed-for"
+          },
+          {
+            "es": "al anochecer",
+            "en": "at nightfall"
+          },
+          {
+            "es": "recuerdos",
+            "en": "memories"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Lenin%20Ram%C3%ADrez%20Todo%20Lo%20Fue"
+      }
+    },
+    {
+      "id": "lis-moy-bobadilla-tus-mentiras",
+      "level": "B1",
+      "type": "song",
+      "title": "Tus Mentiras",
+      "creator": "Moy Bobadilla",
+      "url": "https://www.youtube.com/watch?v=Elp1SHhSQ9M",
+      "why": "Banda / Regional Mexicano by Moy Bobadilla. Spotify Mexico #21. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": true,
+      "resourceId": "r574",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "Moy Bobadilla - Tus Mentiras (Video Oficial)",
+        "channel": "MUSIC VIP"
+      },
+      "label": "Added",
+      "genre": "Banda / Regional Mexicano",
+      "viralTag": "Spotify Mexico #21",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "No sé por qué no fuiste sincera",
+            "en": "I don't know why you weren't sincere"
+          },
+          {
+            "es": "Dejaste que yo más te quisiera",
+            "en": "You let me love you more"
+          },
+          {
+            "es": "Y seguí entregándote todo el corazón",
+            "en": "And I kept giving you my whole heart"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "sincera",
+            "en": "sincere"
+          },
+          {
+            "es": "mentirosa",
+            "en": "liar"
+          },
+          {
+            "es": "destrozado",
+            "en": "shattered"
+          },
+          {
+            "es": "burlado",
+            "en": "mocked / made a fool of"
+          },
+          {
+            "es": "dañar",
+            "en": "to harm"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Moy%20Bobadilla%20Tus%20Mentiras"
+      }
+    },
+    {
+      "id": "lis-bad-bunny-eoo",
+      "level": "B2",
+      "type": "song",
+      "title": "EoO",
+      "creator": "Bad Bunny",
+      "url": "https://www.youtube.com/watch?v=myDIeOjqQos",
+      "why": "Reggaetón / Perreo by Bad Bunny. Spotify Chile #25 · Spotify Peru #27. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": false,
+      "resourceId": "r575",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "BAD BUNNY - EoO (Visualizer) | DeBÍ TiRAR MáS FOToS",
+        "channel": "Bad Bunny"
+      },
+      "label": "Added",
+      "genre": "Reggaetón / Perreo",
+      "viralTag": "Spotify Chile #25 · Spotify Peru #27",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Ella viene por ahí y nunca llega sola",
+            "en": "She comes around and never arrives alone"
+          },
+          {
+            "es": "Ella nunca llega sola",
+            "en": "She never arrives alone"
+          },
+          {
+            "es": "To' los bandi-bandido' le sueltan las pistola'",
+            "en": "All the bad boys drop their guns for her"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "perreo",
+            "en": "reggaeton grinding"
+          },
+          {
+            "es": "jangueo",
+            "en": "hanging out / partying",
+            "note": "Caribbean"
+          },
+          {
+            "es": "bellaqueo",
+            "en": "freaky dancing",
+            "note": "Caribbean slang"
+          },
+          {
+            "es": "bichote",
+            "en": "drug lord / big shot",
+            "note": "Puerto Rican slang"
+          },
+          {
+            "es": "vírate",
+            "en": "turn around",
+            "note": "Caribbean: virarse"
+          },
+          {
+            "es": "puñeta",
+            "en": "fuck / damn",
+            "note": "Puerto Rican vulgar"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Bad%20Bunny%20EoO"
+      }
+    },
+    {
+      "id": "lis-lucho-rk-retrica",
+      "level": "B1",
+      "type": "song",
+      "title": "RETRICA",
+      "creator": "Lucho RK",
+      "url": "https://www.youtube.com/watch?v=B1-YKd0_BH4",
+      "why": "Urbano / Latin Pop by Lucho RK. Spotify Spain #3. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": false,
+      "resourceId": "r576",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "RETRICA - Lucho RK (Video oficial)",
+        "channel": "Lucho RK"
+      },
+      "label": "Added",
+      "genre": "Urbano / Latin Pop",
+      "viralTag": "Spotify Spain #3",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Hoy me desperté con ganas de verte entrar",
+            "en": "Today I woke up wanting to see you come in"
+          },
+          {
+            "es": "Por la puerta de mi casa, claro, pasa, tenemo' que hablar",
+            "en": "Through the door of my house, sure, come in, we have to talk"
+          },
+          {
+            "es": "Sé que pa ti un café y tostadas con aceite y sal",
+            "en": "I know for you a coffee and toast with olive oil and salt"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "Retrica",
+            "en": "Retrica",
+            "note": "Photo filter app mentioned in the song"
+          },
+          {
+            "es": "nevera",
+            "en": "fridge",
+            "note": "Spain usage"
+          },
+          {
+            "es": "boli (bolígrafo)",
+            "en": "pen",
+            "note": "Spain"
+          },
+          {
+            "es": "caprichoso",
+            "en": "capricious / spoiled"
+          },
+          {
+            "es": "rencoroso",
+            "en": "resentful"
+          },
+          {
+            "es": "suegra",
+            "en": "mother-in-law"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Lucho%20RK%20RETRICA"
+      }
+    },
+    {
+      "id": "lis-quevedo-al-golpito",
+      "level": "B1",
+      "type": "song",
+      "title": "Al Golpito",
+      "creator": "Quevedo & Nueva Línea",
+      "url": "https://www.youtube.com/watch?v=-jm7ZjTqNz0",
+      "why": "Latin Pop / Urbano by Quevedo & Nueva Línea. Spotify Spain #19 · Spotify Argentina #25. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": false,
+      "resourceId": "r577",
+      "verified": {
+        "checkedAt": "2026-12-31T06:39:44Z",
+        "status": 200,
+        "title": "AL GOLPITO - Quevedo ft. Nueva Línea (Visualizer) | EL BAIFO",
+        "channel": "Quevedo"
+      },
+      "label": "Added",
+      "genre": "Latin Pop / Urbano",
+      "viralTag": "Spotify Spain #19 · Spotify Argentina #25",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "Mami sólo beso el vaso",
+            "en": "Baby, I only kiss the glass"
+          },
+          {
+            "es": "Y si se vacía te llamo a ti",
+            "en": "And if it empties I call you"
+          },
+          {
+            "es": "Yo no fui de los primeros",
+            "en": "I wasn't one of the first"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "al golpito",
+            "en": "little by little / gently",
+            "note": "Diminutive of golpe"
+          },
+          {
+            "es": "vaciarse",
+            "en": "to empty"
+          },
+          {
+            "es": "besitos",
+            "en": "little kisses"
+          },
+          {
+            "es": "despacito",
+            "en": "slowly"
+          },
+          {
+            "es": "ateo",
+            "en": "atheist"
+          },
+          {
+            "es": "Padre Nuestro",
+            "en": "Our Father (prayer)"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Quevedo%20%26%20Nueva%20L%C3%ADnea%20Al%20Golpito"
+      }
     }
   ],
   "passages": [
