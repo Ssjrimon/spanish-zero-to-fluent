@@ -52,9 +52,11 @@ Only `data/` and `docs/` changed. No UI files (`js/`, `css/`, `index.html`, `sw.
 - Every URL written to `data/` comes from the audit file.
 
 ## Known scan gaps (from the partial browser audit)
-- Music playlist (2,849 videos): about 250 middle tracks were not scanned.
-- Spanish With Liliana “Spanish for Beginners”: only the first 100 of 268 videos were captured.
-- Dreaming Spanish Podcast: 77 of 79 episodes were captured.
+Updated 2026-12-31 after re-reading the public playlists with `yt-dlp --flat-playlist`.
+
+- **Music playlist (2,849 videos): about 250 middle tracks were not scanned. Still unfilled.** The playlist ID is not in the audit file or this handoff. The ID stored for the YouTube playlist named “Music” in Simon’s local RiMusic backup (`PLCIki-whsqTs`) was tried with `yt-dlp --flat-playlist -J` on both youtube.com and music.youtube.com, and YouTube answered “The playlist does not exist.” That is the response for a private or removed playlist. No sign-in was attempted, so no middle-of-playlist tracks were added. The backup itself was not used as a source.
+- **Spanish With Liliana “Spanish for Beginners”: filled.** Playlist `PLzl0_wy5PN3gJuHZeDZBfbPznAMuCyhbB` now has 269 videos (the audit said 268). The first 100 match the audit exactly. The other 169 (positions 101–269) were not in `data/` by video ID. All 169 returned YouTube oEmbed 200, channel “Spanish With Liliana”. They were added to `data/listening.json` as `type: "youtube-video"` (169 entries). `data/resources.json` still represents this playlist with the single course entry `r268`; its `use` note now says all 269 lessons are captured and points to listening.
+- **Dreaming Spanish Podcast: filled for every public episode.** Playlist `PLlpPf-YgbU7HDyS2Ic86G7tc1I0Tpr2Ty` now has 81 entries (the audit said 79). The 77 audited episodes are all in it. Of the 4 not in the audit, 2 are public and were confirmed with yt-dlp metadata (language `es`, channel Dreaming Spanish; oEmbed returns 401 because embedding is disabled, same as the other Dreaming Spanish videos): “If You Start Spanish Today, How Good Could You Be In One Year?” (`HKD3M2aQzWY`) and “Things That Are Normal in Movies (But Weird in Real Life)” (`RpVIreakEw8`). Both were added to `data/listening.json` as `type: "podcast"`. The other 2 (`wWLa29K8Mus`, `vBEK26iYnjg`) are private videos (oEmbed 403, yt-dlp “Private video”), so they cannot be added without access.
 
 ## Techniques dataset (`data/techniques.json`)
 Each technique has `id`, `title`, `category`, `summary`, `howToApply` (steps tied to Listening, Shadowing, Phrasebook, Roleplays, Think It Out, Stories, Dialogues, Top Words), `bestForLevel`, `sources` (`{title, channel, url, playlist}` from Simon’s playlists), and `evidence` (the video titles, chapters or transcript points the technique is based on). Technique content was checked against video descriptions and chapters from `yt-dlp`, and against the transcript for the Days and Words video.
