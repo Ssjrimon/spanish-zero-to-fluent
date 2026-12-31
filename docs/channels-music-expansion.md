@@ -219,3 +219,175 @@ Notes:
 - "Fuerza Regida & Neton Vega – La Noche Perfecta" links to the official live-session video on the Fuerza Regida channel.
 - Chart positions are a snapshot from late December 2026 and will change.
 - Free-tools research was out of scope for this change (handled separately).
+
+## Second import: Skill bot list
+
+Imported on 2026-12-31 from the deduplicated Skill bot list and checked again against the current `data/` files by YouTube handle, channel URL/ID, video ID, channel name and artist + title.
+
+| File | Before | Added | After |
+|---|---|---|---|
+| data/resources.json | 577 | 88 (57 channels + 31 songs) | 665 |
+| data/listening.json (external) | 675 | 88 (57 channels + 31 songs) | 763 |
+
+All 57 imported channels loaded, are Spanish-language and are aimed at teens or adults. YouTube lists each in its stated country except El Robot de Platón, which lists no country; its creator, Aldo Bartra, is Peruvian. None is registered in the US. All had uploads in November or December 2026 (approximate dates from yt-dlp).
+
+WestCOL uses `https://www.youtube.com/channel/UCEg_iK8FKwZfpRMn4-AnnnQ`, which works; its handle URL `https://www.youtube.com/@WestCOL` returns 404. The Library YouTube channels filter also recognizes channel-ID URLs.
+
+Every imported song video returned HTTP 200 from YouTube oEmbed. 31 songs have short excerpts checked against lrclib.net; 0 have empty excerpts. Chart tags come from the kworb.net Spotify weekly charts for the week of 2026-12-24; songs not found there are labeled "Popular recent release" without a chart claim.
+
+### Channels by country (second import)
+
+| Country | Channels |
+|---|---|
+| Mexico | 4 |
+| Spain | 8 |
+| Argentina | 7 |
+| Colombia | 5 |
+| Chile | 4 |
+| Peru | 4 |
+| Venezuela | 3 |
+| Ecuador | 2 |
+| Uruguay | 3 |
+| Dominican Republic | 2 |
+| Guatemala | 3 |
+| Costa Rica | 1 |
+| Panama | 2 |
+| El Salvador | 1 |
+| Honduras | 2 |
+| Nicaragua | 1 |
+| Bolivia | 3 |
+| Paraguay | 1 |
+| Cuba | 1 |
+| **Total** | **57** |
+
+### Channels added (second import)
+
+| Library ID | Listening ID | Channel | Country | Category | URL |
+|---|---|---|---|---|---|
+| r578 | lis-cracks-cracks | Cracks | Mexico | Football | https://www.youtube.com/@Cracks |
+| r579 | lis-azteca-noticias-azteca-noticias | Azteca Noticias | Mexico | News | https://www.youtube.com/@aztecanoticias |
+| r580 | lis-mariana-mariana | MARIANA | Mexico | Vlogs & lifestyle | https://www.youtube.com/@MARIANAMIAMORCH |
+| r581 | lis-el-pulso-de-la-republica-el-pulso-de-la-republica | El Pulso De La República | Mexico | Political comedy | https://www.youtube.com/@elpulso |
+| r582 | lis-thegrefg-thegrefg | TheGrefg | Spain | Gaming | https://www.youtube.com/@TheGrefg |
+| r583 | lis-auron-auron | Auron | Spain | Streaming & gaming | https://www.youtube.com/@auron |
+| r584 | lis-illojuan-illojuan | IlloJuan | Spain | Gaming & comedy | https://www.youtube.com/@IlloJuan_ |
+| r585 | lis-memorias-de-pez-memorias-de-pez | Memorias de Pez | Spain | History | https://www.youtube.com/@MemoriasDePez |
+| r586 | lis-el-comidista-en-el-pais-el-comidista-en-el-pais | El Comidista en EL PAÍS | Spain | Cooking | https://www.youtube.com/@ElComidistaenELPA%C3%8DS |
+| r587 | lis-xataka-xataka | Xataka | Spain | Tech | https://www.youtube.com/@XatakaTV |
+| r588 | lis-nate-gentile-nate-gentile | Nate Gentile | Spain | Tech | https://www.youtube.com/@NateGentile7 |
+| r589 | lis-el-pais-el-pais | EL PAÍS | Spain | News | https://www.youtube.com/@elpais |
+| r590 | lis-locos-x-el-asado-locos-x-el-asado | Locos X el Asado | Argentina | Cooking & asado | https://www.youtube.com/@LocosXelAsadoOficial |
+| r591 | lis-historias-innecesarias-historias-innecesarias | Historias Innecesarias | Argentina | History | https://www.youtube.com/@Historias.Innecesarias |
+| r592 | lis-c5n-c5n | C5N | Argentina | News | https://www.youtube.com/@c5n |
+| r593 | lis-olga-olga | OLGA | Argentina | Streaming & entertainment | https://www.youtube.com/@olgaenvivo_ |
+| r594 | lis-robleisiutu-robleisiutu | RobleisIUTU | Argentina | Gaming & vlogs | https://www.youtube.com/@RobleisIUTU |
+| r595 | lis-duki-duki | Duki | Argentina | Music | https://www.youtube.com/@duki |
+| r596 | lis-davoo-xeneize-davoo-xeneize | Davoo Xeneize | Argentina | Football | https://www.youtube.com/@DavooXeneizeRomanD10S |
+| r597 | lis-calle-y-poche-calle-y-poche | Calle y Poché | Colombia | Vlogs | https://www.youtube.com/@CallePoche |
+| r598 | lis-westcol-westcol | WestCOL | Colombia | Streaming | https://www.youtube.com/channel/UCEg_iK8FKwZfpRMn4-AnnnQ |
+| r599 | lis-la-liendra-la-liendra | La Liendra | Colombia | Comedy & vlogs | https://www.youtube.com/@laliendra_ |
+| r600 | lis-revistasemana-revistasemana | RevistaSemana | Colombia | News | https://www.youtube.com/@Revista_Semana |
+| r601 | lis-karol-g-karol-g | KAROL G | Colombia | Music | https://www.youtube.com/@KarolG |
+| r602 | lis-teletrece-teletrece | Teletrece | Chile | News | https://www.youtube.com/@T13_cl |
+| r603 | lis-meganoticias-meganoticias | Meganoticias | Chile | News | https://www.youtube.com/@Meganoticiasoficial |
+| r604 | lis-stefan-kramer-stefan-kramer | Stefan Kramer | Chile | Comedy | https://www.youtube.com/@StefanKramer |
+| r605 | lis-bio-bio-bio-bio | Bio Bio | Chile | News | https://www.youtube.com/@BioBioChile |
+| r606 | lis-rpp-noticias-rpp-noticias | RPP Noticias | Peru | News | https://www.youtube.com/@RPPNoticias |
+| r607 | lis-america-noticias-america-noticias | América Noticias | Peru | News | https://www.youtube.com/@americanoticiaspe |
+| r608 | lis-el-robot-de-platon-el-robot-de-platon | El Robot de Platón | Peru | Science | https://www.youtube.com/@ElRobotdePlaton |
+| r609 | lis-edteam-edteam | EDteam | Peru | Tech education | https://www.youtube.com/@EDteam |
+| r610 | lis-impacto-venezuela-impacto-venezuela | Impacto Venezuela | Venezuela | News | https://www.youtube.com/@ImpactoVenezuela |
+| r611 | lis-profesorbriceno-profesorbriceno | profesorbriceno | Venezuela | News & commentary | https://www.youtube.com/@profesorbricenoyoutube |
+| r612 | lis-venezolana-de-television-venezolana-de-television | Venezolana de Televisión | Venezuela | News & TV | https://www.youtube.com/@VTV-canal8 |
+| r613 | lis-teleamazonas-ecuador-teleamazonas-ecuador | Teleamazonas Ecuador | Ecuador | News | https://www.youtube.com/@TeleamazonasEcuadorOficial |
+| r614 | lis-la-posta-la-posta | La Posta | Ecuador | News | https://www.youtube.com/@LaPostaEc |
+| r615 | lis-el-observador-el-observador | El Observador | Uruguay | News | https://www.youtube.com/@ObservaUY |
+| r616 | lis-teledoce-teledoce | Teledoce | Uruguay | TV & news | https://www.youtube.com/@Teledocecom |
+| r617 | lis-vtv-noticias-vtv-noticias | VTV NOTICIAS | Uruguay | News | https://www.youtube.com/@vtvnoticias8652 |
+| r618 | lis-cdn-37-cdn-37 | CDN 37 | Dominican Republic | News | https://www.youtube.com/@cdn37rd |
+| r619 | lis-listin-diario-listin-diario | Listín Diario | Dominican Republic | News | https://www.youtube.com/@List%C3%ADnDiario-j3r |
+| r620 | lis-prensalibreoficial-prensalibreoficial | PrensaLibreOficial | Guatemala | News | https://www.youtube.com/@PrensaLibreOficial |
+| r621 | lis-soy502-soy502 | Soy502 | Guatemala | News | https://www.youtube.com/@canalsoy502 |
+| r622 | lis-guatevision-guatevision | Guatevisión | Guatemala | News | https://www.youtube.com/@guatevision_oficial |
+| r623 | lis-teletica-costa-rica-teletica-costa-rica | Teletica Costa Rica | Costa Rica | News | https://www.youtube.com/@Teleticacom |
+| r624 | lis-tvn-panama-tvn-panama | TVN Panamá | Panama | News | https://www.youtube.com/@TVNPanamaYT |
+| r625 | lis-telemetro-telemetro | Telemetro | Panama | News & TV | https://www.youtube.com/@TelemetroPa |
+| r626 | lis-el-faro-el-faro | El Faro | El Salvador | News & investigative | https://www.youtube.com/@elfaro |
+| r627 | lis-hch-television-digital-hch-television-digital | HCH Televisión Digital | Honduras | News | https://www.youtube.com/@HCHTelevisi%C3%B3nDigital |
+| r628 | lis-diario-el-heraldo-honduras-diario-el-heraldo-honduras | Diario El Heraldo Honduras | Honduras | News | https://www.youtube.com/@DiarioElHeraldoHonduras |
+| r629 | lis-confidencial-nicaragua-confidencial-nicaragua | Confidencial Nicaragua | Nicaragua | News | https://www.youtube.com/@ConfidencialNica |
+| r630 | lis-unitel-bolivia-unitel-bolivia | Unitel Bolivia | Bolivia | News | https://www.youtube.com/@unitel-bolivia |
+| r631 | lis-red-uno-de-bolivia-red-uno-de-bolivia | Red Uno De Bolivia | Bolivia | News | https://www.youtube.com/@redunotv |
+| r632 | lis-el-deber-el-deber | EL DEBER | Bolivia | News | https://www.youtube.com/@webeldeber |
+| r633 | lis-abc-tv-paraguay-abc-tv-paraguay | ABC TV Paraguay | Paraguay | News | https://www.youtube.com/@ABCParaguay |
+| r634 | lis-cubadebate-cubadebate | Cubadebate | Cuba | News | https://www.youtube.com/@cubadebatecu |
+
+### Songs added (second import)
+
+| Library ID | Listening ID | Song | Region | Source / popularity | URL | Excerpt lines | Vocab | lrclib ID |
+|---|---|---|---|---|---|---|---|---|
+| r635 | lis-rey-quinto-increible | Rey Quinto & Tito Double P – Increíble | Mexican | Spotify Mexico #11 (weekly, Dec 2026) | https://www.youtube.com/watch?v=IaVqp_udJeY | 3 | 5 | 42217399 |
+| r636 | lis-peso-pluma-dopamina | Peso Pluma & Tito Double P – Dopamina | Mexican | Spotify Mexico #107 (weekly, Dec 2026) | https://www.youtube.com/watch?v=guFFBwipASU | 3 | 5 | 30155330 |
+| r637 | lis-junior-h-letal-droga-letal | Junior H, Gael Valenzuela & Peso Pluma – Letal (Droga Letal) | Mexican | Popular recent release | https://www.youtube.com/watch?v=WguYL0WqNhA | 3 | 5 | 36934972 |
+| r638 | lis-alfredo-olivas-esta-mi-pasion | Alfredo Olivas – Esta Mi Pasión | Mexican | Popular recent release | https://www.youtube.com/watch?v=XCkebiOHmhc | 3 | 5 | 40504562 |
+| r639 | lis-omar-courtz-koko | Omar Courtz – KOKO | Puerto Rican | Spotify Peru #13 · Spotify Argentina #18 (weekly, Dec 2026) | https://www.youtube.com/watch?v=slmRkI1xAqk | 3 | 5 | 29788368 |
+| r640 | lis-j-balvin-tonto | J Balvin, Ryan Castro & DJ Snake – Tonto | Colombian | Popular recent release | https://www.youtube.com/watch?v=7hJ00483eN4 | 3 | 5 | 29503816 |
+| r641 | lis-daddy-yankee-pokito | Daddy Yankee & Diljit Dosanjh – Pokito | Puerto Rican | Popular recent release | https://www.youtube.com/watch?v=XO1h5G6xytU | 2 | 5 | 40059075 |
+| r642 | lis-bizarrap-bzrp-music-sessions-vol-0-66 | Bizarrap & Daddy Yankee – Bzrp Music Sessions, Vol. 0/66 | Argentine / Puerto Rican | Popular recent release | https://www.youtube.com/watch?v=qNw8ejrI0nM | 2 | 5 | 38927199 |
+| r643 | lis-young-miko-biaf-3 | Young Miko – BIAF <3 | Puerto Rican | Popular recent release | https://www.youtube.com/watch?v=BboJ9CzPhnM | 3 | 5 | 33000916 |
+| r644 | lis-cyril-kamer-megan-foxxx | Cyril Kamer – Megan Foxxx | Spain | Spotify Spain #2 (weekly, Dec 2026) | https://www.youtube.com/watch?v=nPYAgiQEGzw | 3 | 5 | 43102974 |
+| r645 | lis-rosalia-la-perla | Rosalía ft. Yahritza y Su Esencia – La Perla | Spain | Spotify Spain #151 (weekly, Dec 2026) | https://www.youtube.com/watch?v=GkTWxDB21cA | 3 | 5 | 32742030 |
+| r646 | lis-judeline-la-falda | Judeline – La Falda | Spain | Spotify Spain #37 (weekly, Dec 2026) | https://www.youtube.com/watch?v=7L6oiqd91qE | 3 | 5 | 40730915 |
+| r647 | lis-lali-en-italia | Lali, Miranda! & BOM – En Italia | Argentine | Spotify Argentina #17 (weekly, Dec 2026) | https://www.youtube.com/watch?v=NPHAbKe9spU | 3 | 5 | 40129831 |
+| r648 | lis-desakta2-la-carretera-quien-dice-en-vivo | DesaKTa2 & El Lauti – La Carretera / Quien Dice (En Vivo) | Argentine | Spotify Argentina #6 (weekly, Dec 2026) | https://www.youtube.com/watch?v=P5XJLD1XFu4 | 3 | 5 | 42774712 |
+| r649 | lis-milo-j-nino | Milo J – Niño | Argentine | Spotify Argentina #61 · Spotify Chile #92 (weekly, Dec 2026) | https://www.youtube.com/watch?v=Lg2UXs9SDx4 | 2 | 5 | 30412983 |
+| r650 | lis-easykid-y-si-peleamos | Easykid & Kali Uchis – Y Si Peleamos | Chilean | Popular recent release | https://www.youtube.com/watch?v=vVZCdFWROdw | 3 | 5 | 29818008 |
+| r651 | lis-carlos-vives-te-dedico | Carlos Vives – Te Dedico | Colombian | Popular recent release | https://www.youtube.com/watch?v=H8KW0SgW99I | 2 | 5 | 33387043 |
+| r652 | lis-fonseca-antes-que-el-tiempo-se-vaya | Fonseca & Juanes – Antes que el tiempo se vaya | Colombian | Popular recent release | https://www.youtube.com/watch?v=MMjG1pb3RiY | 2 | 5 | 33608694 |
+| r653 | lis-kany-garcia-amor-bonito | Kany García & Juan Luis Guerra – Amor Bonito | Puerto Rican / Dominican | Popular recent release | https://www.youtube.com/watch?v=MSFGno4v7_Y | 3 | 5 | 32654486 |
+| r654 | lis-kany-garcia-a-la-nina-que-fui | Kany García – A La Niña Que Fui | Puerto Rican | Popular recent release | https://www.youtube.com/watch?v=0oFHYjyOZZc | 3 | 5 | 32838329 |
+| r655 | lis-maluma-loco-x-volver | Maluma – Loco X Volver | Colombian | Popular recent release | https://www.youtube.com/watch?v=FUngxUY9RL8 | 3 | 5 | 36270914 |
+| r656 | lis-elena-rose-la-semana | Elena Rose & Manuel Turizo – La Semana | Venezuelan / Colombian | Popular recent release | https://www.youtube.com/watch?v=HIDz2Qndvy0 | 2 | 5 | 36941812 |
+| r657 | lis-fito-paez-shine | Fito Páez – Shine | Argentine | Popular recent release | https://www.youtube.com/watch?v=HDUbKapl-sU | 3 | 5 | 34048750 |
+| r658 | lis-juanes-muerdeme | Juanes & Bomba Estéreo – Muérdeme | Colombian | Popular recent release | https://www.youtube.com/watch?v=gl1d_GdX0xw | 3 | 5 | 29632530 |
+| r659 | lis-morat-tu-carcel | Morat – Tu Cárcel | Colombian | Popular recent release | https://www.youtube.com/watch?v=TsYRjVPfurY | 3 | 5 | 30500401 |
+| r660 | lis-ed-maverick-sahuaro | Ed Maverick & Little Jesus – Sahuaro | Mexican | Popular recent release | https://www.youtube.com/watch?v=nPJoCU1GgB0 | 3 | 5 | 40909331 |
+| r661 | lis-eladio-carrion-polaroid | Eladio Carrión – Polaroid | Puerto Rican | Popular recent release | https://www.youtube.com/watch?v=9KH0lpEM8vE | 2 | 5 | 33001007 |
+| r662 | lis-arcangel-hoy-se-guaya | Arcángel – Hoy Se Guaya | Puerto Rican | Popular recent release | https://www.youtube.com/watch?v=NTmWcpfYpOE | 3 | 5 | 36789476 |
+| r663 | lis-danny-ocean-corazon | Danny Ocean – Corazón | Venezuelan | Popular recent release | https://www.youtube.com/watch?v=cTn_NRZRIa8 | 3 | 5 | 33051810 |
+| r664 | lis-luis-miguel-mi-gran-amor | Luis Miguel – Mi Gran Amor | Mexican | Popular recent release | https://www.youtube.com/watch?v=ermIJ9QF-6g | 3 | 5 | 42000121 |
+| r665 | lis-los-angeles-azules-amor-a-primera-vista | Los Ángeles Azules, Belinda, Lalo Ebratt & Horacio Palencia – Amor A Primera Vista | Mexican / Colombian | Spotify Peru #7 · Spotify Mexico #103 (weekly, Dec 2026) | https://www.youtube.com/watch?v=SlgtjRq5AXs | 2 | 5 | 8248714 |
+
+### Dropped from the second import
+
+- Song: Xavi – Miami — US-based/US-born lead artist (Xavi, Mexican-American regional music).
+- Song: Romeo Santos & Prince Royce – Ay! San Miguel — US-based artists (Romeo Santos and Prince Royce).
+- Song: Santana & Becky G – Mi Gran Amor — US-based artists (Santana and Becky G).
+
+## Fixes from verification-report
+
+Corrections to existing entries from 0786463 based on `docs/verification-report.md`. No entries were deleted, and each channel keeps its original `region`. The same notes were added to the linked `data/listening.json` entries.
+
+- r461 Pautips (YouTube): Colombian creator, channel registered in the US.
+- r501 El Pitazo (YouTube): Venezuelan news outlet, channel registered in the US.
+- r502 Chente Ydrach (YouTube): Puerto Rican channel, registered on YouTube in Puerto Rico.
+- r503 MoluscoTV (YouTube): Puerto Rican channel, registered on YouTube in Puerto Rico.
+- r504 Jay Fonseca (YouTube): Puerto Rican channel, registered on YouTube in Puerto Rico.
+- r505 Alofokeradioshow (YouTube): Dominican creator, channel registered in the US.
+- r508 Cubanos por el Mundo (YouTube): Cuban collective, channel registered in the US.
+- r509 ALAIN PAPARAZZI CUBANO (YouTube): Cuban creator, channel registered in the US.
+- r487 HolaSoyGerman. (YouTube): no new uploads since November 2016 — back catalog.
+- r473 AuronPlay (YouTube): no new uploads since November 2020 — back catalog.
+- r429 Yuya (YouTube): no new uploads since December 2021 — back catalog.
+- r428 Werever2morro (YouTube): no new uploads since August 2022 — back catalog.
+- r432 Kimberly Loaiza (YouTube): no new uploads since December 2023 — back catalog.
+- r480 Jaime Altozano (YouTube): no new uploads since January 2024 — back catalog.
+- r430 Juanpa Zurita (YouTube): no new uploads since April 2024 — back catalog.
+- r515 DataEspresso (YouTube): no new uploads since November 2025 — back catalog.
+- r441 Campechaneando (YouTube): no new uploads since February 2026 — back catalog.
+- r514 urugoddos (YouTube): no new uploads since March 2026 — back catalog.
+- r443 Ari Gameplays (YouTube): no new uploads since April 2026 — back catalog.
+- r525 ATB (YouTube): no new uploads since April 2026 — back catalog.
+- r490 Edo Caroe (YouTube): no new uploads since June 2026 — back catalog.
+- r484 VisualPolitik (YouTube): Spanish-language channel registered on YouTube in Estonia.
+- r538 Clave Especial – SIETE: removed the unverified chart claim ('Spotify Mexico #11 (new entry)') from the Library and Listening entries and replaced it with 'Recent release (Dec 2026)'. The song was not found on the checked Spotify weekly charts; [Rolling Stone en Español](https://es.rollingstone.com/clave-especial-despide-el-ano-con-siete-una-cancion-que-invoca-al-exito-en-2027/) reported the release on December 23, 2026.
