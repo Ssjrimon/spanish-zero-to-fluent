@@ -24825,6 +24825,198 @@
         ],
         "lyricsUrl": "https://genius.com/search?q=Ratatat%20Wildcat%20(E*vax%20Remix)"
       }
+    },
+    {
+      "id": "lis-xavi-miami",
+      "level": "B2",
+      "type": "song",
+      "title": "Miami",
+      "creator": "Xavi",
+      "url": "https://www.youtube.com/watch?v=KCMZe7ATHg8",
+      "why": "Corridos tumbados by Xavi. Popular recent release. Xavi is a Mexican-American artist born in the US. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": true,
+      "resourceId": "r690",
+      "verified": {
+        "checkedAt": "2026-12-31T07:05:28Z",
+        "status": 200,
+        "title": "Xavi - Miami (Lyric Video)",
+        "channel": "Xavi Oficial"
+      },
+      "label": "Added",
+      "genre": "Corridos tumbados",
+      "viralTag": "Popular recent release",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "De SHEIN a LV",
+            "en": "From SHEIN to LV"
+          },
+          {
+            "es": "De todo te compré",
+            "en": "I bought you everything"
+          },
+          {
+            "es": "Te lo dejé bien claro",
+            "en": "I made it very clear to you"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "la neta",
+            "en": "the truth / honestly",
+            "note": "Very common Mexican slang"
+          },
+          {
+            "es": "cagadero",
+            "en": "total mess / shit show",
+            "note": "From cagar, to shit"
+          },
+          {
+            "es": "el vicio",
+            "en": "addiction / vice",
+            "note": "Also used for a habit"
+          },
+          {
+            "es": "dejaste",
+            "en": "you left",
+            "note": "Preterite tú form of dejar"
+          },
+          {
+            "es": "mamita",
+            "en": "baby / darling",
+            "note": "Affectionate term for an attractive woman"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Xavi%20Miami"
+      }
+    },
+    {
+      "id": "lis-romeo-santos-ay-san-miguel",
+      "level": "B2",
+      "type": "song",
+      "title": "Ay! San Miguel",
+      "creator": "Romeo Santos & Prince Royce",
+      "url": "https://www.youtube.com/watch?v=-uvNvVtUidc",
+      "why": "Bachata by Romeo Santos & Prince Royce. Popular recent release. Romeo Santos and Prince Royce are US-based Dominican-American artists. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": false,
+      "resourceId": "r691",
+      "verified": {
+        "checkedAt": "2026-12-31T07:05:28Z",
+        "status": 200,
+        "title": "Romeo Santos, Prince Royce - Ay! San Miguel (Official Video)",
+        "channel": "RomeoSantosVEVO"
+      },
+      "label": "Added",
+      "genre": "Bachata",
+      "viralTag": "Popular recent release",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "¡Ay! San Miguel, destruye al maleficio",
+            "en": "Oh! Saint Michael, destroy the curse"
+          },
+          {
+            "es": "De lo malo, protege mi amorcito",
+            "en": "From evil, protect my little love"
+          },
+          {
+            "es": "En nombre de Dios, rompe ese hechizo",
+            "en": "In the name of God, break that spell"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "el maleficio",
+            "en": "the curse",
+            "note": "Related to mal, evil"
+          },
+          {
+            "es": "el hechizo",
+            "en": "the spell",
+            "note": "hechizar = to cast a spell on"
+          },
+          {
+            "es": "la bruja",
+            "en": "the witch",
+            "note": "Masculine: brujo"
+          },
+          {
+            "es": "celosos",
+            "en": "jealous",
+            "note": "celos = jealousy"
+          },
+          {
+            "es": "el azabache",
+            "en": "jet (black stone)",
+            "note": "Worn as a protective amulet"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Romeo%20Santos%20%26%20Prince%20Royce%20Ay!%20San%20Miguel"
+      }
+    },
+    {
+      "id": "lis-santana-mi-gran-amor",
+      "level": "B2",
+      "type": "song",
+      "title": "Mi Gran Amor",
+      "creator": "Santana & Becky G",
+      "url": "https://www.youtube.com/watch?v=VW3VSFy-dgw",
+      "why": "Latin rock by Santana & Becky G. Popular recent release. Santana and Becky G are US-based artists of Mexican origin. Open the Genius link for the full lyrics, then study the vocab and shadow along with the track.",
+      "mexican": true,
+      "resourceId": "r692",
+      "verified": {
+        "checkedAt": "2026-12-31T07:05:28Z",
+        "status": 200,
+        "title": "Santana, Becky G - Mi Gran Amor (Official Video)",
+        "channel": "SantanaVEVO"
+      },
+      "label": "Added",
+      "genre": "Latin rock",
+      "viralTag": "Popular recent release",
+      "lyrics": {
+        "excerpt": [
+          {
+            "es": "No se imaginaba",
+            "en": "He couldn't imagine"
+          },
+          {
+            "es": "Que ya no iba a volver",
+            "en": "That he wasn't going to come back"
+          },
+          {
+            "es": "Que al trabajo iba a caer la migra, migra",
+            "en": "That immigration agents were going to raid the workplace"
+          }
+        ],
+        "vocab": [
+          {
+            "es": "la migra",
+            "en": "immigration enforcement",
+            "note": "Informal short form of migración"
+          },
+          {
+            "es": "caer",
+            "en": "to fall / to show up suddenly",
+            "note": "caer la migra = immigration agents raid or arrive"
+          },
+          {
+            "es": "en chinga",
+            "en": "in a hurry / working like hell",
+            "note": "Direct Mexican expression; also means doing something very fast"
+          },
+          {
+            "es": "el abogado",
+            "en": "the lawyer",
+            "note": "Feminine: abogada"
+          },
+          {
+            "es": "la pesadilla",
+            "en": "the nightmare",
+            "note": "Opposite in meaning to sueño, dream"
+          }
+        ],
+        "lyricsUrl": "https://genius.com/search?q=Santana%20%26%20Becky%20G%20Mi%20Gran%20Amor"
+      }
     }
   ],
   "passages": [

@@ -360,9 +360,7 @@ Every imported song video returned HTTP 200 from YouTube oEmbed. 31 songs have s
 
 ### Dropped from the second import
 
-- Song: Xavi – Miami — US-based/US-born lead artist (Xavi, Mexican-American regional music).
-- Song: Romeo Santos & Prince Royce – Ay! San Miguel — US-based artists (Romeo Santos and Prince Royce).
-- Song: Santana & Becky G – Mi Gran Amor — US-based artists (Santana and Becky G).
+- Initially three songs by US-based artists were left out. They were added afterward; see the section at the end of this document. The restriction to content from outside the US applies only to channels, not to music.
 
 ## Fixes from verification-report
 
@@ -406,3 +404,13 @@ The channels from 0786463 that YouTube lists as US-registered remain in the app 
 - r613 [Teleamazonas Ecuador](https://www.youtube.com/@TeleamazonasEcuadorOficial) — Ecuador
 
 The remaining channels from the second import are also outside the US and are additional entries.
+
+## Songs restored: US-based artists
+
+Added on 2026-12-31 to both data/resources.json and data/listening.json after checking for duplicates. All three videos returned HTTP 200 from YouTube oEmbed, and all excerpts were checked against lrclib.net.
+
+| Library ID | Listening ID | Song | Region | URL | Excerpt lines | Vocab | lrclib ID |
+|---|---|---|---|---|---|---|---|
+| r690 | lis-xavi-miami | Xavi – Miami | Mexican-American | https://www.youtube.com/watch?v=KCMZe7ATHg8 | 3 | 5 | 40268264 |
+| r691 | lis-romeo-santos-ay-san-miguel | Romeo Santos & Prince Royce – Ay! San Miguel | Dominican | https://www.youtube.com/watch?v=-uvNvVtUidc | 3 | 5 | 25069220 |
+| r692 | lis-santana-mi-gran-amor | Santana & Becky G – Mi Gran Amor | Mexican / Mexican-American | https://www.youtube.com/watch?v=VW3VSFy-dgw | 3 | 5 | 35358100 |
