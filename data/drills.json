@@ -7818,6 +7818,823 @@
       "pauseSec": 5,
       "reaskOf": null,
       "label": "Added"
+    },
+    {
+      "id": "drill-fsi-01",
+      "unit": "0-1",
+      "order": 101,
+      "cueEn": "Good morning, how are you? (formal)",
+      "answerEs": "Buenos días, ¿cómo está usted?",
+      "accepted": [
+        "Buenos días, ¿cómo está usted?",
+        "Buenos días, ¿cómo está?"
+      ],
+      "pauseSec": 4,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-02",
+      "unit": "0-1",
+      "order": 102,
+      "cueEn": "Very well, thank you, and you? (formal)",
+      "answerEs": "Muy bien, gracias, ¿y usted?",
+      "accepted": [
+        "Muy bien, gracias, ¿y usted?"
+      ],
+      "pauseSec": 4,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-03",
+      "unit": "0-1",
+      "order": 103,
+      "cueEn": "Please speak more slowly.",
+      "answerEs": "Por favor, hable más despacio.",
+      "accepted": [
+        "Por favor, hable más despacio.",
+        "Hable más despacio, por favor."
+      ],
+      "pauseSec": 4,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-04",
+      "unit": "0-2",
+      "order": 104,
+      "cueEn": "I am from the United States.",
+      "answerEs": "Soy de los Estados Unidos.",
+      "accepted": [
+        "Soy de los Estados Unidos.",
+        "Soy de Estados Unidos."
+      ],
+      "pauseSec": 4,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-05",
+      "unit": "0-2",
+      "order": 105,
+      "cueEn": "Where is the train station?",
+      "answerEs": "¿Dónde está la estación de tren?",
+      "accepted": [
+        "¿Dónde está la estación de tren?",
+        "¿Dónde queda la estación de tren?"
+      ],
+      "pauseSec": 4,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-06",
+      "unit": "0-2",
+      "order": 106,
+      "cueEn": "It is right here on the right.",
+      "answerEs": "Está aquí mismo a la derecha.",
+      "accepted": [
+        "Está aquí mismo a la derecha.",
+        "Está aquí a la derecha."
+      ],
+      "pauseSec": 4,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-07",
+      "unit": "0-3",
+      "order": 107,
+      "cueEn": "Give me the pen, please. (formal)",
+      "answerEs": "Deme la pluma, por favor.",
+      "accepted": [
+        "Deme la pluma, por favor.",
+        "Deme el bolígrafo, por favor."
+      ],
+      "pauseSec": 4,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-08",
+      "unit": "0-3",
+      "order": 108,
+      "cueEn": "Pass me the book, please. (formal)",
+      "answerEs": "Páseme el libro, por favor.",
+      "accepted": [
+        "Páseme el libro, por favor."
+      ],
+      "pauseSec": 4,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-09",
+      "unit": "0-4",
+      "order": 109,
+      "cueEn": "What time is it right now?",
+      "answerEs": "¿Qué hora es ahora mismo?",
+      "accepted": [
+        "¿Qué hora es ahora mismo?",
+        "¿Qué hora es?"
+      ],
+      "pauseSec": 4,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-10",
+      "unit": "0-4",
+      "order": 110,
+      "cueEn": "It is half past three in the afternoon.",
+      "answerEs": "Son las tres y media de la tarde.",
+      "accepted": [
+        "Son las tres y media de la tarde."
+      ],
+      "pauseSec": 4,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-11",
+      "unit": "0-4",
+      "order": 111,
+      "cueEn": "Minimal pair (r vs rr): but / dog",
+      "answerEs": "pero, perro",
+      "accepted": [
+        "pero, perro",
+        "pero perro"
+      ],
+      "pauseSec": 3,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-12",
+      "unit": "0-4",
+      "order": 112,
+      "cueEn": "Minimal pair (r vs rr): expensive / car",
+      "answerEs": "caro, carro",
+      "accepted": [
+        "caro, carro",
+        "caro carro"
+      ],
+      "pauseSec": 3,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-13",
+      "unit": "1-1",
+      "order": 101,
+      "cueEn": "I want to eat something light.",
+      "answerEs": "Quiero comer algo ligero.",
+      "accepted": [
+        "Quiero comer algo ligero."
+      ],
+      "pauseSec": 4,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-14",
+      "unit": "1-1",
+      "order": 102,
+      "cueEn": "We want to drink cold water.",
+      "answerEs": "Queremos tomar agua fría.",
+      "accepted": [
+        "Queremos tomar agua fría.",
+        "Queremos beber agua fría."
+      ],
+      "pauseSec": 4,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-15",
+      "unit": "1-2",
+      "order": 103,
+      "cueEn": "How much does this shirt cost?",
+      "answerEs": "¿Cuánto cuesta esta camisa?",
+      "accepted": [
+        "¿Cuánto cuesta esta camisa?"
+      ],
+      "pauseSec": 4,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-16",
+      "unit": "1-2",
+      "order": 104,
+      "cueEn": "Do you have a smaller size? (formal)",
+      "answerEs": "¿Tiene una talla más pequeña?",
+      "accepted": [
+        "¿Tiene una talla más pequeña?",
+        "¿Tiene una talla más chica?"
+      ],
+      "pauseSec": 4,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-17",
+      "unit": "1-3",
+      "order": 105,
+      "cueEn": "I have to go to the bank before noon.",
+      "answerEs": "Tengo que ir al banco antes del mediodía.",
+      "accepted": [
+        "Tengo que ir al banco antes del mediodía."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-18",
+      "unit": "1-3",
+      "order": 106,
+      "cueEn": "She has to call her office today.",
+      "answerEs": "Ella tiene que llamar a su oficina hoy.",
+      "accepted": [
+        "Ella tiene que llamar a su oficina hoy.",
+        "Tiene que llamar a su oficina hoy."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-19",
+      "unit": "1-4",
+      "order": 107,
+      "cueEn": "We are going to visit the museum tomorrow.",
+      "answerEs": "Vamos a visitar el museo mañana.",
+      "accepted": [
+        "Vamos a visitar el museo mañana."
+      ],
+      "pauseSec": 4,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-20",
+      "unit": "1-4",
+      "order": 108,
+      "cueEn": "They are going to arrive at eight.",
+      "answerEs": "Ellos van a llegar a las ocho.",
+      "accepted": [
+        "Ellos van a llegar a las ocho.",
+        "Van a llegar a las ocho."
+      ],
+      "pauseSec": 4,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-21",
+      "unit": "1-5",
+      "order": 109,
+      "cueEn": "I know how to speak a little Spanish.",
+      "answerEs": "Sé hablar un poco de español.",
+      "accepted": [
+        "Sé hablar un poco de español."
+      ],
+      "pauseSec": 4,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-22",
+      "unit": "1-5",
+      "order": 110,
+      "cueEn": "Do you know Mexico City? (familiarity)",
+      "answerEs": "¿Conoces la Ciudad de México?",
+      "accepted": [
+        "¿Conoces la Ciudad de México?",
+        "¿Conoce la Ciudad de México?"
+      ],
+      "pauseSec": 4,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-23",
+      "unit": "1-5",
+      "order": 111,
+      "cueEn": "I cannot go out tonight because I am tired.",
+      "answerEs": "No puedo salir esta noche porque estoy cansado.",
+      "accepted": [
+        "No puedo salir esta noche porque estoy cansado.",
+        "No puedo salir esta noche porque estoy cansada."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-24",
+      "unit": "1-5",
+      "order": 112,
+      "cueEn": "He just called five minutes ago.",
+      "answerEs": "Acaba de llamar hace cinco minutos.",
+      "accepted": [
+        "Acaba de llamar hace cinco minutos.",
+        "Él acaba de llamar hace cinco minutos."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-25",
+      "unit": "2-1",
+      "order": 101,
+      "cueEn": "Yesterday I bought fruit at the market.",
+      "answerEs": "Ayer compré fruta en el mercado.",
+      "accepted": [
+        "Ayer compré fruta en el mercado."
+      ],
+      "pauseSec": 4,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-26",
+      "unit": "2-1",
+      "order": 102,
+      "cueEn": "Did you speak with the manager this morning?",
+      "answerEs": "¿Hablaste con el gerente esta mañana?",
+      "accepted": [
+        "¿Hablaste con el gerente esta mañana?",
+        "¿Habló con el gerente esta mañana?"
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-27",
+      "unit": "2-2",
+      "order": 103,
+      "cueEn": "We went to the theater last night.",
+      "answerEs": "Fuimos al teatro anoche.",
+      "accepted": [
+        "Fuimos al teatro anoche."
+      ],
+      "pauseSec": 4,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-28",
+      "unit": "2-2",
+      "order": 104,
+      "cueEn": "They could not find a taxi.",
+      "answerEs": "No pudieron encontrar un taxi.",
+      "accepted": [
+        "No pudieron encontrar un taxi.",
+        "Ellos no pudieron encontrar un taxi."
+      ],
+      "pauseSec": 4,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-29",
+      "unit": "2-3",
+      "order": 105,
+      "cueEn": "He told me he is coming right away.",
+      "answerEs": "Me dijo que viene enseguida.",
+      "accepted": [
+        "Me dijo que viene enseguida.",
+        "Él me dijo que viene enseguida."
+      ],
+      "pauseSec": 4,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-30",
+      "unit": "2-3",
+      "order": 106,
+      "cueEn": "I gave him the address yesterday.",
+      "answerEs": "Le di la dirección ayer.",
+      "accepted": [
+        "Le di la dirección ayer."
+      ],
+      "pauseSec": 4,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-31",
+      "unit": "2-4",
+      "order": 107,
+      "cueEn": "Can you ask him if he has time?",
+      "answerEs": "¿Puedes preguntarle si tiene tiempo?",
+      "accepted": [
+        "¿Puedes preguntarle si tiene tiempo?",
+        "¿Puede preguntarle si tiene tiempo?"
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-32",
+      "unit": "2-4",
+      "order": 108,
+      "cueEn": "I am going to send it to you today.",
+      "answerEs": "Te lo voy a mandar hoy.",
+      "accepted": [
+        "Te lo voy a mandar hoy.",
+        "Voy a mandártelo hoy.",
+        "Te lo voy a enviar hoy."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-33",
+      "unit": "2-5",
+      "order": 109,
+      "cueEn": "What a lot of people on the street!",
+      "answerEs": "¡Qué cantidad de gente en la calle!",
+      "accepted": [
+        "¡Qué cantidad de gente en la calle!",
+        "¡Cuánta gente en la calle!"
+      ],
+      "pauseSec": 4,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-34",
+      "unit": "2-5",
+      "order": 110,
+      "cueEn": "This coffee is hotter than that one.",
+      "answerEs": "Este café está más caliente que ese.",
+      "accepted": [
+        "Este café está más caliente que ese."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-35",
+      "unit": "2-5",
+      "order": 111,
+      "cueEn": "It has been raining since this morning.",
+      "answerEs": "Hace horas que llueve desde esta mañana.",
+      "accepted": [
+        "Hace horas que llueve desde esta mañana.",
+        "Llueve desde esta mañana."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-36",
+      "unit": "2-5",
+      "order": 112,
+      "cueEn": "I still have not seen that movie.",
+      "answerEs": "Todavía no he visto esa película.",
+      "accepted": [
+        "Todavía no he visto esa película."
+      ],
+      "pauseSec": 4,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-37",
+      "unit": "3-1",
+      "order": 101,
+      "cueEn": "When I lived there, I walked to work every day.",
+      "answerEs": "Cuando vivía allá, caminaba al trabajo todos los días.",
+      "accepted": [
+        "Cuando vivía allá, caminaba al trabajo todos los días.",
+        "Cuando vivía allí, caminaba al trabajo todos los días."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-38",
+      "unit": "3-1",
+      "order": 102,
+      "cueEn": "It was raining when we left the house.",
+      "answerEs": "Estaba lloviendo cuando salimos de la casa.",
+      "accepted": [
+        "Estaba lloviendo cuando salimos de la casa.",
+        "Llovía cuando salimos de la casa."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-39",
+      "unit": "3-2",
+      "order": 103,
+      "cueEn": "This beach is as pretty as the other one.",
+      "answerEs": "Esta playa es tan bonita como la otra.",
+      "accepted": [
+        "Esta playa es tan bonita como la otra."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-40",
+      "unit": "3-2",
+      "order": 104,
+      "cueEn": "He has as many books as his sister.",
+      "answerEs": "Tiene tantos libros como su hermana.",
+      "accepted": [
+        "Tiene tantos libros como su hermana.",
+        "Él tiene tantos libros como su hermana."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-41",
+      "unit": "3-3",
+      "order": 105,
+      "cueEn": "My keys got lost on the way.",
+      "answerEs": "Se me perdieron las llaves en el camino.",
+      "accepted": [
+        "Se me perdieron las llaves en el camino."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-42",
+      "unit": "3-3",
+      "order": 106,
+      "cueEn": "I forgot to bring my wallet.",
+      "answerEs": "Se me olvidó traer mi cartera.",
+      "accepted": [
+        "Se me olvidó traer mi cartera.",
+        "Se me olvidó traer la cartera."
+      ],
+      "pauseSec": 4,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-43",
+      "unit": "3-4",
+      "order": 107,
+      "cueEn": "Spanish is spoken in over twenty countries.",
+      "answerEs": "Se habla español en más de veinte países.",
+      "accepted": [
+        "Se habla español en más de veinte países."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-44",
+      "unit": "3-4",
+      "order": 108,
+      "cueEn": "Tickets are sold at the entrance.",
+      "answerEs": "Se venden boletos en la entrada.",
+      "accepted": [
+        "Se venden boletos en la entrada.",
+        "Los boletos se venden en la entrada."
+      ],
+      "pauseSec": 4,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-45",
+      "unit": "4-1",
+      "order": 101,
+      "cueEn": "I hope you feel better soon.",
+      "answerEs": "Espero que te sientas mejor pronto.",
+      "accepted": [
+        "Espero que te sientas mejor pronto."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-46",
+      "unit": "4-1",
+      "order": 102,
+      "cueEn": "The doctor recommends that you rest.",
+      "answerEs": "El doctor recomienda que descanses.",
+      "accepted": [
+        "El doctor recomienda que descanses.",
+        "El médico recomienda que descanses."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-47",
+      "unit": "4-2",
+      "order": 103,
+      "cueEn": "Call me as soon as you arrive at the airport.",
+      "answerEs": "Llámame en cuanto llegues al aeropuerto.",
+      "accepted": [
+        "Llámame en cuanto llegues al aeropuerto.",
+        "Llámame tan pronto como llegues al aeropuerto."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-48",
+      "unit": "4-2",
+      "order": 104,
+      "cueEn": "We will eat before the movie starts.",
+      "answerEs": "Vamos a comer antes de que empiece la película.",
+      "accepted": [
+        "Vamos a comer antes de que empiece la película.",
+        "Comeremos antes de que empiece la película."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-49",
+      "unit": "4-3",
+      "order": 105,
+      "cueEn": "I would like to visit Colombia next year.",
+      "answerEs": "Me gustaría visitar Colombia el próximo año.",
+      "accepted": [
+        "Me gustaría visitar Colombia el próximo año.",
+        "Me gustaría visitar Colombia el año que viene."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-50",
+      "unit": "4-3",
+      "order": 106,
+      "cueEn": "Could you tell me where the clinic is? (formal)",
+      "answerEs": "¿Podría decirme dónde está la clínica?",
+      "accepted": [
+        "¿Podría decirme dónde está la clínica?"
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-51",
+      "unit": "4-4",
+      "order": 107,
+      "cueEn": "I doubt that they will finish today.",
+      "answerEs": "Dudo que terminen hoy.",
+      "accepted": [
+        "Dudo que terminen hoy.",
+        "Dudo que ellos terminen hoy."
+      ],
+      "pauseSec": 4,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-52",
+      "unit": "4-4",
+      "order": 108,
+      "cueEn": "It is important that we practice every day.",
+      "answerEs": "Es importante que practiquemos todos los días.",
+      "accepted": [
+        "Es importante que practiquemos todos los días."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-53",
+      "unit": "5-1",
+      "order": 101,
+      "cueEn": "If I had more time, I would travel by train.",
+      "answerEs": "Si tuviera más tiempo, viajaría en tren.",
+      "accepted": [
+        "Si tuviera más tiempo, viajaría en tren."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-54",
+      "unit": "5-1",
+      "order": 102,
+      "cueEn": "If we lived near the coast, we would swim every day.",
+      "answerEs": "Si viviéramos cerca de la costa, nadaríamos todos los días.",
+      "accepted": [
+        "Si viviéramos cerca de la costa, nadaríamos todos los días."
+      ],
+      "pauseSec": 6,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-55",
+      "unit": "5-2",
+      "order": 103,
+      "cueEn": "She asked me to send her the report.",
+      "answerEs": "Me pidió que le mandara el informe.",
+      "accepted": [
+        "Me pidió que le mandara el informe.",
+        "Me pidió que le enviara el informe."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-56",
+      "unit": "5-2",
+      "order": 104,
+      "cueEn": "I did not think it would be so easy.",
+      "answerEs": "No creía que fuera tan fácil.",
+      "accepted": [
+        "No creía que fuera tan fácil.",
+        "No pensé que fuera tan fácil."
+      ],
+      "pauseSec": 5,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-57",
+      "unit": "5-3",
+      "order": 105,
+      "cueEn": "Even if it rains, we are going to go out.",
+      "answerEs": "Aunque llueva, vamos a salir.",
+      "accepted": [
+        "Aunque llueva, vamos a salir."
+      ],
+      "pauseSec": 4,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-58",
+      "unit": "5-3",
+      "order": 106,
+      "cueEn": "By the time you get back, I will have finished.",
+      "answerEs": "Para cuando regreses, ya habré terminado.",
+      "accepted": [
+        "Para cuando regreses, ya habré terminado.",
+        "Para cuando vuelvas, ya habré terminado."
+      ],
+      "pauseSec": 6,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-59",
+      "unit": "5-4",
+      "order": 107,
+      "cueEn": "I realized that the word means something else here.",
+      "answerEs": "Me di cuenta de que la palabra significa otra cosa aquí.",
+      "accepted": [
+        "Me di cuenta de que la palabra significa otra cosa aquí."
+      ],
+      "pauseSec": 6,
+      "reaskOf": null,
+      "label": "Added"
+    },
+    {
+      "id": "drill-fsi-60",
+      "unit": "5-4",
+      "order": 108,
+      "cueEn": "Had I known earlier, I would have booked another flight.",
+      "answerEs": "Si hubiera sabido antes, habría reservado otro vuelo.",
+      "accepted": [
+        "Si hubiera sabido antes, habría reservado otro vuelo."
+      ],
+      "pauseSec": 6,
+      "reaskOf": null,
+      "label": "Added"
     }
   ]
 }

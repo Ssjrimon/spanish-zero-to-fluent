@@ -41283,6 +41283,186 @@
           "en": "By then, I hope to speak Spanish with confidence."
         }
       ]
+    },
+    {
+      "id": "lis-tm-01",
+      "level": "A1",
+      "stage": 1,
+      "titleEs": "Preguntando por el camino (TM 30-300)",
+      "titleEn": "Asking for directions (TM 30-300)",
+      "label": "Added",
+      "sentences": [
+        {
+          "id": "lis-tm-01-s01",
+          "es": "Disculpe, señor, ¿dónde está el centro de la ciudad?",
+          "en": "Excuse me, sir, where is the city center?"
+        },
+        {
+          "id": "lis-tm-01-s02",
+          "es": "Está muy cerca de aquí, a unas cinco cuadras.",
+          "en": "It is very close to here, about five blocks away."
+        },
+        {
+          "id": "lis-tm-01-s03",
+          "es": "Siga derecho por esta calle hasta la plaza principal.",
+          "en": "Go straight down this street to the main square."
+        },
+        {
+          "id": "lis-tm-01-s04",
+          "es": "Después doble a la izquierda frente al hotel.",
+          "en": "Then turn left in front of the hotel."
+        },
+        {
+          "id": "lis-tm-01-s05",
+          "es": "¿También hay una estación de autobús por ahí?",
+          "en": "Is there also a bus station around there?"
+        },
+        {
+          "id": "lis-tm-01-s06",
+          "es": "Sí, está justo a la derecha del mercado.",
+          "en": "Yes, it is right to the right of the market."
+        },
+        {
+          "id": "lis-tm-01-s07",
+          "es": "Muchas gracias por su ayuda, que tenga buen día.",
+          "en": "Thank you very much for your help, have a good day."
+        }
+      ]
+    },
+    {
+      "id": "lis-tm-02",
+      "level": "A1",
+      "stage": 1,
+      "titleEs": "Pidiendo comida y agua potable (TM 30-300)",
+      "titleEn": "Ordering food and drinking water (TM 30-300)",
+      "label": "Added",
+      "sentences": [
+        {
+          "id": "lis-tm-02-s01",
+          "es": "Buenas tardes, quiero comer algo, por favor.",
+          "en": "Good afternoon, I want to eat something, please."
+        },
+        {
+          "id": "lis-tm-02-s02",
+          "es": "¿Tiene pan fresco, fruta y agua potable?",
+          "en": "Do you have fresh bread, fruit, and drinking water?"
+        },
+        {
+          "id": "lis-tm-02-s03",
+          "es": "Sí, tenemos naranjas, plátanos, uvas y pan recién hecho.",
+          "en": "Yes, we have oranges, bananas, grapes, and freshly baked bread."
+        },
+        {
+          "id": "lis-tm-02-s04",
+          "es": "También quiero una taza de café caliente sin azúcar.",
+          "en": "I also want a cup of hot coffee without sugar."
+        },
+        {
+          "id": "lis-tm-02-s05",
+          "es": "¿Cuánto cuesta todo esto?",
+          "en": "How much does all of this cost?"
+        },
+        {
+          "id": "lis-tm-02-s06",
+          "es": "Son ochenta pesos en total.",
+          "en": "It is eighty pesos in total."
+        },
+        {
+          "id": "lis-tm-02-s07",
+          "es": "Aquí tiene el dinero, muchas gracias.",
+          "en": "Here is the money, thank you very much."
+        }
+      ]
+    },
+    {
+      "id": "lis-tm-03",
+      "level": "A2",
+      "stage": 2,
+      "titleEs": "Llegando al pueblo (TM 30-300)",
+      "titleEn": "Arriving in town (TM 30-300)",
+      "label": "Added",
+      "sentences": [
+        {
+          "id": "lis-tm-03-s01",
+          "es": "Llegamos al pueblo justo antes de que anocheciera.",
+          "en": "We arrived in town right before it got dark."
+        },
+        {
+          "id": "lis-tm-03-s02",
+          "es": "Primero buscamos un hotel limpio cerca de la plaza.",
+          "en": "First we looked for a clean hotel near the square."
+        },
+        {
+          "id": "lis-tm-03-s03",
+          "es": "En la recepción preguntamos cuánto costaba un cuarto con baño.",
+          "en": "At the front desk we asked how much a room with a bathroom cost."
+        },
+        {
+          "id": "lis-tm-03-s04",
+          "es": "El empleado habló muy claro y despacio para que entendiéramos.",
+          "en": "The clerk spoke very clearly and slowly so that we would understand."
+        },
+        {
+          "id": "lis-tm-03-s05",
+          "es": "Nos explicó dónde cenar y a qué hora salía el primer autobús.",
+          "en": "He explained to us where to have dinner and what time the first bus left."
+        },
+        {
+          "id": "lis-tm-03-s06",
+          "es": "Después de dejar las maletas, salimos a caminar un rato.",
+          "en": "After dropping off our suitcases, we went out to walk for a while."
+        },
+        {
+          "id": "lis-tm-03-s07",
+          "es": "Todo estaba tranquilo y la gente nos saludó con una sonrisa.",
+          "en": "Everything was peaceful and people greeted us with a smile."
+        }
+      ]
+    },
+    {
+      "id": "lis-tm-04",
+      "level": "A2",
+      "stage": 2,
+      "titleEs": "En la clínica local (TM 30-300 y DLI Médico)",
+      "titleEn": "At the local clinic (TM 30-300 & DLI Medical)",
+      "label": "Added",
+      "sentences": [
+        {
+          "id": "lis-tm-04-s01",
+          "es": "Hoy me desperté cansado y me sentí enfermo.",
+          "en": "Today I woke up tired and felt sick."
+        },
+        {
+          "id": "lis-tm-04-s02",
+          "es": "Fui a la clínica local para ver a un médico.",
+          "en": "I went to the local clinic to see a doctor."
+        },
+        {
+          "id": "lis-tm-04-s03",
+          "es": "La enfermera me preguntó mi nombre y si tenía fiebre.",
+          "en": "The nurse asked me my name and whether I had a fever."
+        },
+        {
+          "id": "lis-tm-04-s04",
+          "es": "Le expliqué que me dolía la garganta y el estómago.",
+          "en": "I explained to her that my throat and stomach hurt."
+        },
+        {
+          "id": "lis-tm-04-s05",
+          "es": "El doctor me revisó con calma y me dio una receta.",
+          "en": "The doctor examined me calmly and gave me a prescription."
+        },
+        {
+          "id": "lis-tm-04-s06",
+          "es": "Me indicó descansar dos días y tomar mucha agua potable.",
+          "en": "He instructed me to rest for two days and drink plenty of clean water."
+        },
+        {
+          "id": "lis-tm-04-s07",
+          "es": "Al salir pasé por la farmacia y regresé a descansar.",
+          "en": "On the way out I stopped by the pharmacy and went back to rest."
+        }
+      ]
     }
   ]
 }

@@ -877,6 +877,353 @@
           "notes": "Pattern #18 (Me parece que) + reseñas."
         }
       ]
+    },
+    {
+      "id": "dlg-fsi-1",
+      "stage": 0,
+      "titleEs": "Saludos y presentaciones (FSI)",
+      "titleEn": "Greetings and introductions (FSI Vol. 1)",
+      "setting": "Ana and Luis meet in a café lobby; adapted and modernized from FSI Spanish Basic Course Vol. 1, Units 1–2.",
+      "label": "Added",
+      "lines": [
+        {
+          "id": "dlg-fsi-1-01",
+          "speaker": "Ana",
+          "es": "Buenos días, señor. ¿Cómo está usted?",
+          "en": "Good morning, sir. How are you?",
+          "notes": "Formal usted greeting from FSI Vol. 1 Unit 1."
+        },
+        {
+          "id": "dlg-fsi-1-02",
+          "speaker": "Luis",
+          "es": "Muy bien, gracias. ¿Y usted, cómo le va?",
+          "en": "Very well, thank you. And how is it going for you?",
+          "notes": "¿Cómo le va? is polite and natural across Latin America."
+        },
+        {
+          "id": "dlg-fsi-1-03",
+          "speaker": "Ana",
+          "es": "Todo bien, gracias. Me llamo Ana Morales.",
+          "en": "All good, thanks. My name is Ana Morales.",
+          "notes": "Me llamo + name for introductions."
+        },
+        {
+          "id": "dlg-fsi-1-04",
+          "speaker": "Luis",
+          "es": "Mucho gusto, Ana. Yo soy Luis Herrera.",
+          "en": "Nice to meet you, Ana. I am Luis Herrera.",
+          "notes": "Mucho gusto is standard for Nice to meet you."
+        },
+        {
+          "id": "dlg-fsi-1-05",
+          "speaker": "Ana",
+          "es": "¿Es usted de aquí o viene de visita?",
+          "en": "Are you from here or are you visiting?",
+          "notes": "Ser de + place asks origin."
+        },
+        {
+          "id": "dlg-fsi-1-06",
+          "speaker": "Luis",
+          "es": "Soy de Guadalajara, pero trabajo aquí ahora.",
+          "en": "I am from Guadalajara, but I work here now.",
+          "notes": "Modernized from FSI Vol. 1 origin drills."
+        },
+        {
+          "id": "dlg-fsi-1-07",
+          "speaker": "Ana",
+          "es": "Qué bien. Si necesita algo, con mucho gusto.",
+          "en": "How nice. If you need anything, gladly.",
+          "notes": "Con mucho gusto = my pleasure / gladly."
+        }
+      ]
+    },
+    {
+      "id": "dlg-fsi-2",
+      "stage": 1,
+      "titleEs": "Almorzando en el centro (FSI)",
+      "titleEn": "Having lunch downtown (FSI FAST & Vol. 1)",
+      "setting": "Lucía and Mateo order lunch and ask for the check; modernized from FSI FAST & Basic Vol. 1.",
+      "label": "Added",
+      "lines": [
+        {
+          "id": "dlg-fsi-2-01",
+          "speaker": "Mateo",
+          "es": "Buenas tardes. ¿Tienen mesa para dos personas?",
+          "en": "Good afternoon. Do you have a table for two people?",
+          "notes": "Classic FSI restaurant opening."
+        },
+        {
+          "id": "dlg-fsi-2-02",
+          "speaker": "Lucía",
+          "es": "Claro que sí, pasen por aquí junto a la ventana.",
+          "en": "Of course, come this way by the window.",
+          "notes": "Claro que sí = of course."
+        },
+        {
+          "id": "dlg-fsi-2-03",
+          "speaker": "Mateo",
+          "es": "¿Qué nos recomienda hoy del menú del día?",
+          "en": "What do you recommend today from the daily menu?",
+          "notes": "Menú del día / comida corrida is common at lunch."
+        },
+        {
+          "id": "dlg-fsi-2-04",
+          "speaker": "Lucía",
+          "es": "El pollo con arroz y verduras salió muy bueno hoy.",
+          "en": "The chicken with rice and vegetables turned out really good today.",
+          "notes": "Salió muy bueno = came out great."
+        },
+        {
+          "id": "dlg-fsi-2-05",
+          "speaker": "Mateo",
+          "es": "Perfecto, tráigame eso y un agua de limón sin azúcar.",
+          "en": "Perfect, bring me that and a lime water without sugar.",
+          "notes": "Agua de limón = fresh limeade in Mexico."
+        },
+        {
+          "id": "dlg-fsi-2-06",
+          "speaker": "Lucía",
+          "es": "Enseguida se lo traigo. ¿Desea algo más?",
+          "en": "I will bring it right away. Would you like anything else?",
+          "notes": "Enseguida = right away."
+        },
+        {
+          "id": "dlg-fsi-2-07",
+          "speaker": "Mateo",
+          "es": "Por ahora es todo, y después me trae la cuenta, por favor.",
+          "en": "That is all for now, and later please bring me the bill.",
+          "notes": "La cuenta = the check/bill."
+        }
+      ]
+    },
+    {
+      "id": "dlg-fsi-3",
+      "stage": 2,
+      "titleEs": "De compras en una tienda (FSI)",
+      "titleEn": "Shopping in a store (FSI Vol. 2)",
+      "setting": "Ana shops for a jacket and asks about sizes and payment; modernized from FSI Basic Course Vol. 2.",
+      "label": "Added",
+      "lines": [
+        {
+          "id": "dlg-fsi-3-01",
+          "speaker": "Diego",
+          "es": "Buenas tardes, ¿en qué le puedo ayudar?",
+          "en": "Good afternoon, how can I help you?",
+          "notes": "Standard polite shop greeting."
+        },
+        {
+          "id": "dlg-fsi-3-02",
+          "speaker": "Ana",
+          "es": "Estoy buscando una chamarra ligera para la lluvia.",
+          "en": "I am looking for a light jacket for the rain.",
+          "notes": "Chamarra (MX) = chaqueta (CO/VE/general)."
+        },
+        {
+          "id": "dlg-fsi-3-03",
+          "speaker": "Diego",
+          "es": "Tenemos este modelo en azul marino y en negro. ¿Qué talla usa?",
+          "en": "We have this style in navy blue and in black. What size do you wear?",
+          "notes": "Talla = clothing size."
+        },
+        {
+          "id": "dlg-fsi-3-04",
+          "speaker": "Ana",
+          "es": "Normalmente uso mediana. ¿Me la puedo probar?",
+          "en": "I normally wear medium. May I try it on?",
+          "notes": "Probarse = to try on."
+        },
+        {
+          "id": "dlg-fsi-3-05",
+          "speaker": "Diego",
+          "es": "Por supuesto, los probadores están al fondo a la izquierda.",
+          "en": "Of course, the fitting rooms are at the back on the left.",
+          "notes": "Al fondo = at the back."
+        },
+        {
+          "id": "dlg-fsi-3-06",
+          "speaker": "Ana",
+          "es": "Me queda muy bien. ¿Cuánto cuesta y aceptan tarjeta?",
+          "en": "It fits me very well. How much is it and do you take card?",
+          "notes": "Modernized payment question (replacing old FSI cash/check prices)."
+        },
+        {
+          "id": "dlg-fsi-3-07",
+          "speaker": "Diego",
+          "es": "Son novecientos pesos y sí aceptamos tarjeta de débito o crédito.",
+          "en": "It is nine hundred pesos and yes, we accept debit or credit card.",
+          "notes": "Updated modern MXN pricing."
+        }
+      ]
+    },
+    {
+      "id": "dlg-fsi-4",
+      "stage": 3,
+      "titleEs": "Un fin de semana en la playa (FSI)",
+      "titleEn": "A weekend at the beach (FSI Vol. 3)",
+      "setting": "Lucía and Carlos plan a coastal drive and talk about the weather; modernized from FSI Basic Vol. 3, Unit 44.",
+      "label": "Added",
+      "lines": [
+        {
+          "id": "dlg-fsi-4-01",
+          "speaker": "Carlos",
+          "es": "¡Qué calor hace hoy! ¿Te gustaría ir a la playa este sábado?",
+          "en": "It is so hot today! Would you like to go to the beach this Saturday?",
+          "notes": "Exclamatory ¡Qué + noun! from FSI Vol. 3 Unit 44."
+        },
+        {
+          "id": "dlg-fsi-4-02",
+          "speaker": "Lucía",
+          "es": "Me encantaría, hace meses que no salgo de la ciudad.",
+          "en": "I would love to, I have not left the city in months.",
+          "notes": "Hace + time + que + present = for [time]."
+        },
+        {
+          "id": "dlg-fsi-4-03",
+          "speaker": "Carlos",
+          "es": "Si salimos a las siete de la mañana, evitamos todo el tráfico.",
+          "en": "If we leave at seven in the morning, we avoid all the traffic.",
+          "notes": "First conditional: si + present, present."
+        },
+        {
+          "id": "dlg-fsi-4-04",
+          "speaker": "Lucía",
+          "es": "Buena idea. Voy a revisar el pronóstico del tiempo por si llueve.",
+          "en": "Good idea. I will check the weather forecast in case it rains.",
+          "notes": "Por si + present = just in case."
+        },
+        {
+          "id": "dlg-fsi-4-05",
+          "speaker": "Carlos",
+          "es": "Yo paso a cargar gasolina el viernes en la noche.",
+          "en": "I will stop to get gas on Friday night.",
+          "notes": "Cargar gasolina (MX) = echar gasolina."
+        },
+        {
+          "id": "dlg-fsi-4-06",
+          "speaker": "Lucía",
+          "es": "Perfecto, entonces llevo protector solar, toallas y agua fría.",
+          "en": "Perfect, then I will bring sunscreen, towels, and cold water.",
+          "notes": "Everyday travel vocabulary."
+        },
+        {
+          "id": "dlg-fsi-4-07",
+          "speaker": "Carlos",
+          "es": "Trato hecho. Te paso a buscar a las siete en punto.",
+          "en": "Deal. I will pick you up at seven sharp.",
+          "notes": "Pasar a buscar = to pick someone up."
+        }
+      ]
+    },
+    {
+      "id": "dlg-fsi-5",
+      "stage": 4,
+      "titleEs": "Cuando uno se enferma de viaje (FSI)",
+      "titleEn": "Getting sick while traveling (FSI Vol. 4)",
+      "setting": "Ana checks in on Luis after he catches a cold; modernized from FSI Basic Vol. 4, Unit 46 (\"José gets sick\").",
+      "label": "Added",
+      "lines": [
+        {
+          "id": "dlg-fsi-5-01",
+          "speaker": "Ana",
+          "es": "Luis, te escucho muy mormado. ¿Ya fuiste al doctor?",
+          "en": "Luis, you sound very congested. Have you gone to the doctor yet?",
+          "notes": "Mormado (MX) = stuffed up / congested."
+        },
+        {
+          "id": "dlg-fsi-5-02",
+          "speaker": "Luis",
+          "es": "Fui ayer en la tarde porque tenía fiebre y dolor de garganta.",
+          "en": "I went yesterday afternoon because I had a fever and a sore throat.",
+          "notes": "Preterite (fui) + imperfect background (tenía)."
+        },
+        {
+          "id": "dlg-fsi-5-03",
+          "speaker": "Ana",
+          "es": "¿Y qué te dijo? Espero que no sea nada grave.",
+          "en": "And what did they tell you? I hope it is nothing serious.",
+          "notes": "Esperar que + subjunctive (sea)."
+        },
+        {
+          "id": "dlg-fsi-5-04",
+          "speaker": "Luis",
+          "es": "Me dijo que es solo un resfriado fuerte y que descanse tres días.",
+          "en": "They told me it is just a bad cold and to rest for three days.",
+          "notes": "Reported advice: decir que + subjunctive (descanse)."
+        },
+        {
+          "id": "dlg-fsi-5-05",
+          "speaker": "Ana",
+          "es": "¿Te recetó algo en la farmacia o necesitas que te compre algo?",
+          "en": "Did they prescribe anything at the pharmacy or do you need me to buy you something?",
+          "notes": "Necesitar que + subjunctive (compre)."
+        },
+        {
+          "id": "dlg-fsi-5-06",
+          "speaker": "Luis",
+          "es": "Ya compré las pastillas, pero te agradecería un caldo caliente más tarde.",
+          "en": "I already bought the pills, but I would appreciate some hot broth later.",
+          "notes": "Conditional polite request: te agradecería."
+        },
+        {
+          "id": "dlg-fsi-5-07",
+          "speaker": "Ana",
+          "es": "Cuenta con eso. Toma mucha agua y avísame si empeoras.",
+          "en": "Count on it. Drink plenty of water and let me know if you get worse.",
+          "notes": "Cuenta con eso = count on it."
+        }
+      ]
+    },
+    {
+      "id": "dlg-fsi-6",
+      "stage": 5,
+      "titleEs": "Cómo cambia el español por país (FSI)",
+      "titleEn": "How Spanish varies by country (FSI Vol. 4)",
+      "setting": "Lucía and Diego compare Mexican, Colombian, and Venezuelan words; inspired by FSI Vol. 4 (\"Discussing language\") and DLI regional kits.",
+      "label": "Added",
+      "lines": [
+        {
+          "id": "dlg-fsi-6-01",
+          "speaker": "Diego",
+          "es": "Me di cuenta de que aunque hablamos el mismo idioma, muchas palabras cambian.",
+          "en": "I noticed that even though we speak the same language, many words change.",
+          "notes": "Darse cuenta de que = to realize that."
+        },
+        {
+          "id": "dlg-fsi-6-02",
+          "speaker": "Lucía",
+          "es": "Totalmente. En México decimos picoso y verduras, pero en Colombia escuchas más picante y vegetales.",
+          "en": "Totally. In Mexico we say picoso and verduras, while in Colombia you hear picante and vegetales more.",
+          "notes": "Real MX/CO/VE contrasts verified in DLI Basic kits."
+        },
+        {
+          "id": "dlg-fsi-6-03",
+          "speaker": "Diego",
+          "es": "Y con el color café pasa igual: en Venezuela casi siempre le dicen marrón.",
+          "en": "And the same happens with the color brown: in Venezuela they almost always call it marrón.",
+          "notes": "Real MX/VE color contrast."
+        },
+        {
+          "id": "dlg-fsi-6-04",
+          "speaker": "Lucía",
+          "es": "Lo bueno es que, aunque cambie una palabra, el contexto siempre te salva.",
+          "en": "The good thing is that even if a word changes, context always saves you.",
+          "notes": "Aunque + subjunctive (cambie) for hypothetical/general."
+        },
+        {
+          "id": "dlg-fsi-6-05",
+          "speaker": "Diego",
+          "es": "Además, si preguntas con confianza qué significa algo, a la gente le encanta explicarlo.",
+          "en": "Besides, if you ask comfortably what something means, people love explaining it.",
+          "notes": "Con confianza = comfortably / freely."
+        },
+        {
+          "id": "dlg-fsi-6-06",
+          "speaker": "Lucía",
+          "es": "Exacto. Aprender español latinoamericano es aprender a escuchar muchos acentos sin miedo.",
+          "en": "Exactly. Learning Latin American Spanish means learning to listen to many accents without fear.",
+          "notes": "Stage 5 fluent reflection."
+        }
+      ]
     }
   ]
 }

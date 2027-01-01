@@ -448,6 +448,96 @@
           "topic": [
             "greetings"
           ]
+        },
+        {
+          "id": "pb-fm-gr-01",
+          "es": "Bienvenidos, pasen por favor.",
+          "en": "Welcome, please come in.",
+          "stage": 0,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "greetings",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX/VE: Bienvenido; CO: Bienvenidos (plural greeting)."
+        },
+        {
+          "id": "pb-fm-gr-02",
+          "es": "¿Cómo está usted hoy?",
+          "en": "How are you today? (formal)",
+          "stage": 0,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "greetings",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX: ¿Cómo está?; CO/VE: ¿Cómo está usted? Formal usted is standard with strangers."
+        },
+        {
+          "id": "pb-fm-gr-03",
+          "es": "Mi nombre es Carlos, mucho gusto.",
+          "en": "My name is Carlos, nice to meet you.",
+          "stage": 0,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (CO)",
+          "topic": [
+            "greetings",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "CO kit uses Mi nombre es ___; MX/VE kits use Me llamo ___."
+        },
+        {
+          "id": "pb-fm-gr-04",
+          "es": "Con permiso, ¿puedo pasar?",
+          "en": "Excuse me, may I pass?",
+          "stage": 0,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "greetings",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "Polite everyday phrase across MX, CO, and VE when walking past someone."
+        },
+        {
+          "id": "pb-fm-gr-05",
+          "es": "Disculpe, no entendí bien.",
+          "en": "Excuse me, I did not understand well.",
+          "stage": 0,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "greetings",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "Civilian polite phrasing from Helpful Words & Phrases (MX/CO/VE)."
+        },
+        {
+          "id": "pb-fm-gr-06",
+          "es": "¿De qué país es usted?",
+          "en": "What country are you from?",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "greetings",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "From Greetings & Introductions (MX/CO/VE)."
         }
       ]
     },
@@ -1101,6 +1191,126 @@
           "topic": [
             "food"
           ]
+        },
+        {
+          "id": "pb-fm-fd-01",
+          "es": "¿Este platillo es muy picoso?",
+          "en": "Is this dish very spicy?",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "food",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX: picoso; CO/VE: picante."
+        },
+        {
+          "id": "pb-fm-fd-02",
+          "es": "Quisiera verduras frescas, por favor.",
+          "en": "I would like fresh vegetables, please.",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "food",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX: verduras; CO/VE: vegetales."
+        },
+        {
+          "id": "pb-fm-fd-03",
+          "es": "¿Tienen agua potable o embotellada?",
+          "en": "Do you have drinking or bottled water?",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "food",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "From Food & Sanitation section (MX/CO/VE)."
+        },
+        {
+          "id": "pb-fm-fd-04",
+          "es": "¿Me puede traer una bebida fría?",
+          "en": "Can you bring me a cold drink?",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "food",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX/CO: bebida; VE kit also uses refresco for cold soft drinks."
+        },
+        {
+          "id": "pb-fm-fd-05",
+          "es": "Me gustaría un tazón de sopa caliente.",
+          "en": "I would like a bowl of hot soup.",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "food",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX/CO: tazón; VE: plato hondo / plato."
+        },
+        {
+          "id": "pb-fm-fd-06",
+          "es": "¿La fruta ya está lavada?",
+          "en": "Is the fruit already washed?",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "food",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "Adapted from Food & Sanitation (MX/CO/VE)."
+        },
+        {
+          "id": "pb-fm-fd-07",
+          "es": "Quisiera pan, arroz y frijoles.",
+          "en": "I would like bread, rice, and beans.",
+          "stage": 0,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "food",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX/CO: frijoles; VE: caraotas (black beans)."
+        },
+        {
+          "id": "pb-fm-fd-08",
+          "es": "Todo estuvo muy rico, gracias.",
+          "en": "Everything was delicious, thank you.",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "food",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "Common across MX, CO, and VE after a meal."
         }
       ]
     },
@@ -1297,6 +1507,126 @@
           "topic": [
             "travel"
           ]
+        },
+        {
+          "id": "pb-fm-dr-01",
+          "es": "Siga todo derecho hasta la esquina.",
+          "en": "Go straight ahead to the corner.",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "directions",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX/CO: derecho; VE: recto."
+        },
+        {
+          "id": "pb-fm-dr-02",
+          "es": "El pueblo está detrás del cerro.",
+          "en": "The town is behind the hill.",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "directions",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX: cerro; CO/VE: colina. VE: pueblo; MX/CO kits also list aldea."
+        },
+        {
+          "id": "pb-fm-dr-03",
+          "es": "¿Esta carretera lleva al centro?",
+          "en": "Does this road lead to downtown?",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "directions",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "CO/VE: carretera; MX kit also uses camino for smaller roads."
+        },
+        {
+          "id": "pb-fm-dr-04",
+          "es": "La calle es muy angosta aquí.",
+          "en": "The street is very narrow here.",
+          "stage": 2,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "directions",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX: angosto; CO/VE: estrecho."
+        },
+        {
+          "id": "pb-fm-dr-05",
+          "es": "Está justo enfrente de la plaza.",
+          "en": "It is right across from the square.",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "directions",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "From Locations & Directions (MX/CO/VE)."
+        },
+        {
+          "id": "pb-fm-dr-06",
+          "es": "¿Qué tan lejos está la estación de autobuses?",
+          "en": "How far is the bus station?",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "directions",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX: camión / autobús; CO: bus; VE: autobús / buseta."
+        },
+        {
+          "id": "pb-fm-dr-07",
+          "es": "Doble a la derecha después del puente.",
+          "en": "Turn right after the bridge.",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "directions",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX: doble / dé vuelta a la derecha; CO/VE: gire a la derecha."
+        },
+        {
+          "id": "pb-fm-dr-08",
+          "es": "¿El río es muy hondo por aquí?",
+          "en": "Is the river very deep around here?",
+          "stage": 2,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "directions",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX: hondo; CO/VE: profundo."
         }
       ]
     },
@@ -1864,6 +2194,126 @@
           "topic": [
             "travel"
           ]
+        },
+        {
+          "id": "pb-fm-tr-01",
+          "es": "Aquí está mi pasaporte y mi boleto.",
+          "en": "Here is my passport and my ticket.",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "travel",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX: boleto; CO: tiquete / boleto; VE: pasaje / boleto."
+        },
+        {
+          "id": "pb-fm-tr-02",
+          "es": "Vengo de turismo por dos semanas.",
+          "en": "I am visiting as a tourist for two weeks.",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "travel",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "From Customs / Port of Entry (MX/CO/VE)."
+        },
+        {
+          "id": "pb-fm-tr-03",
+          "es": "No tengo nada que declarar en la aduana.",
+          "en": "I have nothing to declare at customs.",
+          "stage": 2,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "travel",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "From Customs / Port of Entry (MX/CO/VE)."
+        },
+        {
+          "id": "pb-fm-tr-04",
+          "es": "¿Dónde puedo recoger mis maletas?",
+          "en": "Where can I pick up my suitcases?",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "travel",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "From Customs / Port of Entry (MX/CO/VE)."
+        },
+        {
+          "id": "pb-fm-tr-05",
+          "es": "¿Dónde está la oficina de migración?",
+          "en": "Where is the immigration office?",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "travel",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX/CO/VE: migración / inmigración."
+        },
+        {
+          "id": "pb-fm-tr-06",
+          "es": "Mi maleta es de color café y mediana.",
+          "en": "My suitcase is brown and medium-sized.",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "travel",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX: café; CO: café / chocolate; VE: marrón."
+        },
+        {
+          "id": "pb-fm-tr-07",
+          "es": "¿Dónde puedo cambiar dólares a moneda local?",
+          "en": "Where can I exchange dollars for local currency?",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "travel",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "From Customs / Port of Entry (MX/CO/VE)."
+        },
+        {
+          "id": "pb-fm-tr-08",
+          "es": "Soy extranjero y necesito ayuda con este formulario.",
+          "en": "I am a foreigner and I need help with this form.",
+          "stage": 2,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "travel",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX/CO/VE: extranjero (from Descriptions & Customs)."
         }
       ]
     },
@@ -1999,6 +2449,494 @@
           "topic": [
             "doctor-pharmacy"
           ]
+        }
+      ]
+    },
+    {
+      "id": "at-the-doctor",
+      "titleEn": "At the doctor (DLI Medical pack)",
+      "titleEs": "En el médico (guía médica)",
+      "label": "Added",
+      "phrases": [
+        {
+          "id": "pb-doc-01",
+          "es": "¿Cuál es su nombre y apellido?",
+          "en": "What is your first and last name?",
+          "stage": 0,
+          "src": "dli-medical-lsk-2012",
+          "srcTag": "DLI Medical LSK (MX/CO/VE)",
+          "topic": [
+            "medical",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "Registration desk question (MX/CO/VE)."
+        },
+        {
+          "id": "pb-doc-02",
+          "es": "¿Cuál es su fecha de nacimiento?",
+          "en": "What is your date of birth?",
+          "stage": 1,
+          "src": "dli-medical-lsk-2012",
+          "srcTag": "DLI Medical LSK (MX/CO/VE)",
+          "topic": [
+            "medical",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "Registration intake (MX/CO/VE)."
+        },
+        {
+          "id": "pb-doc-03",
+          "es": "¿Tiene seguro médico o identificación?",
+          "en": "Do you have health insurance or ID?",
+          "stage": 1,
+          "src": "dli-medical-lsk-2012",
+          "srcTag": "DLI Medical LSK (MX/CO/VE)",
+          "topic": [
+            "medical",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "Registration intake (MX/CO/VE)."
+        },
+        {
+          "id": "pb-doc-04",
+          "es": "Quisiera sacar una cita con el doctor.",
+          "en": "I would like to make an appointment with the doctor.",
+          "stage": 1,
+          "src": "dli-medical-lsk-2012",
+          "srcTag": "DLI Medical LSK (MX/CO/VE)",
+          "topic": [
+            "medical",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX/CO: doctor; VE kit also uses médico."
+        },
+        {
+          "id": "pb-doc-05",
+          "es": "¿Qué tiene? ¿Qué le molesta hoy?",
+          "en": "What is wrong? What is bothering you today?",
+          "stage": 1,
+          "src": "dli-medical-lsk-2012",
+          "srcTag": "DLI Medical LSK (MX/CO/VE)",
+          "topic": [
+            "medical",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX: ¿Qué tiene?; CO: ¿Qué le ocurre?; VE: ¿Qué le pasa?"
+        },
+        {
+          "id": "pb-doc-06",
+          "es": "¿Le duele aquí cuando presiono?",
+          "en": "Does it hurt here when I press?",
+          "stage": 1,
+          "src": "dli-medical-lsk-2012",
+          "srcTag": "DLI Medical LSK (MX/CO/VE)",
+          "topic": [
+            "medical",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX: ¿Le duele?; CO/VE: ¿Tiene dolor?"
+        },
+        {
+          "id": "pb-doc-07",
+          "es": "¿Desde cuándo tiene este dolor?",
+          "en": "How long have you had this pain?",
+          "stage": 1,
+          "src": "dli-medical-lsk-2012",
+          "srcTag": "DLI Medical LSK (MX/CO/VE)",
+          "topic": [
+            "medical",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "Pain Interview (MX/CO/VE)."
+        },
+        {
+          "id": "pb-doc-08",
+          "es": "El dolor es constante o viene y va.",
+          "en": "The pain is constant or comes and goes.",
+          "stage": 2,
+          "src": "dli-medical-lsk-2012",
+          "srcTag": "DLI Medical LSK (MX/CO/VE)",
+          "topic": [
+            "medical",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "Pain Interview (MX/CO/VE)."
+        },
+        {
+          "id": "pb-doc-09",
+          "es": "En una escala del uno al diez, ¿qué tan fuerte es el dolor?",
+          "en": "On a scale from one to ten, how strong is the pain?",
+          "stage": 2,
+          "src": "dli-medical-lsk-2012",
+          "srcTag": "DLI Medical LSK (MX/CO/VE)",
+          "topic": [
+            "medical",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "Pain Interview (MX/CO/VE)."
+        },
+        {
+          "id": "pb-doc-10",
+          "es": "Tengo escalofríos y dolor de cuerpo.",
+          "en": "I have chills and body aches.",
+          "stage": 1,
+          "src": "dli-medical-lsk-2012",
+          "srcTag": "DLI Medical LSK (MX/CO/VE)",
+          "topic": [
+            "medical",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "Medicine Interview (MX/CO/VE)."
+        },
+        {
+          "id": "pb-doc-11",
+          "es": "Me cuesta trabajo respirar hondo.",
+          "en": "I have trouble taking a deep breath.",
+          "stage": 2,
+          "src": "dli-medical-lsk-2012",
+          "srcTag": "DLI Medical LSK (MX/CO/VE)",
+          "topic": [
+            "medical",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX: respirar hondo; CO/VE: respirar profundo."
+        },
+        {
+          "id": "pb-doc-12",
+          "es": "Tengo náuseas y he vomitado dos veces.",
+          "en": "I feel nauseous and I have thrown up twice.",
+          "stage": 2,
+          "src": "dli-medical-lsk-2012",
+          "srcTag": "DLI Medical LSK (MX/CO/VE)",
+          "topic": [
+            "medical",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "Medicine Interview (MX/CO/VE)."
+        },
+        {
+          "id": "pb-doc-13",
+          "es": "Me duele la garganta al tragar.",
+          "en": "My throat hurts when I swallow.",
+          "stage": 1,
+          "src": "dli-medical-lsk-2012",
+          "srcTag": "DLI Medical LSK (MX/CO/VE)",
+          "topic": [
+            "medical",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "Medicine Interview (MX/CO/VE)."
+        },
+        {
+          "id": "pb-doc-14",
+          "es": "Tengo un dolor agudo en la espalda baja.",
+          "en": "I have a sharp pain in my lower back.",
+          "stage": 2,
+          "src": "dli-medical-lsk-2012",
+          "srcTag": "DLI Medical LSK (MX/CO/VE)",
+          "topic": [
+            "medical",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "Orthopedic / Pain Interview (MX/CO/VE)."
+        },
+        {
+          "id": "pb-doc-15",
+          "es": "Se me hinchó el tobillo después de caerme.",
+          "en": "My ankle swelled up after I fell.",
+          "stage": 2,
+          "src": "dli-medical-lsk-2012",
+          "srcTag": "DLI Medical LSK (MX/CO/VE)",
+          "topic": [
+            "medical",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "Orthopedic / Trauma (MX/CO/VE)."
+        },
+        {
+          "id": "pb-doc-16",
+          "es": "Me salió un sarpullido rojo en el brazo.",
+          "en": "I got a red rash on my arm.",
+          "stage": 2,
+          "src": "dli-medical-lsk-2012",
+          "srcTag": "DLI Medical LSK (MX/CO/VE)",
+          "topic": [
+            "medical",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX/CO/VE: sarpullido / erupción."
+        },
+        {
+          "id": "pb-doc-17",
+          "es": "Me duele el pecho y el hombro izquierdo.",
+          "en": "My chest and left shoulder hurt.",
+          "stage": 1,
+          "src": "dli-medical-lsk-2012",
+          "srcTag": "DLI Medical LSK (MX/CO/VE)",
+          "topic": [
+            "medical",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "Cardiology / Body Parts (MX/CO/VE)."
+        },
+        {
+          "id": "pb-doc-18",
+          "es": "Siento una presión fuerte en la barriga.",
+          "en": "I feel strong pressure in my belly.",
+          "stage": 1,
+          "src": "dli-medical-lsk-2012",
+          "srcTag": "DLI Medical LSK (MX/CO/VE)",
+          "topic": [
+            "medical",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX: panza / estómago; CO: vientre / abdomen; VE: barriga."
+        },
+        {
+          "id": "pb-doc-19",
+          "es": "Tengo visión borrosa en el ojo derecho.",
+          "en": "I have blurry vision in my right eye.",
+          "stage": 2,
+          "src": "dli-medical-lsk-2012",
+          "srcTag": "DLI Medical LSK (MX/CO/VE)",
+          "topic": [
+            "medical",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "Ophthalmology (MX/CO/VE)."
+        },
+        {
+          "id": "pb-doc-20",
+          "es": "Me zumba el oído izquierdo desde ayer.",
+          "en": "My left ear has been ringing since yesterday.",
+          "stage": 2,
+          "src": "dli-medical-lsk-2012",
+          "srcTag": "DLI Medical LSK (MX/CO/VE)",
+          "topic": [
+            "medical",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "Neurology / ENT (MX/CO/VE)."
+        },
+        {
+          "id": "pb-doc-21",
+          "es": "¿Es usted alérgico a algún medicamento?",
+          "en": "Are you allergic to any medication?",
+          "stage": 1,
+          "src": "dli-medical-lsk-2012",
+          "srcTag": "DLI Medical LSK (MX/CO/VE)",
+          "topic": [
+            "medical",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "Assessment & Pharmaceutical Issues (MX/CO/VE)."
+        },
+        {
+          "id": "pb-doc-22",
+          "es": "¿Está tomando alguna medicina actualmente?",
+          "en": "Are you currently taking any medicine?",
+          "stage": 1,
+          "src": "dli-medical-lsk-2012",
+          "srcTag": "DLI Medical LSK (MX/CO/VE)",
+          "topic": [
+            "medical",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "Medicine Interview (MX/CO/VE)."
+        },
+        {
+          "id": "pb-doc-23",
+          "es": "Tengo diabetes y presión arterial alta.",
+          "en": "I have diabetes and high blood pressure.",
+          "stage": 2,
+          "src": "dli-medical-lsk-2012",
+          "srcTag": "DLI Medical LSK (MX/CO/VE)",
+          "topic": [
+            "medical",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "Medical Conditions (MX/CO/VE)."
+        },
+        {
+          "id": "pb-doc-24",
+          "es": "¿Cuándo fue la última vez que comió o bebió algo?",
+          "en": "When was the last time you ate or drank anything?",
+          "stage": 2,
+          "src": "dli-medical-lsk-2012",
+          "srcTag": "DLI Medical LSK (MX/CO/VE)",
+          "topic": [
+            "medical",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "Assessment / Pre-exam question (MX/CO/VE)."
+        },
+        {
+          "id": "pb-doc-25",
+          "es": "Por favor, respire profundo y sostenga el aire.",
+          "en": "Please breathe deeply and hold your breath.",
+          "stage": 1,
+          "src": "dli-medical-lsk-2012",
+          "srcTag": "DLI Medical LSK (MX/CO/VE)",
+          "topic": [
+            "medical",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "Exam Instructions (MX/CO/VE)."
+        },
+        {
+          "id": "pb-doc-26",
+          "es": "Abra la boca y diga ah, por favor.",
+          "en": "Open your mouth and say ah, please.",
+          "stage": 1,
+          "src": "dli-medical-lsk-2012",
+          "srcTag": "DLI Medical LSK (MX/CO/VE)",
+          "topic": [
+            "medical",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "Exam Instructions (MX/CO/VE)."
+        },
+        {
+          "id": "pb-doc-27",
+          "es": "Voy a tomarle la temperatura y la presión.",
+          "en": "I am going to take your temperature and blood pressure.",
+          "stage": 1,
+          "src": "dli-medical-lsk-2012",
+          "srcTag": "DLI Medical LSK (MX/CO/VE)",
+          "topic": [
+            "medical",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "Procedures & Assessment (MX/CO/VE)."
+        },
+        {
+          "id": "pb-doc-28",
+          "es": "Esto le va a ayudar a sentirse mejor.",
+          "en": "This is going to help you feel better.",
+          "stage": 1,
+          "src": "dli-medical-lsk-2012",
+          "srcTag": "DLI Medical LSK (MX/CO/VE)",
+          "topic": [
+            "medical",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "From Procedures section: Esto le ayudará (MX/CO/VE)."
+        },
+        {
+          "id": "pb-doc-29",
+          "es": "Tome una pastilla cada ocho horas con comida.",
+          "en": "Take one pill every eight hours with food.",
+          "stage": 1,
+          "src": "dli-medical-lsk-2012",
+          "srcTag": "DLI Medical LSK (MX/CO/VE)",
+          "topic": [
+            "medical",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "Pharmaceutical Issues (MX/CO/VE)."
+        },
+        {
+          "id": "pb-doc-30",
+          "es": "Termine todos los antibióticos aunque se sienta bien.",
+          "en": "Finish all the antibiotics even if you feel well.",
+          "stage": 2,
+          "src": "dli-medical-lsk-2012",
+          "srcTag": "DLI Medical LSK (MX/CO/VE)",
+          "topic": [
+            "medical",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "Pharmaceutical Issues (MX/CO/VE)."
+        },
+        {
+          "id": "pb-doc-31",
+          "es": "No maneje después de tomar este medicamento.",
+          "en": "Do not drive after taking this medication.",
+          "stage": 2,
+          "src": "dli-medical-lsk-2012",
+          "srcTag": "DLI Medical LSK (MX/CO/VE)",
+          "topic": [
+            "medical",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX: manejar; CO/VE: conducir / manejar."
+        },
+        {
+          "id": "pb-doc-32",
+          "es": "Si la fiebre no baja en dos días, regrese a consulta.",
+          "en": "If the fever does not go down in two days, come back for a visit.",
+          "stage": 2,
+          "src": "dli-medical-lsk-2012",
+          "srcTag": "DLI Medical LSK (MX/CO/VE)",
+          "topic": [
+            "medical",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "Post-visit & Prognosis (MX/CO/VE)."
         }
       ]
     },
@@ -2142,6 +3080,126 @@
           "topic": [
             "hotel"
           ]
+        },
+        {
+          "id": "pb-fm-ht-01",
+          "es": "¿Tienen una habitación disponible para esta noche?",
+          "en": "Do you have a room available for tonight?",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "hotel",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "From Lodging section (MX/CO/VE). MX also uses cuarto."
+        },
+        {
+          "id": "pb-fm-ht-02",
+          "es": "¿Cuánto cuesta la habitación por noche?",
+          "en": "How much does the room cost per night?",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "hotel",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "From Lodging section (MX/CO/VE)."
+        },
+        {
+          "id": "pb-fm-ht-03",
+          "es": "¿La habitación tiene agua caliente y aire acondicionado?",
+          "en": "Does the room have hot water and air conditioning?",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "hotel",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "From Lodging section (MX/CO/VE)."
+        },
+        {
+          "id": "pb-fm-ht-04",
+          "es": "¿A qué hora hay que entregar la habitación?",
+          "en": "What time is checkout?",
+          "stage": 2,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "hotel",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "Natural civilian phrasing from Lodging (MX/CO/VE)."
+        },
+        {
+          "id": "pb-fm-ht-05",
+          "es": "¿Puedo ver el cuarto antes de decidir?",
+          "en": "May I see the room before deciding?",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "hotel",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX: cuarto; CO/VE: habitación."
+        },
+        {
+          "id": "pb-fm-ht-06",
+          "es": "Necesito toallas limpias y una cobija extra.",
+          "en": "I need clean towels and an extra blanket.",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "hotel",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX/CO: cobija; VE: cobija / frazada."
+        },
+        {
+          "id": "pb-fm-ht-07",
+          "es": "¿El desayuno está incluido en el precio?",
+          "en": "Is breakfast included in the price?",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "hotel",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "From Lodging section (MX/CO/VE)."
+        },
+        {
+          "id": "pb-fm-ht-08",
+          "es": "¿Tienen un lugar seguro para guardar el equipaje?",
+          "en": "Do you have a safe place to store luggage?",
+          "stage": 2,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "hotel",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "From Lodging section (MX/CO/VE)."
         }
       ]
     },
@@ -2285,6 +3343,126 @@
           "topic": [
             "emergencies"
           ]
+        },
+        {
+          "id": "pb-fm-em-01",
+          "es": "¡Ayuda, por favor! ¡Es una emergencia!",
+          "en": "Help, please! It is an emergency!",
+          "stage": 0,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "emergencies",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX: ¡Ayuda!; CO: ¡Socorro!; VE: ¡Auxilio!"
+        },
+        {
+          "id": "pb-fm-em-02",
+          "es": "Por favor, llame a una ambulancia rápido.",
+          "en": "Please call an ambulance quickly.",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "emergencies",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "From Emergency Terms (MX/CO/VE)."
+        },
+        {
+          "id": "pb-fm-em-03",
+          "es": "¡Cuidado, hay peligro ahí!",
+          "en": "Watch out, there is danger there!",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "emergencies",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "From Helpful Words & Emergency Terms (MX/CO/VE)."
+        },
+        {
+          "id": "pb-fm-em-04",
+          "es": "¿Qué pasó? ¿Hay alguien herido?",
+          "en": "What happened? Is anyone injured?",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "emergencies",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX/VE: ¿Qué pasó?; CO: ¿Qué ocurrió?"
+        },
+        {
+          "id": "pb-fm-em-05",
+          "es": "Necesito ir al hospital más cercano.",
+          "en": "I need to go to the nearest hospital.",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "emergencies",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "From Medical / General & Emergency Terms (MX/CO/VE)."
+        },
+        {
+          "id": "pb-fm-em-06",
+          "es": "¿Dónde está la estación de policía o de bomberos?",
+          "en": "Where is the police or fire station?",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "emergencies",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "From Emergency Terms (MX/CO/VE)."
+        },
+        {
+          "id": "pb-fm-em-07",
+          "es": "Perdí mi cartera y mis documentos.",
+          "en": "I lost my wallet and my documents.",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "emergencies",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX: cartera; CO/VE: billetera / cartera."
+        },
+        {
+          "id": "pb-fm-em-08",
+          "es": "¿Hay algún paramédico cerca?",
+          "en": "Is there a paramedic nearby?",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "emergencies",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX: paramédico; CO: médico / enfermero; VE: paramédico / médico."
         }
       ]
     },
@@ -2472,6 +3650,96 @@
             "time",
             "social"
           ]
+        },
+        {
+          "id": "pb-fm-st-01",
+          "es": "Bueno, no hay ningún problema.",
+          "en": "Okay, no problem at all.",
+          "stage": 0,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "small-talk",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX: Bueno; CO: Está bien; VE: Okey."
+        },
+        {
+          "id": "pb-fm-st-02",
+          "es": "Tal vez podamos vernos mañana por la tarde.",
+          "en": "Maybe we can see each other tomorrow afternoon.",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "small-talk",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX: tal vez; CO/VE: quizás."
+        },
+        {
+          "id": "pb-fm-st-03",
+          "es": "¿A qué se dedica usted?",
+          "en": "What do you do for a living?",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "small-talk",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "From Occupations section (MX/CO/VE)."
+        },
+        {
+          "id": "pb-fm-st-04",
+          "es": "Soy maestro en una escuela local.",
+          "en": "I am a teacher at a local school.",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "small-talk",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX: maestro / profesor; CO/VE: profesor."
+        },
+        {
+          "id": "pb-fm-st-05",
+          "es": "¿Qué servicios hacen falta en este barrio?",
+          "en": "What services are needed in this neighborhood?",
+          "stage": 2,
+          "src": "dli-civil-affairs-lsk-2012",
+          "srcTag": "DLI Civil Affairs LSK (MX/CO/VE)",
+          "topic": [
+            "small-talk",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "Civilian community phrase from Civil Affairs LSK. MX also uses colonia."
+        },
+        {
+          "id": "pb-fm-st-06",
+          "es": "La gente aquí es muy amable y tranquila.",
+          "en": "The people here are very kind and calm.",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "small-talk",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "VE: tranquilo; MX/CO kits also list callado for quiet."
         }
       ]
     },
@@ -3953,6 +5221,96 @@
           "topic": [
             "weather"
           ]
+        },
+        {
+          "id": "pb-fm-wt-01",
+          "es": "Hoy hace mucho viento y está nublado.",
+          "en": "It is very windy and cloudy today.",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "weather",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "From Weather section (MX/CO/VE)."
+        },
+        {
+          "id": "pb-fm-wt-02",
+          "es": "El camino está mojado por la lluvia.",
+          "en": "The road is wet from the rain.",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "weather",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX/VE: mojado; CO kit also uses húmedo."
+        },
+        {
+          "id": "pb-fm-wt-03",
+          "es": "Parece que va a caer una tormenta fuerte.",
+          "en": "It looks like a strong storm is going to hit.",
+          "stage": 2,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "weather",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "From Weather section (MX/CO/VE)."
+        },
+        {
+          "id": "pb-fm-wt-04",
+          "es": "En las mañanas hay neblina en las montañas.",
+          "en": "In the mornings there is fog in the mountains.",
+          "stage": 2,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "weather",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "From Weather section (MX/CO/VE)."
+        },
+        {
+          "id": "pb-fm-wt-05",
+          "es": "El clima aquí es seco y caluroso.",
+          "en": "The climate here is dry and hot.",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "weather",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "From Weather & Descriptions (MX/CO/VE)."
+        },
+        {
+          "id": "pb-fm-wt-06",
+          "es": "¿Cómo va a estar el tiempo mañana?",
+          "en": "What is the weather going to be like tomorrow?",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "weather",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX/CO/VE: tiempo / clima."
         }
       ]
     },
@@ -4293,6 +5651,96 @@
             "animals",
             "describing"
           ]
+        },
+        {
+          "id": "pb-fm-fm-01",
+          "es": "Mis abuelos viven en un pueblo pequeño.",
+          "en": "My grandparents live in a small town.",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "family",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX: chico / pequeño; CO/VE: pequeño."
+        },
+        {
+          "id": "pb-fm-fm-02",
+          "es": "Tengo dos hermanos y una hermana menor.",
+          "en": "I have two brothers and a younger sister.",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "family",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "From Relatives section (MX/CO/VE)."
+        },
+        {
+          "id": "pb-fm-fm-03",
+          "es": "Ellos son mis tíos y mis primos.",
+          "en": "They are my aunt and uncle and my cousins.",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "family",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "From Relatives section (MX/CO/VE)."
+        },
+        {
+          "id": "pb-fm-fm-04",
+          "es": "Mi esposa y mi hijo llegan más tarde.",
+          "en": "My wife and my son arrive later.",
+          "stage": 1,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "family",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "MX/VE: más tarde; CO: después."
+        },
+        {
+          "id": "pb-fm-fm-05",
+          "es": "Mi cuñado trabaja como ingeniero.",
+          "en": "My brother-in-law works as an engineer.",
+          "stage": 2,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "family",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "From Relatives & Occupations (MX/CO/VE)."
+        },
+        {
+          "id": "pb-fm-fm-06",
+          "es": "Mis suegros nos invitaron a cenar.",
+          "en": "My in-laws invited us to dinner.",
+          "stage": 2,
+          "src": "dli-basic-lsk-2012",
+          "srcTag": "DLI Basic LSK (MX/CO/VE)",
+          "topic": [
+            "family",
+            "MX",
+            "CO",
+            "VE"
+          ],
+          "note": "From Relatives section (MX/CO/VE)."
         }
       ]
     },

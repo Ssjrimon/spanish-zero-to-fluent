@@ -31725,5 +31725,95 @@
     "region": "Latin American",
     "href": "https://www.youtube.com/@insomnio.paranormal",
     "use": "Listener horror stories from Podcast Insomnio, released weekly in Spanish. Country not listed on YouTube · Horror stories. About 970 thousand subscribers (YouTube, Dec 2026). Latest upload checked 2026-12-31."
+  },
+  {
+    "id": "r-fm-01",
+    "type": "Books & readers",
+    "name": "Mexico in Perspective (DLI Culture Guide)",
+    "by": "Defense Language Institute (DLIFLC)",
+    "level": "All levels",
+    "region": "Mexican",
+    "href": "https://fieldsupport.dliflc.edu/products/cip/mexico/mexico.pdf",
+    "use": "Public-domain English text overview of Mexican geography, history, economy, society, and security. Text only (photos excluded). Note: economic and security facts reflect its ~2010–2011 edition."
+  },
+  {
+    "id": "r-fm-02",
+    "type": "Books & readers",
+    "name": "Spanish-Mexico Cultural Orientation (DLI)",
+    "by": "Defense Language Institute (DLIFLC)",
+    "level": "All levels",
+    "region": "Mexican",
+    "href": "https://fieldsupport.dliflc.edu/products/mexican/qbm_co/mexican.pdf",
+    "use": "Public-domain English guide to Mexican customs, religion, traditions, urban and rural life, and family etiquette (July 2016 edition). Text only (photos excluded); date-stamp political/economic figures to 2016."
+  },
+  {
+    "id": "r-fm-03",
+    "type": "Books & readers",
+    "name": "Colombia in Perspective (DLI Culture Guide)",
+    "by": "Defense Language Institute (DLIFLC)",
+    "level": "All levels",
+    "region": "Colombian",
+    "href": "https://fieldsupport.dliflc.edu/products/cip/colombia/colombia.pdf",
+    "use": "Public-domain English text overview of Colombian geography, history, economy, society, and security. Text only (photos excluded). Note: politics, economy, and security data reflect its ~2010 edition."
+  },
+  {
+    "id": "r-fm-04",
+    "type": "Books & readers",
+    "name": "Spanish-Colombia Cultural Orientation (DLI)",
+    "by": "Defense Language Institute (DLIFLC)",
+    "level": "All levels",
+    "region": "Colombian",
+    "href": "https://fieldsupport.dliflc.edu/products/colombian/co_co/colombia_co_web.pdf",
+    "use": "Public-domain English cultural orientation on Colombian profile, religion, traditions, and urban/rural life (March 2016 edition). Text only (photos excluded); political/economic context dated 2016."
+  },
+  {
+    "id": "r-fm-05",
+    "type": "Books & readers",
+    "name": "Venezuela in Perspective (DLI Culture Guide)",
+    "by": "Defense Language Institute (DLIFLC)",
+    "level": "All levels",
+    "region": "Venezuelan",
+    "href": "https://fieldsupport.dliflc.edu/products/cip/venezuela/venezuela.pdf",
+    "use": "Public-domain English text overview of Venezuelan geography, history, economy, and society (November 2011 edition). Text only (photos excluded); economic and political facts are dated to 2011."
+  },
+  {
+    "id": "r-fm-06",
+    "type": "Books & readers",
+    "name": "Spanish-Venezuela Cultural Orientation (DLI)",
+    "by": "Defense Language Institute (DLIFLC)",
+    "level": "All levels",
+    "region": "Venezuelan",
+    "href": "https://fieldsupport.dliflc.edu/products/venezuelan/vn_co/venezuela.pdf",
+    "use": "Public-domain English cultural orientation covering Venezuelan traditions, religion, urban life, and social etiquette (2015 edition). Text only (photos excluded); current-events section is dated 2013–2015."
+  },
+  {
+    "id": "r-fm-07",
+    "type": "Books & readers",
+    "name": "Spanish America Cultural Orientation (DLI)",
+    "by": "Defense Language Institute (DLIFLC)",
+    "level": "All levels",
+    "region": "Latin American",
+    "href": "https://fieldsupport.dliflc.edu/products/spanish_america/qba_co/spanishamerica.pdf",
+    "use": "Public-domain regional English overview of Spanish America: historical background, economic development, society, and political trends (July 2014 edition). Text only (photos excluded); stats dated 2014."
+  },
+  {
+    "id": "r-fm-08",
+    "type": "Books & readers",
+    "name": "Cuba in Perspective (DLI Culture Guide)",
+    "by": "Defense Language Institute (DLIFLC)",
+    "level": "All levels",
+    "region": "Cuban",
+    "href": "https://fieldsupport.dliflc.edu/products/cip/cuba/cuba.pdf",
+    "use": "Public-domain English text overview of Cuban geography, history, economy, and society (May 2014 edition). Text only (photos excluded); economic and political information reflects 2014."
+  },
+  {
+    "id": "r-fm-09",
+    "type": "Books & readers",
+    "name": "Peru in Perspective (DLI Culture Guide)",
+    "by": "Defense Language Institute (DLIFLC)",
+    "level": "All levels",
+    "region": "Peruvian",
+    "href": "https://fieldsupport.dliflc.edu/products/cip/Peru/Peru.pdf",
+    "use": "Public-domain English text overview of Peruvian geography, history, economy, and society (March 2011 edition). Text only (photos excluded); economic and political context reflects 2011."
   }
 ]

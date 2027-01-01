@@ -4,7 +4,7 @@
   "dalia": "es-MX-DaliaNeural",
   "jorge": "es-MX-JorgeNeural"
  },
- "count": 6413,
+ "count": 7094,
  "items": [
   {
    "text": "llegar",
@@ -31,6 +31,10 @@
    "hash": "0039728471dc"
   },
   {
+   "text": "Me cuesta trabajo respirar hondo.",
+   "hash": "003e4cc77670"
+  },
+  {
    "text": "color",
    "hash": "0045c9365c96"
   },
@@ -47,6 +51,10 @@
    "hash": "0065e3123dae"
   },
   {
+   "text": "¿Tiene pan fresco, fruta y agua potable?",
+   "hash": "006f66eaad7a"
+  },
+  {
    "text": "humor",
    "hash": "00844df77720"
   },
@@ -57,6 +65,10 @@
   {
    "text": "Se llama Luis.",
    "hash": "0088ab538b66"
+  },
+  {
+   "text": "No sé si voy a poder hacerlo.",
+   "hash": "0094d01d1bc8"
   },
   {
    "text": "Perro, carro, arroz.",
@@ -131,6 +143,10 @@
    "hash": "0138a0096b39"
   },
   {
+   "text": "Compra medio kilo de jitomate para la salsa.",
+   "hash": "013daf315c88"
+  },
+  {
    "text": "apellido",
    "hash": "0141b1cbd1c6"
   },
@@ -173,6 +189,14 @@
   {
    "text": "Una flor rosa.",
    "hash": "018ff1b0dd3c"
+  },
+  {
+   "text": "Está muy cerca de aquí, a unas cinco cuadras.",
+   "hash": "0191b3836c34"
+  },
+  {
+   "text": "Fui de vacaciones a Cancún y me encantó la playa.",
+   "hash": "01921c523031"
   },
   {
    "text": "Buen provecho.",
@@ -331,8 +355,16 @@
    "hash": "0394eff5b4eb"
   },
   {
+   "text": "Quiero comer algo ligero.",
+   "hash": "039c6a258fae"
+  },
+  {
    "text": "llegar a ser",
    "hash": "039d6346606f"
+  },
+  {
+   "text": "¿Puedes darme un segundo?",
+   "hash": "039ee11f8a6d"
   },
   {
    "text": "Te llamaré mañana.",
@@ -403,6 +435,10 @@
    "hash": "040a58351308"
   },
   {
+   "text": "Todo bien, gracias. Me llamo Ana Morales.",
+   "hash": "041a43834dcc"
+  },
+  {
    "text": "increíble",
    "hash": "04202b1015a9"
   },
@@ -459,6 +495,10 @@
    "hash": "049a2eb2b23b"
   },
   {
+   "text": "No hay problema, a cualquiera le pasa.",
+   "hash": "049c40e0afea"
+  },
+  {
    "text": "¿Podrías repetir?",
    "hash": "049da8cbfd0c"
   },
@@ -467,12 +507,24 @@
    "hash": "04a16e786a00"
   },
   {
+   "text": "Si tuviera más tiempo, viajaría en tren.",
+   "hash": "04a36f54403a"
+  },
+  {
+   "text": "la mermelada",
+   "hash": "04a42c69d89e"
+  },
+  {
    "text": "Espere un momento, por favor.",
    "hash": "04a84eb9487e"
   },
   {
    "text": "¿Conoces a alguien famoso?",
    "hash": "04aa3d4f10ee"
+  },
+  {
+   "text": "Podemos salir esta noche.",
+   "hash": "04b37ac0f072"
   },
   {
    "text": "roto",
@@ -485,6 +537,10 @@
   {
    "text": "Le leo un cuento a mi hija.",
    "hash": "04d031a89bac"
+  },
+  {
+   "text": "el fideo",
+   "hash": "04f0421dee35"
   },
   {
    "text": "Se cae.",
@@ -519,6 +575,10 @@
    "hash": "05294739b156"
   },
   {
+   "text": "Me parece que ese restaurante tiene muy buenas reseñas.",
+   "hash": "053098a322e2"
+  },
+  {
    "text": "Hasta mañana.",
    "hash": "053f6bc00ac2"
   },
@@ -539,6 +599,10 @@
    "hash": "055f29a82643"
   },
   {
+   "text": "Voy a trapear la cocina después de cenar.",
+   "hash": "0562b7df6827"
+  },
+  {
    "text": "Damas y caballeros.",
    "hash": "056558cd1dc1"
   },
@@ -553,6 +617,10 @@
   {
    "text": "Es un tema interesante.",
    "hash": "0570ff5418af"
+  },
+  {
+   "text": "A setenta pesos el kilo, están bien cremosos. ¿Cuántos le pongo?",
+   "hash": "057883c66223"
   },
   {
    "text": "seamos",
@@ -607,6 +675,10 @@
    "hash": "05d0875893ae"
   },
   {
+   "text": "En diciembre pagan el aguinaldo en México.",
+   "hash": "05d4747f378f"
+  },
+  {
    "text": "estoy",
    "hash": "05e2020f3c82"
   },
@@ -637,6 +709,10 @@
   {
    "text": "Viajaríamos.",
    "hash": "064c4db8d1c2"
+  },
+  {
+   "text": "¿Cuándo fue la última vez que comió o bebió algo?",
+   "hash": "064db00b79b1"
   },
   {
    "text": "El sonido es fuerte.",
@@ -763,6 +839,10 @@
    "hash": "07512405ed5c"
   },
   {
+   "text": "Abra la boca y diga ah, por favor.",
+   "hash": "07571251dac5"
+  },
+  {
    "text": "llevaré",
    "hash": "07592eabb9a5"
   },
@@ -797,6 +877,10 @@
   {
    "text": "Mi familia es grande.",
    "hash": "07807be89bdf"
+  },
+  {
+   "text": "probadita",
+   "hash": "0787a7322e57"
   },
   {
    "text": "Los ángeles del cielo.",
@@ -879,6 +963,10 @@
    "hash": "081537b579d8"
   },
   {
+   "text": "Nos quedamos en la mesa echando la plática.",
+   "hash": "081b1d213036"
+  },
+  {
    "text": "había",
    "hash": "082205a87768"
   },
@@ -919,6 +1007,10 @@
    "hash": "0865f4e3c4ca"
   },
   {
+   "text": "glorieta",
+   "hash": "08661eab4306"
+  },
+  {
    "text": "alto",
    "hash": "086961a2918d"
   },
@@ -929,6 +1021,10 @@
   {
    "text": "dando",
    "hash": "087c60129a73"
+  },
+  {
+   "text": "El arroz integral tarda un poco más en cocerse.",
+   "hash": "089763d566c5"
   },
   {
    "text": "buscando",
@@ -949,6 +1045,10 @@
   {
    "text": "Este libro es menos caro que ese.",
    "hash": "08b96114b3d0"
+  },
+  {
+   "text": "Es importante para mí.",
+   "hash": "08d8e3ea1ed7"
   },
   {
    "text": "Me duele un dedo.",
@@ -977,6 +1077,10 @@
   {
    "text": "Vivo en el tercer piso.",
    "hash": "0910240f1af8"
+  },
+  {
+   "text": "ajo",
+   "hash": "091057b1c9df"
   },
   {
    "text": "tanto",
@@ -1147,6 +1251,10 @@
    "hash": "0a52d3d83082"
   },
   {
+   "text": "la reseña",
+   "hash": "0a5f412adbd7"
+  },
+  {
    "text": "yo viva",
    "hash": "0a62bc32ba28"
   },
@@ -1179,6 +1287,10 @@
    "hash": "0a982561b5c3"
   },
   {
+   "text": "No sé si debería esperar aquí.",
+   "hash": "0a9a3e9609d8"
+  },
+  {
    "text": "tribunal",
    "hash": "0ab1c4d23ea6"
   },
@@ -1187,8 +1299,16 @@
    "hash": "0ab3ba1f34fb"
   },
   {
+   "text": "Lo siento, pero no puedo ir hoy.",
+   "hash": "0ab426c25404"
+  },
+  {
    "text": "¡Oh, qué bonito!",
    "hash": "0abbcc4dd701"
+  },
+  {
+   "text": "Me gustaría",
+   "hash": "0ae1452bc3cb"
   },
   {
    "text": "intentar",
@@ -1209,6 +1329,10 @@
   {
    "text": "La mesa es baja.",
    "hash": "0b03944aff59"
+  },
+  {
+   "text": "Parece que va a caer una tormenta fuerte.",
+   "hash": "0b08be5e9d0f"
   },
   {
    "text": "Hoy está peor.",
@@ -1251,6 +1375,10 @@
    "hash": "0b6cb1ee3a9a"
   },
   {
+   "text": "¿Me pasas la sal, por favor?",
+   "hash": "0b6d9a92fb10"
+  },
+  {
    "text": "Una taza de café.",
    "hash": "0b6f054eeca5"
   },
@@ -1265,6 +1393,10 @@
   {
    "text": "por favor",
    "hash": "0b9da24f1241"
+  },
+  {
+   "text": "Si viviéramos cerca de la costa, nadaríamos todos los días.",
+   "hash": "0bb06c10ca9b"
   },
   {
    "text": "Una gotita de agua.",
@@ -1315,6 +1447,10 @@
    "hash": "0c02f7a8db0f"
   },
   {
+   "text": "¿Te recetó algo en la farmacia o necesitas que te compre algo?",
+   "hash": "0c0b1f131993"
+  },
+  {
    "text": "baja",
    "hash": "0c20f6efc728"
   },
@@ -1325,6 +1461,14 @@
   {
    "text": "hace",
    "hash": "0c330707e871"
+  },
+  {
+   "text": "Le expliqué que me dolía la garganta y el estómago.",
+   "hash": "0c3c3d875602"
+  },
+  {
+   "text": "Quiero preparar la información.",
+   "hash": "0c51697eb615"
   },
   {
    "text": "Nosotros dormimos a las diez.",
@@ -1367,6 +1511,10 @@
    "hash": "0cb2a94ba67e"
   },
   {
+   "text": "aguinaldo",
+   "hash": "0cb8d767dc54"
+  },
+  {
    "text": "directo",
    "hash": "0cbcb7e0218f"
   },
@@ -1397,6 +1545,10 @@
   {
    "text": "Tengo una reservación a nombre de Simon.",
    "hash": "0cfb440e5830"
+  },
+  {
+   "text": "Mucho gusto, Ana. Yo soy Luis Herrera.",
+   "hash": "0cfe9209b317"
   },
   {
    "text": "Vamos a la playa.",
@@ -1487,6 +1639,14 @@
    "hash": "0dcb240e3721"
   },
   {
+   "text": "¿Cómo se dice «mesa» en español?",
+   "hash": "0ddbd6f5cc8c"
+  },
+  {
+   "text": "Me pidió que le mandara el informe.",
+   "hash": "0de24a7a8483"
+  },
+  {
    "text": "El bebé duerme.",
    "hash": "0dec7e70c253"
   },
@@ -1501,6 +1661,10 @@
   {
    "text": "valiente",
    "hash": "0e1f2b92f064"
+  },
+  {
+   "text": "En la glorieta toma la segunda salida.",
+   "hash": "0e37d8594be5"
   },
   {
    "text": "Algún día.",
@@ -1543,6 +1707,10 @@
    "hash": "0e966319e9ac"
   },
   {
+   "text": "Tenemos que estudiar esta noche.",
+   "hash": "0e96b76f6450"
+  },
+  {
    "text": "mente",
    "hash": "0e9fcda370eb"
   },
@@ -1563,6 +1731,10 @@
    "hash": "0eb559ff932e"
   },
   {
+   "text": "¿Puedes decirme qué significa, por favor?",
+   "hash": "0ed55c48e051"
+  },
+  {
    "text": "la fruta",
    "hash": "0ee37787fb3f"
   },
@@ -1575,12 +1747,20 @@
    "hash": "0f31f319837f"
   },
   {
+   "text": "No puedo llamarte ahora porque estoy ocupado.",
+   "hash": "0f32b0d303ca"
+  },
+  {
    "text": "Es caro; sin embargo, vale la pena.",
    "hash": "0f3eea31033f"
   },
   {
    "text": "hospital",
    "hash": "0f3f0cc47664"
+  },
+  {
+   "text": "Por favor, llame a una ambulancia rápido.",
+   "hash": "0f40902e44f4"
   },
   {
    "text": "estudio",
@@ -1601,6 +1781,10 @@
   {
    "text": "Las calles están vacías.",
    "hash": "0f691dd93ba4"
+  },
+  {
+   "text": "¿También hay una estación de autobús por ahí?",
+   "hash": "0f6ac1e38464"
   },
   {
    "text": "Tengo muchas cosas que hacer.",
@@ -1671,6 +1855,10 @@
    "hash": "105aab4c545a"
   },
   {
+   "text": "la glorieta",
+   "hash": "106f4686b515"
+  },
+  {
    "text": "Si tuviera dinero, viajaría por el mundo.",
    "hash": "1078b46248e7"
   },
@@ -1723,6 +1911,10 @@
    "hash": "10bf9df41387"
   },
   {
+   "text": "juguetón. juguetona",
+   "hash": "10c11fa1f064"
+  },
+  {
    "text": "norte",
    "hash": "10db224db39a"
   },
@@ -1745,6 +1937,10 @@
   {
    "text": "vestido",
    "hash": "10f8037751dd"
+  },
+  {
+   "text": "¡Cuidado, hay peligro ahí!",
+   "hash": "10fe327939a6"
   },
   {
    "text": "Mi hija está enferma.",
@@ -1799,12 +1995,20 @@
    "hash": "1168c755eae3"
   },
   {
+   "text": "Estoy buscando harina de maíz.",
+   "hash": "117809e0c368"
+  },
+  {
    "text": "dejarlo",
    "hash": "1179dcd00cd8"
   },
   {
    "text": "¿Mande? No le escuché.",
    "hash": "117d0875bb23"
+  },
+  {
+   "text": "¿Tiene seguro médico o identificación?",
+   "hash": "1197246b29a0"
   },
   {
    "text": "fortuna",
@@ -1879,6 +2083,10 @@
    "hash": "1214353e1caf"
   },
   {
+   "text": "mayonesa",
+   "hash": "121a4c424748"
+  },
+  {
    "text": "Si hubiera sabido",
    "hash": "121ce75c4477"
   },
@@ -1931,6 +2139,10 @@
    "hash": "12814040addf"
   },
   {
+   "text": "No sé cuándo va a llegar.",
+   "hash": "1286983b906c"
+  },
+  {
    "text": "¡Híjole!",
    "hash": "128e6f50dc06"
   },
@@ -1961,6 +2173,10 @@
   {
    "text": "el abuelo. la abuela",
    "hash": "12aa9c796c3a"
+  },
+  {
+   "text": "¿Me puede dar una probadita?",
+   "hash": "12aed14f9542"
   },
   {
    "text": "robert",
@@ -2021,6 +2237,14 @@
   {
    "text": "Es mi canal favorito.",
    "hash": "1378cfb5095a"
+  },
+  {
+   "text": "Compré un paquete de salchichas para el desayuno.",
+   "hash": "137faac8353d"
+  },
+  {
+   "text": "la servilleta",
+   "hash": "138e8cf8ad2f"
   },
   {
    "text": "Hablo.",
@@ -2099,6 +2323,10 @@
    "hash": "14678855f70f"
   },
   {
+   "text": "Acabo de verla en la fiesta anoche.",
+   "hash": "146cdbad743c"
+  },
+  {
    "text": "Déjeme pensar.",
    "hash": "147d6ecd3111"
   },
@@ -2127,6 +2355,10 @@
    "hash": "14d048ad8e79"
   },
   {
+   "text": "¿Puedo tomar una foto aquí?",
+   "hash": "14d44e05be7b"
+  },
+  {
    "text": "Han llegado.",
    "hash": "14de705a5b0f"
   },
@@ -2145,6 +2377,10 @@
   {
    "text": "¿Me pasas mi celular?",
    "hash": "15264de7a118"
+  },
+  {
+   "text": "Quiero dos rebanadas de pan tostado.",
+   "hash": "1530fd9967c4"
   },
   {
    "text": "Hemos ganado.",
@@ -2205,6 +2441,10 @@
   {
    "text": "preguntar",
    "hash": "158dbdd8acc4"
+  },
+  {
+   "text": "Todo el mundo quiere verte.",
+   "hash": "15bd534a9efd"
   },
   {
    "text": "la persona con quien hablé",
@@ -2323,6 +2563,10 @@
    "hash": "16b6304e0b8e"
   },
   {
+   "text": "Comía.",
+   "hash": "16b890c37b5c"
+  },
+  {
    "text": "En general, me gusta.",
    "hash": "16bbe61667eb"
   },
@@ -2349,6 +2593,10 @@
   {
    "text": "Claro. Según mi prima, hay uno muy bueno en el centro. Además, es barato.",
    "hash": "16e84819fcca"
+  },
+  {
+   "text": "Disculpe, señor, ¿dónde está el centro de la ciudad?",
+   "hash": "16fde22911f2"
   },
   {
    "text": "La prensa llegó.",
@@ -2431,6 +2679,10 @@
    "hash": "1794ea544672"
   },
   {
+   "text": "¿Vienes a este parque seguido con tu perro?",
+   "hash": "17a57ddd893d"
+  },
+  {
    "text": "crear",
    "hash": "17aedc405051"
   },
@@ -2451,12 +2703,20 @@
    "hash": "17c78022808a"
   },
   {
+   "text": "Voy a ver si puedo ayudarte más tarde.",
+   "hash": "17dc755641d5"
+  },
+  {
    "text": "Tengo un perro chiquito.",
    "hash": "17de6318dd65"
   },
   {
    "text": "Debió ser difícil.",
    "hash": "17e20c781e56"
+  },
+  {
+   "text": "Luis, te escucho muy mormado. ¿Ya fuiste al doctor?",
+   "hash": "17f7a8de2291"
   },
   {
    "text": "Tiene buen espíritu.",
@@ -2567,6 +2827,10 @@
    "hash": "18c946068034"
   },
   {
+   "text": "Buenas tardes, ¿qué se le antoja hoy?",
+   "hash": "18ce0a85c0b0"
+  },
+  {
    "text": "¿Dónde hay una farmacia?",
    "hash": "18d9b9fb0231"
   },
@@ -2577,6 +2841,10 @@
   {
    "text": "Alguien está aquí.",
    "hash": "18e6f5611378"
+  },
+  {
+   "text": "la avena",
+   "hash": "18f1b534afec"
   },
   {
    "text": "Quiero vivir en México.",
@@ -2623,6 +2891,14 @@
    "hash": "193bd4b1d029"
   },
   {
+   "text": "¿Qué tan lejos está la estación de autobuses?",
+   "hash": "194a67d1af1c"
+  },
+  {
+   "text": "Después doble a la izquierda frente al hotel.",
+   "hash": "1960f15b74e6"
+  },
+  {
    "text": "Cuesta cien pesos.",
    "hash": "196fd4ed402e"
   },
@@ -2641,6 +2917,10 @@
   {
    "text": "noche",
    "hash": "1988dadff6d1"
+  },
+  {
+   "text": "No va a comprarlo porque es demasiado caro.",
+   "hash": "1988e15ea96c"
   },
   {
    "text": "esposo",
@@ -2669,6 +2949,10 @@
   {
    "text": "ver",
    "hash": "19f745851e2b"
+  },
+  {
+   "text": "Tengo ganas de caminar por el centro y luego cenar algo rico.",
+   "hash": "19fa6c296ad6"
   },
   {
    "text": "algunos",
@@ -2711,8 +2995,20 @@
    "hash": "1a2b6755878c"
   },
   {
+   "text": "Quiero una paleta de mango con chile y chamoy.",
+   "hash": "1a437985cfed"
+  },
+  {
    "text": "Las casas son caras.",
    "hash": "1a56fb723264"
+  },
+  {
+   "text": "la carne de res",
+   "hash": "1a594821e6cc"
+  },
+  {
+   "text": "Estoy buscando",
+   "hash": "1a62083900e8"
   },
   {
    "text": "área",
@@ -2755,12 +3051,20 @@
    "hash": "1aa179b23495"
   },
   {
+   "text": "Totalmente. En México decimos picoso y verduras, pero en Colombia escuchas más picante y vegetales.",
+   "hash": "1aa19c869624"
+  },
+  {
    "text": "El total es cien pesos.",
    "hash": "1aa3cf6ee6ee"
   },
   {
    "text": "La sociedad cambia.",
    "hash": "1aa4713a21fe"
+  },
+  {
+   "text": "picar",
+   "hash": "1ab4564d6b71"
   },
   {
    "text": "Me alegro mucho.",
@@ -2777,6 +3081,10 @@
   {
    "text": "Mi cumpleaños es en enero.",
    "hash": "1ada09b71d4d"
+  },
+  {
+   "text": "Primero voy a barrer la cocina y luego voy a trapear.",
+   "hash": "1ae8dfe682c2"
   },
   {
    "text": "¿Entiendes?",
@@ -2837,6 +3145,10 @@
   {
    "text": "chido, padre",
    "hash": "1bbcbe6fce53"
+  },
+  {
+   "text": "estufa",
+   "hash": "1bc9a8e3741e"
   },
   {
    "text": "Encontraron el tesoro.",
@@ -2999,8 +3311,16 @@
    "hash": "1d9523019bcf"
   },
   {
+   "text": "Tengo visión borrosa en el ojo derecho.",
+   "hash": "1da1c9214763"
+  },
+  {
    "text": "Quisiera probármelo.",
    "hash": "1db0328c83a9"
+  },
+  {
+   "text": "jitomate",
+   "hash": "1db80b3d2862"
   },
   {
    "text": "Quiero llegar a ser médico.",
@@ -3083,6 +3403,10 @@
    "hash": "1e46aecdce7c"
   },
   {
+   "text": "¿Puedo ver el cuarto antes de decidir?",
+   "hash": "1e561bf92e9f"
+  },
+  {
    "text": "Café sin azúcar.",
    "hash": "1e5c8d57473d"
   },
@@ -3095,8 +3419,16 @@
    "hash": "1e72bad05b34"
   },
   {
+   "text": "¿Me puedes ayudar con esto?",
+   "hash": "1e78752c10dd"
+  },
+  {
    "text": "En conclusión, necesitamos flexibilidad.",
    "hash": "1e85ed8b08c9"
+  },
+  {
+   "text": "Se me olvidó avisarte, perdón.",
+   "hash": "1e8b221410aa"
   },
   {
    "text": "sentido",
@@ -3107,8 +3439,16 @@
    "hash": "1e9ef837ab61"
   },
   {
+   "text": "¡Buen provecho!",
+   "hash": "1ea9fb512366"
+  },
+  {
    "text": "Estaba en el centro, cerca del zócalo.",
    "hash": "1eaace36bc5e"
+  },
+  {
+   "text": "Está aquí mismo a la derecha.",
+   "hash": "1eb10913a4a4"
   },
   {
    "text": "Haz una lista.",
@@ -3211,8 +3551,16 @@
    "hash": "1fa63714be95"
   },
   {
+   "text": "Mi abuela hace sopa de fideo riquísima.",
+   "hash": "1faa8a75a193"
+  },
+  {
    "text": "qué hueva",
    "hash": "1fabb8fe0755"
+  },
+  {
+   "text": "Voy a decirle que no puedo estar aquí mañana porque tengo que trabajar.",
+   "hash": "1fb04dc6ffbf"
   },
   {
    "text": "Es una buena idea.",
@@ -3267,6 +3615,10 @@
    "hash": "201dafdd7cd0"
   },
   {
+   "text": "Voy a decirte.",
+   "hash": "20216b856e02"
+  },
+  {
    "text": "gustar",
    "hash": "2022263b7f4d"
   },
@@ -3303,6 +3655,10 @@
    "hash": "205a932fdef2"
   },
   {
+   "text": "¿La quiere en cono o en vasito?",
+   "hash": "206208c66e74"
+  },
+  {
    "text": "Necesito pantalones nuevos.",
    "hash": "206c560956ad"
   },
@@ -3317,6 +3673,10 @@
   {
    "text": "Sería genial.",
    "hash": "20885cd53d98"
+  },
+  {
+   "text": "¿Está tomando alguna medicina actualmente?",
+   "hash": "208c4312904e"
   },
   {
    "text": "Lea el libro, por favor.",
@@ -3341,6 +3701,10 @@
   {
    "text": "Perdí mi cartera.",
    "hash": "20bfd35e3035"
+  },
+  {
+   "text": "¿Me puedes mostrar en el mapa?",
+   "hash": "20c1529630f7"
   },
   {
    "text": "reconocer",
@@ -3433,6 +3797,10 @@
   {
    "text": "Volvió a casa.",
    "hash": "21a42c4e337f"
+  },
+  {
+   "text": "crema",
+   "hash": "21a914d34c05"
   },
   {
    "text": "rostro",
@@ -3539,6 +3907,10 @@
    "hash": "22501df8c501"
   },
   {
+   "text": "Pon a hervir el agua en la olla grande.",
+   "hash": "225027a99c6f"
+  },
+  {
    "text": "Habías llegado.",
    "hash": "2252c124e85e"
   },
@@ -3547,8 +3919,16 @@
    "hash": "22581b771460"
   },
   {
+   "text": "Aquí está mi pasaporte y mi boleto.",
+   "hash": "225e608e6a75"
+  },
+  {
    "text": "¿cuándo?",
    "hash": "226703915646"
+  },
+  {
+   "text": "Agrega una tapita de suavizante.",
+   "hash": "227868a3460e"
   },
   {
    "text": "Prende la luz.",
@@ -3595,6 +3975,10 @@
    "hash": "22d63043db59"
   },
   {
+   "text": "pimiento",
+   "hash": "22e7f7ac23ed"
+  },
+  {
    "text": "Buenos días, somos dos.",
    "hash": "22eafc8406b7"
   },
@@ -3605,6 +3989,10 @@
   {
    "text": "zócalo",
    "hash": "22eca0d79f89"
+  },
+  {
+   "text": "No podemos salir esta noche porque tenemos que estudiar.",
+   "hash": "22ed161397b4"
   },
   {
    "text": "El caballo corre rápido.",
@@ -3643,6 +4031,14 @@
    "hash": "2380b5e821ac"
   },
   {
+   "text": "Siento una presión fuerte en la barriga.",
+   "hash": "23839eec2ef1"
+  },
+  {
+   "text": "Tengo que salir esta noche.",
+   "hash": "23902beb6968"
+  },
+  {
    "text": "Compré dos boletos para el concierto.",
    "hash": "23a4c9032f69"
   },
@@ -3675,8 +4071,16 @@
    "hash": "23e07b93798d"
   },
   {
+   "text": "¿Me puede traer una bebida fría?",
+   "hash": "23e1755bc4bf"
+  },
+  {
    "text": "¿Comemos tacos? Va.",
    "hash": "23f82f4452b2"
+  },
+  {
+   "text": "Quiero decirte algo importante.",
+   "hash": "2427a1a68c73"
   },
   {
    "text": "La puerta está abierta.",
@@ -3697,6 +4101,18 @@
   {
    "text": "Ella es inteligente.",
    "hash": "245a69e1c636"
+  },
+  {
+   "text": "¿Qué servicios hacen falta en este barrio?",
+   "hash": "246c9b6c064a"
+  },
+  {
+   "text": "mermelada",
+   "hash": "246dfd9702fc"
+  },
+  {
+   "text": "suavizante",
+   "hash": "24709fca5aed"
   },
   {
    "text": "invitar",
@@ -3733,6 +4149,10 @@
   {
    "text": "No fui por la lluvia.",
    "hash": "24aa113ffea3"
+  },
+  {
+   "text": "Pica la cebolla sobre la tabla de picar.",
+   "hash": "24ad6a3f7ab6"
   },
   {
    "text": "llegado",
@@ -3777,6 +4197,10 @@
   {
    "text": "Es caro.",
    "hash": "24ee3e47f752"
+  },
+  {
+   "text": "No te apures, yo te espero aquí.",
+   "hash": "24ff5b30812c"
   },
   {
    "text": "volveré",
@@ -3827,12 +4251,20 @@
    "hash": "257f939f4bec"
   },
   {
+   "text": "¿Dónde está la oficina de migración?",
+   "hash": "2580ff72f41e"
+  },
+  {
    "text": "No te reconocí.",
    "hash": "25949dfc63ae"
   },
   {
    "text": "Hicimos la cena.",
    "hash": "259c4f93de21"
+  },
+  {
+   "text": "¡Qué calor hace hoy! ¿Te gustaría ir a la playa este sábado?",
+   "hash": "25b3b6f2290b"
   },
   {
    "text": "Cuando era niño, vivía en Puebla.",
@@ -3873,6 +4305,10 @@
   {
    "text": "bueno. malo",
    "hash": "26345dc51a1a"
+  },
+  {
+   "text": "¿Qué tan lejos está la estación del metro caminando?",
+   "hash": "2638e40cb550"
   },
   {
    "text": "amante",
@@ -3945,6 +4381,10 @@
   {
    "text": "La historia continúa.",
    "hash": "26ff79176d45"
+  },
+  {
+   "text": "el jitomate",
+   "hash": "2708aac7bcc0"
   },
   {
    "text": "Este carro es mío.",
@@ -4087,6 +4527,10 @@
    "hash": "289fbb17f8db"
   },
   {
+   "text": "Mi cuñado trabaja como ingeniero.",
+   "hash": "28a6cc8a8598"
+  },
+  {
    "text": "No sé dónde está.",
    "hash": "28a7b1fcf506"
   },
@@ -4187,6 +4631,10 @@
    "hash": "29b2bf2a67bd"
   },
   {
+   "text": "antojarse",
+   "hash": "29c045c206b6"
+  },
+  {
    "text": "esperaba",
    "hash": "29da25157855"
   },
@@ -4227,6 +4675,10 @@
    "hash": "2a36ac53a6f7"
   },
   {
+   "text": "Al lado de la estufa. Ten cuidado con la salsa verde, porque pica mucho.",
+   "hash": "2a3f47e34676"
+  },
+  {
    "text": "Si hubiéramos llegado antes, habríamos comido.",
    "hash": "2a519e728cc0"
   },
@@ -4263,6 +4715,10 @@
    "hash": "2a84fe029009"
   },
   {
+   "text": "Está justo a la vuelta de la esquina.",
+   "hash": "2a8c3c89020c"
+  },
+  {
    "text": "¿Cómo andas?",
    "hash": "2a90c012a098"
   },
@@ -4283,6 +4739,10 @@
    "hash": "2ac062a05338"
   },
   {
+   "text": "Y con el color café pasa igual: en Venezuela casi siempre le dicen marrón.",
+   "hash": "2acf191ed73f"
+  },
+  {
    "text": "creer",
    "hash": "2aee840752f1"
   },
@@ -4299,6 +4759,10 @@
    "hash": "2afb002dd247"
   },
   {
+   "text": "Vamos a la paletería por una nieve de limón.",
+   "hash": "2afb57eaca41"
+  },
+  {
    "text": "Me siento bien.",
    "hash": "2afbe7314e53"
   },
@@ -4313,6 +4777,10 @@
   {
    "text": "Quiero que vengas.",
    "hash": "2b064c21b9b1"
+  },
+  {
+   "text": "Mis abuelos viven en un pueblo pequeño.",
+   "hash": "2b194d9c9589"
   },
   {
    "text": "Juan juega en el jardín.",
@@ -4367,6 +4835,10 @@
    "hash": "2b9dbbb93b36"
   },
   {
+   "text": "reseña",
+   "hash": "2b9fa95e8800"
+  },
+  {
    "text": "a",
    "hash": "2ba782c97901"
   },
@@ -4381,6 +4853,10 @@
   {
    "text": "Puedes confiar en mí.",
    "hash": "2bc020382d56"
+  },
+  {
+   "text": "Si hubiera sabido antes, habría reservado otro vuelo.",
+   "hash": "2bc03b4a9c21"
   },
   {
    "text": "poco",
@@ -4399,12 +4875,20 @@
    "hash": "2bfc7e6b26c0"
   },
   {
+   "text": "El doctor recomienda que descanses.",
+   "hash": "2c00cbc4c0bc"
+  },
+  {
    "text": "pobres",
    "hash": "2c04c486a216"
   },
   {
    "text": "¡Vámonos!",
    "hash": "2c05c98327b9"
+  },
+  {
+   "text": "freír",
+   "hash": "2c07472fc4d1"
   },
   {
    "text": "Órale",
@@ -4421,6 +4905,10 @@
   {
    "text": "vender",
    "hash": "2c4b522cbc66"
+  },
+  {
+   "text": "Me preguntaba si tienen mesa.",
+   "hash": "2c5081a699d7"
   },
   {
    "text": "Lo he oído.",
@@ -4459,8 +4947,16 @@
    "hash": "2c83eaf495a4"
   },
   {
+   "text": "Si salimos a las siete de la mañana, evitamos todo el tráfico.",
+   "hash": "2c86d7d1cc49"
+  },
+  {
    "text": "inspector",
    "hash": "2c8c4af8a0e0"
+  },
+  {
+   "text": "Hablé.",
+   "hash": "2c9096d0d3a7"
   },
   {
    "text": "Quiero pollo.",
@@ -4563,6 +5059,10 @@
    "hash": "2d8e5bb092d1"
   },
   {
+   "text": "pan tostado",
+   "hash": "2d931bfea07a"
+  },
+  {
    "text": "La carretera está cerrada.",
    "hash": "2db764e6d2cf"
   },
@@ -4603,12 +5103,20 @@
    "hash": "2e3e4870046b"
   },
   {
+   "text": "No es urgente, entonces podemos hacerlo mañana.",
+   "hash": "2e4564eb0802"
+  },
+  {
    "text": "lleva",
    "hash": "2e4960bf1916"
   },
   {
    "text": "perdió",
    "hash": "2e52e2ba926b"
+  },
+  {
+   "text": "Dobla a la izquierda en la esquina.",
+   "hash": "2e5429c48f42"
   },
   {
    "text": "Me he sentido mal.",
@@ -4685,6 +5193,10 @@
   {
    "text": "Pienso en ti.",
    "hash": "2ede1415f648"
+  },
+  {
+   "text": "detergente",
+   "hash": "2ee42eaa178f"
   },
   {
    "text": "llaves",
@@ -4807,6 +5319,10 @@
    "hash": "2ff036b2b5d2"
   },
   {
+   "text": "Me llamó dos veces.",
+   "hash": "2ffd8b737de4"
+  },
+  {
    "text": "En mi opinión,",
    "hash": "300cc05b863a"
   },
@@ -4835,6 +5351,10 @@
    "hash": "303b36a89b40"
   },
   {
+   "text": "¿Alguien puede ayudarme, por favor?",
+   "hash": "30443ad0422f"
+  },
+  {
    "text": "Necesito una computadora.",
    "hash": "304b0f26e9be"
   },
@@ -4857,6 +5377,10 @@
   {
    "text": "enemigos",
    "hash": "30816cf2cdc0"
+  },
+  {
+   "text": "¿Este platillo es muy picoso?",
+   "hash": "3086de0b73b1"
   },
   {
    "text": "No hables.",
@@ -4907,6 +5431,10 @@
    "hash": "30fa391b1817"
   },
   {
+   "text": "¿Cuántos años tiene? Se ve muy juguetón.",
+   "hash": "30fdb59a824e"
+  },
+  {
    "text": "Es un gran día.",
    "hash": "31039d98a779"
   },
@@ -4917,6 +5445,10 @@
   {
    "text": "Ella vive sola.",
    "hash": "31195af21788"
+  },
+  {
+   "text": "Disculpe, ¿dónde puedo tomar un taxi?",
+   "hash": "311b74f86266"
   },
   {
    "text": "diez",
@@ -5011,6 +5543,10 @@
    "hash": "31e9891e1eaa"
   },
   {
+   "text": "Soy extranjero y necesito ayuda con este formulario.",
+   "hash": "31e9b3f7f88c"
+  },
+  {
    "text": "La unidad uno.",
    "hash": "31edfdc7b33d"
   },
@@ -5029,6 +5565,10 @@
   {
    "text": "foto",
    "hash": "3215f8354cae"
+  },
+  {
+   "text": "No puedo salir esta noche porque estoy cansado.",
+   "hash": "3225cda39156"
   },
   {
    "text": "Jugamos contra México.",
@@ -5069,6 +5609,10 @@
   {
    "text": "No entiendo",
    "hash": "3298ac5ed9d8"
+  },
+  {
+   "text": "posada",
+   "hash": "32998ddd029c"
   },
   {
    "text": "segundos",
@@ -5167,6 +5711,10 @@
    "hash": "33576d53daf1"
   },
   {
+   "text": "Este café está más caliente que ese.",
+   "hash": "336a88ba7cd0"
+  },
+  {
    "text": "quién",
    "hash": "336b33916ae6"
   },
@@ -5239,12 +5787,20 @@
    "hash": "341242270f59"
   },
   {
+   "text": "la lavadora",
+   "hash": "341425542400"
+  },
+  {
    "text": "¡Bravo!",
    "hash": "341d3a48deb1"
   },
   {
    "text": "rico",
    "hash": "342a40245a94"
+  },
+  {
+   "text": "Con permiso, ¿puedo pasar?",
+   "hash": "3440ae0af667"
   },
   {
    "text": "show",
@@ -5275,6 +5831,10 @@
    "hash": "34e7e29783e3"
   },
   {
+   "text": "Dudo que terminen hoy.",
+   "hash": "34f0aaf1769a"
+  },
+  {
    "text": "dama",
    "hash": "34f1f56bd9dc"
   },
@@ -5291,6 +5851,10 @@
    "hash": "34fbec48a945"
   },
   {
+   "text": "el suavizante",
+   "hash": "350424c681cc"
+  },
+  {
    "text": "hecho",
    "hash": "3506e2fb926b"
   },
@@ -5301,6 +5865,10 @@
   {
    "text": "Dicen que va a llover.",
    "hash": "352fc676de14"
+  },
+  {
+   "text": "Fui a Cancún y me encantó. La playa estaba increíble.",
+   "hash": "353ce47c9463"
   },
   {
    "text": "cierto",
@@ -5319,6 +5887,10 @@
    "hash": "3561b194e468"
   },
   {
+   "text": "Disculpe, ¿dónde puedo ?",
+   "hash": "3562d1443556"
+  },
+  {
    "text": "Jimmy juega fútbol.",
    "hash": "356d85bfdf82"
   },
@@ -5333,6 +5905,10 @@
   {
    "text": "Algunas personas no comen carne.",
    "hash": "3582c8de4831"
+  },
+  {
+   "text": "paletería",
+   "hash": "358c2896970a"
   },
   {
    "text": "Me compré una playera.",
@@ -5399,6 +5975,10 @@
    "hash": "36179668a686"
   },
   {
+   "text": "¿Cuánto cuesta la habitación por noche?",
+   "hash": "363a1d6802d2"
+  },
+  {
    "text": "Quiero un café.",
    "hash": "363f26cab809"
   },
@@ -5439,8 +6019,16 @@
    "hash": "367f37221daa"
   },
   {
+   "text": "Primero buscamos un hotel limpio cerca de la plaza.",
+   "hash": "3695e36c4e67"
+  },
+  {
    "text": "La casa del abuelo es vieja.",
    "hash": "369c32517b1c"
+  },
+  {
+   "text": "Tengo escalofríos y dolor de cuerpo.",
+   "hash": "369fdd20ff14"
   },
   {
    "text": "To be or not to be.",
@@ -5449,6 +6037,10 @@
   {
    "text": "¿Para qué sirve?",
    "hash": "36c2debaafb7"
+  },
+  {
+   "text": "Mi esposa y mi hijo llegan más tarde.",
+   "hash": "36c6e3704ed9"
   },
   {
    "text": "novio",
@@ -5465,6 +6057,10 @@
   {
    "text": "padres",
    "hash": "36d677c7b30a"
+  },
+  {
+   "text": "Ve a la panadería por cuatro bolillos calientitos.",
+   "hash": "36e33460f276"
   },
   {
    "text": "Bueno",
@@ -5487,6 +6083,14 @@
    "hash": "370af86551b2"
   },
   {
+   "text": "Se me perdieron las llaves en el camino.",
+   "hash": "370bc88fea01"
+  },
+  {
+   "text": "Tiene tres años y le encanta jugar. Mucho gusto, soy Ana.",
+   "hash": "370d3d6474b8"
+  },
+  {
    "text": "trece",
    "hash": "371ea167017f"
   },
@@ -5499,8 +6103,16 @@
    "hash": "3746b11d4cf5"
   },
   {
+   "text": "Está justo enfrente de la plaza.",
+   "hash": "374b346ccf88"
+  },
+  {
    "text": "La tienda abre a las nueve.",
    "hash": "376c9a3dc326"
+  },
+  {
+   "text": "Bueno, no hay ningún problema.",
+   "hash": "37829f6374ab"
   },
   {
    "text": "muerto",
@@ -5535,6 +6147,10 @@
    "hash": "37e52728336d"
   },
   {
+   "text": "Siempre leo las reseñas antes de reservar un hotel.",
+   "hash": "37e9f565d2e2"
+  },
+  {
    "text": "Mi hermana es alta.",
    "hash": "37f711bcde8b"
   },
@@ -5557,6 +6173,10 @@
   {
    "text": "A ella le gusta la música.",
    "hash": "3809a25d62bc"
+  },
+  {
+   "text": "Tengo que planchar mi camisa para mañana.",
+   "hash": "38152f09ed89"
   },
   {
    "text": "la telenovela",
@@ -5589,6 +6209,10 @@
   {
    "text": "He comido.",
    "hash": "38977c9fc601"
+  },
+  {
+   "text": "Estoy aprendiendo a hablar español.",
+   "hash": "389a17250ba3"
   },
   {
    "text": "Está cañón encontrar departamento en esta ciudad.",
@@ -5647,6 +6271,10 @@
    "hash": "38e41ab4cafd"
   },
   {
+   "text": "el aguacate",
+   "hash": "38eff2d0b996"
+  },
+  {
    "text": "El domingo comemos en familia.",
    "hash": "38f8652ea4d9"
   },
@@ -5663,12 +6291,20 @@
    "hash": "390002366248"
   },
   {
+   "text": "No deberías poder hacerlo.",
+   "hash": "390a4161b240"
+  },
+  {
    "text": "Me robaron la cartera.",
    "hash": "39152cb7a86c"
   },
   {
    "text": "Tom es mi amigo.",
    "hash": "391575ba315e"
+  },
+  {
+   "text": "Acabo de explicar la razón.",
+   "hash": "391597476c4d"
   },
   {
    "text": "¿Qué pasó?",
@@ -5711,6 +6347,10 @@
    "hash": "39622ec9d675"
   },
   {
+   "text": "Nada va a pasar.",
+   "hash": "397c6ae1a3b3"
+  },
+  {
    "text": "Un anillo de oro.",
    "hash": "39804a50fc0a"
   },
@@ -5727,6 +6367,10 @@
    "hash": "39a7fefb892c"
   },
   {
+   "text": "Voy a intentarlo otra vez más tarde.",
+   "hash": "39abae20c286"
+  },
+  {
    "text": "Sí, señoría.",
    "hash": "39af5a64a7d1"
   },
@@ -5737,6 +6381,10 @@
   {
    "text": "¿Qué onda, Mateo?",
    "hash": "39bd484b31b3"
+  },
+  {
+   "text": "¿Me pasas una servilleta, por favor?",
+   "hash": "39c8e11fca8c"
   },
   {
    "text": "San Antonio está en Texas.",
@@ -5791,8 +6439,16 @@
    "hash": "3a631dec308f"
   },
   {
+   "text": "¿Es tu perro? ¡Qué bonito!",
+   "hash": "3a64930a4eee"
+  },
+  {
    "text": "¿Qué edad tienes?",
    "hash": "3a6d5d4f0b86"
+  },
+  {
+   "text": "Doble a la derecha después del puente.",
+   "hash": "3a6ecb036ac4"
   },
   {
    "text": "casa, mesa, sí, no, uno",
@@ -5863,6 +6519,10 @@
    "hash": "3b09c47eb921"
   },
   {
+   "text": "la cuadra",
+   "hash": "3b130ebbe808"
+  },
+  {
    "text": "cien",
    "hash": "3b1785061b18"
   },
@@ -5919,6 +6579,10 @@
    "hash": "3b9f93588c75"
   },
   {
+   "text": "aceituna",
+   "hash": "3ba0f802db00"
+  },
+  {
    "text": "gustaba",
    "hash": "3ba2f63c70ca"
   },
@@ -5955,12 +6619,28 @@
    "hash": "3bdc4e35ef7b"
   },
   {
+   "text": "Estaba pensando en ir a la playa.",
+   "hash": "3be1f15f7e47"
+  },
+  {
    "text": "Ella tiene treinta años.",
    "hash": "3be722e42c23"
   },
   {
+   "text": "Normalmente uso mediana. ¿Me la puedo probar?",
+   "hash": "3bec12cea075"
+  },
+  {
    "text": "pago",
    "hash": "3bf0a341d83f"
+  },
+  {
+   "text": "Queremos saber lo que pasó anoche.",
+   "hash": "3bfa9e78c6e3"
+  },
+  {
+   "text": "Tengo que doblar la ropa limpia.",
+   "hash": "3c0d25aee4ec"
   },
   {
    "text": "Ya mero llegamos a Xochimilco.",
@@ -5979,6 +6659,10 @@
    "hash": "3c64b98fc276"
   },
   {
+   "text": "Tu perro se ve muy juguetón.",
+   "hash": "3c713d4c39d2"
+  },
+  {
    "text": "Hola, buenos días.",
    "hash": "3c8527594a3f"
   },
@@ -5989,6 +6673,10 @@
   {
    "text": "alrededor",
    "hash": "3ca0c4eb9164"
+  },
+  {
+   "text": "¿A dónde fuiste de vacaciones?",
+   "hash": "3ca73de31e01"
   },
   {
    "text": "Se llamaba Pedro.",
@@ -6017,6 +6705,10 @@
   {
    "text": "vámonos",
    "hash": "3cc532514cc5"
+  },
+  {
+   "text": "¿Qué tan lejos está el centro caminando?",
+   "hash": "3cc6b75d9825"
   },
   {
    "text": "Buenos días, ¿cómo estás?",
@@ -6057,6 +6749,10 @@
   {
    "text": "Te levantas.",
    "hash": "3d4664e5c42a"
+  },
+  {
+   "text": "¿Qué se te antoja?",
+   "hash": "3d4a2bcb7535"
   },
   {
    "text": "vio",
@@ -6133,6 +6829,10 @@
   {
    "text": "Robert es mi amigo.",
    "hash": "3dc7af91c199"
+  },
+  {
+   "text": "Calienta el aceite en la sartén.",
+   "hash": "3dd642f96db8"
   },
   {
    "text": "d",
@@ -6227,12 +6927,24 @@
    "hash": "3e9d29b26314"
   },
   {
+   "text": "Ralla dos zanahorias para la ensalada.",
+   "hash": "3ea55c1bcf17"
+  },
+  {
    "text": "Mañana chambeo temprano.",
    "hash": "3ec2dda00db0"
   },
   {
+   "text": "Esta salsa pica mucho.",
+   "hash": "3ec3ccc08167"
+  },
+  {
    "text": "Soy abuela.",
    "hash": "3ecb24cff185"
+  },
+  {
+   "text": "Debería hacerlo hoy.",
+   "hash": "3edf64b45bb5"
   },
   {
    "text": "Quiero bajar de peso.",
@@ -6303,6 +7015,10 @@
    "hash": "3f7e66414a77"
   },
   {
+   "text": "paleta",
+   "hash": "3f9245d296c7"
+  },
+  {
    "text": "walter",
    "hash": "3f99fbacf0d0"
   },
@@ -6321,6 +7037,10 @@
   {
    "text": "Tengo tanta hambre.",
    "hash": "3fe240fac770"
+  },
+  {
+   "text": "El empleado habló muy claro y despacio para que entendiéramos.",
+   "hash": "3fe288c25736"
   },
   {
    "text": "ojos",
@@ -6399,8 +7119,16 @@
    "hash": "40624ffc91e2"
   },
   {
+   "text": "Me gustaría hablar contigo esta noche.",
+   "hash": "40635a3d300b"
+  },
+  {
    "text": "poder",
    "hash": "4064f513a398"
+  },
+  {
+   "text": "Mis suegros nos invitaron a cenar.",
+   "hash": "4066819eb41e"
   },
   {
    "text": "niña",
@@ -6439,12 +7167,20 @@
    "hash": "409d40df094e"
   },
   {
+   "text": "Perdí mi cartera y mis documentos.",
+   "hash": "40bc1a364173"
+  },
+  {
    "text": "El soldado es valiente.",
    "hash": "40bd8fa68283"
   },
   {
    "text": "Es un genio.",
    "hash": "40caab008fb3"
+  },
+  {
+   "text": "Fui de vacaciones a Cancún y me encantó.",
+   "hash": "40d1e83bb4cc"
   },
   {
    "text": "El agua está fría.",
@@ -6459,12 +7195,24 @@
    "hash": "40f6ef10dd79"
   },
   {
+   "text": "Vengo de turismo por dos semanas.",
+   "hash": "410104480644"
+  },
+  {
    "text": "Los libros son baratos.",
    "hash": "410784e5e51d"
   },
   {
    "text": "Lleva un sombrero.",
    "hash": "410eddde231c"
+  },
+  {
+   "text": "Lo quiero ver.",
+   "hash": "4114e17b9e41"
+  },
+  {
+   "text": "Ellos son mis tíos y mis primos.",
+   "hash": "4115584c4bdb"
   },
   {
    "text": "funciona",
@@ -6497,6 +7245,10 @@
   {
    "text": "Estoy jubilado.",
    "hash": "418a724753a1"
+  },
+  {
+   "text": "Todo estuvo muy rico, gracias.",
+   "hash": "418b5546e515"
   },
   {
    "text": "favor",
@@ -6535,6 +7287,10 @@
    "hash": "41ed313d39f5"
   },
   {
+   "text": "¿Me das ?. ¿Me da ?",
+   "hash": "41ee14908ab4"
+  },
+  {
    "text": "pertenecer",
    "hash": "41f15529871d"
   },
@@ -6569,6 +7325,10 @@
   {
    "text": "queso",
    "hash": "42428f668396"
+  },
+  {
+   "text": "Me gustaría pedir los tacos al pastor.",
+   "hash": "42456ff27b2d"
   },
   {
    "text": "Hubo un robo.",
@@ -6703,6 +7463,14 @@
    "hash": "4321000b936a"
   },
   {
+   "text": "Quiero darte el libro.",
+   "hash": "4324b9d979a8"
+  },
+  {
+   "text": "Una probadita",
+   "hash": "432a21f87d85"
+  },
+  {
    "text": "¿Vamos al cine? Sale, nos vemos a las ocho.",
    "hash": "433dd02dc7eb"
   },
@@ -6725,6 +7493,10 @@
   {
    "text": "Un agua, por favor.",
    "hash": "43681a389784"
+  },
+  {
+   "text": "¿De qué país es usted?",
+   "hash": "43707483e618"
   },
   {
    "text": "harán",
@@ -6863,12 +7635,24 @@
    "hash": "449d6c5c0113"
   },
   {
+   "text": "¿Cuánto cuesta esta camisa?",
+   "hash": "44a1065106aa"
+  },
+  {
    "text": "Es muy valiente.",
    "hash": "44b13e3fbbcd"
   },
   {
+   "text": "cebolla morada y pimiento",
+   "hash": "44bcb030d836"
+  },
+  {
    "text": "Quiero otra cerveza.",
    "hash": "44c12fd4ea92"
+  },
+  {
+   "text": "mostaza",
+   "hash": "44c422ae3179"
   },
   {
    "text": "europa",
@@ -6953,6 +7737,10 @@
   {
    "text": "¿Qué me recomienda?",
    "hash": "457e293ee066"
+  },
+  {
+   "text": "Estaba pensando en",
+   "hash": "45898a99cefa"
   },
   {
    "text": "mejores",
@@ -7059,8 +7847,16 @@
    "hash": "46696a37a6f1"
   },
   {
+   "text": "Sí, también una cebolla morada y cuatro bolillos. ¿Cuánto le debo?",
+   "hash": "4669eb116eb7"
+  },
+  {
    "text": "sheriff",
    "hash": "466abaf1a220"
+  },
+  {
+   "text": "¿Me das ?",
+   "hash": "4671c4f6ee76"
   },
   {
    "text": "¿Dónde está la puerta de embarque?",
@@ -7069,6 +7865,10 @@
   {
    "text": "Estoy viviendo en México.",
    "hash": "467b10942c19"
+  },
+  {
+   "text": "¿Cuál es el precio de este queso?",
+   "hash": "467c9d3997c1"
   },
   {
    "text": "No alcanzo la mesa.",
@@ -7085,6 +7885,14 @@
   {
    "text": "perro",
    "hash": "4693c0c6d8b6"
+  },
+  {
+   "text": "Me gustaría tener más tiempo.",
+   "hash": "46a37882f29f"
+  },
+  {
+   "text": "¿Me puedes traer otro vaso de agua?",
+   "hash": "46b4e2b3bd14"
   },
   {
    "text": "¡Cuidado con el perro!",
@@ -7201,6 +8009,10 @@
   {
    "text": "Mide dos metros.",
    "hash": "47cb00b12891"
+  },
+  {
+   "text": "Llegamos al pueblo justo antes de que anocheciera.",
+   "hash": "47cce79b32c4"
   },
   {
    "text": "Hablé con Ana.",
@@ -7343,6 +8155,10 @@
    "hash": "4949fc60396d"
   },
   {
+   "text": "pero, perro",
+   "hash": "4950e3437691"
+  },
+  {
    "text": "Me gusta toda la comida.",
    "hash": "49542f47f210"
   },
@@ -7353,6 +8169,10 @@
   {
    "text": "Un pastel de chocolate.",
    "hash": "496fcd6bf251"
+  },
+  {
+   "text": "Tiene que esperarme aquí.",
+   "hash": "49784d646c11"
   },
   {
    "text": "La mitad, por favor.",
@@ -7399,6 +8219,10 @@
    "hash": "49c62545a5f1"
   },
   {
+   "text": "Son ochenta pesos en total.",
+   "hash": "49cf67f4add5"
+  },
+  {
    "text": "Todos vinieron, salvo Ana.",
    "hash": "49d37ad9c8de"
   },
@@ -7429,6 +8253,10 @@
   {
    "text": "Las redes sociales.",
    "hash": "4a086147f923"
+  },
+  {
+   "text": "¿Tienen una habitación disponible para esta noche?",
+   "hash": "4a14ef68d88b"
   },
   {
    "text": "Lo quiero.",
@@ -7465,6 +8293,10 @@
   {
    "text": "Ve a tu cuarto.",
    "hash": "4a3bde354262"
+  },
+  {
+   "text": "El dolor es constante o viene y va.",
+   "hash": "4a3f0818d96d"
   },
   {
    "text": "Dormí mal.",
@@ -7611,6 +8443,10 @@
    "hash": "4b7db04aea36"
   },
   {
+   "text": "¿Puedes darme un segundo, por favor?",
+   "hash": "4b886c164097"
+  },
+  {
    "text": "Voy al baño.",
    "hash": "4b8d2fa31f1b"
   },
@@ -7631,6 +8467,10 @@
    "hash": "4ba734d37736"
   },
   {
+   "text": "Sin bronca, tómate tu tiempo. Oye, ¿qué se te antoja hacer hoy?",
+   "hash": "4bb16b050d27"
+  },
+  {
    "text": "¿Qué hiciera yo sin ti?",
    "hash": "4bb7dfec7c3c"
   },
@@ -7649,6 +8489,10 @@
   {
    "text": "Ella está cansada.",
    "hash": "4bcb7df8c451"
+  },
+  {
+   "text": "¿Qué sabores de nieve tiene?",
+   "hash": "4bd367c88ce8"
   },
   {
    "text": "¡Órale!",
@@ -7723,8 +8567,16 @@
    "hash": "4c9048c0b3e2"
   },
   {
+   "text": "Tiene tantos libros como su hermana.",
+   "hash": "4c927caed66b"
+  },
+  {
    "text": "hermosa",
    "hash": "4c965dc4144f"
+  },
+  {
+   "text": "Me duele la garganta al tragar.",
+   "hash": "4ca12f0429fa"
   },
   {
    "text": "quieres",
@@ -7761,6 +8613,10 @@
   {
    "text": "moderno",
    "hash": "4ce0b37abc49"
+  },
+  {
+   "text": "Se venden boletos en la entrada.",
+   "hash": "4ce7ccdd6f10"
   },
   {
    "text": "solos",
@@ -7801,6 +8657,10 @@
   {
    "text": "¡Qué preciosa!",
    "hash": "4d392b545d25"
+  },
+  {
+   "text": "Nadie quiere hacerlo hoy.",
+   "hash": "4d3d09bb6763"
   },
   {
    "text": "Quiero ir a",
@@ -7875,6 +8735,10 @@
    "hash": "4dbc682d3458"
   },
   {
+   "text": "Me indicó descansar dos días y tomar mucha agua potable.",
+   "hash": "4dd01322fc16"
+  },
+  {
    "text": "felicidad",
    "hash": "4ddb5e979673"
   },
@@ -7943,6 +8807,10 @@
    "hash": "4e8c84b7d46c"
   },
   {
+   "text": "Quiero una paleta de mango con chile.",
+   "hash": "4e9c8a91e510"
+  },
+  {
    "text": "Es una forma fácil.",
    "hash": "4e9e68184688"
   },
@@ -7995,6 +8863,10 @@
    "hash": "4ef89172c7fd"
   },
   {
+   "text": "Perfecto, tráigame eso y un agua de limón sin azúcar.",
+   "hash": "4f05ec64c52d"
+  },
+  {
    "text": "Muéstrame la foto.",
    "hash": "4f0d9e0ca790"
   },
@@ -8043,6 +8915,10 @@
    "hash": "4f692ce6f9fb"
   },
   {
+   "text": "Le di la dirección ayer.",
+   "hash": "4f7cfe4b6b00"
+  },
+  {
    "text": "¿Qué talla usa?",
    "hash": "4f8a0df1d360"
   },
@@ -8067,6 +8943,10 @@
    "hash": "4fd19819512d"
   },
   {
+   "text": "¿Me da una probadita de la nieve de mamey?",
+   "hash": "4fdd9b46b955"
+  },
+  {
    "text": "debió",
    "hash": "4ff65e06c40a"
   },
@@ -8081,6 +8961,10 @@
   {
    "text": "Mi madre trabaja en casa.",
    "hash": "5002c59ca48e"
+  },
+  {
+   "text": "Qué rico huele. Ya puse las servilletas y los cubiertos en la mesa.",
+   "hash": "5007da65d6cc"
   },
   {
    "text": "El servicio es excelente.",
@@ -8109,6 +8993,10 @@
   {
    "text": "Mírame a los ojos.",
    "hash": "50706aafeb3b"
+  },
+  {
+   "text": "¿Me puedes decir a qué hora abre?",
+   "hash": "507bc286dcb9"
   },
   {
    "text": "verde",
@@ -8159,6 +9047,10 @@
    "hash": "50f723dd9c4a"
   },
   {
+   "text": "Tengo que salir temprano mañana.",
+   "hash": "510749e44044"
+  },
+  {
    "text": "Irá al médico.",
    "hash": "5118bed47762"
   },
@@ -8167,8 +9059,16 @@
    "hash": "512a2a6b84ba"
   },
   {
+   "text": "Hacer el mandado",
+   "hash": "512f92798bcb"
+  },
+  {
    "text": "irá",
    "hash": "514304225904"
+  },
+  {
+   "text": "Tienes que decirme la verdad.",
+   "hash": "514788cce399"
   },
   {
    "text": "Esto está sabroso.",
@@ -8221,6 +9121,10 @@
   {
    "text": "El transporte público es barato.",
    "hash": "51edd4ed3832"
+  },
+  {
+   "text": "¿Me puedes mostrar ?",
+   "hash": "51fe8db1ba04"
   },
   {
    "text": "¿Es tuya esta chamarra?",
@@ -8279,6 +9183,14 @@
    "hash": "527000560ed2"
   },
   {
+   "text": "Tengo diabetes y presión arterial alta.",
+   "hash": "52711eab8d9b"
+  },
+  {
+   "text": "Se habla español en más de veinte países.",
+   "hash": "527ee3203f14"
+  },
+  {
    "text": "Buenos días, señor.",
    "hash": "52b4674601f2"
   },
@@ -8305,6 +9217,10 @@
   {
    "text": "El español es fácil.",
    "hash": "52e544925381"
+  },
+  {
+   "text": "Aunque llueva, vamos a salir.",
+   "hash": "52e79a57c342"
   },
   {
    "text": "tardar",
@@ -8399,6 +9315,14 @@
    "hash": "537f07a2c262"
   },
   {
+   "text": "Quiero una paleta de mango de agua.",
+   "hash": "538e49af1015"
+  },
+  {
+   "text": "arroz integral",
+   "hash": "5390e321986f"
+  },
+  {
    "text": "Hablo inglés.",
    "hash": "539164f64a65"
   },
@@ -8437,6 +9361,10 @@
   {
    "text": "tal",
    "hash": "53c2ae5ab360"
+  },
+  {
+   "text": "¿Qué pasó? ¿Hay alguien herido?",
+   "hash": "53d9066af326"
   },
   {
    "text": "hey",
@@ -8595,6 +9523,10 @@
    "hash": "55994d827c23"
   },
   {
+   "text": "pepino",
+   "hash": "55a1918a1812"
+  },
+  {
    "text": "nosotros vivamos",
    "hash": "55a509887a78"
   },
@@ -8659,6 +9591,10 @@
    "hash": "561e604fe00c"
   },
   {
+   "text": "Camina dos cuadras todo derecho.",
+   "hash": "562618d31004"
+  },
+  {
    "text": "sol",
    "hash": "56273cf077fb"
   },
@@ -8719,6 +9655,10 @@
    "hash": "5680259e747e"
   },
   {
+   "text": "Los niños cantan villancicos en la escuela.",
+   "hash": "56808e67fd33"
+  },
+  {
    "text": "nota",
    "hash": "5684f91d87f0"
   },
@@ -8771,8 +9711,16 @@
    "hash": "5707a1059a26"
   },
   {
+   "text": "Cuando vivía allá, caminaba al trabajo todos los días.",
+   "hash": "57083c315518"
+  },
+  {
    "text": "lo",
    "hash": "5708b28fd0f5"
+  },
+  {
+   "text": "¡Ayuda, por favor! ¡Es una emergencia!",
+   "hash": "570b0ced8e02"
   },
   {
    "text": "¿Qué ha ocurrido?",
@@ -8879,6 +9827,10 @@
    "hash": "5837ccc05647"
   },
   {
+   "text": "Soy de los Estados Unidos.",
+   "hash": "5838d476a6c2"
+  },
+  {
    "text": "La respuesta es correcta.",
    "hash": "584896522956"
   },
@@ -8889,6 +9841,10 @@
   {
    "text": "desde",
    "hash": "586031f57640"
+  },
+  {
+   "text": "Hablaría.",
+   "hash": "5873abed95b2"
   },
   {
    "text": "Es un músico bien chingón.",
@@ -8957,6 +9913,10 @@
   {
    "text": "Lo he pensado.",
    "hash": "5933ed18fad1"
+  },
+  {
+   "text": "Cuando era niño, hablaba español con mi abuela.",
+   "hash": "593dac2630e2"
   },
   {
    "text": "El cliente siempre tiene razón.",
@@ -9031,6 +9991,10 @@
    "hash": "59ba5da4c40f"
   },
   {
+   "text": "¡Listo! Siéntate. ¡Buen provecho!",
+   "hash": "59c438629cf1"
+  },
+  {
    "text": "la playera",
    "hash": "59e1c4a53bf7"
   },
@@ -9083,8 +10047,16 @@
    "hash": "5a64e964ec74"
   },
   {
+   "text": "aceite de oliva",
+   "hash": "5a64fdfbe80a"
+  },
+  {
    "text": "resultar",
    "hash": "5a6d9b6b888f"
+  },
+  {
+   "text": "Mezcla aceite de oliva con un poco de vinagre.",
+   "hash": "5a7bd621873c"
   },
   {
    "text": "Son las cinco.",
@@ -9101,6 +10073,10 @@
   {
    "text": "decirle",
    "hash": "5a982c0ca197"
+  },
+  {
+   "text": "Me da medio kilo de aguacate, un kilo de jitomate y dos pimientos rojos, por favor.",
+   "hash": "5a992c9961c9"
   },
   {
    "text": "Podremos ir.",
@@ -9145,6 +10121,10 @@
   {
    "text": "subtítulos",
    "hash": "5afdb7f5bebd"
+  },
+  {
+   "text": "Los chiles en nogada llevan salsa de nuez.",
+   "hash": "5aff817e999b"
   },
   {
    "text": "está cañón",
@@ -9215,6 +10195,10 @@
    "hash": "5b97a1debe9c"
   },
   {
+   "text": "¿Podría decirme dónde está la clínica?",
+   "hash": "5b9f9ab1c314"
+  },
+  {
    "text": "Podré ayudarte.",
    "hash": "5baa031898c5"
   },
@@ -9255,8 +10239,16 @@
    "hash": "5bdd874f13a4"
   },
   {
+   "text": "Puede hacerlo él mismo.",
+   "hash": "5be422f238a4"
+  },
+  {
    "text": "acaba",
    "hash": "5bedfa1f3f8a"
+  },
+  {
+   "text": "Acaba de llamar hace cinco minutos.",
+   "hash": "5bff7bf09bc1"
   },
   {
    "text": "nick",
@@ -9327,6 +10319,14 @@
    "hash": "5c85c2a50260"
   },
   {
+   "text": "Alguien va a ayudarme.",
+   "hash": "5c966ae35a36"
+  },
+  {
+   "text": "¿Vamos a dar la vuelta al centro?",
+   "hash": "5c9d6ef1061f"
+  },
+  {
    "text": "Tal vez",
    "hash": "5cada660038e"
   },
@@ -9345,6 +10345,10 @@
   {
    "text": "escrito",
    "hash": "5ccc45a34e02"
+  },
+  {
+   "text": "No te apures, no pasa nada; a cualquiera le pasa.",
+   "hash": "5cd0069a512a"
   },
   {
    "text": "afuera",
@@ -9407,6 +10411,10 @@
    "hash": "5d46665439dd"
   },
   {
+   "text": "Soy alérgico a",
+   "hash": "5d5499f8a647"
+  },
+  {
    "text": "Eso es.",
    "hash": "5d58efa6bc25"
   },
@@ -9445,6 +10453,10 @@
   {
    "text": "¿Quiere otra cerveza?",
    "hash": "5da1e21734ac"
+  },
+  {
+   "text": "mantel",
+   "hash": "5db25844eab5"
   },
   {
    "text": "Estoy aprendiendo español.",
@@ -9497,6 +10509,10 @@
   {
    "text": "ocurre",
    "hash": "5e3d91525ee3"
+  },
+  {
+   "text": "Tendré.",
+   "hash": "5e44619f5c42"
   },
   {
    "text": "¿Están listos?",
@@ -9603,6 +10619,10 @@
    "hash": "5f31d79b4abe"
   },
   {
+   "text": "No tengo ganas de trabajar hoy.",
+   "hash": "5f345ba13588"
+  },
+  {
    "text": "Es una casita muy bonita.",
    "hash": "5f40133be0e8"
   },
@@ -9667,6 +10687,10 @@
    "hash": "5fb9c831dbc6"
   },
   {
+   "text": "Son novecientos pesos y sí aceptamos tarjeta de débito o crédito.",
+   "hash": "5fcb5b830e1d"
+  },
+  {
    "text": "Comíamos tacos cada domingo.",
    "hash": "5fd6d4d47a52"
   },
@@ -9707,8 +10731,16 @@
    "hash": "6024e07e9bc0"
   },
   {
+   "text": "La cochinita pibil lleva cebolla morada encurtida.",
+   "hash": "602f3cf380f4"
+  },
+  {
    "text": "doble",
    "hash": "60392ef46ec3"
+  },
+  {
+   "text": "Estoy aprendiendo a",
+   "hash": "603f7de2704b"
   },
   {
    "text": "bajar",
@@ -9735,12 +10767,20 @@
    "hash": "608371a0e23c"
   },
   {
+   "text": "¿Le pongo mostaza a tu torta?",
+   "hash": "608f95f3c50c"
+  },
+  {
    "text": "vuelto",
    "hash": "6094f30eb011"
   },
   {
    "text": "trabajo",
    "hash": "609ef4636852"
+  },
+  {
+   "text": "Buenos días, señor. ¿Cómo está usted?",
+   "hash": "60aa2e134932"
   },
   {
    "text": "He perdido mi teléfono.",
@@ -9759,6 +10799,10 @@
    "hash": "60d1311581af"
   },
   {
+   "text": "En las mañanas hay neblina en las montañas.",
+   "hash": "60d2302e4232"
+  },
+  {
    "text": "Llámame en cuanto llegues.",
    "hash": "60d84ef1a1e2"
   },
@@ -9773,6 +10817,10 @@
   {
    "text": "Me alegra que hayas venido.",
    "hash": "60f7e5613b6b"
+  },
+  {
+   "text": "Alguien quiere hablar contigo.",
+   "hash": "610bba50ac98"
   },
   {
    "text": "La salud es lo primero.",
@@ -9799,12 +10847,24 @@
    "hash": "616115afcac6"
   },
   {
+   "text": "Me gustaría probar los tacos.",
+   "hash": "616874d30212"
+  },
+  {
+   "text": "Acabo de descubrir la razón por la que no puede estar aquí hoy.",
+   "hash": "616c9c8e4cde"
+  },
+  {
    "text": "Puedo ayudarte.",
    "hash": "61781a8e1c63"
   },
   {
    "text": "segunda",
    "hash": "61797a2bb065"
+  },
+  {
+   "text": "¿Hay algún paramédico cerca?",
+   "hash": "617ad4d9a3ef"
   },
   {
    "text": "Eso es decepcionante.",
@@ -9907,6 +10967,10 @@
    "hash": "627832876284"
   },
   {
+   "text": "la licuadora",
+   "hash": "628a4bc46944"
+  },
+  {
    "text": "Ayer fui al cine con Ana.",
    "hash": "62a4290ffc66"
   },
@@ -9927,6 +10991,10 @@
    "hash": "62d6aef3eb9a"
   },
   {
+   "text": "Me preguntaba si",
+   "hash": "62de4483d5b0"
+  },
+  {
    "text": "Ella lee mucho.",
    "hash": "62de7dd8df95"
   },
@@ -9937,6 +11005,10 @@
   {
    "text": "ahorita",
    "hash": "62f511261251"
+  },
+  {
+   "text": "El clima aquí es seco y caluroso.",
+   "hash": "63109495c6e0"
   },
   {
    "text": "Los últimos días.",
@@ -9999,6 +11071,10 @@
    "hash": "63c4d6df6688"
   },
   {
+   "text": "Voy a decirte más tarde.",
+   "hash": "63cec5eaea74"
+  },
+  {
    "text": "Tengo cinco dedos.",
    "hash": "63dcad32da60"
   },
@@ -10031,8 +11107,20 @@
    "hash": "64023da6e02a"
   },
   {
+   "text": "Mañana hablaré con ella, pero hoy me gustaría descansar.",
+   "hash": "6424c856630a"
+  },
+  {
+   "text": "No puedo esperar más.",
+   "hash": "6425d1bca24b"
+  },
+  {
    "text": "He decidido viajar.",
    "hash": "6426f26d1868"
+  },
+  {
+   "text": "Son las tres y media de la tarde.",
+   "hash": "64273fe01f62"
   },
   {
    "text": "Eh",
@@ -10115,6 +11203,10 @@
    "hash": "64e120651412"
   },
   {
+   "text": "Camina tres cuadras todo derecho y dobla a la derecha.",
+   "hash": "64f1f1549195"
+  },
+  {
    "text": "Limpio la cocina.",
    "hash": "6502ed2498b9"
   },
@@ -10139,8 +11231,16 @@
    "hash": "65289c7cc83c"
   },
   {
+   "text": "Siga derecho por esta calle hasta la plaza principal.",
+   "hash": "652ad8d56953"
+  },
+  {
    "text": "O",
    "hash": "652f1f77c3d4"
+  },
+  {
+   "text": "mezclar",
+   "hash": "65377f71d268"
   },
   {
    "text": "Nunca había visto uno tan cerca.",
@@ -10167,6 +11267,10 @@
    "hash": "6565db0d52f7"
   },
   {
+   "text": "Quisiera pan, arroz y frijoles.",
+   "hash": "65855cdb6346"
+  },
+  {
    "text": "Es una opción económica.",
    "hash": "6585d1cedb60"
   },
@@ -10187,6 +11291,10 @@
    "hash": "65a77f9200ee"
   },
   {
+   "text": "No te apures, no pasa nada. A cualquiera le pasa.",
+   "hash": "65b1e731b9b4"
+  },
+  {
    "text": "quedarte",
    "hash": "65beb3a16434"
   },
@@ -10195,12 +11303,20 @@
    "hash": "65c0f473233e"
   },
   {
+   "text": "el aguinaldo",
+   "hash": "65d1f7099ff3"
+  },
+  {
    "text": "¿Qué haces en tu tiempo libre?",
    "hash": "65e48c31997b"
   },
   {
    "text": "faltar",
    "hash": "65ec7c03d37f"
+  },
+  {
+   "text": "No pasa nada",
+   "hash": "65f788dd2c1b"
   },
   {
    "text": "Ya había salido cuando llegaste.",
@@ -10225,6 +11341,10 @@
   {
    "text": "El lago es grande.",
    "hash": "66336f580636"
+  },
+  {
+   "text": "¡Pásele, güero! ¿Qué va a llevar hoy?",
+   "hash": "6633ae987734"
   },
   {
    "text": "Hola, ¿cómo estás?",
@@ -10387,6 +11507,10 @@
    "hash": "677536171ba5"
   },
   {
+   "text": "Me encantaría, hace meses que no salgo de la ciudad.",
+   "hash": "67794349e28d"
+  },
+  {
    "text": "Es un nombre común.",
    "hash": "677cba874f4c"
   },
@@ -10435,6 +11559,14 @@
    "hash": "67d0e065608e"
   },
   {
+   "text": "Esta tienda vende especias frescas.",
+   "hash": "67d844737bb4"
+  },
+  {
+   "text": "Me gustaría saber",
+   "hash": "67da6fe3cf96"
+  },
+  {
    "text": "cansado",
    "hash": "67dc44c1f061"
   },
@@ -10461,6 +11593,10 @@
   {
    "text": "Todo está en orden.",
    "hash": "67fb00277590"
+  },
+  {
+   "text": "cubiertos",
+   "hash": "67fbafe5a8c2"
   },
   {
    "text": "Buenas tardes, señores.",
@@ -10509,6 +11645,14 @@
   {
    "text": "¡Qué vergüenza!",
    "hash": "686370fb3c29"
+  },
+  {
+   "text": "Fue bueno verte ayer, y me gustaría hacerlo otra vez.",
+   "hash": "6866b2abb28e"
+  },
+  {
+   "text": "Fuimos al teatro anoche.",
+   "hash": "68679a3b810b"
   },
   {
    "text": "opción",
@@ -10591,6 +11735,10 @@
    "hash": "6926753ad3ac"
   },
   {
+   "text": "¿Me da una paleta de limón de agua?",
+   "hash": "692ba87a1404"
+  },
+  {
    "text": "Las personas con quienes hablé.",
    "hash": "6941803b7b23"
   },
@@ -10625,6 +11773,10 @@
   {
    "text": "Vivo en el segundo piso.",
    "hash": "699bcf3196ce"
+  },
+  {
+   "text": "Ellos van a llegar a las ocho.",
+   "hash": "69a0cc7023b7"
   },
   {
    "text": "coño",
@@ -10703,6 +11855,10 @@
    "hash": "6a3e69715195"
   },
   {
+   "text": "Necesito toallas limpias y una cobija extra.",
+   "hash": "6a3f30ac7f5e"
+  },
+  {
    "text": "Estoy en un viaje de negocios.",
    "hash": "6a4008068b88"
   },
@@ -10745,6 +11901,10 @@
   {
    "text": "podrá",
    "hash": "6a6b91650d44"
+  },
+  {
+   "text": "Sí, está justo a la derecha del mercado.",
+   "hash": "6a7f1b8360f6"
   },
   {
    "text": "pasa",
@@ -10875,6 +12035,10 @@
    "hash": "6b43aac7e7ed"
   },
   {
+   "text": "Compro yogur natural sin azúcar.",
+   "hash": "6b4455ed5b04"
+  },
+  {
    "text": "Cenamos a las nueve.",
    "hash": "6b47f4f16f11"
   },
@@ -10891,12 +12055,20 @@
    "hash": "6b50fa43d91a"
   },
   {
+   "text": "banqueta",
+   "hash": "6b51459aebc2"
+  },
+  {
    "text": "las",
    "hash": "6b55f33251ab"
   },
   {
    "text": "tratar",
    "hash": "6b5b1317cb2c"
+  },
+  {
+   "text": "trapear",
+   "hash": "6b690e2d0950"
   },
   {
    "text": "Tal vez podríamos",
@@ -10909,6 +12081,10 @@
   {
    "text": "Los niños juegan.",
    "hash": "6b7e40c33957"
+  },
+  {
+   "text": "No te apures",
+   "hash": "6ba5aeb627d8"
   },
   {
    "text": "Sin",
@@ -10959,6 +12135,10 @@
    "hash": "6c3b74fbca39"
   },
   {
+   "text": "Te lo voy a mandar hoy.",
+   "hash": "6c54c568cfbb"
+  },
+  {
    "text": "Me levanto temprano.",
    "hash": "6c59f770b8d3"
   },
@@ -10977,6 +12157,10 @@
   {
    "text": "blanco",
    "hash": "6c8c344344ad"
+  },
+  {
+   "text": "Tengo que ir al banco antes del mediodía.",
+   "hash": "6c8f55e9c348"
   },
   {
    "text": "Esos tipos son policías.",
@@ -11095,6 +12279,14 @@
    "hash": "6de2df20e251"
   },
   {
+   "text": "Me zumba el oído izquierdo desde ayer.",
+   "hash": "6e00b53e6998"
+  },
+  {
+   "text": "Perfecto, ¡muchas gracias! ¿Me puedes mostrar rápido en el mapa solo para estar seguro?",
+   "hash": "6e04cb2d8c69"
+  },
+  {
    "text": "No hay diferencia.",
    "hash": "6e1d425a7b49"
   },
@@ -11119,8 +12311,16 @@
    "hash": "6e710a0c24d4"
   },
   {
+   "text": "miel",
+   "hash": "6e7985f402ec"
+  },
+  {
    "text": "Usted es muy amable.",
    "hash": "6e7ad438bcfa"
+  },
+  {
+   "text": "lavadora",
+   "hash": "6e7dfcf454fe"
   },
   {
    "text": "problema",
@@ -11191,6 +12391,10 @@
    "hash": "6f2ff8bf8122"
   },
   {
+   "text": "¿Tiene una talla más pequeña?",
+   "hash": "6f32645582e0"
+  },
+  {
    "text": "Una copa de vino.",
    "hash": "6f353900b61c"
   },
@@ -11209,6 +12413,10 @@
   {
    "text": "Café y pan, por favor.",
    "hash": "6f475d57b6ff"
+  },
+  {
+   "text": "Estaba pensando en viajar a Oaxaca el próximo año.",
+   "hash": "6f4c27521437"
   },
   {
    "text": "volverá",
@@ -11239,6 +12447,10 @@
    "hash": "6f85382a3d2b"
   },
   {
+   "text": "¿Por qué no puedes decirme ahora?",
+   "hash": "6f89522af02e"
+  },
+  {
    "text": "Vamos a pagar mitad y mitad.",
    "hash": "6f93df04aa99"
   },
@@ -11267,6 +12479,10 @@
    "hash": "6fb6ef7829e9"
   },
   {
+   "text": "avena",
+   "hash": "6fbd668789df"
+  },
+  {
    "text": "Es un buen día.",
    "hash": "6fbe643896ce"
   },
@@ -11289,6 +12505,10 @@
   {
    "text": "Mañana tengo examen.",
    "hash": "6fe93f52cdac"
+  },
+  {
+   "text": "hornear",
+   "hash": "6fe9407bcafd"
   },
   {
    "text": "Cuando llegué, ya habían comido.",
@@ -11339,6 +12559,10 @@
    "hash": "7079fa3f01f8"
   },
   {
+   "text": "Sí, tenemos naranjas, plátanos, uvas y pan recién hecho.",
+   "hash": "707a2520cfd6"
+  },
+  {
    "text": "Hoy es el diez de junio.",
    "hash": "7080a959c41d"
   },
@@ -11351,6 +12575,10 @@
    "hash": "709e3150c509"
   },
   {
+   "text": "Esta playa es tan bonita como la otra.",
+   "hash": "70a07e73c13b"
+  },
+  {
    "text": "Me siento débil.",
    "hash": "70af0faa496a"
   },
@@ -11361,6 +12589,10 @@
   {
    "text": "La cena es a las nueve.",
    "hash": "70e88c2c1253"
+  },
+  {
+   "text": "cebollín",
+   "hash": "70eb43721c55"
   },
   {
    "text": "Voy a la tiendita por refrescos.",
@@ -11379,12 +12611,20 @@
    "hash": "712c5ca70646"
   },
   {
+   "text": "¿El desayuno está incluido en el precio?",
+   "hash": "712d2a91a300"
+  },
+  {
    "text": "Las drogas son peligrosas.",
    "hash": "712db2f468de"
   },
   {
    "text": "Él gana mucho dinero.",
    "hash": "713312403ccd"
+  },
+  {
+   "text": "pan integral",
+   "hash": "7138b414acb4"
   },
   {
    "text": "Ahorita lo hago.",
@@ -11443,8 +12683,16 @@
    "hash": "71af75028a55"
   },
   {
+   "text": "Apaga la estufa cuando hierva.",
+   "hash": "71b0da709023"
+  },
+  {
    "text": "Es una situación difícil.",
    "hash": "71bea63cc4d0"
+  },
+  {
+   "text": "De agua. de leche",
+   "hash": "71c41fdccc0e"
   },
   {
    "text": "trajo",
@@ -11469,6 +12717,10 @@
   {
    "text": "viejo",
    "hash": "72041e4500c5"
+  },
+  {
+   "text": "Mucho gusto, soy Simon.",
+   "hash": "7207b86ed4da"
   },
   {
    "text": "Bob es mi vecino.",
@@ -11551,6 +12803,10 @@
    "hash": "72baaa418469"
   },
   {
+   "text": "El pueblo está detrás del cerro.",
+   "hash": "72e2b60e895a"
+  },
+  {
    "text": "Veo la tv.",
    "hash": "72ecea6114b4"
   },
@@ -11565,6 +12821,10 @@
   {
    "text": "papá",
    "hash": "7304cff58735"
+  },
+  {
+   "text": "planchar",
+   "hash": "731ad8017ab4"
   },
   {
    "text": "¿Puedes quedarte?",
@@ -11597,6 +12857,10 @@
   {
    "text": "Ha vuelto a casa.",
    "hash": "73817873732c"
+  },
+  {
+   "text": "Soy maestro en una escuela local.",
+   "hash": "738234ca246f"
   },
   {
    "text": "¿Quiénes son ellos?",
@@ -11755,6 +13019,10 @@
    "hash": "75623121da57"
   },
   {
+   "text": "Para cuando regreses, ya habré terminado.",
+   "hash": "75717a9fa8fd"
+  },
+  {
    "text": "dejar",
    "hash": "7579fa1d1253"
   },
@@ -11787,6 +13055,10 @@
    "hash": "75c372d494bd"
   },
   {
+   "text": "el detergente",
+   "hash": "75dec3f41a4c"
+  },
+  {
    "text": "quedan",
    "hash": "75e8fad4a526"
   },
@@ -11807,8 +13079,16 @@
    "hash": "75fa03397fdd"
   },
   {
+   "text": "Soy alérgico a los mariscos.",
+   "hash": "76074505cead"
+  },
+  {
    "text": "dormir",
    "hash": "7612edf4b813"
+  },
+  {
+   "text": "villancico",
+   "hash": "761ab27bf9aa"
   },
   {
    "text": "el hijo",
@@ -11843,12 +13123,20 @@
    "hash": "764bac051e70"
   },
   {
+   "text": "Voy a llamarlo mañana porque necesito saber si puede hacerlo por mí.",
+   "hash": "7656ee844c8f"
+  },
+  {
    "text": "Hola, nena.",
    "hash": "7658f788706e"
   },
   {
    "text": "Queremos un café.",
    "hash": "7662836440ea"
+  },
+  {
+   "text": "Voy al mercado a hacer el mandado.",
+   "hash": "7665bda7b6e7"
   },
   {
    "text": "Quisiera. Me da",
@@ -11873,6 +13161,10 @@
   {
    "text": "Está en descuento.",
    "hash": "769c4e13138f"
+  },
+  {
+   "text": "Tenemos de limón, mango con chile, mamey y fresa. ¿Quiere una probadita?",
+   "hash": "76a668bc7a82"
   },
   {
    "text": "abuela",
@@ -11959,12 +13251,20 @@
    "hash": "778c64bfd1a8"
   },
   {
+   "text": "Te voy a decir.",
+   "hash": "7792785c3ceb"
+  },
+  {
    "text": "¿Cuántas personas vienen?",
    "hash": "779b3b6ce366"
   },
   {
    "text": "¿Dónde trabaja Pedro?",
    "hash": "77a1299e4db7"
+  },
+  {
+   "text": "Buenas tardes. ¿Tienen mesa para dos personas?",
+   "hash": "77b044ed59d2"
   },
   {
    "text": "¿Qué marca es?",
@@ -11975,8 +13275,16 @@
    "hash": "77ced60c06f8"
   },
   {
+   "text": "Me gusta leer todos los días.",
+   "hash": "77d37d690aee"
+  },
+  {
    "text": "dieciséis",
    "hash": "77d5f483a502"
+  },
+  {
+   "text": "secadora",
+   "hash": "77de3caca730"
   },
   {
    "text": "nadie",
@@ -11985,6 +13293,10 @@
   {
    "text": "Ven de inmediato.",
    "hash": "77feb01ba7b4"
+  },
+  {
+   "text": "yogur",
+   "hash": "77fed423c37c"
   },
   {
    "text": "Mantén la calma.",
@@ -12167,6 +13479,10 @@
    "hash": "7a098f325d0e"
   },
   {
+   "text": "No es normal.",
+   "hash": "7a0ff86e81d2"
+  },
+  {
    "text": "Es una buena oportunidad.",
    "hash": "7a19bb7f0769"
   },
@@ -12181,6 +13497,10 @@
   {
    "text": "fin",
    "hash": "7a3724eaa40e"
+  },
+  {
+   "text": "Buenas tardes. ¿Qué sabores de nieve tiene?",
+   "hash": "7a3959a5a4b6"
   },
   {
    "text": "oscuridad",
@@ -12295,6 +13615,10 @@
    "hash": "7b120f31329f"
   },
   {
+   "text": "Todo bien. Sin bronca",
+   "hash": "7b128421954c"
+  },
+  {
    "text": "vd",
    "hash": "7b17199404bc"
   },
@@ -12341,6 +13665,10 @@
   {
    "text": "Leo un libro.",
    "hash": "7b88134d56b7"
+  },
+  {
+   "text": "barrer",
+   "hash": "7b94140e293b"
   },
   {
    "text": "pobre",
@@ -12391,6 +13719,10 @@
    "hash": "7bec65c3cda8"
   },
   {
+   "text": "Camina por la banqueta, hay mucho tráfico.",
+   "hash": "7becedec3fa9"
+  },
+  {
    "text": "A ver",
    "hash": "7bef467c303a"
   },
@@ -12427,6 +13759,10 @@
    "hash": "7c22c7fbf1bb"
   },
   {
+   "text": "Acaba de decirme que no quiere hablar contigo.",
+   "hash": "7c380b303f11"
+  },
+  {
    "text": "El comandante llegó.",
    "hash": "7c43b1fc1773"
   },
@@ -12455,6 +13791,10 @@
    "hash": "7c6d073a6447"
   },
   {
+   "text": "Nadie debería estar aquí ahora.",
+   "hash": "7c739a356490"
+  },
+  {
    "text": "Sé nadar.",
    "hash": "7c73bce35503"
   },
@@ -12475,6 +13815,10 @@
    "hash": "7cab828cec3d"
   },
   {
+   "text": "Buenos días. ¿Cuánto cuesta el kilo de aguacate?",
+   "hash": "7cb56c4ffea3"
+  },
+  {
    "text": "Mi esposa es de Guadalajara.",
    "hash": "7cc88bb0a72b"
   },
@@ -12489,6 +13833,10 @@
   {
    "text": "¿Podrías ?",
    "hash": "7d00fe96b6a9"
+  },
+  {
+   "text": "Buenos días, ¿cómo está usted?",
+   "hash": "7d0764028b90"
   },
   {
    "text": "paga",
@@ -12549,6 +13897,10 @@
   {
    "text": "Ese cabrón me mintió.",
    "hash": "7d9d625861d2"
+  },
+  {
+   "text": "Muchas gracias por su ayuda, que tenga buen día.",
+   "hash": "7da3d5845201"
   },
   {
    "text": "Fueron a la playa.",
@@ -12715,6 +14067,10 @@
    "hash": "7f3781db38f7"
   },
   {
+   "text": "Sí, por favor, una probadita de mamey. ¡Mmm, está buenísima!",
+   "hash": "7f48fe510045"
+  },
+  {
    "text": "El monstruo de la película.",
    "hash": "7f4d733610eb"
   },
@@ -12751,6 +14107,10 @@
    "hash": "7f8010f13003"
   },
   {
+   "text": "Lo bueno es que, aunque cambie una palabra, el contexto siempre te salva.",
+   "hash": "7f86e3668a86"
+  },
+  {
    "text": "Yo podré ayudarte.",
    "hash": "7f8ab4e7fec2"
   },
@@ -12769,6 +14129,10 @@
   {
    "text": "¿Qué hiciste tú ayer?",
    "hash": "7fa5d83e0d03"
+  },
+  {
+   "text": "colador",
+   "hash": "7fada7ac8ad8"
   },
   {
    "text": "peinarse",
@@ -12807,8 +14171,16 @@
    "hash": "7fe418bf9407"
   },
   {
+   "text": "¿Le duele aquí cuando presiono?",
+   "hash": "7fe880d7dc15"
+  },
+  {
    "text": "cámara",
    "hash": "7feb12dba446"
+  },
+  {
+   "text": "Ayer hablé con mi mamá.",
+   "hash": "7ff20e42701f"
   },
   {
    "text": "importa",
@@ -12821,6 +14193,10 @@
   {
    "text": "triste",
    "hash": "8001b563cea2"
+  },
+  {
+   "text": "¿Qué se te antoja comer hoy?",
+   "hash": "800221a4ffb5"
   },
   {
    "text": "No hay duda.",
@@ -12867,6 +14243,10 @@
    "hash": "808a69ead38b"
   },
   {
+   "text": "¿Y qué te dijo? Espero que no sea nada grave.",
+   "hash": "809d94fc4cef"
+  },
+  {
    "text": "Todavía no.",
    "hash": "80a78be269d0"
   },
@@ -12881,6 +14261,10 @@
   {
    "text": "Está ahi.",
    "hash": "80c596e47136"
+  },
+  {
+   "text": "Puede estar aquí.",
+   "hash": "80c975d3736d"
   },
   {
    "text": "Llego en julio.",
@@ -13191,6 +14575,10 @@
    "hash": "83890b175df8"
   },
   {
+   "text": "¿Cuál es su nombre y apellido?",
+   "hash": "838d7f9805b9"
+  },
+  {
    "text": "carne",
    "hash": "839220f55ed9"
   },
@@ -13225,6 +14613,10 @@
   {
    "text": "La cocina es grande y bonita.",
    "hash": "83f18d10a53b"
+  },
+  {
+   "text": "Me encanta hornear pan los domingos.",
+   "hash": "83f20d08b8a5"
   },
   {
    "text": "Tú tienes hambre.",
@@ -13471,6 +14863,10 @@
    "hash": "865da88b1eca"
   },
   {
+   "text": "Se me olvidó",
+   "hash": "866506af4595"
+  },
+  {
    "text": "llamaba",
    "hash": "866918467ff7"
   },
@@ -13535,12 +14931,20 @@
    "hash": "86d0127b1dab"
   },
   {
+   "text": "Se ve muy juguetón.",
+   "hash": "86dc1905a321"
+  },
+  {
    "text": "henry",
    "hash": "86df4ab11c07"
   },
   {
    "text": "Mi marido trabaja en un banco.",
    "hash": "86e4268e5464"
+  },
+  {
+   "text": "cebolla morada",
+   "hash": "86edc20c9941"
   },
   {
    "text": "No hay ninguna tienda aquí.",
@@ -13577,6 +14981,10 @@
   {
    "text": "agosto",
    "hash": "8758796cecaf"
+  },
+  {
+   "text": "No maneje después de tomar este medicamento.",
+   "hash": "875ad1e74c04"
   },
   {
    "text": "orden",
@@ -13643,6 +15051,10 @@
    "hash": "87c8b153027a"
   },
   {
+   "text": "Ponle cebollín picado encima.",
+   "hash": "87d6480e9b71"
+  },
+  {
    "text": "Dile que venga.",
    "hash": "87e10824a75f"
   },
@@ -13651,12 +15063,28 @@
    "hash": "87edccffc88f"
   },
   {
+   "text": "Necesito ir al hospital más cercano.",
+   "hash": "880b6ab73882"
+  },
+  {
    "text": "piernas",
    "hash": "880dd0fb5bbf"
   },
   {
    "text": "razón",
    "hash": "8819cc628dc2"
+  },
+  {
+   "text": "¿Qué hora es ahora mismo?",
+   "hash": "882df592cf20"
+  },
+  {
+   "text": "Disculpe, no entendí bien.",
+   "hash": "883138bccc88"
+  },
+  {
+   "text": "Tengo ganas de salir esta noche.",
+   "hash": "883c72e8fe57"
   },
   {
    "text": "El vaso está roto.",
@@ -13699,6 +15127,10 @@
    "hash": "8865e40107a5"
   },
   {
+   "text": "el semáforo",
+   "hash": "887dffa4b566"
+  },
+  {
    "text": "perros",
    "hash": "887fc73ebaa6"
   },
@@ -13715,6 +15147,10 @@
    "hash": "88b2888cd848"
   },
   {
+   "text": "Echar la plática",
+   "hash": "88e2da868097"
+  },
+  {
    "text": "Han matado al rey.",
    "hash": "88e9d271fa3a"
   },
@@ -13727,6 +15163,10 @@
    "hash": "88fd72b0c9da"
   },
   {
+   "text": "¿Vienes a este parque seguido?",
+   "hash": "89003692d100"
+  },
+  {
    "text": "Hablemos.",
    "hash": "8902b0d0f002"
   },
@@ -13737,6 +15177,18 @@
   {
    "text": "unos libros",
    "hash": "891b82ea5696"
+  },
+  {
+   "text": "Tome una pastilla cada ocho horas con comida.",
+   "hash": "892459531690"
+  },
+  {
+   "text": "Comeremos.",
+   "hash": "8927ed33ede2"
+  },
+  {
+   "text": "Fui a Cancún y me encantó.",
+   "hash": "893a283d2db9"
   },
   {
    "text": "Él dijo que vendría mañana.",
@@ -13831,6 +15283,10 @@
    "hash": "8a1749dd5a50"
   },
   {
+   "text": "¿Puedes darme un segundo para guardar mi mochila?",
+   "hash": "8a180788181a"
+  },
+  {
    "text": "Yo tambien.",
    "hash": "8a24cf6c70db"
   },
@@ -13855,12 +15311,20 @@
    "hash": "8a4471ee2c10"
   },
   {
+   "text": "Quiere llamarme más tarde.",
+   "hash": "8a6c5a72b7f2"
+  },
+  {
    "text": "Tendrán que esperar.",
    "hash": "8a8f14dd18fe"
   },
   {
    "text": "salsa",
    "hash": "8a8f6f8bd39d"
+  },
+  {
+   "text": "¡Hola! ¿A dónde fuiste de vacaciones?",
+   "hash": "8aa77609e384"
   },
   {
    "text": "El sábado subimos a Monte Albán. Según el guía, los zapotecas construyeron esa ciudad hace más de dos mil años. Aunque hacía mucho calor, valió la pena.",
@@ -13943,6 +15407,10 @@
    "hash": "8ba6ce6b9954"
   },
   {
+   "text": "Prepara la pasta con salsa de jitomate casera.",
+   "hash": "8bb102fad9ad"
+  },
+  {
    "text": "¿Qué?",
    "hash": "8bc3f290af65"
   },
@@ -14005,6 +15473,10 @@
   {
    "text": "puede",
    "hash": "8c3c49918f02"
+  },
+  {
+   "text": "Primero barre el piso y luego trapea.",
+   "hash": "8c3e78ed70f7"
   },
   {
    "text": "Ponga la bolsa aquí.",
@@ -14089,6 +15561,10 @@
   {
    "text": "Hasta luego. Hasta pronto",
    "hash": "8cd5e341ae55"
+  },
+  {
+   "text": "Me dijo que viene enseguida.",
+   "hash": "8cdba815f987"
   },
   {
    "text": "Muy bien, gracias. ¿Y tú?",
@@ -14215,6 +15691,10 @@
    "hash": "8e430c1f7791"
   },
   {
+   "text": "El camino está mojado por la lluvia.",
+   "hash": "8e43cf9311d5"
+  },
+  {
    "text": "¿Qué hay de postre?",
    "hash": "8e44672ced22"
   },
@@ -14259,6 +15739,10 @@
    "hash": "8ec84f3b246d"
   },
   {
+   "text": "Esto le va a ayudar a sentirse mejor.",
+   "hash": "8ec9a020882a"
+  },
+  {
    "text": "El jueves tengo clase.",
    "hash": "8ecd262db526"
   },
@@ -14287,6 +15771,10 @@
    "hash": "8efe9573349a"
   },
   {
+   "text": "Se me hinchó el tobillo después de caerme.",
+   "hash": "8f0356499bbf"
+  },
+  {
    "text": "Las casas son grandes.",
    "hash": "8f05e8e38d24"
   },
@@ -14303,12 +15791,20 @@
    "hash": "8f32b2668468"
   },
   {
+   "text": "Bienvenidos, pasen por favor.",
+   "hash": "8f7b40028462"
+  },
+  {
    "text": "mar",
    "hash": "8f8deac9e7ed"
   },
   {
    "text": "¿Qué hacía la abuela por la mañana?",
    "hash": "8f92bd8e403d"
+  },
+  {
+   "text": "Por supuesto, los probadores están al fondo a la izquierda.",
+   "hash": "8faaedda9f9d"
   },
   {
    "text": "la película",
@@ -14337,6 +15833,10 @@
   {
    "text": "hagan",
    "hash": "8fe4e3394068"
+  },
+  {
+   "text": "Estoy tratando de hablar español más seguido.",
+   "hash": "8feb20c5c340"
   },
   {
    "text": "¿Dónde están los probadores?",
@@ -14387,6 +15887,14 @@
    "hash": "9054659edba0"
   },
   {
+   "text": "Estoy tratando de hablar más rápido.",
+   "hash": "9057f7d4402b"
+  },
+  {
+   "text": "todo derecho",
+   "hash": "90586e13cb74"
+  },
+  {
    "text": "Es un ángel.",
    "hash": "9059edece92a"
   },
@@ -14395,8 +15903,16 @@
    "hash": "905d090739c9"
   },
   {
+   "text": "la posada",
+   "hash": "905fcb81ac0a"
+  },
+  {
    "text": "Tendrá que esperar.",
    "hash": "906bbf1da07d"
+  },
+  {
+   "text": "¿Cuánto cuesta el kilo de aguacate?",
+   "hash": "906e3520910b"
   },
   {
    "text": "Aunque llueva, voy.",
@@ -14469,6 +15985,10 @@
   {
    "text": "Vuestra casa es bonita.",
    "hash": "911c35729de4"
+  },
+  {
+   "text": "Tengo náuseas y he vomitado dos veces.",
+   "hash": "912943c57d79"
   },
   {
    "text": "sueño",
@@ -14587,6 +16107,10 @@
    "hash": "92051c53febf"
   },
   {
+   "text": "Todavía no he visto esa película.",
+   "hash": "9211a267471e"
+  },
+  {
    "text": "Cuando llegue, te llamo.",
    "hash": "9213c1bee70f"
   },
@@ -14611,8 +16135,16 @@
    "hash": "923e5dee4c69"
   },
   {
+   "text": "¿Qué tan lejos está el centro?",
+   "hash": "9248973acdef"
+  },
+  {
    "text": "Cambia de posición.",
    "hash": "9248fe48d95c"
+  },
+  {
+   "text": "¡Coma!",
+   "hash": "924dbc070fe4"
   },
   {
    "text": "Mi madre es muy simpática.",
@@ -14629,6 +16161,10 @@
   {
    "text": "¿Me amas?",
    "hash": "92847e21e5b2"
+  },
+  {
+   "text": "Se me antoja",
+   "hash": "9292a29cd8f4"
   },
   {
    "text": "mensaje",
@@ -14657,6 +16193,10 @@
   {
    "text": "dirección",
    "hash": "92e03d660ec4"
+  },
+  {
+   "text": "galleta",
+   "hash": "92e0be12e9de"
   },
   {
    "text": "dedo",
@@ -14783,6 +16323,10 @@
    "hash": "93e4a4130235"
   },
   {
+   "text": "¿A qué se dedica usted?",
+   "hash": "93e91310f9bf"
+  },
+  {
    "text": "Está nublado.",
    "hash": "93fac42f1109"
   },
@@ -14805,6 +16349,14 @@
   {
    "text": "Lo harán mañana.",
    "hash": "9418eb2f35c0"
+  },
+  {
+   "text": "lechuga",
+   "hash": "941a7a831cd6"
+  },
+  {
+   "text": "me encantó",
+   "hash": "941ae8fc8a68"
   },
   {
    "text": "gustó",
@@ -14875,12 +16427,20 @@
    "hash": "94a2401de872"
   },
   {
+   "text": "Me gustaría un tazón de sopa caliente.",
+   "hash": "94a401a0c66d"
+  },
+  {
    "text": "Los zapatos son caros.",
    "hash": "94a5cedbbb50"
   },
   {
    "text": "Espera diez segundos.",
    "hash": "94aeb8aa72fa"
+  },
+  {
+   "text": "No pudieron encontrar un taxi.",
+   "hash": "94beaa299737"
   },
   {
    "text": "inmediato",
@@ -14931,6 +16491,14 @@
    "hash": "950e318bdd49"
   },
   {
+   "text": "preparación",
+   "hash": "9510ad9211a7"
+  },
+  {
+   "text": "La carne asada se hace con carne de res.",
+   "hash": "951468529177"
+  },
+  {
    "text": "Me siento mejor.",
    "hash": "951f2e240590"
   },
@@ -14953,6 +16521,10 @@
   {
    "text": "final",
    "hash": "9539465e2f90"
+  },
+  {
+   "text": "¿Cómo está usted hoy?",
+   "hash": "954fea058952"
   },
   {
    "text": "su",
@@ -15007,6 +16579,10 @@
    "hash": "95c400fb0cd9"
   },
   {
+   "text": "¿Conoces la Ciudad de México?",
+   "hash": "95d0d5b53196"
+  },
+  {
    "text": "Ella entiende todo.",
    "hash": "95d8f27bc29e"
   },
@@ -15055,8 +16631,16 @@
    "hash": "96584301c799"
   },
   {
+   "text": "Buena idea. Voy a revisar el pronóstico del tiempo por si llueve.",
+   "hash": "96653e83d7ed"
+  },
+  {
    "text": "misión",
    "hash": "966985a2693e"
+  },
+  {
+   "text": "Me gustaría saber si es posible hacerlo mañana.",
+   "hash": "966ef6f9dd48"
   },
   {
    "text": "duda",
@@ -15069,6 +16653,14 @@
   {
    "text": "el",
    "hash": "9688b0473543"
+  },
+  {
+   "text": "¿Dónde puedo recoger mis maletas?",
+   "hash": "969422e436be"
+  },
+  {
+   "text": "la mayonesa",
+   "hash": "96980a9c5438"
   },
   {
    "text": "acabar",
@@ -15115,6 +16707,14 @@
    "hash": "9700c055b9b8"
   },
   {
+   "text": "Pica el ajo y calienta la sartén.",
+   "hash": "97123ba77d18"
+  },
+  {
+   "text": "Puede llamarme mañana.",
+   "hash": "9717b6a9c338"
+  },
+  {
    "text": "señoras",
    "hash": "97183625906f"
   },
@@ -15123,12 +16723,24 @@
    "hash": "9730ca526823"
   },
   {
+   "text": "Toma la segunda salida en la glorieta.",
+   "hash": "9733194e0d8b"
+  },
+  {
    "text": "Come con su amigo Carlos.",
    "hash": "9737b8ae00ac"
   },
   {
    "text": "Alex es mi amigo.",
    "hash": "97412df327f2"
+  },
+  {
+   "text": "bolillo",
+   "hash": "9747c5c3f269"
+  },
+  {
+   "text": "Tengo ganas de tomar un café.",
+   "hash": "974f64526026"
   },
   {
    "text": "Ayer yo tuve un examen.",
@@ -15163,6 +16775,10 @@
    "hash": "976e5bedbcef"
   },
   {
+   "text": "Me salió un sarpullido rojo en el brazo.",
+   "hash": "9775f480a9d3"
+  },
+  {
    "text": "muchachos",
    "hash": "977a3e4f67d5"
   },
@@ -15173,6 +16789,10 @@
   {
    "text": "Me levanto a las siete.",
    "hash": "978993fcd2a4"
+  },
+  {
+   "text": "Ya casi está la comida. ¿Me ayudas a picar el jitomate y el cebollín?",
+   "hash": "97b493212793"
   },
   {
    "text": "Pensé que era lunes.",
@@ -15187,12 +16807,20 @@
    "hash": "97bd592d564d"
   },
   {
+   "text": "No tengo nada que declarar en la aduana.",
+   "hash": "97cdbdbba840"
+  },
+  {
    "text": "mes",
    "hash": "97d1ece6c11d"
   },
   {
    "text": "viaje de negocios",
    "hash": "97d34558e826"
+  },
+  {
+   "text": "Deja hervir el caldo diez minutos.",
+   "hash": "97d67f3c2fb1"
   },
   {
    "text": "El sábado descanso.",
@@ -15203,12 +16831,24 @@
    "hash": "97f8631a5e40"
   },
   {
+   "text": "¿A qué hora hay que entregar la habitación?",
+   "hash": "97f95afbdcf8"
+  },
+  {
+   "text": "¿Cómo va a estar el tiempo mañana?",
+   "hash": "980f38d54e82"
+  },
+  {
    "text": "tomó",
    "hash": "980f3fa8d334"
   },
   {
    "text": "Anoche fui al cine.",
    "hash": "98155cca9139"
+  },
+  {
+   "text": "Camina por la banqueta.",
+   "hash": "981dde04db20"
   },
   {
    "text": "Te lo ruego.",
@@ -15219,8 +16859,16 @@
    "hash": "982243fb9f0d"
   },
   {
+   "text": "Por favor, hable más despacio.",
+   "hash": "9824a44d6704"
+  },
+  {
    "text": "salió",
    "hash": "9830d6e75040"
+  },
+  {
+   "text": "¿Me puedes mostrar dónde está la farmacia en el mapa?",
+   "hash": "9831c565bedf"
   },
   {
    "text": "ducharse",
@@ -15239,6 +16887,14 @@
    "hash": "9857a913c33a"
   },
   {
+   "text": "Desayuno avena con plátano y miel.",
+   "hash": "98588c24fcf5"
+  },
+  {
+   "text": "A cualquiera le pasa",
+   "hash": "9867af2d7312"
+  },
+  {
    "text": "Vivimos aquí.",
    "hash": "987a947ac447"
   },
@@ -15247,8 +16903,16 @@
    "hash": "989008a2c5f8"
   },
   {
+   "text": "El doctor me revisó con calma y me dio una receta.",
+   "hash": "9898e2111a8d"
+  },
+  {
    "text": "fuera",
    "hash": "989f4d5209a1"
+  },
+  {
+   "text": "Necesito estar aquí hoy porque es importante.",
+   "hash": "98acbf520fcf"
   },
   {
    "text": "Habla más despacio.",
@@ -15269,6 +16933,10 @@
   {
    "text": "No sé lo que pasó anoche.",
    "hash": "98e2bfc32ce5"
+  },
+  {
+   "text": "¿Dónde está la estación de policía o de bomberos?",
+   "hash": "98e69a5a0431"
   },
   {
    "text": "esas",
@@ -15305,6 +16973,10 @@
   {
    "text": "Buenas noches",
    "hash": "9946e86b7a4d"
+  },
+  {
+   "text": "la probadita",
+   "hash": "994b412a86b2"
   },
   {
    "text": "Steve es mi amigo.",
@@ -15363,6 +17035,14 @@
    "hash": "99dbd48befa4"
   },
   {
+   "text": "la estufa",
+   "hash": "99def4458ff7"
+  },
+  {
+   "text": "¿Me lo puedes dar?",
+   "hash": "99ebd011136a"
+  },
+  {
    "text": "partes",
    "hash": "9a011398399a"
   },
@@ -15391,8 +17071,16 @@
    "hash": "9a24e44fd82f"
   },
   {
+   "text": "Además, si preguntas con confianza qué significa algo, a la gente le encanta explicarlo.",
+   "hash": "9a2f4ecbc0db"
+  },
+  {
    "text": "El café está caliente.",
    "hash": "9a3b123a3db9"
+  },
+  {
+   "text": "Estoy buscando una farmacia.",
+   "hash": "9a608fbb4c2d"
   },
   {
    "text": "Estoy aquí.",
@@ -15425,6 +17113,10 @@
   {
    "text": "olvídalo",
    "hash": "9a9b514b25c6"
+  },
+  {
+   "text": "a la vuelta de la esquina",
+   "hash": "9aa6b87c8cbc"
   },
   {
    "text": "Quiero reservar una mesa.",
@@ -15547,6 +17239,10 @@
    "hash": "9b986339a49e"
   },
   {
+   "text": "Tal vez podamos vernos mañana por la tarde.",
+   "hash": "9b9876a776bc"
+  },
+  {
    "text": "¿Me puede devolver la llamada?",
    "hash": "9b9b6804a8eb"
   },
@@ -15575,12 +17271,20 @@
    "hash": "9c292d3c329b"
   },
   {
+   "text": "Tenemos este modelo en azul marino y en negro. ¿Qué talla usa?",
+   "hash": "9c2c61f22250"
+  },
+  {
    "text": "Charlie es mi perro.",
    "hash": "9c37ff99e681"
   },
   {
    "text": "Pensaba en ti.",
    "hash": "9c386947d40e"
+  },
+  {
+   "text": "Pica la cebolla morada y calienta el aceite en la sartén.",
+   "hash": "9c3f5d9e133a"
   },
   {
    "text": "demonio",
@@ -15609,6 +17313,10 @@
   {
    "text": "temo",
    "hash": "9c571d79dcce"
+  },
+  {
+   "text": "Hoy hace mucho viento y está nublado.",
+   "hash": "9c58f7ca6005"
   },
   {
    "text": "olvides",
@@ -15719,6 +17427,10 @@
    "hash": "9d4e4bafc7a9"
   },
   {
+   "text": "salchicha",
+   "hash": "9d5400f21884"
+  },
+  {
    "text": "ésta",
    "hash": "9d5af1e5d89c"
   },
@@ -15819,6 +17531,14 @@
    "hash": "9de901aab70b"
   },
   {
+   "text": "¿Tienen un lugar seguro para guardar el equipaje?",
+   "hash": "9de9ea44e5dc"
+  },
+  {
+   "text": "¿Qué se te antoja hacer esta tarde?",
+   "hash": "9def41204cf9"
+  },
+  {
    "text": "Estoy viendo una película.",
    "hash": "9df973d86c14"
   },
@@ -15879,6 +17599,10 @@
    "hash": "9e65ddf700c6"
   },
   {
+   "text": "No te apures, todo bien.",
+   "hash": "9e6a0eef354b"
+  },
+  {
    "text": "olvidado",
    "hash": "9e7db223522d"
   },
@@ -15889,6 +17613,10 @@
   {
    "text": "maestro",
    "hash": "9eb9ed3f2343"
+  },
+  {
+   "text": "Estoy buscando medio kilo de jitomate y dos aguacates.",
+   "hash": "9ec80a612027"
   },
   {
    "text": "El hotel está completo.",
@@ -15925,6 +17653,10 @@
   {
    "text": "Un placer conocerte.",
    "hash": "9ef4ec5aae7a"
+  },
+  {
+   "text": "Mi nombre es Carlos, mucho gusto.",
+   "hash": "9f098d7789d4"
   },
   {
    "text": "Ganamos diez puntos.",
@@ -15991,6 +17723,10 @@
    "hash": "9fbd73086787"
   },
   {
+   "text": "Prefiero pan integral para el desayuno.",
+   "hash": "9fc41f7d6925"
+  },
+  {
    "text": "bella",
    "hash": "9fc51b4c0f3c"
   },
@@ -16021,6 +17757,10 @@
   {
    "text": "¡Ay, qué dolor!",
    "hash": "a03b2cd1306d"
+  },
+  {
+   "text": "Estoy buscando el mercado de artesanías. ¿Qué tan lejos está caminando?",
+   "hash": "a04b8577f37d"
   },
   {
    "text": "Cuesta diez pesos.",
@@ -16119,12 +17859,20 @@
    "hash": "a121fc032ac3"
   },
   {
+   "text": "No como",
+   "hash": "a1242c109c1b"
+  },
+  {
    "text": "Tienen una buena relación.",
    "hash": "a132a7d97e6d"
   },
   {
    "text": "Un boleto de ida y vuelta, por favor.",
    "hash": "a1384e3bf36c"
+  },
+  {
+   "text": "¿Es usted de aquí o viene de visita?",
+   "hash": "a13921dced02"
   },
   {
    "text": "Hablamos acerca del viaje.",
@@ -16395,6 +18143,10 @@
    "hash": "a3e1507bea8d"
   },
   {
+   "text": "Necesito saber si va a esperarme.",
+   "hash": "a3e520c40556"
+  },
+  {
    "text": "¿Me regala una servilleta?",
    "hash": "a3ea8fd969b0"
   },
@@ -16423,12 +18175,20 @@
    "hash": "a423c463b604"
   },
   {
+   "text": "Fui ayer en la tarde porque tenía fiebre y dolor de garganta.",
+   "hash": "a427d128c667"
+  },
+  {
    "text": "Aunque estaba cansado, siguió trabajando.",
    "hash": "a42916301db6"
   },
   {
    "text": "tendrás",
    "hash": "a430e0adf338"
+  },
+  {
+   "text": "Qué bien. Si necesita algo, con mucho gusto.",
+   "hash": "a432584e05d6"
   },
   {
    "text": "Gracias, buen día.",
@@ -16451,6 +18211,14 @@
    "hash": "a45507910354"
   },
   {
+   "text": "Ponle chamoy y miguelito a la paleta.",
+   "hash": "a45a276b37e2"
+  },
+  {
+   "text": "Deme la pluma, por favor.",
+   "hash": "a46a6f4865d5"
+  },
+  {
    "text": "Mis hermanos son simpáticos.",
    "hash": "a470706442c5"
   },
@@ -16461,6 +18229,10 @@
   {
    "text": "Me lastimé el pie.",
    "hash": "a47983562e02"
+  },
+  {
+   "text": "Tengo ganas de salir a dar la vuelta al parque.",
+   "hash": "a47be75d0ef0"
   },
   {
    "text": "tipo",
@@ -16499,6 +18271,10 @@
    "hash": "a4e16faf6974"
   },
   {
+   "text": "¿La fruta ya está lavada?",
+   "hash": "a4e2aeb2fa32"
+  },
+  {
    "text": "reunión",
    "hash": "a4e978fc89f9"
   },
@@ -16509,6 +18285,10 @@
   {
    "text": "Este pinche tráfico.",
    "hash": "a4fa9b9c1866"
+  },
+  {
+   "text": "Al elote le ponen mayonesa, queso y chile.",
+   "hash": "a50818f22873"
   },
   {
    "text": "pide",
@@ -16545,6 +18325,10 @@
   {
    "text": "saldré",
    "hash": "a5748cd6be86"
+  },
+  {
+   "text": "Hazlo donde quieras.",
+   "hash": "a579ed5173ea"
   },
   {
    "text": "Mucho gusto. Igualmente.",
@@ -16615,6 +18399,10 @@
    "hash": "a61916b79e44"
   },
   {
+   "text": "¡Hola! Sí, se llama Max y es un labrador.",
+   "hash": "a61c3c6df4b7"
+  },
+  {
    "text": "ponerse",
    "hash": "a627acee4f0e"
   },
@@ -16655,6 +18443,10 @@
    "hash": "a6860a543510"
   },
   {
+   "text": "especias",
+   "hash": "a68634d541bf"
+  },
+  {
    "text": "vosotros",
    "hash": "a686a93da9e6"
   },
@@ -16671,12 +18463,28 @@
    "hash": "a694d5529afa"
   },
   {
+   "text": "En México comen pepino con limón y chile.",
+   "hash": "a69d9f4b2746"
+  },
+  {
    "text": "Hablo un poco de español.",
    "hash": "a6a6a7c84234"
   },
   {
    "text": "Veo el noticiero a las nueve.",
    "hash": "a6b7864fa907"
+  },
+  {
+   "text": "hervir",
+   "hash": "a6b7a46b8222"
+  },
+  {
+   "text": "No puedo hacerlo hoy porque acaba de decirme que tengo que trabajar.",
+   "hash": "a6be0ea65930"
+  },
+  {
+   "text": "Normalmente me levanto temprano.",
+   "hash": "a6c5fbd75b5c"
   },
   {
    "text": "cebolla",
@@ -16697,6 +18505,10 @@
   {
    "text": "Me regala un cafecito, por favor.",
    "hash": "a6f09ace1582"
+  },
+  {
+   "text": "Solo lo hice una vez.",
+   "hash": "a6f367fd5f27"
   },
   {
    "text": "la ciudad",
@@ -16823,6 +18635,10 @@
    "hash": "a81ae988204a"
   },
   {
+   "text": "Claro que sí, pasen por aquí junto a la ventana.",
+   "hash": "a81cc05cc550"
+  },
+  {
    "text": "Estoy lleno.",
    "hash": "a81d5f4607cc"
   },
@@ -16851,8 +18667,16 @@
    "hash": "a84d6aa47a31"
   },
   {
+   "text": "chamoy",
+   "hash": "a85766104afa"
+  },
+  {
    "text": "buena",
    "hash": "a85eda436403"
+  },
+  {
+   "text": "informar",
+   "hash": "a8626b0b424f"
   },
   {
    "text": "¿Podríamos sentarnos allí?",
@@ -16879,6 +18703,10 @@
    "hash": "a8b0b7d8f1b0"
   },
   {
+   "text": "Me parece que es una excelente idea. Vi un lugar de tacos con muy buenas reseñas.",
+   "hash": "a8b461cfc3f9"
+  },
+  {
    "text": "canadiense",
    "hash": "a8b49400ea96"
   },
@@ -16893,6 +18721,10 @@
   {
    "text": "Es mi canción favorita.",
    "hash": "a8c51636bcd2"
+  },
+  {
+   "text": "¿Puedes dármelo?",
+   "hash": "a8cca937a01d"
   },
   {
    "text": "juez",
@@ -16949,6 +18781,10 @@
   {
    "text": "Hay mucha gente.",
    "hash": "a937924d1cc6"
+  },
+  {
+   "text": "bola",
+   "hash": "a940531cab16"
   },
   {
    "text": "Corro por la mañana.",
@@ -17027,6 +18863,10 @@
    "hash": "aa2b511a280d"
   },
   {
+   "text": "alérgico",
+   "hash": "aa2dbf467d3d"
+  },
+  {
    "text": "marcha",
    "hash": "aa30889fba73"
   },
@@ -17037,6 +18877,10 @@
   {
    "text": "el baño",
    "hash": "aa64cbe2e684"
+  },
+  {
+   "text": "Aquí se habla español.",
+   "hash": "aa753fef2167"
   },
   {
    "text": "hayas terminado",
@@ -17187,6 +19031,10 @@
    "hash": "ab96ad8a4dd3"
   },
   {
+   "text": "Quieren saber dónde está.",
+   "hash": "ab9863b05511"
+  },
+  {
    "text": "He entendido todo.",
    "hash": "ab98642ae82a"
   },
@@ -17219,6 +19067,10 @@
    "hash": "abdca42d3b5f"
   },
   {
+   "text": "Quisiera sacar una cita con el doctor.",
+   "hash": "abe0735389e2"
+  },
+  {
    "text": "Es verdad.",
    "hash": "abe8af3e47eb"
   },
@@ -17249,6 +19101,10 @@
   {
    "text": "Nueva York es enorme.",
    "hash": "ac27c00fdaf0"
+  },
+  {
+   "text": "¿Hablaste con el gerente esta mañana?",
+   "hash": "ac2b2037f0c5"
   },
   {
    "text": "No lo conozco.",
@@ -17291,8 +19147,20 @@
    "hash": "ac9883c3fb84"
   },
   {
+   "text": "¿El río es muy hondo por aquí?",
+   "hash": "ac9b57915b34"
+  },
+  {
+   "text": "En diciembre vamos a varias posadas con piñata y ponche.",
+   "hash": "aca514bc51f0"
+  },
+  {
    "text": "Es cuestión de tiempo.",
    "hash": "aca80cb7447a"
+  },
+  {
+   "text": "¿La habitación tiene agua caliente y aire acondicionado?",
+   "hash": "aca89993ea6e"
   },
   {
    "text": "Escucho un podcast en español.",
@@ -17305,6 +19173,10 @@
   {
    "text": "ocurrió",
    "hash": "acbeea6d4221"
+  },
+  {
+   "text": "Lava bien la lechuga antes de servir.",
+   "hash": "acbff02f8184"
   },
   {
    "text": "Conozco a Ana.",
@@ -17351,6 +19223,10 @@
    "hash": "ad2b79f28618"
   },
   {
+   "text": "¿Qué puedo hacer si pierdo mi pasaporte?",
+   "hash": "ad33aad5e196"
+  },
+  {
    "text": "descansar",
    "hash": "ad35d5d5f197"
   },
@@ -17371,12 +19247,20 @@
    "hash": "ad425dc2799c"
   },
   {
+   "text": "¿Esta carretera lleva al centro?",
+   "hash": "ad5201aca3ac"
+  },
+  {
    "text": "llamó",
    "hash": "ad6a243a9b81"
   },
   {
    "text": "dólar",
    "hash": "ad6a8ed32b7a"
+  },
+  {
+   "text": "Termine todos los antibióticos aunque se sienta bien.",
+   "hash": "ad6b7d223520"
   },
   {
    "text": "Hay que luchar.",
@@ -17451,12 +19335,20 @@
    "hash": "ade81a8df7a6"
   },
   {
+   "text": "Vamos a visitar el museo mañana.",
+   "hash": "ade85dd79549"
+  },
+  {
    "text": "¡Me parece bien!",
    "hash": "adf6b1b943ba"
   },
   {
    "text": "Tengo una llamada.",
    "hash": "adf6cfe37f33"
+  },
+  {
+   "text": "Metí la ropa sucia a la lavadora.",
+   "hash": "ae0c406b4abf"
   },
   {
    "text": "Ayer fui al cine.",
@@ -17477,6 +19369,10 @@
   {
    "text": "Este celular es muy chafa.",
    "hash": "ae620b24bb30"
+  },
+  {
+   "text": "Quiero saber si es posible hacerlo hoy.",
+   "hash": "ae6fa7bfd99f"
   },
   {
    "text": "Vivo en Austin.",
@@ -17515,6 +19411,10 @@
    "hash": "aecbc0669471"
   },
   {
+   "text": "No voy a intentarlo otra vez porque es demasiado difícil para mí.",
+   "hash": "aedd013c6aa9"
+  },
+  {
    "text": "ha",
    "hash": "aee089c075b7"
   },
@@ -17525,6 +19425,10 @@
   {
    "text": "Nunca he visto la nieve.",
    "hash": "aef9f3d90a18"
+  },
+  {
+   "text": "Nos explicó dónde cenar y a qué hora salía el primer autobús.",
+   "hash": "af03e6d2ebe8"
   },
   {
    "text": "Vivo en esta calle.",
@@ -17659,6 +19563,10 @@
    "hash": "b012c3851e88"
   },
   {
+   "text": "Tengo que",
+   "hash": "b02a56c5d0f1"
+  },
+  {
    "text": "Me debes cien varos.",
    "hash": "b02cddfecd1a"
   },
@@ -17669,6 +19577,10 @@
   {
    "text": "negocios",
    "hash": "b037015fc28a"
+  },
+  {
+   "text": "¿Algo más? Tengo cebolla morada, pepinos y harina de maíz fresca.",
+   "hash": "b042ab7f6ba9"
   },
   {
    "text": "cuadra",
@@ -17791,6 +19703,10 @@
    "hash": "b149c21d3a67"
   },
   {
+   "text": "Prefiero las aceitunas verdes sin hueso.",
+   "hash": "b14d8a4a3047"
+  },
+  {
    "text": "No pudo venir.",
    "hash": "b14f2a07797f"
   },
@@ -17807,8 +19723,16 @@
    "hash": "b15ffab01ded"
   },
   {
+   "text": "Disculpe, ¿dónde puedo tomar un taxi para el centro?",
+   "hash": "b167cb91ecdb"
+  },
+  {
    "text": "Necesito factura.",
    "hash": "b16bc3b0b75d"
+  },
+  {
+   "text": "Me gustaría pedir",
+   "hash": "b16ff2cc70cd"
   },
   {
    "text": "Maldita sea.",
@@ -17839,6 +19763,10 @@
    "hash": "b1a2a7656bf3"
   },
   {
+   "text": "Ya compré las pastillas, pero te agradecería un caldo caliente más tarde.",
+   "hash": "b1a6e714cf0f"
+  },
+  {
    "text": "¿Dónde vive Ana?",
    "hash": "b1a9c828de3f"
   },
@@ -17855,12 +19783,24 @@
    "hash": "b1c8747ad5af"
   },
   {
+   "text": "No como carne de cerdo.",
+   "hash": "b1ca1f760aac"
+  },
+  {
    "text": "¿Vd. quiere café?",
    "hash": "b1ced1446b72"
   },
   {
+   "text": "Siga todo derecho hasta la esquina.",
+   "hash": "b1f1f8653f86"
+  },
+  {
    "text": "Se pone nervioso.",
    "hash": "b1f55fcb1277"
+  },
+  {
+   "text": "Mezcla bien todos los ingredientes.",
+   "hash": "b1f73f3a5054"
   },
   {
    "text": "provecho",
@@ -17881,6 +19821,10 @@
   {
    "text": "resto",
    "hash": "b2459c68d6b5"
+  },
+  {
+   "text": "Faltan cubiertos para dos personas.",
+   "hash": "b24f99e9dc8e"
   },
   {
    "text": "quiere",
@@ -17943,6 +19887,10 @@
    "hash": "b2be8f39d94f"
   },
   {
+   "text": "Trato hecho. Te paso a buscar a las siete en punto.",
+   "hash": "b2c6d86eed10"
+  },
+  {
    "text": "el refresco",
    "hash": "b2ca93ff6c89"
   },
@@ -17961,6 +19909,14 @@
   {
    "text": "rey",
    "hash": "b2f75255a33f"
+  },
+  {
+   "text": "Me dijo que es solo un resfriado fuerte y que descanse tres días.",
+   "hash": "b306fe93c28b"
+  },
+  {
+   "text": "No te preocupes, no pasa nada.",
+   "hash": "b31b41373284"
   },
   {
    "text": "provecho. buen provecho",
@@ -17995,6 +19951,10 @@
    "hash": "b353add2ae44"
   },
   {
+   "text": "Tienes que decirme lo que pasó anoche.",
+   "hash": "b3597ec4ddaa"
+  },
+  {
    "text": "mariachi",
    "hash": "b35b852d2151"
   },
@@ -18009,6 +19969,10 @@
   {
    "text": "llega",
    "hash": "b364d1e79594"
+  },
+  {
+   "text": "licuadora",
+   "hash": "b36a2672c5b7"
   },
   {
    "text": "Realmente me gusta.",
@@ -18029,6 +19993,10 @@
   {
    "text": "Realizamos un proyecto.",
    "hash": "b3e38add1240"
+  },
+  {
+   "text": "¡Hable!",
+   "hash": "b3e604069c2e"
   },
   {
    "text": "puertas",
@@ -18079,6 +20047,10 @@
    "hash": "b45742f71fa5"
   },
   {
+   "text": "Es importante que practiquemos todos los días.",
+   "hash": "b458e3e72e56"
+  },
+  {
    "text": "el padre. el papá",
    "hash": "b45bbe5eea5c"
   },
@@ -18115,6 +20087,14 @@
    "hash": "b4917ff53285"
   },
   {
+   "text": "Ponle un poco de miel al té.",
+   "hash": "b4955a8296a9"
+  },
+  {
+   "text": "Me pregunto dónde está.",
+   "hash": "b4a20d307221"
+  },
+  {
    "text": "comer",
    "hash": "b4aadff35728"
   },
@@ -18137,6 +20117,10 @@
   {
    "text": "¿Te acuerdas de mí?",
    "hash": "b4f244d1e9ab"
+  },
+  {
+   "text": "Espero que te sientas mejor pronto.",
+   "hash": "b4fbc7b56780"
   },
   {
    "text": "Vuelvo enseguida.",
@@ -18211,12 +20195,20 @@
    "hash": "b63167d1ee15"
   },
   {
+   "text": "vinagre",
+   "hash": "b6386458616e"
+  },
+  {
    "text": "paz",
    "hash": "b63e75605213"
   },
   {
    "text": "tonterías",
    "hash": "b63f0c2a3bea"
+  },
+  {
+   "text": "Tengo ganas de ir allí hoy, pero no sé dónde está, entonces tengo que preguntar.",
+   "hash": "b64a77822077"
   },
   {
    "text": "¡Claro que sí!",
@@ -18253,6 +20245,14 @@
   {
    "text": "favorito",
    "hash": "b69858e90ab9"
+  },
+  {
+   "text": "El pollo con arroz y verduras salió muy bueno hoy.",
+   "hash": "b69955cf882c"
+  },
+  {
+   "text": "Hablaré.",
+   "hash": "b6a144e627ec"
   },
   {
    "text": "Espero que tengas un buen viaje.",
@@ -18295,6 +20295,10 @@
    "hash": "b712ce3482ca"
   },
   {
+   "text": "Tengo ganas de",
+   "hash": "b71342f44bca"
+  },
+  {
    "text": "nosotros comemos",
    "hash": "b717f2be3449"
   },
@@ -18315,8 +20319,16 @@
    "hash": "b7408266d3ac"
   },
   {
+   "text": "Páseme el libro, por favor.",
+   "hash": "b74a302279ab"
+  },
+  {
    "text": "Quiero un jugo de naranja.",
    "hash": "b751699e55b3"
+  },
+  {
+   "text": "hacer el mandado",
+   "hash": "b76047632fc1"
   },
   {
    "text": "Voy a comprarlo.",
@@ -18391,8 +20403,20 @@
    "hash": "b7f4f4b9f471"
   },
   {
+   "text": "¿Desde cuándo tiene este dolor?",
+   "hash": "b7f740d71228"
+  },
+  {
    "text": "Mi trabajo es",
    "hash": "b802ad1efe08"
+  },
+  {
+   "text": "Me gustaría estar aquí, pero no puedo porque tengo que trabajar.",
+   "hash": "b81d56b18e58"
+  },
+  {
+   "text": "fideo",
+   "hash": "b823a2c3eac4"
   },
   {
    "text": "codo",
@@ -18431,6 +20455,10 @@
    "hash": "b87ed9ad1f25"
   },
   {
+   "text": "¿Puedes preguntarle si tiene tiempo?",
+   "hash": "b883b7c98f0a"
+  },
+  {
    "text": "estómago",
    "hash": "b889d3409545"
   },
@@ -18447,6 +20475,10 @@
    "hash": "b894f273764e"
   },
   {
+   "text": "¿Me das medio kilo de jitomate?",
+   "hash": "b8ace88dee8d"
+  },
+  {
    "text": "repente",
    "hash": "b8b027c47eea"
   },
@@ -18457,6 +20489,10 @@
   {
    "text": "ya mero",
    "hash": "b8c36c0af791"
+  },
+  {
+   "text": "Me di cuenta de que la palabra significa otra cosa aquí.",
+   "hash": "b8df4e28ed93"
   },
   {
    "text": "dientes",
@@ -18505,6 +20541,10 @@
   {
    "text": "terminó",
    "hash": "b930c167ed25"
+  },
+  {
+   "text": "Después de dejar las maletas, salimos a caminar un rato.",
+   "hash": "b940064e9a8a"
   },
   {
    "text": "¿Tiene un mapa?",
@@ -18599,6 +20639,14 @@
    "hash": "b9dda723b252"
   },
   {
+   "text": "Tengo ganas de salir a caminar.",
+   "hash": "b9e153c1909d"
+  },
+  {
+   "text": "Ayer compré fruta en el mercado.",
+   "hash": "b9e51f4558e1"
+  },
+  {
    "text": "Estoy hablando por teléfono.",
    "hash": "b9ee7e02b695"
   },
@@ -18637,6 +20685,10 @@
   {
    "text": "El doctor llega a las diez.",
    "hash": "ba4dbdf46665"
+  },
+  {
+   "text": "la sartén",
+   "hash": "ba571aa3faed"
   },
   {
    "text": "Los niños están en la escuela.",
@@ -18703,6 +20755,10 @@
    "hash": "baf319622c04"
   },
   {
+   "text": "Se me olvidó traer mi cargador del celular.",
+   "hash": "bafa2a999bcb"
+  },
+  {
    "text": "intento",
    "hash": "bb01d570ee00"
   },
@@ -18755,8 +20811,16 @@
    "hash": "bba31f82d4b2"
   },
   {
+   "text": "Mi maleta es de color café y mediana.",
+   "hash": "bbb52b949c88"
+  },
+  {
    "text": "Vamos a comer tacos.",
    "hash": "bbc154ca6c82"
+  },
+  {
+   "text": "Me gustaría visitar Colombia el próximo año.",
+   "hash": "bbcde9d9ea63"
   },
   {
    "text": "uds",
@@ -18773,6 +20837,10 @@
   {
    "text": "Vamos a pagar por separado.",
    "hash": "bbe4d3b2dc69"
+  },
+  {
+   "text": "¿Me puedes explicar eso otra vez?",
+   "hash": "bbe555e8abc8"
   },
   {
    "text": "lograr",
@@ -18797,6 +20865,10 @@
   {
    "text": "Quiero ver a mis padres. Quiero verlos hoy.",
    "hash": "bc4be24a8387"
+  },
+  {
+   "text": "¿A qué hora sale ?",
+   "hash": "bc5492a56c76"
   },
   {
    "text": "Pago con tarjeta.",
@@ -18827,6 +20899,10 @@
    "hash": "bc7eb7a3ce35"
   },
   {
+   "text": "¿Qué se te antoja hacer hoy?",
+   "hash": "bc897fca1b59"
+  },
+  {
    "text": "Llámame antes de que salgas.",
    "hash": "bcb1e7eb2c8e"
   },
@@ -18851,6 +20927,10 @@
    "hash": "bcccfe297943"
   },
   {
+   "text": "La enfermera me preguntó mi nombre y si tenía fiebre.",
+   "hash": "bcd4568c3a0e"
+  },
+  {
    "text": "A pesar de la lluvia, el partido continuó.",
    "hash": "bcd5709ff0de"
   },
@@ -18865,6 +20945,10 @@
   {
    "text": "¿Ves eso?",
    "hash": "bcf0e0174dfd"
+  },
+  {
+   "text": "Está cerquita. Camina tres cuadras todo derecho por esta banqueta y dobla a la derecha en el semáforo.",
+   "hash": "bcf732df4d84"
   },
   {
    "text": "cansada",
@@ -18925,6 +21009,10 @@
   {
    "text": "bill",
    "hash": "bd3694728f63"
+  },
+  {
+   "text": "juguetón",
+   "hash": "bd387972ac09"
   },
   {
    "text": "mole",
@@ -18991,6 +21079,10 @@
    "hash": "bdb1850ff73e"
   },
   {
+   "text": "Ya casi se acaba el detergente para ropa.",
+   "hash": "bdb95a266423"
+  },
+  {
    "text": "deben",
    "hash": "bdbdc9d47222"
   },
@@ -19041,6 +21133,10 @@
   {
    "text": "trato",
    "hash": "bdff45bedbb5"
+  },
+  {
+   "text": "Me preguntaba si hay un tour mañana.",
+   "hash": "be06244df3d7"
   },
   {
    "text": "Son cuarenta pesos.",
@@ -19139,6 +21235,10 @@
    "hash": "bea91d3166b5"
   },
   {
+   "text": "Llámame en cuanto llegues al aeropuerto.",
+   "hash": "beabbf7e935a"
+  },
+  {
    "text": "tome",
    "hash": "becb6a1cad97"
   },
@@ -19167,6 +21267,10 @@
    "hash": "befb0b6dc741"
   },
   {
+   "text": "Me da medio kilo de jitomate.",
+   "hash": "bf065867c1a2"
+  },
+  {
    "text": "El gato está gordo.",
    "hash": "bf0ffbf6e018"
   },
@@ -19183,6 +21287,10 @@
    "hash": "bf2b44eca565"
   },
   {
+   "text": "la esquina",
+   "hash": "bf2f3848211c"
+  },
+  {
    "text": "Ellos son mis amigos.",
    "hash": "bf3164c61d4e"
   },
@@ -19197,6 +21305,10 @@
   {
    "text": "Estoy bromeando.",
    "hash": "bf3e0f25c171"
+  },
+  {
+   "text": "Corta el pimiento rojo en tiras.",
+   "hash": "bf48513048de"
   },
   {
    "text": "La reina vive en el palacio.",
@@ -19217,6 +21329,10 @@
   {
    "text": "Compró un pastel de chocolate.",
    "hash": "bf880206035e"
+  },
+  {
+   "text": "Agrega dos dientes de ajo picados.",
+   "hash": "bf90c656578c"
   },
   {
    "text": "Llevaba un sombrero.",
@@ -19247,6 +21363,10 @@
    "hash": "bff012b041ba"
   },
   {
+   "text": "¿Dónde puedo cambiar dólares a moneda local?",
+   "hash": "bff700390941"
+  },
+  {
    "text": "¿Hay wifi?",
    "hash": "bfff5ebb680a"
   },
@@ -19257,6 +21377,10 @@
   {
    "text": "¿Tiene una talla más grande?",
    "hash": "c00a0433e9cb"
+  },
+  {
+   "text": "Me gustaría saber cómo funciona.",
+   "hash": "c010c772c47e"
   },
   {
    "text": "celebrar",
@@ -19279,6 +21403,10 @@
    "hash": "c02a0f00b20a"
   },
   {
+   "text": "Prefiero quedarme en casa hoy.",
+   "hash": "c03e818aeeab"
+  },
+  {
    "text": "jack",
    "hash": "c04669fe6d10"
   },
@@ -19299,6 +21427,10 @@
    "hash": "c07b26484e00"
   },
   {
+   "text": "Vamos a comer antes de que empiece la película.",
+   "hash": "c07d6c69c407"
+  },
+  {
    "text": "busco",
    "hash": "c084f823275a"
   },
@@ -19317,6 +21449,10 @@
   {
    "text": "¿Ustedes saben hablar inglés?",
    "hash": "c099587cbd72"
+  },
+  {
+   "text": "¡Buen provecho!. ¡Provecho!",
+   "hash": "c0ae209aef1a"
   },
   {
    "text": "Está bien.",
@@ -19411,6 +21547,10 @@
    "hash": "c16e623636f4"
   },
   {
+   "text": "Camina dos cuadras derecho y dobla a la derecha.",
+   "hash": "c1798996acd8"
+  },
+  {
    "text": "tumba",
    "hash": "c18a9890a8a7"
   },
@@ -19471,6 +21611,10 @@
    "hash": "c2435f010a42"
   },
   {
+   "text": "Queremos tomar agua fría.",
+   "hash": "c247da9c3c61"
+  },
+  {
    "text": "oficina",
    "hash": "c252306c5889"
   },
@@ -19479,8 +21623,16 @@
    "hash": "c2618297c7eb"
   },
   {
+   "text": "¡Igualmente! ¿Me pasas la sal, por favor? Esta sopa de fideo está riquísima.",
+   "hash": "c264316e66e4"
+  },
+  {
    "text": "te llamas",
    "hash": "c26b579d7911"
+  },
+  {
+   "text": "Tienen que decirme la verdad.",
+   "hash": "c26c91ef935a"
   },
   {
    "text": "general",
@@ -19517,6 +21669,14 @@
   {
    "text": "huele",
    "hash": "c2e16d9a48d7"
+  },
+  {
+   "text": "Quiero que hable.",
+   "hash": "c2e28b99d47b"
+  },
+  {
+   "text": "ir de vacaciones",
+   "hash": "c2e36be829e8"
   },
   {
    "text": "antes",
@@ -19827,6 +21987,10 @@
    "hash": "c616a2bcadc5"
   },
   {
+   "text": "Muele los jitomates y el chile en la licuadora.",
+   "hash": "c62e99f07975"
+  },
+  {
    "text": "definitivamente",
    "hash": "c6325cc5e4b2"
   },
@@ -19849,6 +22013,10 @@
   {
    "text": "ni",
    "hash": "c648959711d1"
+  },
+  {
+   "text": "Todo el mundo quiere saber por qué tenemos que ir allí otra vez mañana.",
+   "hash": "c64a73c278ea"
   },
   {
    "text": "Como fruta todos los días.",
@@ -19901,6 +22069,10 @@
   {
    "text": "No me gusta el frío.",
    "hash": "c6a01395eaf5"
+  },
+  {
+   "text": "Tendría.",
+   "hash": "c6aa3d7a2a61"
   },
   {
    "text": "podemos",
@@ -19965,6 +22137,10 @@
   {
    "text": "noches",
    "hash": "c78b365165b6"
+  },
+  {
+   "text": "cuatro bolillos calientitos",
+   "hash": "c78de00fc5c3"
   },
   {
    "text": "¡Silencio, por favor!",
@@ -20039,8 +22215,16 @@
    "hash": "c81c67393adb"
   },
   {
+   "text": "Aquí tiene el dinero, muchas gracias.",
+   "hash": "c81d25d4fc45"
+  },
+  {
    "text": "divertido",
    "hash": "c820160f9e4b"
+  },
+  {
+   "text": "La calle es muy angosta aquí.",
+   "hash": "c827fc655d44"
   },
   {
    "text": "Llegó tarde.",
@@ -20059,12 +22243,20 @@
    "hash": "c86ed6f2d670"
   },
   {
+   "text": "¿Me puede dar una probadita de la nieve de limón?",
+   "hash": "c871610600b9"
+  },
+  {
    "text": "¿Cuál es el plan?",
    "hash": "c87e1e236b1b"
   },
   {
    "text": "guía",
    "hash": "c88d2b81f79d"
+  },
+  {
+   "text": "el cebollín",
+   "hash": "c895e1a3cf5b"
   },
   {
    "text": "puedas",
@@ -20107,6 +22299,10 @@
    "hash": "c8e8d0b3def9"
   },
   {
+   "text": "También quiero una taza de café caliente sin azúcar.",
+   "hash": "c8ec7a4f8a3e"
+  },
+  {
    "text": "Viajaría a México.",
    "hash": "c8f7826a3c83"
   },
@@ -20133,6 +22329,10 @@
   {
    "text": "estos",
    "hash": "c931fd7f8eaa"
+  },
+  {
+   "text": "la paleta",
+   "hash": "c937bba0adbc"
   },
   {
    "text": "No grites.",
@@ -20231,6 +22431,10 @@
    "hash": "c9ec5ce9b666"
   },
   {
+   "text": "¿Tienen agua potable o embotellada?",
+   "hash": "c9f0d784021d"
+  },
+  {
    "text": "modos",
    "hash": "c9ff2a2e6299"
   },
@@ -20273,6 +22477,10 @@
   {
    "text": "armas",
    "hash": "ca7adf817297"
+  },
+  {
+   "text": "Perdón por llegar tarde. — Sin bronca, todo bien.",
+   "hash": "ca7f1f1e474e"
   },
   {
    "text": "Tengo un perro.",
@@ -20375,6 +22583,14 @@
    "hash": "cb2da0ebc0dd"
   },
   {
+   "text": "Dobla a la derecha en el semáforo.",
+   "hash": "cb3db46cd82e"
+  },
+  {
+   "text": "Tiene que esperarme aquí porque hoy estoy muy ocupado.",
+   "hash": "cb4181078aa5"
+  },
+  {
    "text": "dejaste",
    "hash": "cb44b3077342"
   },
@@ -20397,6 +22613,10 @@
   {
    "text": "dulce",
    "hash": "cb64c55bbdee"
+  },
+  {
+   "text": "No creía que fuera tan fácil.",
+   "hash": "cb69abd1a4f7"
   },
   {
    "text": "verano",
@@ -20447,6 +22667,10 @@
    "hash": "cbefdb6ad6e4"
   },
   {
+   "text": "A la vuelta de la esquina",
+   "hash": "cbf399506500"
+  },
+  {
    "text": "Es el mejor restaurante de la ciudad.",
    "hash": "cbfaf9a176dc"
   },
@@ -20471,6 +22695,10 @@
    "hash": "cc3443e5d3c2"
   },
   {
+   "text": "En una escala del uno al diez, ¿qué tan fuerte es el dolor?",
+   "hash": "cc3a792fbd09"
+  },
+  {
    "text": "las canciones",
    "hash": "cc4a17bb9c06"
   },
@@ -20485,6 +22713,10 @@
   {
    "text": "Digamos que sí.",
    "hash": "cc5a59e33c65"
+  },
+  {
+   "text": "¡Provecho! Se ve riquísimo.",
+   "hash": "cc690c4cebc6"
   },
   {
    "text": "El sargento dio la orden.",
@@ -20531,6 +22763,10 @@
    "hash": "ccf15d51b35c"
   },
   {
+   "text": "La panadería está a la vuelta de la esquina.",
+   "hash": "ccf9bf731ea9"
+  },
+  {
    "text": "¿Me diste el libro?",
    "hash": "cd007837a832"
   },
@@ -20553,6 +22789,14 @@
   {
    "text": "natural",
    "hash": "cd35de010f8d"
+  },
+  {
+   "text": "Muy bien, gracias, ¿y usted?",
+   "hash": "cd39abd2631d"
+  },
+  {
+   "text": "Hace horas que llueve desde esta mañana.",
+   "hash": "cd4db26002a7"
   },
   {
    "text": "El autobús está lleno.",
@@ -20591,6 +22835,10 @@
    "hash": "cd9e53fdeeba"
   },
   {
+   "text": "la harina",
+   "hash": "cda39af789ed"
+  },
+  {
    "text": "Aprendo español.",
    "hash": "cdb051e8de9c"
   },
@@ -20623,12 +22871,20 @@
    "hash": "cdf746417219"
   },
   {
+   "text": "Me da dos bolas de vainilla y fresa.",
+   "hash": "ce1686b141e7"
+  },
+  {
    "text": "El otoño es bonito.",
    "hash": "ce2375ea7cbb"
   },
   {
    "text": "Bobby es mi amigo.",
    "hash": "ce25772fa3c6"
+  },
+  {
+   "text": "Por favor, respire profundo y sostenga el aire.",
+   "hash": "ce2ea37e1d6d"
   },
   {
    "text": "güey wey",
@@ -20665,6 +22921,10 @@
   {
    "text": "chica",
    "hash": "ce9a7798ae6d"
+  },
+  {
+   "text": "¿Dónde puedo encontrar el aceite de oliva?",
+   "hash": "ce9c3d5823f3"
   },
   {
    "text": "Estudio por dos horas.",
@@ -20731,6 +22991,10 @@
    "hash": "cf4fec7875be"
   },
   {
+   "text": "Se me olvidó.",
+   "hash": "cf5a21f442ad"
+  },
+  {
    "text": "situación",
    "hash": "cf5ba043c499"
   },
@@ -20757,6 +23021,10 @@
   {
    "text": "¿Tiene algo para el dolor?",
    "hash": "cfd334884460"
+  },
+  {
+   "text": "Estoy buscando una chamarra ligera para la lluvia.",
+   "hash": "cfd34e9d12ae"
   },
   {
    "text": "Él puede venir.",
@@ -20943,6 +23211,10 @@
    "hash": "d17ddf2462a9"
   },
   {
+   "text": "¿Me puedes traer ?",
+   "hash": "d18716f4fc7d"
+  },
+  {
    "text": "Había mucha gente en la fiesta.",
    "hash": "d1a0de14c865"
   },
@@ -21023,6 +23295,10 @@
    "hash": "d295b7cc964f"
   },
   {
+   "text": "Pon el mantel limpio en la mesa.",
+   "hash": "d2a6f609cfbe"
+  },
+  {
    "text": "realizar",
    "hash": "d2c943c03a6f"
   },
@@ -21033,6 +23309,10 @@
   {
    "text": "lleve",
    "hash": "d2d098b08cb1"
+  },
+  {
+   "text": "¿Quieres una galleta con tu café?",
+   "hash": "d2dd36ac8957"
   },
   {
    "text": "Ella habla español.",
@@ -21087,6 +23367,10 @@
    "hash": "d35c11016a1c"
   },
   {
+   "text": "Voy a llamarlo.",
+   "hash": "d36412e13ba1"
+  },
+  {
    "text": "Soy de mediana edad.",
    "hash": "d36a4bcdcf69"
   },
@@ -21131,6 +23415,10 @@
    "hash": "d3bd73bee9d7"
   },
   {
+   "text": "Sí, casi todos los días. Estoy aprendiendo a sacar a Max más temprano.",
+   "hash": "d3bdd8971969"
+  },
+  {
    "text": "Buenas tardes. ¿Qué le pasa?",
    "hash": "d3bff50e15c0"
   },
@@ -21139,12 +23427,20 @@
    "hash": "d3d30118ce76"
   },
   {
+   "text": "¡Escríbalo!",
+   "hash": "d3d7c26a5679"
+  },
+  {
    "text": "Compro ropa nueva.",
    "hash": "d3ded884d11c"
   },
   {
    "text": "Hay árboles alrededor.",
    "hash": "d3e1a8e64e2e"
+  },
+  {
+   "text": "nuez",
+   "hash": "d3e436b97d4e"
   },
   {
    "text": "Le doy el regalo. Se lo doy.",
@@ -21193,6 +23489,10 @@
   {
    "text": "Nos encanta esta canción.",
    "hash": "d43936625ba2"
+  },
+  {
+   "text": "Mucho gusto, Ana, soy Simon. ¿Vienes a este parque seguido?",
+   "hash": "d43f25a59146"
   },
   {
    "text": "mi abuelita",
@@ -21247,6 +23547,14 @@
    "hash": "d49214ce3fef"
   },
   {
+   "text": "sartén",
+   "hash": "d49877d4c641"
+  },
+  {
+   "text": "¿A qué hora sale el autobús?",
+   "hash": "d4cabc92c268"
+  },
+  {
    "text": "Está borracho.",
    "hash": "d4d1744b2ac6"
   },
@@ -21257,6 +23565,10 @@
   {
    "text": "Él está en el jardín.",
    "hash": "d4e0bcf70148"
+  },
+  {
+   "text": "Perfecto, entonces llevo protector solar, toallas y agua fría.",
+   "hash": "d4e0e0f377c0"
   },
   {
    "text": "Ahorita mismo, si puedes.",
@@ -21291,12 +23603,20 @@
    "hash": "d4fd3b72fe04"
   },
   {
+   "text": "Acaba de decirme que no puede hacerlo hoy.",
+   "hash": "d5000b80c71e"
+  },
+  {
    "text": "Es un juego fácil.",
    "hash": "d5151eedd090"
   },
   {
    "text": "Para el lunes habré terminado.",
    "hash": "d517d06dc599"
+  },
+  {
+   "text": "¿Puedo ver ese de allá?",
+   "hash": "d525c0b023b5"
   },
   {
    "text": "cuerpo",
@@ -21309,6 +23629,10 @@
   {
    "text": "sra",
    "hash": "d53ba0b1830c"
+  },
+  {
+   "text": "Ayer fue imposible salir.",
+   "hash": "d540222fdf35"
   },
   {
    "text": "Me gusta",
@@ -21415,6 +23739,10 @@
    "hash": "d64977132a38"
   },
   {
+   "text": "Quiero una paleta de fresa de leche y una de limón de agua.",
+   "hash": "d64d93e36826"
+  },
+  {
    "text": "Paso por tu casa.",
    "hash": "d6774a7b82b7"
   },
@@ -21449,6 +23777,10 @@
   {
    "text": "tú",
    "hash": "d6d5b86cd614"
+  },
+  {
+   "text": "la banqueta",
+   "hash": "d6d6fb52a14a"
   },
   {
    "text": "batería",
@@ -21489,6 +23821,10 @@
   {
    "text": "nombres",
    "hash": "d7242e453458"
+  },
+  {
+   "text": "¡Perdón por llegar tarde! Se me olvidó revisar el tráfico.",
+   "hash": "d736416c975c"
   },
   {
    "text": "me levanto",
@@ -21575,6 +23911,10 @@
    "hash": "d7fcd8ee9e2c"
   },
   {
+   "text": "olla",
+   "hash": "d7fe689fab80"
+  },
+  {
    "text": "servicio",
    "hash": "d803ff354357"
   },
@@ -21589,6 +23929,10 @@
   {
    "text": "Lo hará mañana.",
    "hash": "d8303f11966d"
+  },
+  {
+   "text": "carne de res",
+   "hash": "d834cf04e04a"
   },
   {
    "text": "palabra",
@@ -21649,6 +23993,10 @@
   {
    "text": "Yo escribo un correo.",
    "hash": "d8d591991e2f"
+  },
+  {
+   "text": "¿Qué tan lejos está ?",
+   "hash": "d8d64e1dee01"
   },
   {
    "text": "Celebramos su cumpleaños.",
@@ -21739,6 +24087,10 @@
    "hash": "d9a194d92366"
   },
   {
+   "text": "Me preguntaba si tienen una mesa disponible para dos.",
+   "hash": "d9a5d7a00c2c"
+  },
+  {
    "text": "El rey vive en el castillo.",
    "hash": "d9b030f8d3f8"
   },
@@ -21805,6 +24157,10 @@
   {
    "text": "cuarenta",
    "hash": "da45eb965d31"
+  },
+  {
+   "text": "Lo quiero en vasito con chamoy, por favor.",
+   "hash": "da4a3777bf0a"
   },
   {
    "text": "Ella habla inglés y español.",
@@ -21883,6 +24239,10 @@
    "hash": "dac076f4817e"
   },
   {
+   "text": "carne de res y cerdo",
+   "hash": "dad7d85dac7f"
+  },
+  {
    "text": "duro",
    "hash": "daeafe8e77e5"
   },
@@ -21927,6 +24287,10 @@
    "hash": "db40e51344a0"
   },
   {
+   "text": "Pienso viajar a México el próximo año.",
+   "hash": "db4f98527a63"
+  },
+  {
    "text": "aprender",
    "hash": "db5178706e35"
   },
@@ -21961,6 +24325,10 @@
   {
    "text": "comí",
    "hash": "dba7d795c408"
+  },
+  {
+   "text": "Muy bien, gracias. ¿Y usted, cómo le va?",
+   "hash": "dbb8b22b0292"
   },
   {
    "text": "Déjalo así.",
@@ -22001,6 +24369,14 @@
   {
    "text": "hijos",
    "hash": "dc14640d0cf8"
+  },
+  {
+   "text": "¿Me puedes decir ?",
+   "hash": "dc2425063f84"
+  },
+  {
+   "text": "Buenas tardes, quiero comer algo, por favor.",
+   "hash": "dc24e6aba482"
   },
   {
    "text": "Probablemente no.",
@@ -22167,6 +24543,10 @@
    "hash": "dddccdeb1b15"
   },
   {
+   "text": "Soy alérgico a los mariscos y a las nueces.",
+   "hash": "dde445622966"
+  },
+  {
    "text": "Es el libro del profesor.",
    "hash": "dde5047917d2"
   },
@@ -22185,6 +24565,10 @@
   {
    "text": "Te lo juro.",
    "hash": "de2580f1bb62"
+  },
+  {
+   "text": "No sé dónde está, entonces voy a preguntar.",
+   "hash": "de2811416eb8"
   },
   {
    "text": "Me gusta la música.",
@@ -22279,6 +24663,10 @@
    "hash": "defafa045be0"
   },
   {
+   "text": "Hablaba.",
+   "hash": "df0fc2bbf3c4"
+  },
+  {
    "text": "Que sean felices.",
    "hash": "df10831c26eb"
   },
@@ -22311,8 +24699,16 @@
    "hash": "df8b94a87f7f"
   },
   {
+   "text": "Ella tiene que llamar a su oficina hoy.",
+   "hash": "df94ccbca7d8"
+  },
+  {
    "text": "también",
    "hash": "df961006b17b"
+  },
+  {
+   "text": "Dar la vuelta",
+   "hash": "dfa29c4bef6f"
   },
   {
    "text": "Me parece que es una buena idea.",
@@ -22333,6 +24729,10 @@
   {
    "text": "Al contrario.",
    "hash": "dfbd76258a86"
+  },
+  {
+   "text": "¿Qué tiene? ¿Qué le molesta hoy?",
+   "hash": "dfc3d2bf2384"
   },
   {
    "text": "mío",
@@ -22369,6 +24769,10 @@
   {
    "text": "daño",
    "hash": "e010c7107146"
+  },
+  {
+   "text": "Cocina las verduras en aceite de oliva.",
+   "hash": "e012651390fc"
   },
   {
    "text": "Tomo el camión a las siete.",
@@ -22435,6 +24839,10 @@
    "hash": "e09712c0f5f9"
   },
   {
+   "text": "¡Qué padre! ¿Y ahorita qué andas buscando por aquí?",
+   "hash": "e099785d69cc"
+  },
+  {
    "text": "Una habitación para dos personas.",
    "hash": "e09a47dfe22f"
   },
@@ -22481,6 +24889,10 @@
   {
    "text": "¡Maldición!",
    "hash": "e0e90f7c6026"
+  },
+  {
+   "text": "salsa de jitomate",
+   "hash": "e0f15e8a2078"
   },
   {
    "text": "decidido",
@@ -22531,6 +24943,10 @@
    "hash": "e157eec85544"
   },
   {
+   "text": "Se me olvidó traer mi cargador.",
+   "hash": "e16f20914a77"
+  },
+  {
    "text": "Quiero que tú vengas.",
    "hash": "e170dc0acbe5"
   },
@@ -22557,6 +24973,10 @@
   {
    "text": "martin",
    "hash": "e1b2d1aff825"
+  },
+  {
+   "text": "Escurre la pasta con el colador.",
+   "hash": "e1bfbc7b1d8d"
   },
   {
    "text": "veras",
@@ -22619,12 +25039,20 @@
    "hash": "e23d975ecdde"
   },
   {
+   "text": "Espero que puedas venir mañana.",
+   "hash": "e25e8a13d44e"
+  },
+  {
    "text": "Mucho gusto, Ana. ¿Hablas inglés?",
    "hash": "e263bbdf498b"
   },
   {
    "text": "Me preocupa el examen.",
    "hash": "e265ef576fb6"
+  },
+  {
+   "text": "Me duele el pecho y el hombro izquierdo.",
+   "hash": "e26852417139"
   },
   {
    "text": "ese",
@@ -22637,6 +25065,10 @@
   {
    "text": "simpático",
    "hash": "e285ee29f675"
+  },
+  {
+   "text": "Fui a la clínica local para ver a un médico.",
+   "hash": "e2a6e43646f1"
   },
   {
    "text": "pagar",
@@ -22653,6 +25085,10 @@
   {
    "text": "¿A qué te dedicas?",
    "hash": "e2d264ae1ba6"
+  },
+  {
+   "text": "¿Dónde está la estación de tren?",
+   "hash": "e2db39168634"
   },
   {
    "text": "pasando",
@@ -22751,6 +25187,10 @@
    "hash": "e3a3d1f09ab7"
   },
   {
+   "text": "Hazme un sándwich de jamón y queso.",
+   "hash": "e3a907061be4"
+  },
+  {
    "text": "estos libros",
    "hash": "e3b3271e5d29"
   },
@@ -22761,6 +25201,10 @@
   {
    "text": "mercado",
    "hash": "e3c74c751c05"
+  },
+  {
+   "text": "harina",
+   "hash": "e3c7986fc1c7"
   },
   {
    "text": "corrido",
@@ -22853,6 +25297,10 @@
   {
    "text": "El sábado fui a",
    "hash": "e47c2f1fd57a"
+  },
+  {
+   "text": "En Navidad cenamos pavo al horno.",
+   "hash": "e47f1b89f31b"
   },
   {
    "text": "trago",
@@ -22991,6 +25439,14 @@
    "hash": "e56f565d0637"
   },
   {
+   "text": "Queremos hablar contigo.",
+   "hash": "e57eb4b13548"
+  },
+  {
+   "text": "Vamos a freír las tortillas para los totopos.",
+   "hash": "e58074377037"
+  },
+  {
    "text": "¿Qué harás tú el fin de semana?",
    "hash": "e5850de445ce"
   },
@@ -23047,6 +25503,10 @@
    "hash": "e5cc7c3dadbe"
   },
   {
+   "text": "Alguien tiene que llamarla ahora porque no podemos hacerlo mañana.",
+   "hash": "e5ce92560eb9"
+  },
+  {
    "text": "ojalá",
    "hash": "e5d2adb9cebc"
   },
@@ -23061,6 +25521,10 @@
   {
    "text": "Además",
    "hash": "e5e12f77dc3f"
+  },
+  {
+   "text": "¡Claro! ¿Dónde está la tabla de picar?",
+   "hash": "e5e29faf2f7b"
   },
   {
    "text": "La princesa es joven.",
@@ -23103,8 +25567,16 @@
    "hash": "e661cc8ddd95"
   },
   {
+   "text": "Acabo de hacerlo.",
+   "hash": "e676c92e2728"
+  },
+  {
    "text": "nacer",
    "hash": "e67c2308d176"
+  },
+  {
+   "text": "¡Hola! ¿Es tu perro? ¡Qué bonito! ¿Qué raza es?",
+   "hash": "e67d4e9f4899"
   },
   {
    "text": "¿Necesitas algo?",
@@ -23113,6 +25585,10 @@
   {
    "text": "futuro",
    "hash": "e6a64051c54c"
+  },
+  {
+   "text": "Por ahora es todo, y después me trae la cuenta, por favor.",
+   "hash": "e6b01cbfe435"
   },
   {
    "text": "Trato de aprender.",
@@ -23211,6 +25687,10 @@
    "hash": "e793afac8210"
   },
   {
+   "text": "En la recepción preguntamos cuánto costaba un cuarto con baño.",
+   "hash": "e795a9524eaa"
+  },
+  {
    "text": "debo",
    "hash": "e79e27dd3dfc"
   },
@@ -23229,6 +25709,10 @@
   {
    "text": "Ayer me desperté temprano.",
    "hash": "e7b95d049983"
+  },
+  {
+   "text": "Necesito saber si puede hacerlo por mí hoy.",
+   "hash": "e7bccd06b6f3"
   },
   {
    "text": "tendría",
@@ -23267,6 +25751,10 @@
    "hash": "e80a6dcd3ca3"
   },
   {
+   "text": "No puedo estar aquí mañana.",
+   "hash": "e80f27e19ad1"
+  },
+  {
    "text": "ruido",
    "hash": "e80fc24152c2"
   },
@@ -23279,8 +25767,16 @@
    "hash": "e81ccf1949fa"
   },
   {
+   "text": "Si la fiebre no baja en dos días, regrese a consulta.",
+   "hash": "e825a70085d2"
+  },
+  {
    "text": "Es una niña chiquita.",
    "hash": "e8293886e953"
+  },
+  {
+   "text": "Me gustaría pedir dos tacos al pastor y un agua de horchata.",
+   "hash": "e84f9c764692"
   },
   {
    "text": "Dos tacos, por favor.",
@@ -23381,6 +25877,10 @@
   {
    "text": "¡Aguas, el piso está mojado!",
    "hash": "e91c18e0ed33"
+  },
+  {
+   "text": "tabla de picar",
+   "hash": "e9210d943eda"
   },
   {
    "text": "esperando",
@@ -23509,6 +26009,10 @@
   {
    "text": "¿Qué harás el sábado?",
    "hash": "ea3219ff5964"
+  },
+  {
+   "text": "Ponle crema y queso a los chilaquiles.",
+   "hash": "ea481708cbb9"
   },
   {
    "text": "Qué raro.",
@@ -23651,6 +26155,10 @@
    "hash": "ebcbb455f40a"
   },
   {
+   "text": "La gente aquí es muy amable y tranquila.",
+   "hash": "ebceddf08561"
+  },
+  {
    "text": "muchos",
    "hash": "ebd52f285bf7"
   },
@@ -23715,8 +26223,16 @@
    "hash": "ec98241ec7da"
   },
   {
+   "text": "¿Vamos a dar la vuelta al parque?",
+   "hash": "ecc647cd7b78"
+  },
+  {
    "text": "¿Tenéis hambre?",
    "hash": "ecda3b7e7ce9"
+  },
+  {
+   "text": "doblar la ropa",
+   "hash": "ecec4db276c0"
   },
   {
    "text": "¿Cuándo fueron ustedes a México?",
@@ -23751,6 +26267,10 @@
    "hash": "ed3e55fbf5d0"
   },
   {
+   "text": "Normalmente me levanto temprano para hacer ejercicio.",
+   "hash": "ed4123dba63b"
+  },
+  {
    "text": "Por otro lado, es caro. En conclusión, no estoy de acuerdo.",
    "hash": "ed440438aa6c"
   },
@@ -23775,6 +26295,10 @@
    "hash": "ed9cee00dc25"
   },
   {
+   "text": "Al salir pasé por la farmacia y regresé a descansar.",
+   "hash": "ed9fa9bbd9a3"
+  },
+  {
    "text": "Tiene el cabello largo.",
    "hash": "edbae3a5ff4c"
   },
@@ -23785,6 +26309,10 @@
   {
    "text": "Escucha la música.",
    "hash": "edca92ebaf0d"
+  },
+  {
+   "text": "Quieres explicar.",
+   "hash": "edfb9d577bc0"
   },
   {
    "text": "puedes",
@@ -23855,6 +26383,10 @@
    "hash": "ee7e90d7bff7"
   },
   {
+   "text": "Nos perdimos.",
+   "hash": "ee7ee9596149"
+  },
+  {
    "text": "Éste es mi hermano.",
    "hash": "ee7fed9d6abe"
   },
@@ -23907,8 +26439,16 @@
    "hash": "eed7fd412de5"
   },
   {
+   "text": "Siempre leo las reseñas antes de reservar.",
+   "hash": "eee322abe54f"
+  },
+  {
    "text": "Busqué mis llaves.",
    "hash": "eef46f5081d9"
+  },
+  {
+   "text": "Me queda muy bien. ¿Cuánto cuesta y aceptan tarjeta?",
+   "hash": "ef02e15b2e25"
   },
   {
    "text": "Comimos tacos.",
@@ -23937,6 +26477,10 @@
   {
    "text": "copa",
    "hash": "ef313bc046f6"
+  },
+  {
+   "text": "Me gusta.",
+   "hash": "ef41ac75248a"
   },
   {
    "text": "objetivo",
@@ -23989,6 +26533,10 @@
   {
    "text": "Volvimos a casa cansados pero felices. Si tengo la oportunidad, regresaré el próximo año y me quedaré una semana más.",
    "hash": "efc9448198fa"
+  },
+  {
+   "text": "Necesitamos harina para hacer tortillas.",
+   "hash": "efcc1c31c2ff"
   },
   {
    "text": "No tengo ni una pista.",
@@ -24071,6 +26619,10 @@
    "hash": "f0490a26acc3"
   },
   {
+   "text": "Saca las toallas de la secadora.",
+   "hash": "f06722c0e75c"
+  },
+  {
    "text": "Ojalá que apruebes.",
    "hash": "f0761e7b59ba"
   },
@@ -24089,6 +26641,10 @@
   {
    "text": "acaso",
    "hash": "f0c1ef4a6b8a"
+  },
+  {
+   "text": "Exacto. Aprender español latinoamericano es aprender a escuchar muchos acentos sin miedo.",
+   "hash": "f0cbee798b57"
   },
   {
    "text": "veinte",
@@ -24187,6 +26743,10 @@
    "hash": "f1e490c06f83"
   },
   {
+   "text": "¿Qué nos recomienda hoy del menú del día?",
+   "hash": "f1e81b984fbe"
+  },
+  {
    "text": "De todos modos.",
    "hash": "f1ea520a29ae"
   },
@@ -24223,6 +26783,10 @@
    "hash": "f2048e730c74"
   },
   {
+   "text": "dar la vuelta",
+   "hash": "f21f60f3f886"
+  },
+  {
    "text": "Incluso",
    "hash": "f224878eace2"
   },
@@ -24251,6 +26815,10 @@
    "hash": "f24a0e016dfd"
   },
   {
+   "text": "¿Qué se te antoja cenar hoy? ¿Tacos o quesadillas?",
+   "hash": "f25948d52d27"
+  },
+  {
    "text": "Voy a intentarlo.",
    "hash": "f25e17a20765"
   },
@@ -24265,6 +26833,10 @@
   {
    "text": "No quiso comer.",
    "hash": "f2733da94860"
+  },
+  {
+   "text": "Hoy me desperté cansado y me sentí enfermo.",
+   "hash": "f29c8891f803"
   },
   {
    "text": "Rock and roll.",
@@ -24299,6 +26871,10 @@
    "hash": "f2dbbd9970d1"
   },
   {
+   "text": "En vasito con dos bolas, y también me da una paleta de limón de agua con chamoy.",
+   "hash": "f2dbc37b7b1e"
+  },
+  {
    "text": "¿Tienes planes?",
    "hash": "f2e8b6e4a63c"
   },
@@ -24309,6 +26885,10 @@
   {
    "text": "Voy al trabajo.",
    "hash": "f2f28e457e38"
+  },
+  {
+   "text": "Voy a tomarle la temperatura y la presión.",
+   "hash": "f3038827ab2a"
   },
   {
    "text": "Pásale, estás en tu casa.",
@@ -24431,12 +27011,20 @@
    "hash": "f3c9ac5062b7"
   },
   {
+   "text": "Me di cuenta de que aunque hablamos el mismo idioma, muchas palabras cambian.",
+   "hash": "f3c9ff08aebe"
+  },
+  {
    "text": "La comida está muy rica. Elena dice: ¡Me encanta esta sopa! Tomás está feliz.",
    "hash": "f3ca2fa92a2c"
   },
   {
    "text": "gente",
    "hash": "f3d92d63c6c1"
+  },
+  {
+   "text": "Buenas tardes, ¿en qué le puedo ayudar?",
+   "hash": "f3edd10da734"
   },
   {
    "text": "diablos",
@@ -24515,6 +27103,10 @@
    "hash": "f48f5d866a9a"
   },
   {
+   "text": "Hablaba con mi mamá cuando llegaste.",
+   "hash": "f493f313fe1e"
+  },
+  {
    "text": "Volverá pronto.",
    "hash": "f49a0973f27c"
   },
@@ -24537,6 +27129,10 @@
   {
    "text": "limón",
    "hash": "f4f69cd8c588"
+  },
+  {
+   "text": "¿Me da una probadita de la nieve de mango?",
+   "hash": "f515df591b2f"
   },
   {
    "text": "Cien por ciento.",
@@ -24569,6 +27165,10 @@
   {
    "text": "desea",
    "hash": "f52e24126ffb"
+  },
+  {
+   "text": "Cuenta con eso. Toma mucha agua y avísame si empeoras.",
+   "hash": "f52e82da0bc3"
   },
   {
    "text": "¡Basta! No quiero más.",
@@ -24611,6 +27211,10 @@
    "hash": "f5696393e139"
   },
   {
+   "text": "Alguien puede hablar contigo mañana.",
+   "hash": "f56a313d620d"
+  },
+  {
    "text": "imagen",
    "hash": "f577d30c13ab"
   },
@@ -24627,6 +27231,10 @@
    "hash": "f5a704e6a357"
   },
   {
+   "text": "Voy a hacer el mandado.",
+   "hash": "f5a886d67818"
+  },
+  {
    "text": "Es la ley.",
    "hash": "f5a958f60c8d"
   },
@@ -24637,6 +27245,10 @@
   {
    "text": "Queremos ir a la playa.",
    "hash": "f5c31c853604"
+  },
+  {
+   "text": "Todo estaba tranquilo y la gente nos saludó con una sonrisa.",
+   "hash": "f5c6c5d395c8"
   },
   {
    "text": "depende",
@@ -24699,6 +27311,10 @@
    "hash": "f63620653a20"
   },
   {
+   "text": "pavo",
+   "hash": "f639ba3e041c"
+  },
+  {
    "text": "sentía",
    "hash": "f6489830cb49"
   },
@@ -24721,6 +27337,10 @@
   {
    "text": "¿Hablas español? Sí, hablo un poco.",
    "hash": "f65cb9e86abb"
+  },
+  {
+   "text": "Tengo dos hermanos y una hermana menor.",
+   "hash": "f65d924c8b81"
   },
   {
    "text": "iglesia",
@@ -24751,6 +27371,10 @@
    "hash": "f6b6bc93539d"
   },
   {
+   "text": "Debería poder hacerlo.",
+   "hash": "f6c165278ddd"
+  },
+  {
    "text": "El guía habla inglés.",
    "hash": "f6c17438391c"
   },
@@ -24773,6 +27397,10 @@
   {
    "text": "el reventón",
    "hash": "f6e353956094"
+  },
+  {
+   "text": "caro, carro",
+   "hash": "f6f66ab7a3e5"
   },
   {
    "text": "Esa casa es bonita.",
@@ -24811,6 +27439,10 @@
    "hash": "f75b18a1f866"
   },
   {
+   "text": "Es normal.",
+   "hash": "f7601430bfbe"
+  },
+  {
    "text": "Fue un buen intento.",
    "hash": "f7645c789303"
   },
@@ -24841,6 +27473,10 @@
   {
    "text": "No sé cómo decirlo.",
    "hash": "f7ade00654ee"
+  },
+  {
+   "text": "Tengo un dolor agudo en la espalda baja.",
+   "hash": "f7b2e15a1bda"
   },
   {
    "text": "traigo",
@@ -24895,6 +27531,10 @@
    "hash": "f800f5e9ca3d"
   },
   {
+   "text": "Quiero pan tostado con mantequilla y mermelada.",
+   "hash": "f80bcb7e80fb"
+  },
+  {
    "text": "El libro está encima de la mesa.",
    "hash": "f80e6f04fa08"
   },
@@ -24921,6 +27561,10 @@
   {
    "text": "hablamos",
    "hash": "f82ed849a20e"
+  },
+  {
+   "text": "¿Es usted alérgico a algún medicamento?",
+   "hash": "f834a3ea80eb"
   },
   {
    "text": "Mis amigos viven aquí.",
@@ -25019,6 +27663,10 @@
    "hash": "f937f4e6cc1c"
   },
   {
+   "text": "Le gustaría saber si mañana podemos ir allí con ella.",
+   "hash": "f9390103df23"
+  },
+  {
    "text": "dime",
    "hash": "f9456f431f33"
   },
@@ -25079,6 +27727,10 @@
    "hash": "f9b133c2d62f"
   },
   {
+   "text": "el bolillo",
+   "hash": "f9b26afd5af2"
+  },
+  {
    "text": "Vivo en un departamento.",
    "hash": "f9b5b29a0e69"
   },
@@ -25105,6 +27757,10 @@
   {
    "text": "¡Aguas!",
    "hash": "f9f6732e3ba2"
+  },
+  {
+   "text": "¡Qué cantidad de gente en la calle!",
+   "hash": "fa01640d154f"
   },
   {
    "text": "Es una enfermedad grave.",
@@ -25137,6 +27793,10 @@
   {
    "text": "médico. médica",
    "hash": "fa31c2ddcbb5"
+  },
+  {
+   "text": "Estaba lloviendo cuando salimos de la casa.",
+   "hash": "fa4f2d71c71f"
   },
   {
    "text": "Mi hermano está comiendo.",
@@ -25211,6 +27871,10 @@
    "hash": "faf3c2bc75ed"
   },
   {
+   "text": "Se me olvidó traer mi cartera.",
+   "hash": "faf7e316b1a3"
+  },
+  {
    "text": "Cancelaron el vuelo.",
    "hash": "faffc9dea4a7"
   },
@@ -25261,6 +27925,10 @@
   {
    "text": "Ella ama a su familia.",
    "hash": "fb9672f8de69"
+  },
+  {
+   "text": "Soy de Guadalajara, pero trabajo aquí ahora.",
+   "hash": "fb9d28a79b86"
   },
   {
    "text": "No puedo creerlo.",
@@ -25351,6 +28019,10 @@
    "hash": "fc8901e18d72"
   },
   {
+   "text": "Se me olvidaron las llaves.",
+   "hash": "fcac82ae714b"
+  },
+  {
    "text": "hay",
    "hash": "fcae1c55332f"
   },
@@ -25399,6 +28071,10 @@
    "hash": "fd09cd1bbf4f"
   },
   {
+   "text": "Quiere llamarme ella misma.",
+   "hash": "fd1319ba2e52"
+  },
+  {
    "text": "No funciona.",
    "hash": "fd173c93e3fc"
   },
@@ -25413,6 +28089,14 @@
   {
    "text": "el elote",
    "hash": "fd24511c71f1"
+  },
+  {
+   "text": "Pica el cilantro finito.. Esta salsa pica mucho.",
+   "hash": "fd2500a8c1fb"
+  },
+  {
+   "text": "Quisiera verduras frescas, por favor.",
+   "hash": "fd32a36ced6a"
   },
   {
    "text": "¿Qué hicieron?",
@@ -25507,6 +28191,10 @@
    "hash": "fdf91e0a9552"
   },
   {
+   "text": "seguido",
+   "hash": "fe00f5fc35a6"
+  },
+  {
    "text": "No lo veo así.",
    "hash": "fe0974ec5423"
   },
@@ -25543,6 +28231,14 @@
    "hash": "fe5946e1f3bd"
   },
   {
+   "text": "Estoy tratando de",
+   "hash": "fe5a8ce03f40"
+  },
+  {
+   "text": "¿Cuánto cuesta todo esto?",
+   "hash": "fe618067a84d"
+  },
+  {
    "text": "¿Esta es la parada del autobús?",
    "hash": "fe619a0ca84c"
   },
@@ -25569,6 +28265,10 @@
   {
    "text": "brazo",
    "hash": "fec91d31c1a8"
+  },
+  {
+   "text": "Enseguida se lo traigo. ¿Desea algo más?",
+   "hash": "fedc5d3cc3f1"
   },
   {
    "text": "No encuentro mi cartera.",
@@ -25607,6 +28307,10 @@
    "hash": "ff35af0a83a2"
   },
   {
+   "text": "Es importante para mí estar aquí hoy.",
+   "hash": "ff3f1d112bd8"
+  },
+  {
    "text": "dile",
    "hash": "ff4eb94cf090"
   },
@@ -25631,6 +28335,10 @@
    "hash": "ff6968f770df"
   },
   {
+   "text": "Estoy aprendiendo a hablar español todos los días.",
+   "hash": "ff791458f6b7"
+  },
+  {
    "text": "embargo",
    "hash": "ff7d331dfae9"
   },
@@ -25643,8 +28351,20 @@
    "hash": "ffadead80fbc"
   },
   {
+   "text": "Va a esperarme.",
+   "hash": "ffbefc11a9a4"
+  },
+  {
    "text": "Yo pido la cuenta al mesero.",
    "hash": "ffc43e12377c"
+  },
+  {
+   "text": "Yo paso a cargar gasolina el viernes en la noche.",
+   "hash": "ffcb98e98bdb"
+  },
+  {
+   "text": "zanahoria",
+   "hash": "ffd81e7df254"
   },
   {
    "text": "vete",
@@ -25657,6 +28377,10 @@
   {
    "text": "Ben es mi amigo.",
    "hash": "fff0dd27189c"
+  },
+  {
+   "text": "¿Cuál es su fecha de nacimiento?",
+   "hash": "fff89e7ee7b5"
   }
  ],
  "accents": {
